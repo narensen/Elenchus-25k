@@ -1,0 +1,12 @@
+{
+  "assigned": 100,
+  "verified": 81,
+  "excluded": 19,
+  "rows": 648,
+  "verdicts": {
+    "BROKEN": 75,
+    "PROVEN": 6
+  },
+  "elapsed_seconds": 8533,
+  "claims_per_hour": 34.17
+}

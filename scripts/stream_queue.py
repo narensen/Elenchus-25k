@@ -37,9 +37,19 @@ elif cmd in ('submit','review'):
  f=s/(i+'.json')
  if cmd=='review':
   assert r['status'] in ('pass','corrected','quarantine') and r['reason']
+  if r['status']=='corrected':
+   x=r.get('correction')
+   if not isinstance(x,dict) or x.get('id')!=i or not x.get('code') or not x.get('views'):
+    raise SystemExit('Attach full corrected record under correction and resubmit review')
   r['sha256']=digest(f)
   publish(v/f.name,r)
  else:
   assert r['verdict'] in ('PROVEN','BROKEN','UNSOLVED')
+  from view_preflight import issues
+  problems = issues(r)
+  if problems:
+   print("Preflight: " + " | ".join(problems), file=sys.stderr)
+   if (p.parent/'require_preflight').exists():
+    raise SystemExit("Not submitted. Fix before sealing.")
   publish(f,r)
 else:raise ValueError(cmd)

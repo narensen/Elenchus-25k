@@ -21,7 +21,14 @@ for i,h in src.items():
  name=i+'.json';old=p/'review'/name;new=d/'solver'/name;review=d/'review'/name
  assert digest(old)==h['review'] and digest(p/'solver'/name)==h['original']
  x=json.loads(new.read_text());a=json.loads(review.read_text())
- assert x==json.loads(old.read_text())['correction']
+ prior=json.loads(old.read_text())
+ if 'correction' in prior:
+  assert x==prior['correction']
+ else:
+  payload=p/'recovered'/name
+  assert digest(payload)==h['recovered'] and x==json.loads(payload.read_bytes())
+  original=json.loads((p/'solver'/name).read_bytes())
+  assert x.keys()==original.keys() and all(x[k]==original[k] for k in original if k!='views')
  assert all(manifest[i][k]==base[i][k] for k in ('family','source_id','split','lean','drop'))
  assert lean[i]['sha256']==digest(new)==a['sha256']
  t=x.get('explicit_target') or x['target']

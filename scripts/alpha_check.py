@@ -1,7 +1,7 @@
 """Find equal elaborated propositions modulo binder names, before verdict negation."""
 import json, subprocess,sys,tempfile
 from pathlib import Path
-mathlib=sys.argv[1:] in (['--b001'],['--b002'],['--b003'],['--b004'])
+mathlib=sys.argv[1:] in (['--b001'],['--b002'],['--b003'],['--b004'],['--b005'],['--b006'],['--b007'])
 batch=sys.argv[1][2:] if mathlib else None
 phase2=mathlib or sys.argv[1:]==['--phase2']
 if phase2 or sys.argv[1:]==['--release3']:
@@ -24,19 +24,25 @@ if mathlib:
         if f.parent.parent.name>batch:continue
         x=json.loads(f.read_text())
         rows.append(dict(id='mathlib/'+x['id'],target=x['code'].split('theorem claim : '+('¬ ' if x['verdict']=='BROKEN' else ''),1)[1].split(' := by')[0]))
-if batch=='b004':
-    b=Path('phase3/b004')
+for label in ('b004','b005','b006','b007'):
+    if not mathlib or label>batch:continue
+    b=Path('phase3')/label
     added=[]
     for m in map(json.loads,(b/'manifest.jsonl').open()):
         d=b/m['shard']
         i=m['id']
         if (d/'corrected/solver'/f'{i}.json').exists(): d=d/'corrected'
         r=next(x for x in map(json.loads,(d/'prompts_checked.jsonl').open()) if x['id']==i)
-        if not r['ok']:continue
+        if label in ('b006','b007'):
+            review=json.loads((d/'review'/f'{i}.json').read_text())
+            if review['status']=='quarantine':continue
+            assert review['status']=='pass' and r['ok']
+        elif not r['ok']:continue
         header=r.get('preamble','').replace('import Mathlib','')
         if 'preamble' not in r and '.{u}' in r['target']:header+='universe u\n'
-        added.append(dict(id='b004/'+i,target=r['target'],header=header))
-    assert len(added)==len({r['id'] for r in added})==97
+        added.append(dict(id=label+'/'+i,target=r['target'],header=header))
+    assert len(added)==len({r['id'] for r in added})
+    if label not in ('b006','b007'): assert len(added)==(97 if label=='b004' else 98)
     rows.extend(added)
 for i,r in enumerate(rows):
     if 'header' in r:
