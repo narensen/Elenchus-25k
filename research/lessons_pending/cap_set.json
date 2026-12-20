@@ -1,0 +1,14 @@
+{
+  "slug":"cap_set",
+  "title":"The cap set conjecture",
+  "sources":["https://arxiv.org/pdf/1605.09223"],
+  "status":"pending_independent_review",
+  "lean_verified":false,
+  "views":[
+    {"angle":"statement","question":"What is the exponential improvement for cap sets?","answer":"In $\\mathbb F_3^n$, a cap set contains no three distinct elements summing to zero. Ellenberg and Gijswijt bound its size by $O(c^n)$ for some $c<3$. Thus even its density inside the ambient space decays exponentially.","locator":"Introduction and final specialization of Theorem 4 to q = 3"},
+    {"angle":"prior_limits","question":"Why does vanishing at the origin alone fail to capture the argument?","answer":"In the difference case every diagonal pair maps to zero. In the sum case the diagonal pairs map to distinct points $2a$. The extension of the Croot–Lev–Pach argument controls how many of those points can carry nonzero values simultaneously.","locator":"Proposition 2 and Remark 3"},
+    {"angle":"breakthrough","question":"How does degree constrain a matrix indexed by the set?","answer":"Form the matrix with entries $P(a+b)$ for a polynomial of total degree at most $d$. Every expanded monomial has degree at most $d/2$ in one of the two variable groups. Grouping by that low-degree monomial bounds the rank by twice the number of reduced monomials of degree at most $d/2$.","locator":"Proposition 2, equation (1) and proof"},
+    {"angle":"proof_map","question":"How does the cap condition turn the rank bound into a size bound?","answer":"Choose a low-degree polynomial function supported on $-A$ with maximal support among such functions. If $a+b=-c$ with all three in $A$, the cap condition forces $a=b=c$. The matrix is diagonal, and its rank counts support points since $2a=-a$. A dimension argument bounds that support from below. Choosing degree near $4n/3$ reduces the size estimate to counting reduced monomials of degree at most about $2n/3$.","locator":"Theorem 4 and proof, final q = 3 application"},
+    {"angle":"transfer","question":"Why does this monomial count have a smaller exponential base than three?","answer":"Each exponent is 0, 1 or 2. For $0<t<1$, each monomial counted contributes at least $t^{2n/3}$ to $(1+t+t^2)^n$. Thus the count is at most $((1+t+t^2)/t^{2/3})^n$. At $t=1/2$ the base is about 2.778. This elementary estimate suffices without optimizing the constant.","locator":"Derived generating-function estimate for the final counting step following Theorem 4"}
+  ]
+}

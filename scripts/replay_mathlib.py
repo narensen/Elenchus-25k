@@ -22,6 +22,19 @@ def check(r):
   return dict(id=i,sha256=done[i],ok=False,status='SCREEN_REJECTED',log='Blocked syntax or header in code')
  assert x['verdict'] in ('BROKEN','PROVEN')
  broken=x['verdict']=='BROKEN'
+ if r.get('mutation_type')=='iff_direction':
+  if broken or r['direction'] not in ('mp','mpr') or 'drop' in r:
+   return dict(id=i,sha256=done[i],ok=False,log='Invalid equivalence direction or verdict')
+  premise,conclusion=('a','b') if r['direction']=='mp' else ('b','a')
+  check_target=f"""    unless body.isAppOfArity ``Iff 2 do throwError "expected equivalence"
+    let a := body.appFn!.appArg!
+    let b := body.appArg!
+    let expected ← mkForallFVars xs (← mkArrow {premise} {conclusion})"""
+ else:
+  check_target="""    let keep ← xs.filterM fun x => do
+      return (← x.fvarId!.getUserName).toString != DROP
+    unless keep.size + 1 == xs.size do throwError "missing premise"
+    let expected ← mkForallFVars keep body""".replace('DROP',json.dumps(r['drop'][0],ensure_ascii=False))
  extra="""
 #print axioms claim
 #print axioms joint
@@ -30,12 +43,9 @@ run_meta do
   let src ← getConstInfo (NAME)
   let actual ← getConstInfo `claim
   forallTelescope src.type fun xs body => do
-    let keep ← xs.filterM fun x => do
-      return (← x.fvarId!.getUserName).toString != DROP
-    unless keep.size + 1 == xs.size do throwError "missing premise"
-    let expected ← mkForallFVars keep body
+CHECK_TARGET
     unless ← isDefEq actual.type (mkNot expected) do throwError "target mismatch"
-""".replace('NAME','Name.anonymous'+''.join((' |>.num '+a if a.isdigit() else ' |>.str '+json.dumps(a)) for a in r['lean']['declaration'].split('.'))).replace('DROP',json.dumps(r['drop'][0],ensure_ascii=False))
+""".replace('NAME','Name.anonymous'+''.join((' |>.num '+a if a.isdigit() else ' |>.str '+json.dumps(a)) for a in r['lean']['declaration'].split('.'))).replace('CHECK_TARGET',check_target)
  if not broken:extra=extra.replace('#print axioms joint','').replace('(mkNot expected)','expected')
  q=run_lean(code+extra, 150)
  log=q.stdout+q.stderr

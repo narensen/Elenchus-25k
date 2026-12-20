@@ -52,3 +52,7 @@ Coordinator replay for sealed parallel shards and corrected copies uses bash scr
 Corrected queue reviews must include the full correction object. For historical missing payloads preserve original review bytes and bind separate recovered/ID.json drafts by SHA-256. Only views may differ in recovered drafts. Require fresh replay and independent recheck.
 UNSOLVED submissions may omit target. Replay checks ID, split and hash and returns ok=false for them. Every solved submission still requires exact target equality.
 Check angles 7 and 9 against the mutated target alone. Reject prompts reintroducing a deleted premise even when they also ask about necessity.
+
+## After b008
+Follow the collection amendment in paper/PLAN.md. Before dispatch and again before export run python3 scripts/family_guard.py BATCH/manifest.jsonl on every Mathlib SFT batch. Preserve phase2/collection_v2/reserved.jsonl. Check new sources against the frozen components before assigning splits. Keep research/lessons_pending outside all exports until a separate source audit. Do not change the paused b008 assignments.
+For future SFT use phase2/collection_v2/shortlist.jsonl before reserves. For iff_direction require a proof without invoking the original equivalence or aliases, check dependency provenance and explain the implication rather than describing a dropped premise. Use the direction branch of replay_mathlib.py and report separately from premise deletion.

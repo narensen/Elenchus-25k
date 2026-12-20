@@ -1,0 +1,14 @@
+{
+  "slug": "sensitivity",
+  "title": "The sensitivity conjecture for Boolean functions",
+  "sources": ["https://arxiv.org/pdf/1907.00847"],
+  "status": "pending_independent_review",
+  "lean_verified": false,
+  "views": [
+    {"angle":"statement","question":"What two ways of changing a Boolean function's input does Huang relate?","answer":"At an input, count the individual bits whose flips change the output. Alternatively, count the largest collection of pairwise disjoint blocks each of which changes the output when flipped separately. Maximizing each count over inputs gives sensitivity $s(f)$ and block sensitivity $bs(f)$. Huang proves $bs(f) \\le s(f)^4$.","locator":"Section 1, Conjecture 1.2 and Theorem 1.5"},
+    {"angle":"prior_limits","question":"Which missing inequality connects the earlier degree bound to sensitivity?","answer":"Write $d$ for the real multilinear degree of the Boolean function. Tal's bound $bs(f) \\le d^2$ leaves open how large $d$ can be relative to sensitivity. The Gotsman–Linial equivalence turns a lower bound on sensitivity in terms of $d$ into a question about induced subgraphs of a cube.","locator":"Section 1, Theorems 1.3–1.5 and intervening discussion"},
+    {"angle":"breakthrough","question":"Why put signs on the edges of the cube?","answer":"In the signed adjacency matrix, the diagonal blocks are the previous matrix and its negative, and the off-diagonal blocks are identities. Squaring cancels the mixed blocks. Inductively $A_n^2=nI$. Symmetry and zero trace then give eigenvalues $\\pm\\sqrt n$, each on half the dimension.","locator":"Lemma 2.2 and its proof"},
+    {"angle":"proof_map","question":"How does a spectral statement yield a sensitivity bound?","answer":"Keep more than half the vertices. Interlacing forces the largest eigenvalue of the corresponding principal submatrix to be at least $\\sqrt n$. A coordinate of maximal absolute value in an eigenvector bounds this eigenvalue by the largest induced degree. Applying this to the larger side of each unequal partition and using Gotsman–Linial yields $s(f)\\ge\\sqrt d$. Squaring twice and using Tal's inequality finishes the argument.","locator":"Theorems 1.1 and 1.3–1.5, Lemmas 2.1–2.3"},
+    {"angle":"transfer","question":"Could the same positive degree bound hold at exactly half the vertices?","answer":"No. Take all vertices of even Hamming weight. Flipping the first bit pairs them bijectively with odd vertices, so they occupy exactly half the cube. Every edge changes parity, hence their induced degree is zero. This boundary example explains why the extra vertex matters.","locator":"Derived boundary case of Theorem 1.1, Section 1"}
+  ]
+}

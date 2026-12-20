@@ -51,3 +51,13 @@ Record provider, model alias and exact revision when available, generation dates
 
 Before claiming novelty, extend the search to premise ablation, contrast sets, counterfactual theorem proving, perturbation benchmarks and proof repair. Record the closest benchmark's units, controls, verification and evaluation splits. If matched deletion is already covered, focus on reproducible bias measurement and external validation.
 Batch 4 of Mathlib mutations yielded 92 refutations and three proofs among 95 accepted claims. Report per-verdict scores and compare against constant-verdict baselines. Keep matched controls separate.
+
+## Collection amendment, 21 December 2026
+
+The first 373 retained Mathlib targets include 355 refutations and 18 proofs. Preserve those releases. From b009, sample a separate stratum of premise deletions likely to preserve truth. Aim for half of assignments from this stratum while candidates last. Report supply shortfalls, failed attempts and actual outcomes by stratum. Record the sampling stratum privately and never show a verdict hint in prompts. Consider naturally implied premises alongside unused premises, with separate tags for constructed controls. Require a Lean proof of the exact weakened statement before assigning PROVEN. A proof term that appears to ignore a binder is only a search signal. Reject vacuity and avoid counting trivial duplicated premises as substantive controls. Never remove a valid refutation to meet a quota.
+
+Score only valid certificates. Report proof and refutation success separately, their equal-weight mean and the preregistered whole-family score. Missing or invalid certificates score zero. On novel matched triples, randomize which assumption is removed and hide the sibling tasks from each run. Report independent family counts separately from statement counts.
+
+Keep the registry evaluation families frozen before further training. They are a candidate reserve, not a blind test set yet. Before test selection, independently audit aliases, cross-file dependencies, equivalent statements in synthetic data and shared proof constructions. Exclude contaminated families. Public Mathlib may already occur in base-model pretraining. Commission private independent families for the strongest generalization test.
+
+Historical solutions are a separate research track. Collect five views per result with theorem-level source locations, identify derived exercises, and record proof versus disproof. Independently audit scope and proof dependencies, check redistribution terms, and keep all descendants of each result in one split. Never count proof sketches as Lean certificates. Evaluate their incremental value with a token-matched ablation on unrelated held-out problems.

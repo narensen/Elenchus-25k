@@ -2,7 +2,11 @@
 import ctypes,json,os,select,sys,hashlib
 from pathlib import Path
 p=Path(sys.argv[1])
-ids=[json.loads(line)['id'] for line in (p/'manifest.jsonl').open()]
+rows = list(map(json.loads, (p/'manifest.jsonl').read_text().splitlines()))
+if Path('phase3').resolve() in p.resolve().parents and sys.argv[2] in ('submit', 'finish'):
+ from family_guard import check_training
+ check_training(rows)
+ids = [row['id'] for row in rows]
 assert len(ids)==len(set(ids))>0
 s=p/'solver';v=p/'review'
 def digest(f):return hashlib.sha256(f.read_bytes()).hexdigest()
