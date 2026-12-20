@@ -1,0 +1,100 @@
+'algebra001_cert' does not depend on any axioms
+'algebra002_cert' depends on axioms: [Quot.sound]
+'algebra003_cert' depends on axioms: [Quot.sound]
+'algebra004_cert' does not depend on any axioms
+'algebra005_cert' does not depend on any axioms
+'algebra006_cert' does not depend on any axioms
+'algebra007_cert' does not depend on any axioms
+'algebra008_cert' does not depend on any axioms
+'algebra009_cert' does not depend on any axioms
+'algebra010_cert' does not depend on any axioms
+'algebra011_cert' does not depend on any axioms
+'algebra012_cert' does not depend on any axioms
+'algebra013_cert' does not depend on any axioms
+'algebra014_cert' does not depend on any axioms
+'algebra015_cert' does not depend on any axioms
+'algebra016_cert' does not depend on any axioms
+'algebra017_cert' does not depend on any axioms
+'algebra018_cert' does not depend on any axioms
+'algebra019_cert' does not depend on any axioms
+'algebra020_cert' does not depend on any axioms
+'algebra021_cert' does not depend on any axioms
+'algebra022_cert' does not depend on any axioms
+'algebra023_cert' does not depend on any axioms
+'algebra024_cert' does not depend on any axioms
+'algebra025_cert' does not depend on any axioms
+'algebra026_cert' does not depend on any axioms
+'algebra027_cert' does not depend on any axioms
+'algebra028_cert' does not depend on any axioms
+'algebra029_cert' does not depend on any axioms
+'algebra030_cert' does not depend on any axioms
+'algebra031_cert' does not depend on any axioms
+'algebra032_cert' does not depend on any axioms
+'algebra033_cert' does not depend on any axioms
+'algebra034_cert' does not depend on any axioms
+'algebra035_cert' depends on axioms: [Quot.sound]
+'algebra036_cert' does not depend on any axioms
+'algebra037_cert' does not depend on any axioms
+'algebra038_cert' does not depend on any axioms
+'algebra039_cert' does not depend on any axioms
+'algebra040_cert' does not depend on any axioms
+'algebra041_cert' does not depend on any axioms
+'algebra042_cert' does not depend on any axioms
+'algebra043_cert' does not depend on any axioms
+'algebra044_cert' does not depend on any axioms
+'algebra045_cert' depends on axioms: [Quot.sound]
+'algebra046_cert' does not depend on any axioms
+'algebra047_cert' does not depend on any axioms
+'algebra048_cert' does not depend on any axioms
+'algebra049_cert' does not depend on any axioms
+'algebra050_cert' depends on axioms: [Quot.sound]
+'algebra051_cert' depends on axioms: [propext]
+'algebra052_cert' depends on axioms: [propext]
+'algebra053_cert' does not depend on any axioms
+'algebra054_cert' depends on axioms: [propext]
+'algebra055_cert' depends on axioms: [propext]
+'algebra056_cert' depends on axioms: [propext]
+'algebra057_cert' does not depend on any axioms
+'algebra058_cert' does not depend on any axioms
+'algebra059_cert' depends on axioms: [propext, Quot.sound]
+'algebra060_cert' depends on axioms: [propext, Quot.sound]
+'algebra061_cert' depends on axioms: [Quot.sound]
+'algebra062_cert' depends on axioms: [propext]
+'algebra063_cert' does not depend on any axioms
+'algebra064_cert' does not depend on any axioms
+'algebra065_cert' does not depend on any axioms
+'algebra066_cert' depends on axioms: [propext]
+'algebra067_cert' does not depend on any axioms
+'algebra068_cert' does not depend on any axioms
+'algebra069_cert' does not depend on any axioms
+'algebra070_cert' depends on axioms: [propext]
+'algebra071_cert' does not depend on any axioms
+'algebra072_cert' depends on axioms: [propext]
+'algebra073_cert' depends on axioms: [propext]
+'algebra074_cert' depends on axioms: [propext]
+'algebra075_cert' depends on axioms: [propext]
+'algebra076_cert' depends on axioms: [propext]
+'algebra077_cert' depends on axioms: [propext]
+'algebra078_cert' depends on axioms: [propext]
+'algebra079_cert' depends on axioms: [propext]
+'algebra080_cert' does not depend on any axioms
+'algebra081_cert' depends on axioms: [propext]
+'algebra082_cert' depends on axioms: [propext]
+'algebra083_cert' does not depend on any axioms
+'algebra084_cert' does not depend on any axioms
+'algebra085_cert' does not depend on any axioms
+'algebra086_cert' depends on axioms: [propext, Quot.sound]
+'algebra087_cert' depends on axioms: [propext]
+'algebra088_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'algebra089_cert' depends on axioms: [propext]
+'algebra090_cert' depends on axioms: [propext]
+'algebra091_cert' depends on axioms: [propext]
+'algebra092_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'algebra093_cert' depends on axioms: [propext]
+'algebra094_cert' depends on axioms: [propext, Quot.sound]
+'algebra095_cert' does not depend on any axioms
+'algebra096_cert' depends on axioms: [propext, Quot.sound]
+'algebra097_cert' depends on axioms: [propext, Quot.sound]
+'algebra098_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'algebra099_cert' does not depend on any axioms
+'algebra100_cert' depends on axioms: [propext]

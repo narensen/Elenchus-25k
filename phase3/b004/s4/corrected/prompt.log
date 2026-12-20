@@ -1,0 +1,7 @@
+fd3b1 <stdin>:3:59: error: unknown universe level `u_2`
+<stdin>:10:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` i False <stdin>:4:69: error: Failed to infer universe levels in type of binder `p₂`
+  Quiver.Path.{?u.5, u_1} v b
+<stdin>:4:45: 

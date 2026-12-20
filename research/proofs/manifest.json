@@ -1,0 +1,11 @@
+{
+  "name": "Riemann hypothesis and GRH for Dirichlet L-functions",
+  "announcement": "https://alpo.ge/remark.pdf",
+  "source": "https://github.com/leanprover-community/riemann-hypothesis/tree/7debf309b516d638efd26ab3da8f8975bae00ac5",
+  "download": "https://codeload.github.com/leanprover-community/riemann-hypothesis/tar.gz/7debf309b516d638efd26ab3da8f8975bae00ac5",
+  "sha256": "da7bba52b38ce1aae7ccd72ca1c18d5053c2d8339583d373d88a7527a8f287ca",
+  "lean_files": 827,
+  "status": "upstream formalization, no local build or independent mathematical review",
+  "training_eligible": false,
+  "rights": "Preserve bundled LICENSE, NOTICE and ATTRIBUTION.md. Review upstream provenance before reuse."
+}

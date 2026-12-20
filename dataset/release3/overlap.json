@@ -1,0 +1,14 @@
+{
+  "train_sha256": "1b7b3167b56a75615e7dea1e10176084b08c6f63c254e88f855858e75d97dd4e",
+  "comparisons": "Lean 4.37.1 elaborated expression equality",
+  "matches": [
+    [
+      "integers/int_mm_05",
+      "control/minimum/flipped"
+    ]
+  ],
+  "excluded_families": [
+    "minimum"
+  ],
+  "remaining_controls": 33
+}

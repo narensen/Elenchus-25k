@@ -1,0 +1,23 @@
+{
+  "claims": 1788,
+  "rows": 15639,
+  "angles": {
+    "1": 1788,
+    "2": 1788,
+    "3": 1788,
+    "5": 1788,
+    "6": 1788,
+    "7": 1788,
+    "8": 1289,
+    "9": 1788,
+    "10": 1788,
+    "4": 46
+  },
+  "verdicts": {
+    "PROVEN": 910,
+    "BROKEN": 878
+  },
+  "domains": 18,
+  "coordinator_corrected_clusters": 619,
+  "train_sha256": "0bd14b40c80f285e5912730ff875faa418e83a18c0e95978a8f4ddadfc93b7c7"
+}

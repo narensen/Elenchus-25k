@@ -1,0 +1,155 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "ElenchusPilot",
+  "description": "Public-development candidate statements for premise sensitivity analysis in Lean 4.37.1. Exposed labels, unsuitable for blind evaluation.",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "rai:dataAnnotationProtocol": "Lean proof or refutation and separate model review. Corrections include parent review.",
+  "rai:dataBiases": "Selected domains, balanced verdict quotas and synthetic shortcuts.",
+  "rai:dataCollection": "Synthetic targets generated with OpenCode standard DeepSeek Flash.",
+  "rai:dataLimitations": "No human quality estimates. Some logically equivalent statements may remain.",
+  "rai:dataUseCases": "Development diagnostics for Lean proof and disproof.",
+  "rai:personalSensitiveInformation": "No personal information intentionally collected.",
+  "version": "0.1.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "source",
+      "name": "claims.jsonl",
+      "contentUrl": "claims.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "3f3e56ed42d4964af1cec19073490969768bdaa1a6bcc2e0d8a556644160a24b"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "claims",
+      "name": "claims",
+      "description": "One record per normalized target.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "claims/key",
+          "name": "key",
+          "description": "Normalized statement SHA-256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source"
+            },
+            "extract": {
+              "column": "key"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "claims/domain",
+          "name": "domain",
+          "description": "Assigned generation domain",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source"
+            },
+            "extract": {
+              "column": "domain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "claims/target",
+          "name": "target",
+          "description": "Lean proposition",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source"
+            },
+            "extract": {
+              "column": "target"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "claims/verdict",
+          "name": "verdict",
+          "description": "PROVEN or BROKEN",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source"
+            },
+            "extract": {
+              "column": "verdict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "claims/row",
+          "name": "row",
+          "description": "One-based row in the supervised release",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "source"
+            },
+            "extract": {
+              "column": "row"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

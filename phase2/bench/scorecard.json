@@ -1,0 +1,35 @@
+{
+  "split": "development",
+  "families": {
+    "quarantined": 22,
+    "verified": 28
+  },
+  "claims": 84,
+  "verdicts": {
+    "PROVEN": 56,
+    "BROKEN": 28
+  },
+  "branches": {
+    "functions": {
+      "quarantined": 8,
+      "verified": 2
+    },
+    "geometry": {
+      "quarantined": 2,
+      "verified": 8
+    },
+    "lists": {
+      "verified": 7,
+      "quarantined": 3
+    },
+    "numbertheory": {
+      "verified": 8,
+      "quarantined": 2
+    },
+    "relations": {
+      "quarantined": 7,
+      "verified": 3
+    }
+  },
+  "limitations": "Development only. Several controls use elementary substitution or repeated motifs. No model results."
+}

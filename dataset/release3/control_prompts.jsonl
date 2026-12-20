@@ -1,0 +1,33 @@
+{"target": "∀ a b : Int, a ≤ b → a ≤ b + 1 → 0 ≤ b - a"}
+{"target": "∀ x r : Int, -r ≤ x ∧ x ≤ r → x ≤ r"}
+{"target": "∀ a b c : Nat, a + b ≤ c → b ≤ c - a"}
+{"target": "∀ a b : Nat, a = 2*b → a % 2 = 0 → a / 2 = b"}
+{"target": "∀ a b c : Nat, a + b > c → 1 ≤ a + b - c"}
+{"target": "∀ x y : Int, 0 ≤ x ∧ x ≤ y → x ≤ y + 1"}
+{"target": "∀ a b : Nat, a % 2 = 0 → a / 2 = b"}
+{"target": "∀ x r : Int, 0 ≤ r → x ≤ r"}
+{"target": "∀ a b : Nat, a = 2*b → a / 2 = b"}
+{"target": "∀ a b : Nat, 3*a ≤ 2*b → a ≤ b → a + a + a ≤ b + b"}
+{"target": "∀ a b : Nat, a < b → 0 < b - a"}
+{"target": "∀ a b : Int, a ≤ b → 0 ≤ b - a"}
+{"target": "∀ a b : Nat, b ≤ a → a = 3*b + 1 → a % 3 = 1"}
+{"target": "∀ x y : Int, 0 ≤ y → x ≤ y + 1"}
+{"target": "∀ a b c : Nat, a ≤ b → a + c = b → b - a = c"}
+{"target": "∀ x r : Int, -r ≤ x ∧ x ≤ r → 0 ≤ r → x ≤ r"}
+{"target": "∀ a b c : Int, 2 * c = a + b → a + b ≤ 2 * c → a = 2 * c - b"}
+{"target": "∀ a b c : Nat, a ≤ c → b ≤ c - a"}
+{"target": "∀ a b c : Nat, a + b ≥ c → a + b > c → 1 ≤ a + b - c"}
+{"target": "∀ a b : Nat, a = 3*b + 1 → a % 3 = 1"}
+{"target": "∀ a b c : Int, a + b ≤ 2 * c → a = 2 * c - b"}
+{"target": "∀ a b c : Nat, a + b ≥ c → 1 ≤ a + b - c"}
+{"target": "∀ a b : Nat, a ≤ b → a + a + a ≤ b + b"}
+{"target": "∀ a b : Int, a ≤ b + 1 → 0 ≤ b - a"}
+{"target": "∀ a b c : Nat, a + c = b → b - a = c"}
+{"target": "∀ x y : Int, 0 ≤ y → 0 ≤ x ∧ x ≤ y → x ≤ y + 1"}
+{"target": "∀ a b : Nat, 3*a ≤ 2*b → a + a + a ≤ b + b"}
+{"target": "∀ a b c : Int, 2 * c = a + b → a = 2 * c - b"}
+{"target": "∀ a b : Nat, b ≤ a → a % 3 = 1"}
+{"target": "∀ a b : Nat, a ≤ b → a < b → 0 < b - a"}
+{"target": "∀ a b : Nat, a ≤ b → 0 < b - a"}
+{"target": "∀ a b c : Nat, a ≤ b → b - a = c"}
+{"target": "∀ a b c : Nat, a ≤ c → a + b ≤ c → b ≤ c - a"}

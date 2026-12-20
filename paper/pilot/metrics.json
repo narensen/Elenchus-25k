@@ -1,0 +1,13 @@
+{
+  "random_shape": 0.5688,
+  "random_character": 0.5467,
+  "domain_shape": 0.5457,
+  "domain_character": 0.5485,
+  "candidate_pairs": {
+    "BROKEN": 147,
+    "PROVEN": 1
+  },
+  "claims": 1198,
+  "domains": 12,
+  "release_sha256": "bd966877ea72c530bbfdd2d523f88bf1a2f6d380edcee33ba4cae4290491a011"
+}

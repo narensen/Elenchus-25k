@@ -1,0 +1,66 @@
+phase3/b004/s4/corrected
+10 
+aa6e7 <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:3:37: warning: Variable name `inst` is not explicitly referenced.
+
+Hint: False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:3:37: warning: Variable name `inst` is not explicitly referenc
+343f8 <stdin>:3:38: error: unknown universe level `r`
+<stdin>:4:35: warning: Variable name `inst` is not explicitly referenced.
+
+Hint: T False <stdin>:3:38: error: unknown universe level `r`
+<stdin>:4:35: warning: Variable name `inst` is not explicitly referenced
+ae61e <stdin>:2:46: error: unknown universe level `u`
+<stdin>:2:46: error: unknown universe level `u`
+<stdin>:24:27: error: Type mismatc False <stdin>:2:46: error: unknown universe level `u`
+<stdin>:2:46: error: unknown universe level `u`
+<stdin>:24:27: error: Ty
+967f2 <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:22:27: error: Type mismatch
+  claim
+has type
+  ¬∀ {α : Type ?u.2} {m n : False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:23:27: error: Type mismatch
+  claim
+has type
+  ¬∀ {α : Type ?u
+58198 <stdin>:2:39: error: unknown universe level `u_1`
+<stdin>:3:38: warning: Variable name `inst` is not explicitly referenced.
+
+Hint: False <stdin>:2:39: error: unknown universe level `u_1`
+<stdin>:4:38: warning: Variable name `inst` is not explicitly referenc
+27f56 <stdin>:3:38: error: unknown universe level `u_1`
+<stdin>:5:37: warning: Variable name `inst` is not explicitly referenced.
+
+Hint: False <stdin>:3:38: error: unknown universe level `u_1`
+<stdin>:5:37: warning: Variable name `inst` is not explicitly referenc
+8868c <stdin>:2:38: error: unknown universe level `u`
+<stdin>:10:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is  False <stdin>:2:38: error: unknown universe level `u`
+<stdin>:10:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so
+fd3b1 <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:2:64: error: unknown universe level `u_1`
+<stdin>:9:2: warning: Try this False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:11:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, 
+8ae2a <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:11:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` i False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:12:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, 
+c78d4 <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:2:53: error: unknown universe level `u_2`
+<stdin>:8:2: warning: Try this False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:2:53: error: unknown universe level `u_2`
+<stdin>:8:2: warning

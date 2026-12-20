@@ -1,0 +1,128 @@
+'sequences_p001' does not depend on any axioms
+'sequences_p002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p003' does not depend on any axioms
+'sequences_p004' does not depend on any axioms
+'sequences_p005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p008' does not depend on any axioms
+'sequences_p009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p010' does not depend on any axioms
+'sequences_p011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p012' depends on axioms: [Classical.choice]
+'sequences_p013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p016' does not depend on any axioms
+'sequences_p017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p024' does not depend on any axioms
+'sequences_p025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p029' does not depend on any axioms
+'sequences_p030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p031' depends on axioms: [propext]
+'sequences_p032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p036' does not depend on any axioms
+'sequences_p037' depends on axioms: [propext]
+'sequences_p038' depends on axioms: [propext]
+'sequences_p039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_p041' does not depend on any axioms
+'sequences_p042' does not depend on any axioms
+'sequences_p043' does not depend on any axioms
+'sequences_p044' does not depend on any axioms
+'sequences_p045' does not depend on any axioms
+'sequences_p046' depends on axioms: [propext]
+'sequences_p047' does not depend on any axioms
+'sequences_p048' does not depend on any axioms
+'sequences_p049' does not depend on any axioms
+'sequences_p050' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b003' depends on axioms: [propext, Classical.choice, Quot.sound]
+dataset/sequences/Batch.lean:590:13: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+dataset/sequences/Batch.lean:590:17: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'sequences_b004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b015' depends on axioms: [propext]
+'sequences_b016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b017' depends on axioms: [propext, Classical.choice, Quot.sound]
+dataset/sequences/Batch.lean:713:18: warning: This simp argument is unused:
+  hn2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, hn1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'sequences_b018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b020' depends on axioms: [propext]
+'sequences_b021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b039' depends on axioms: [propext]
+'sequences_b040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b041' depends on axioms: [propext]
+'sequences_b042' depends on axioms: [propext]
+'sequences_b043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b044' depends on axioms: [propext, Classical.choice, Quot.sound]
+dataset/sequences/Batch.lean:930:19: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'sequences_b045' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b046' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b047' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b048' depends on axioms: [propext]
+'sequences_b049' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequences_b050' depends on axioms: [propext, Classical.choice, Quot.sound]

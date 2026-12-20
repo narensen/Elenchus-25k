@@ -1,0 +1,6 @@
+phase3/b004/s0/corrected
+6 
+3a35c <stdin>:2:38: error: unknown universe level `u`
+<stdin>:2:62: error: unknown universe level `u`
+<stdin>:6:34: warning: Variable na False <stdin>:2:38: error: unknown universe level `u_1`
+<stdin>:6:34: warning: Variable name `inst` is not explicitly referenc

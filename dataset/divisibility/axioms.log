@@ -1,0 +1,100 @@
+'div_mul_right_factor' depends on axioms: [propext]
+'div_add_closed' depends on axioms: [propext]
+'div_sub_closed' depends on axioms: [propext]
+'div_trans' depends on axioms: [propext]
+'div_product_closed' depends on axioms: [propext]
+'div_le_of_pos_multiple' depends on axioms: [propext]
+'divisor_le_nonzero' depends on axioms: [propext]
+'div_multiple_zero_or_le' depends on axioms: [propext]
+'div_add_multiple_of_divisor' depends on axioms: [propext]
+'div_square_left' depends on axioms: [propext, Classical.choice]
+'div_mixed_square' depends on axioms: [propext, Classical.choice]
+'factor_drop_left' depends on axioms: [propext, Classical.choice]
+'div_common_right_scale' depends on axioms: [propext, Classical.choice]
+'div_add_missing_right' depends on axioms: [propext]
+'div_sub_missing_right' depends on axioms: [propext]
+'div_symmetry' depends on axioms: [propext]
+'div_equality' depends on axioms: [propext]
+'div_le_multiple' depends on axioms: [propext]
+'divisor_le_multiple' depends on axioms: [propext]
+'summand_extract_missing' depends on axioms: [propext]
+'euclid_missing_coprime' depends on axioms: [propext]
+'square_root_missing_prime' depends on axioms: [propext]
+'cancel_factor_zero_left' depends on axioms: [propext]
+'cancel_product_zero_right' depends on axioms: [propext]
+'truncated_sub_missing_bound' depends on axioms: [propext]
+'mod_two_dichotomy' depends on axioms: [propext]
+'even_succ_odd' depends on axioms: [propext]
+'odd_succ_even' depends on axioms: [propext]
+'even_add_even' depends on axioms: [propext]
+'even_add_odd' depends on axioms: [propext]
+'odd_add_odd' depends on axioms: [propext]
+'even_mul_any' depends on axioms: [propext]
+'square_preserves_parity' depends on axioms: [propext]
+'mod_two_ne_zero' depends on axioms: [propext]
+'even_iff_succ_odd' depends on axioms: [propext]
+'succ_flips_parity' depends on axioms: [propext]
+'double_even' depends on axioms: [propext]
+'consecutive_product_even' depends on axioms: [propext]
+'succ_always_odd' does not depend on any axioms
+'succ_always_even' does not depend on any axioms
+'even_left_add_even' does not depend on any axioms
+'even_left_add_odd' does not depend on any axioms
+'odd_left_add_odd' does not depend on any axioms
+'odd_left_add_even' does not depend on any axioms
+'odd_left_mul_odd' does not depend on any axioms
+'square_even' does not depend on any axioms
+'add_two_even' does not depend on any axioms
+'all_odd' does not depend on any axioms
+'even_div2_identity' does not depend on any axioms
+'odd_div2_identity' does not depend on any axioms
+'div_le_self' depends on axioms: [propext, Classical.choice]
+'div_mul_le_self' depends on axioms: [propext]
+'div_eq_zero_of_lt' depends on axioms: [propext]
+'div_monotone_numerator' depends on axioms: [propext]
+'div_div_product' depends on axioms: [propext]
+'exact_div_reconstruct' depends on axioms: [propext]
+'div_zero_implies_lt' depends on axioms: [propext]
+'add_divisor_quotient' depends on axioms: [propext]
+'add_multiple_quotient' depends on axioms: [propext]
+'mul_div_right_cancel' depends on axioms: [propext]
+'div_add_divisor_minus_one' depends on axioms: [propext]
+'div_le_add_divisor_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'div_add_mod_reconstruct' depends on axioms: [propext]
+'mul_div_right_missing_pos' does not depend on any axioms
+'mul_div_left_missing_pos' does not depend on any axioms
+'div_zero_missing_pos' does not depend on any axioms
+'div_monotone_missing_order' does not depend on any axioms
+'add_multiple_quotient_no_pos' does not depend on any axioms
+'div_by_positive_eq_self' does not depend on any axioms
+'quotient_at_least_one_no_pos' does not depend on any axioms
+'quotient_times_divisor_exact' does not depend on any axioms
+'quotient_lt_divisor_no_bound' does not depend on any axioms
+'quotient_symmetry' does not depend on any axioms
+'succ_div_same_no_carry' does not depend on any axioms
+'quotient_always_zero' does not depend on any axioms
+'mod_le_self' depends on axioms: [propext]
+'add_mod_congruence' depends on axioms: [propext]
+'mul_mod_congruence' depends on axioms: [propext]
+'mod_idempotent' depends on axioms: [propext]
+'mod_shift_by_divisor' depends on axioms: [propext]
+'mod_product_factor' depends on axioms: [propext]
+'dvd_iff_mod_zero' depends on axioms: [propext]
+'mod_eq_self_iff_lt' depends on axioms: [propext]
+'mod_eq_sub_mul_div' depends on axioms: [propext]
+'mul_mod_self_zero' depends on axioms: [propext]
+'mod_lt_divisor' does not depend on any axioms
+'mod_lt_divisor_no_pos' does not depend on any axioms
+'mod_eq_self_iff_lt_no_pos' does not depend on any axioms
+'mod_lt_self_missing_bound' does not depend on any axioms
+'mod_always_zero' does not depend on any axioms
+'mod_always_self' does not depend on any axioms
+'mod_le_divisor_no_pos' does not depend on any axioms
+'mod_cancel_without_bounds' does not depend on any axioms
+'remainder_ignores_overflow' does not depend on any axioms
+'succ_mod_no_carry' does not depend on any axioms
+'succ_mod_always_zero' does not depend on any axioms
+'add_divisor_always_zero_mod' does not depend on any axioms
+'predecessor_remainder_no_dvd' does not depend on any axioms
+'add_mod_no_reduction' does not depend on any axioms
+'mul_mod_no_reduction' does not depend on any axioms

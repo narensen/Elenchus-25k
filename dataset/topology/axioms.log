@@ -1,0 +1,126 @@
+'topo_001_cert' depends on axioms: [propext, Quot.sound]
+'topo_002_cert' depends on axioms: [propext, Quot.sound]
+'topo_003_cert' does not depend on any axioms
+'topo_004_cert' depends on axioms: [propext, Quot.sound]
+'topo_005_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_006_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_007_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_008_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_009_cert' does not depend on any axioms
+'topo_010_cert' does not depend on any axioms
+'topo_011_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_012_cert' does not depend on any axioms
+'topo_013_cert' does not depend on any axioms
+'topo_014_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_015_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_016_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_017_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_018_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_019_cert' does not depend on any axioms
+'topo_020_cert' does not depend on any axioms
+'topo_021_cert' does not depend on any axioms
+'topo_022_cert' does not depend on any axioms
+'topo_023_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_024_cert' does not depend on any axioms
+'topo_025_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_026_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_027_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_028_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_029_cert' does not depend on any axioms
+'topo_030_cert' does not depend on any axioms
+'topo_031_cert' does not depend on any axioms
+'topo_032_cert' does not depend on any axioms
+'topo_033_cert' does not depend on any axioms
+dataset/topology/Batch.lean:988:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+dataset/topology/Batch.lean:991:12: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+dataset/topology/Batch.lean:1004:14: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+dataset/topology/Batch.lean:1007:14: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+dataset/topology/Batch.lean:1012:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'topo_034_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_035_cert' depends on axioms: [propext]
+'topo_036_cert' depends on axioms: [propext]
+'topo_037_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_038_cert' does not depend on any axioms
+'topo_039_cert' does not depend on any axioms
+'topo_040_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_041_cert' does not depend on any axioms
+'topo_042_cert' does not depend on any axioms
+'topo_043_cert' depends on axioms: [propext, Quot.sound]
+'topo_044_cert' does not depend on any axioms
+'topo_045_cert' does not depend on any axioms
+dataset/topology/Batch.lean:1231:6: warning: Variable name `Contf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Contf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'topo_046_cert' does not depend on any axioms
+'topo_047_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_048_cert' does not depend on any axioms
+'topo_049_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_050_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_051_cert' does not depend on any axioms
+'topo_052_cert' does not depend on any axioms
+'topo_053_cert' does not depend on any axioms
+'topo_054_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_055_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_056_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_057_cert' does not depend on any axioms
+'topo_058_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_059_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_060_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_061_cert' does not depend on any axioms
+'topo_062_cert' does not depend on any axioms
+'topo_063_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_064_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_065_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_066_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_067_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_068_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_069_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_070_cert' does not depend on any axioms
+'topo_071_cert' does not depend on any axioms
+'topo_072_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_073_cert' does not depend on any axioms
+'topo_074_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_075_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_076_cert' does not depend on any axioms
+'topo_077_cert' depends on axioms: [propext]
+'topo_078_cert' depends on axioms: [propext]
+'topo_079_cert' depends on axioms: [propext]
+'topo_080_cert' depends on axioms: [propext]
+'topo_081_cert' depends on axioms: [propext]
+'topo_082_cert' does not depend on any axioms
+'topo_083_cert' depends on axioms: [propext]
+'topo_084_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_085_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_086_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_087_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_088_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_089_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_090_cert' does not depend on any axioms
+'topo_091_cert' does not depend on any axioms
+'topo_092_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_093_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_094_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_095_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_096_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_097_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'topo_098_cert' does not depend on any axioms
+'topo_099_cert' does not depend on any axioms
+'topo_100_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

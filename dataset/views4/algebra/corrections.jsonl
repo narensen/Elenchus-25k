@@ -1,0 +1,21 @@
+{"id": "algebra005", "before": "f4659d46c1d37c60d006cef6f9f271c61a22a35ca38c57f23e981c6bf6b0f8a8", "after": "79f18cb03f6f0cd1c582b84bf50e306aed642850660ba101c6db2dd536158b3b", "fields": ["extension"]}
+{"id": "algebra013", "before": "adbbbe2e11445642cf81162b3b4694da2b13be63708d7d9cd7f4e80b81f69937", "after": "ae85ab66fa1fb51b6a54be904e31d8f5d7a1f9649289df465f370c1de122f124", "fields": ["extension"]}
+{"id": "algebra042", "before": "a0cd83ecc6a7100596518007fdc5028a2f32b72156410b19ed5ada803dab649e", "after": "90deedf8f94b13072006e4a0ff7e6bd67ed13e8305029d687d2b5a656567b277", "fields": ["alternative"]}
+{"id": "algebra047", "before": "74a49c90568e579fa840712c6fc12aaea66736c3a389a73d5d7c13987f5505f4", "after": "21e056dbc54ca7e8d183aa70059b5ea43ea66eb0aa1b218d957674f0348278db", "fields": ["extension"]}
+{"id": "algebra051", "before": "974298ccf6477ac60ba020752e2ca91dc30478ba02dc30c42d97a8db223f9706", "after": "640679e8ba06ce543faed06c0bf57f052159a9e9e89a612d75f448102150ebfd", "fields": ["alternative"]}
+{"id": "algebra052", "before": "d38c360c82a611db01e5c8a6b9d4c00499f9ff43215b0c3329e7da9ff2d58c03", "after": "7e6acc0676d8d695183f8f833c092b757f630cdf9210d6d948b6a400acdd0d2f", "fields": ["alternative"]}
+{"id": "algebra061", "before": "5a385d4b3f61aeb78ebc2324bd30cd82277f638aa2e00e8413d6f70dc178056e", "after": "e2438ffd67ffddb64fe52745e5777fe247335c5041d908849b50d8b9e5090088", "fields": ["prompt"]}
+{"id": "algebra062", "before": "ce31021dee13ce860ecdd8f97fb9cff568665e519eabc6ddd05e4c2449db150b", "after": "6fbfd98031240bd2219ed9cdeec5c2eb8ce135ba38341f42b614728be3406107", "fields": ["prompt", "alternative"]}
+{"id": "algebra066", "before": "7d01992ef721befc7c4cd2297554dc4b4273e1d315bf685ada6e2f32b491a1ff", "after": "902afc65de6112e09dc7c63c39098afe339702055c626b977a0da755c04b66c8", "fields": ["alternative"]}
+{"id": "algebra068", "before": "26c4a3e6f95e5197c9ce116469e6e0a631cd661411d94b5fe419f9fa86cfd7fd", "after": "cdd74410a4108b86cab1654934878bd7352d70bb55dcd9f2bd3814c4f294ca5e", "fields": ["solution"]}
+{"id": "algebra075", "before": "a1fa5b8109ca97c584ffa3a68b568286e2434fd6a8197f40968960cc6c89d118", "after": "3a27258040a7fa93e58fdbdf20195e59c5aaf2a8bee48b7f48320a28367f3708", "fields": ["prompt"]}
+{"id": "algebra076", "before": "349d0899940655c767fa15f6baf4db17e7b075b847333c63bb0ce7a943e702bb", "after": "30cf280431e970261c36f01d3bc8e0179c2c2eb0a9a7c9aa89115e768ecef834", "fields": ["alternative"]}
+{"id": "algebra078", "before": "28b394cbcc638bf7fa73205c282e62629c8390ee9d4e4f4a9b1919dec4d232e5", "after": "3efc1f200e41b5bf09d3e6394f4d9b57b51b080d129eda6a60391fe33cd33c6d", "fields": ["prompt"]}
+{"id": "algebra081", "before": "0484afee3e03faf8f3e60ce21d55cbfceb9695636abed162a6eb7ccb61d628c6", "after": "a6adb94d7ae532621a5a9d5ba24ce7572e699e8485dc19358da9dfbfe989d8bb", "fields": ["prompt"]}
+{"id": "algebra083", "before": "027c14093ef1c3462f98012a2e64a840870fa15e35d407403e345625ba51bfd4", "after": "ce2ee02497e159a1bf3b0d9fcdc44cc5808a80fae9ab610fbb0142de3cf5dbef", "fields": ["prompt"]}
+{"id": "algebra084", "before": "1c5ad3dc92b4eb24fa5003a2482f43a5943e73aeba89680835eaff91accf84f3", "after": "7961aadae3f5ee43719f337dd20aa32581dd973d39ddfeefd36f46f02888b8b3", "fields": ["alternative"]}
+{"id": "algebra085", "before": "256b7fa51da8201435a734f4228ec2095c3cbc97afa8dd62630f80bc31fa8c21", "after": "3a2563345ffcc2d54ba48456f6498b0e12083d93df00949f1f89ca3893902ac2", "fields": ["alternative"]}
+{"id": "algebra088", "before": "13de557f33571d72be30a0c2311dd7c13e851bee41344a1682a3f31c1fbd8320", "after": "b25556ab3e6d57ee0836c1adb1cbaef059a835d05599012f40de4f60cd607564", "fields": ["prompt"]}
+{"id": "algebra096", "before": "d24e712649248599e4d25e0036642802f16270bc553a8f5b59542b1c0d6b764c", "after": "74c2b2085ba7cd94c3078532c01c2e15458cc4bb0e1f36894335bc0ca50e7ed0", "fields": ["alternative"]}
+{"id": "algebra099", "before": "d86b219b7cca1dbb0c15d72de57bbb7dbb18d9eef3c7dffc4161b463c0f32e9e", "after": "d80d43e830623d53d9cfa791c0f8df524365291b2876954b611a462920116fb0", "fields": ["alternative"]}
+{"id": "algebra100", "before": "59c94b0271f51f4cfea201716997f5c826a335fb075cb952c30eb24316cb4868", "after": "f54501130eeb270d07aaa410229fe3e41a733b610df2cf90e67c0086a9850de4", "fields": ["prompt", "issues", "fixes", "extension"]}

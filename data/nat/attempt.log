@@ -1,0 +1,542 @@
+Check.lean:3:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑z✝
+ b := ↑y✝
+'n1_seed' depends on axioms: [sorryAx]
+'n1_cert' does not depend on any axioms
+Check.lean:10:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑z✝
+ b := ↑y✝
+'n2_seed' depends on axioms: [sorryAx]
+'n2_cert' does not depend on any axioms
+Check.lean:17:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑v✝
+ b := ↑u✝
+'n3_seed' depends on axioms: [sorryAx]
+'n3_cert' does not depend on any axioms
+Check.lean:24:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n4_seed' depends on axioms: [sorryAx]
+'n4_cert' does not depend on any axioms
+Check.lean:31:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n5_seed' depends on axioms: [sorryAx]
+'n5_cert' does not depend on any axioms
+Check.lean:38:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 1
+where
+ a := ↑a✝²
+'n6_seed' depends on axioms: [sorryAx]
+'n6_cert' does not depend on any axioms
+Check.lean:45:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑b✝
+ b := ↑a✝³
+'n7_seed' depends on axioms: [sorryAx]
+'n7_cert' does not depend on any axioms
+Check.lean:52:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑a✝³
+ b := ↑b✝
+'n8_seed' depends on axioms: [sorryAx]
+'n8_cert' does not depend on any axioms
+Check.lean:59:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n9_seed' depends on axioms: [sorryAx]
+'n9_cert' does not depend on any axioms
+Check.lean:66:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n10_seed' depends on axioms: [sorryAx]
+'n10_cert' does not depend on any axioms
+Check.lean:73:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 1
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑a✝³ * ↑c✝
+ b := ↑c✝
+ c := ↑b✝
+ d := ↑a✝³
+'n11_seed' depends on axioms: [sorryAx]
+'n11_cert' does not depend on any axioms
+Check.lean:80:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 1
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑a✝³ * ↑c✝
+ b := ↑c✝
+ c := ↑b✝
+ d := ↑a✝³
+'n12_seed' depends on axioms: [sorryAx]
+'n12_cert' does not depend on any axioms
+Check.lean:87:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 1
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑c✝ * ↑b✝
+ b := ↑c✝
+ c := ↑a✝³
+ d := ↑b✝
+'n13_seed' depends on axioms: [sorryAx]
+'n13_cert' does not depend on any axioms
+Check.lean:94:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 1
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑c✝ * ↑b✝
+ b := ↑c✝
+ c := ↑a✝³
+ d := ↑b✝
+'n14_seed' depends on axioms: [sorryAx]
+'n14_cert' does not depend on any axioms
+Check.lean:101:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑y✝
+ b := ↑x✝
+'n15_seed' depends on axioms: [sorryAx]
+'n15_cert' does not depend on any axioms
+Check.lean:108:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑y✝
+ b := ↑x✝
+'n16_seed' depends on axioms: [sorryAx]
+'n16_cert' does not depend on any axioms
+Check.lean:115:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑y✝
+ b := ↑x✝
+'n17_seed' depends on axioms: [sorryAx]
+'n17_cert' does not depend on any axioms
+Check.lean:122:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑c✝ * ↑d✝
+ b := ↑a✝⁴ * ↑b✝
+ c := ↑c✝
+ d := ↑a✝⁴
+ e := ↑b✝
+ f := ↑d✝
+'n18_seed' depends on axioms: [sorryAx]
+'n18_cert' does not depend on any axioms
+Check.lean:129:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 1
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑a✝⁴
+ b := ↑c✝
+ c := ↑c✝ * ↑d✝
+ d := ↑a✝⁴ * ↑b✝
+ e := ↑b✝
+ f := ↑d✝
+'n19_seed' depends on axioms: [sorryAx]
+'n19_cert' does not depend on any axioms
+Check.lean:136:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  0 ≤ a ≤ 1
+  a - b ≥ 1
+where
+ a := ↑b✝
+ b := ↑a✝²
+'n20_seed' depends on axioms: [sorryAx]
+'n20_cert' does not depend on any axioms
+Check.lean:143:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n21_seed' depends on axioms: [sorryAx]
+'n21_cert' does not depend on any axioms
+Check.lean:150:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n22_seed' depends on axioms: [sorryAx]
+'n22_cert' does not depend on any axioms
+Check.lean:157:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n23_seed' depends on axioms: [sorryAx]
+'n23_cert' does not depend on any axioms
+Check.lean:164:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n24_seed' depends on axioms: [sorryAx]
+'n24_cert' does not depend on any axioms
+Check.lean:171:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n25_seed' depends on axioms: [sorryAx]
+'n25_cert' does not depend on any axioms
+Check.lean:178:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n26_seed' depends on axioms: [sorryAx]
+'n26_cert' does not depend on any axioms
+Check.lean:185:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n27_seed' depends on axioms: [sorryAx]
+'n27_cert' does not depend on any axioms
+Check.lean:192:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n28_seed' depends on axioms: [sorryAx]
+'n28_cert' does not depend on any axioms
+Check.lean:199:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'n29_seed' depends on axioms: [sorryAx]
+'n29_cert' does not depend on any axioms
+Check.lean:206:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - b - c ≤ -1
+  a - c ≥ 0
+where
+ a := ↑c✝
+ b := ↑a✝³
+ c := ↑b✝
+'n30_seed' depends on axioms: [sorryAx]
+'n30_cert' does not depend on any axioms
+Check.lean:213:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - b - c ≤ -1
+  a - c ≥ 0
+where
+ a := ↑c✝
+ b := ↑b✝
+ c := ↑a✝³
+'n31_seed' depends on axioms: [sorryAx]
+'n31_cert' does not depend on any axioms
+Check.lean:220:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 1
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑b✝
+ b := ↑a✝³
+ c := ↑d✝
+ d := ↑c✝
+ e := ↑a✝³ * ↑c✝
+ f := ↑b✝ * ↑d✝
+'n32_seed' depends on axioms: [sorryAx]
+'n32_cert' does not depend on any axioms
+Check.lean:227:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 1
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑d✝
+ b := ↑c✝
+ c := ↑b✝
+ d := ↑a✝³
+ e := ↑a✝³ * ↑c✝
+ f := ↑b✝ * ↑d✝
+'n33_seed' depends on axioms: [sorryAx]
+'n33_cert' does not depend on any axioms
+Check.lean:234:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  0 ≤ a ≤ 1
+where
+ a := ↑b✝
+ b := ↑a✝⁴ * ↑b✝
+'n34_seed' depends on axioms: [sorryAx]
+'n34_cert' does not depend on any axioms
+Check.lean:241:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 1
+  a ≥ 1
+where
+ a := ↑a✝⁴ * ↑b✝
+ b := ↑b✝
+'n35_seed' depends on axioms: [sorryAx]
+'n35_cert' does not depend on any axioms
+Check.lean:248:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 1
+  b ≥ 1
+  a ≥ 2
+where
+ a := ↑a✝⁴
+ b := ↑b✝
+ c := ↑a✝⁴ * ↑b✝
+'n36_seed' depends on axioms: [sorryAx]
+'n36_cert' does not depend on any axioms
+Check.lean:255:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 1
+  b ≥ 2
+  a ≥ 1
+where
+ a := ↑b✝
+ b := ↑a✝⁴
+ c := ↑a✝⁴ * ↑b✝
+'n37_seed' depends on axioms: [sorryAx]
+'n37_cert' does not depend on any axioms
+Check.lean:262:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 1
+  b ≥ 2
+  0 ≤ a ≤ 1
+where
+ a := ↑a✝⁴ * ↑b✝
+ b := ↑a✝⁴
+ c := ↑b✝
+'n38_seed' depends on axioms: [sorryAx]
+'n38_cert' does not depend on any axioms
+Check.lean:269:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  0 ≤ a ≤ 1
+where
+ a := ↑a✝⁴
+ b := ↑a✝⁴ * ↑b✝
+'n39_seed' depends on axioms: [sorryAx]
+'n39_cert' does not depend on any axioms
+Check.lean:276:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 1
+  a ≥ 1
+where
+ a := ↑a✝⁴ * ↑b✝
+ b := ↑a✝⁴
+'n40_seed' depends on axioms: [sorryAx]
+'n40_cert' does not depend on any axioms
+Check.lean:283:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 1
+  b ≥ 2
+  a ≥ 1
+where
+ a := ↑a✝⁴
+ b := ↑b✝
+ c := ↑a✝⁴ * ↑b✝
+'n41_seed' depends on axioms: [sorryAx]
+'n41_cert' does not depend on any axioms
+Check.lean:290:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 1
+  b ≥ 1
+  a ≥ 2
+where
+ a := ↑b✝
+ b := ↑a✝⁴
+ c := ↑a✝⁴ * ↑b✝
+'n42_seed' depends on axioms: [sorryAx]
+'n42_cert' does not depend on any axioms
+Check.lean:297:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 2
+  b ≥ 1
+  0 ≤ a ≤ 1
+where
+ a := ↑a✝⁴ * ↑b✝
+ b := ↑a✝⁴
+ c := ↑b✝
+'n43_seed' depends on axioms: [sorryAx]
+'n43_cert' does not depend on any axioms
+'n44_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n44_cert' does not depend on any axioms
+'n45_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n45_cert' does not depend on any axioms
+'n46_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n46_cert' does not depend on any axioms
+'n47_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n47_cert' does not depend on any axioms
+'n48_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n48_cert' does not depend on any axioms
+'n49_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n49_cert' does not depend on any axioms
+'n50_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n50_cert' does not depend on any axioms
+'n51_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n51_cert' does not depend on any axioms
+'n52_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n52_cert' does not depend on any axioms
+'n53_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n53_cert' does not depend on any axioms
+'n54_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n54_cert' does not depend on any axioms
+'n55_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n55_cert' does not depend on any axioms
+'n56_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n56_cert' does not depend on any axioms
+'n57_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n57_cert' does not depend on any axioms
+'n58_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n58_cert' does not depend on any axioms
+'n59_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n59_cert' does not depend on any axioms
+'n60_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n60_cert' does not depend on any axioms
+'n61_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n61_cert' does not depend on any axioms
+'n62_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n62_cert' does not depend on any axioms
+'n63_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n63_cert' does not depend on any axioms
+'n64_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n64_cert' does not depend on any axioms
+Check.lean:451:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑c✝
+ b := ↑a✝³
+ c := ↑d✝
+ d := ↑b✝
+ e := ↑a✝³ * ↑b✝
+ f := ↑c✝ * ↑d✝
+'n65_seed' depends on axioms: [sorryAx]
+'n65_cert' does not depend on any axioms
+Check.lean:458:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑d✝
+ b := ↑b✝
+ c := ↑c✝
+ d := ↑a✝³
+ e := ↑a✝³ * ↑b✝
+ f := ↑c✝ * ↑d✝
+'n66_seed' depends on axioms: [sorryAx]
+'n66_cert' does not depend on any axioms
+Check.lean:465:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑b✝
+ b := ↑a✝³
+'n67_seed' depends on axioms: [sorryAx]
+'n67_cert' does not depend on any axioms
+Check.lean:472:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑a✝³
+ b := ↑b✝
+'n68_seed' depends on axioms: [sorryAx]
+'n68_cert' does not depend on any axioms
+'n69_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n69_cert' does not depend on any axioms
+'n70_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n70_cert' does not depend on any axioms
+'n71_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n71_cert' does not depend on any axioms
+'n72_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n72_cert' does not depend on any axioms
+'n73_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n73_cert' does not depend on any axioms
+'n74_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n74_cert' does not depend on any axioms
+'n75_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n75_cert' does not depend on any axioms
+'n76_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n76_cert' does not depend on any axioms
+'n77_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n77_cert' does not depend on any axioms
+'n78_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n78_cert' does not depend on any axioms
+'n79_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n79_cert' does not depend on any axioms
+'n80_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n80_cert' does not depend on any axioms
+'n81_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n81_cert' does not depend on any axioms
+'n82_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n82_cert' does not depend on any axioms
+'n83_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n83_cert' does not depend on any axioms
+'n84_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n84_cert' does not depend on any axioms

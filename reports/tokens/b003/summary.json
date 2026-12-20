@@ -1,0 +1,81 @@
+{
+  "content_only": true,
+  "tokenizer_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "target_mean": 4000,
+  "combined": {
+    "claims": 1818,
+    "rows": 15876,
+    "tokens": 3750235,
+    "assistant": 1452028,
+    "mean": 2062.84,
+    "median": 1903.5,
+    "min": 749,
+    "max": 8700,
+    "at_least_4000": 63,
+    "gap": 3521765,
+    "required_remaining_mean": {
+      "20000": 4194,
+      "25000": 4152
+    }
+  },
+  "batches": {
+    "dataset/release4_checked": {
+      "claims": 1788,
+      "rows": 15636,
+      "tokens": 3673869,
+      "assistant": 1412601,
+      "mean": 2054.74,
+      "median": 1903.5,
+      "min": 749,
+      "max": 8700,
+      "at_least_4000": 60,
+      "gap": 3478131
+    },
+    "phase3/b001": {
+      "claims": 10,
+      "rows": 80,
+      "tokens": 18250,
+      "assistant": 9369,
+      "mean": 1825.0,
+      "median": 1560.0,
+      "min": 1412,
+      "max": 3938,
+      "at_least_4000": 0,
+      "gap": 21750
+    },
+    "phase3/b002": {
+      "claims": 10,
+      "rows": 80,
+      "tokens": 22398,
+      "assistant": 11745,
+      "mean": 2239.8,
+      "median": 1895.0,
+      "min": 1538,
+      "max": 3397,
+      "at_least_4000": 0,
+      "gap": 17602
+    },
+    "phase3/b003": {
+      "claims": 10,
+      "rows": 80,
+      "tokens": 35718,
+      "assistant": 18313,
+      "mean": 3571.8,
+      "median": 2296.5,
+      "min": 1560,
+      "max": 8171,
+      "at_least_4000": 3,
+      "gap": 4282
+    }
+  },
+  "inputs": {
+    "dataset/release4_checked/train.jsonl": "0222dd306232a62d7d14ba7b1c1fc29d56bc7f4d3e55ad4583c21bb82f81344e",
+    "dataset/release4_checked/train.manifest.jsonl": "64e7743e9aa6b11431d767b60c351e95cc804f3e5ff466c39a0ee9e8fc13cebb",
+    "phase3/b001/train.jsonl": "9e00d3b1a6810e23fa43dedf5b377d288b5afa39a02ce6b7d4f62d4a37abd872",
+    "phase3/b001/train.manifest.jsonl": "5f90c3622c762d7f81e19337b4561f3987c5b017bee4c6407946e5032a4c717c",
+    "phase3/b002/train.jsonl": "3e55199a2e325f77344b1c258c0f02a4100435650e324e9053edc93d94a81aa0",
+    "phase3/b002/train.manifest.jsonl": "0ce22179763f8c95c58e91e395f5d73ddfc1f7c3ecabd62fc585ed8c8e446817",
+    "phase3/b003/train.jsonl": "43738f4b36de296fc527635e105b038b42db4c9a485e19687dc52b4c101350cf",
+    "phase3/b003/train.manifest.jsonl": "78ce1b4c3c4eff395aa78225a75181c2a92fa10ba70263cfafad1b7fc80963db"
+  }
+}
