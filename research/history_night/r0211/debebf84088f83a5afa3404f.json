@@ -1,0 +1,18 @@
+{
+  "id": "debebf84088f83a5afa3404f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1130.lean#L171",
+  "status": "proof_draft",
+  "statement": "There is an absolute real constant C such that for every n \u2265 1 and every node set x_1 < ... < x_n in [-1,1], with x_0 = -1, x_{n+1} = 1 and \u03a5(x) = min_{0\u2264i\u2264n} max_{t\u2208[x_i,x_{i+1}]} \u03a3_{k=1}^n |l_k(t)|, one has \u03a5(x) \u2264 (2/\u03c0) log n + C.",
+  "evidence": "I read research/history_night/r0211/source.lean, lines 166-175. I consulted Ibrahimoglu (2016), Section 3.7, for the minimax inequality and the optimal Lebesgue constant, the Erd\u0151s Problems library page for Erd\u0151s (1947), p. 1171, which records the Chebyshev-node value (2/\u03c0) log n + O(1), and V\u00e9rtesi's survey Theorem 2.4 consequence \u039b_n* = (2/\u03c0) log n + \u03c7 + o(1). I did not read Erd\u0151s (1961) directly and did not run Lean.",
+  "locator": "research/history_night/r0211/source.lean, lines 171-175, declaration erdos_1130.variants.log_bound; Ibrahimoglu (2016), DOI 10.1186/s13660-016-1030-3, Section 3.7; P. Erd\u0151s, Problems and results on the theory of interpolation II, Acta Math. Acad. Sci. Hungar. 12 (1961), p. 236, as cited by the pinned source; V\u00e9rtesi survey Theorem 2.4, p. 716 (read via the Erd\u0151s Problems library).",
+  "argument": "Fix n \u2265 1 and a node set x. The n-node sets in [-1,1] form a compact set and \u039b is continuous, so a Lebesgue minimiser y exists. By erdos_1130.variants.erdos_inequality, \u03a5(x) \u2264 \u039b(y) = \u039b_n*. The Chebyshev nodes are a node set, and the classical computation of their Lebesgue function gives \u039b(Chebyshev_n) \u2264 (2/\u03c0) log n + C_0 for an absolute C_0 (Erd\u0151s 1961, p. 236; equivalently \u039b_n* = (2/\u03c0) log n + O(1)). Hence \u039b_n* \u2264 (2/\u03c0) log n + C_0. Combining the two inequalities gives \u03a5(x) \u2264 (2/\u03c0) log n + C_0. Enlarging C_0 if necessary to cover n = 1 gives the stated C.",
+  "method": "Compose the minimax inequality \u03a5(X) \u2264 \u039b_n* with the explicit Chebyshev upper bound on \u039b_n*.",
+  "hypotheses": "n \u2265 1 and x is a node set in [-1,1]. The constant C is absolute, independent of n and x. The only external analytic input is the classical Chebyshev bound; the minimax inequality reduces an arbitrary x to \u039b_n*.",
+  "intuition": "\u03a5 is the best gap of an arbitrary node set and is never worse than the optimal Lebesgue constant. Chebyshev nodes have Lebesgue constant of order (2/\u03c0) log n, so \u03a5 is O(log n) with that constant.",
+  "exercise": "Derived exercise. Show that for canonical x the bound is trivial. Solution. If x_1 = -1 and x_n = 1, the outer gaps are single points where the Lebesgue function equals 1, so \u03a5(x) \u2264 1 \u2264 (2/\u03c0) log n + C for any C \u2265 1.",
+  "job": "history-r0211-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "14ed7c5918dbdb66717a2e74c7743153840d11634e45da8815e624d0829499b7"
+}

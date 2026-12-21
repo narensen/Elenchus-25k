@@ -1,0 +1,13 @@
+{
+  "id": "956906e0d5894088686e8414",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/22.lean#L84",
+  "status": "unresolved",
+  "statement": "Let N_0(r) be the least N such that every coloring of {1,...,N} with r colors contains x,y >= 3 with x+y and xy in {1,...,N} of the same color (with N_0(r) = sInf of the set of such N). Then for all sufficiently large r in the natural numbers, N_0(r) <= exp(exp(r^50)).",
+  "evidence": "Inspected research/history_night/r0271/source.lean lines 1-123: the definition of HasMonochromaticSumProduct (lines 45-53), the definition N0(r) := sInf {N | ...} (lines 55-60), GreenSawhneyBound(r) := Real.exp (Real.exp (r^50)) (lines 64-65), and the declaration green_22.variants.green_sawhney_bound at lines 84-87, whose docstring attributes the result to [GrSa25, Theorem 1.1]. The body is 'sorry'. I did not access or verify the Green-Sawhney paper.",
+  "gap": "The assertion is a deep theorem of Green and Sawhney (arXiv:2511.09365, Theorem 1.1); I have no rigorous proof of it and cannot reconstruct one from the statement. A proof would require the full density/Ramsey argument behind their upper bound, plus checking that the exact function exp(exp(r^50)) and the 'eventually' quantifier match the published theorem. The Lean declaration being tagged 'solved' and ending in 'sorry' is not evidence of a proof, and no proof_links are supplied for this entry.",
+  "job": "history-r0271-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "fdebb05a092b5640ddfda68ea2a4794cc21bcdcbfa7f1314ad12a9034a58200b"
+}

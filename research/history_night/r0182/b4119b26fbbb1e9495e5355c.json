@@ -1,0 +1,13 @@
+{
+  "id": "b4119b26fbbb1e9495e5355c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/944.lean#L58",
+  "status": "unresolved",
+  "statement": "Dirac's conjecture (1970), the r = 1 case: for every integer k >= 4 there exists a finite simple graph G with chromatic number k such that every vertex is critical and no critical edge exists (every critical edge set has at least 2 edges). This is the main problem restricted to r = 1, over an arbitrary universe u.",
+  "evidence": "Read manifest.json (category solved, no proof links) and source.lean lines 52-61 (proof is sorry, no formal proof). Fetched erdosproblems.com/944 on 2026-12-22: Brown proved k = 5, Lattanzio proved all k with k - 1 not prime, Jensen all k >= 5, and k = 4 is stated as open. Jensen's 2002 paper excerpt confirms the k >= 5 constructions and that the 4-chromatic case remains unsolved. Computationally in this session: the k = 5 instance was verified with C17(1,3,4,5) (5-chromatic, vertex-critical, no critical edge, independence number 4), and a search over all circulants on 11 to 20 vertices found no 4-chromatic vertex-critical graph without critical edge, consistent with the case being open.",
+  "gap": "The case k = 4 is open: no 4-chromatic vertex-critical graph with no critical edge is known, so the universal statement is not established. The source's k = 4 formal proof link (KitaKen1 erdos-944-dirac-k4-lean, lines 676-690) is an unverified formalization claim; erdosproblems.com states the case is still open as of 2026-12-22. The k >= 5 constructions were not reconstructed from primary sources.",
+  "job": "history-r0182-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "75e4b64ab659a830e2313f0d539b6279ed2aba2c804c6ea5ce7acab85f3886f3"
+}

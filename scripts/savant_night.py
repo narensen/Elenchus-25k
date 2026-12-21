@@ -1,5 +1,6 @@
 """Single-owner local Savant draft scheduler. Run from repository root."""
-import collections, fcntl, json, os, re, signal, subprocess as sp, time, uuid
+import collections, fcntl, json, math, os, re, signal, subprocess as sp, time, uuid
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 B = Path("research/savant_bulk02")
@@ -18,16 +19,45 @@ def save(p, data):
 def sealed(b,k):
     return (b/k/"solver/DONE").is_file()
 
-def slots(cap, external, running, cooldown):
-    if cooldown or cap["memory_hold"] or (cap["p95_completed_seconds"] or 0)>84:
+def slots(cap, external, running, cooldown, *, history=False, ceiling=30):
+    duration = cap["p95_completed_seconds"]
+    if history:
+        duration = cap.get("history_p95_equivalent_seconds", duration)
+    if cooldown or cap["memory_hold"] or (duration or 0)>84:
         return 0
-    return max(0, min(30-external-running, int((cap["available_GiB"]-4)/1.5), 2))
+    if history:
+        ram = cap["available_GiB"]
+        return max(0, min(min(35, ceiling)-external-running, int(ram >= 5.5)+int(ram >= 6.5)))
+    return max(0, min(min(30,ceiling)-external-running, int((cap["available_GiB"]-4)/1.5), 2))
+
+def retry_after(value):
+    """HTTP Retry-After may be a delta in seconds or a GMT timestamp."""
+    if value.isascii() and value.isdigit() and len(value) <= 12:
+        return int(value)
+    try:
+        return max(0, math.ceil(parsedate_to_datetime(value).timestamp() - time.time()))
+    except (TypeError, ValueError, OverflowError, OSError):
+        return 0
 
 def wait_seconds(log):
-    match = re.search(r'retry[-_ ]?after\D{0,12}(\d+)', log, re.I)
-    if match:
-        return max(300,int(match[1]))
-    return 300 if re.search(r'\b429\b|rate.limit|usage limit|too many requests|quota|unauthorized|model not found',log,re.I) else 0
+    """Read complete OpenCode events, never generated prose or web/tool output."""
+    delay = 0
+    for line in log.split('\n'):
+        try:
+            event = json.loads(line)
+        except ValueError:
+            # OpenCode can emit plain diagnostics before JSON mode starts.
+            if line.lstrip().startswith('{'):
+                continue
+        else:
+            if not isinstance(event, dict) or event.get('type') not in ('error', 'retry'):
+                continue
+            line = json.dumps(event)
+        if re.search(r'\b(?:429|408|504|rate[._ -]?limit(?:ed|ing|_exceeded)?|usage limit|too many requests|quota(?:_exceeded)?|unauthorized|model not found|timeout|timed out)\b',line,re.I):
+            delay = max(delay, 300)
+        for value in re.findall(r'\bretry[-_ ]?after\b["\s:=]+(\d{1,12}\b|[A-Za-z]{3}, [^"]{20,32}? GMT)',line,re.I):
+            delay = max(delay, 300, retry_after(value))
+    return delay
 
 def launch(k, job, running):
     sid = job["id"]+"-"+str(job["tries"])
@@ -73,7 +103,7 @@ def main():
                 proc.wait()
                 pause=max(pause,now+300)
             del running[k]
-            delay=wait_seconds(log.read_text(errors="replace")[-64000:])
+            delay=wait_seconds(log.read_text(errors="replace"))
             if delay or not sealed(B,k):
                 pause=max(pause,now+max(delay,60))
                 jobs[k]["error"]=log.name

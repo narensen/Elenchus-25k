@@ -1,0 +1,18 @@
+{
+  "id": "769ebeb6b0549c401b628493",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/651.lean#L140",
+  "status": "proof_draft",
+  "statement": "For every k \u2265 3 and every \u03b5 > 0 there is n_0 such that for every n \u2265 n_0, f_k(n) \u2264 2^{\u03b5n}, where f_k(n) is the least N such that every N-point set in general position in \u211d^k contains n points in convex position, and the inequality is between real numbers.",
+  "evidence": "Read research/history_night/r0471/source.lean lines 130-143 (declaration erdos_651.variants.pohoata_zakharov). Read the full arXiv HTML text of arXiv:2208.04878: Theorem 1.1 states that for every \u03b5 > 0 there is n_0(\u03b5) such that for n \u2265 n_0(\u03b5), any set X \u2282 \u211d^3 in general position with |X| \u2265 2^{\u03b5n} contains n points in convex position, i.e. ES_3(n) = 2^{o(n)}; Section 1 inequality (1) states ES_d(n) \u2264 ES_{d-1}(n). No proof link was supplied for this row and no Lean verification is claimed.",
+  "locator": "https://arxiv.org/abs/2208.04878, Theorem 1.1 and Section 1 inequality (1) (checked in the HTML full text); source declaration FormalConjectures/ErdosProblems/651.lean lines 130-143.",
+  "argument": "Theorem 1.1 of [PoZa22]: for every \u03b5' > 0 there is n_0(\u03b5') such that every set of at least 2^{\u03b5'n} points in general position in \u211d^3 contains n points in convex position. Hence ES_3(n) \u2264 \u23082^{\u03b5'n}\u2309 for n \u2265 n_0(\u03b5'). By the projection inequality (1) of [PoZa22], ES_k(n) \u2264 ES_3(n) for every k \u2265 3. Given \u03b5 > 0 apply this with \u03b5' = \u03b5/2 and with n large enough that \u23082^{\u03b5n/2}\u2309 \u2264 2^{\u03b5n}, which holds once 2^{\u03b5n/2} \u2265 2 (for instance n \u2265 2/\u03b5). Then f_k(n) = ES_k(n) \u2264 ES_3(n) \u2264 2^{\u03b5n} for all large n.",
+  "method": "The subexponential bound of Pohoata-Zakharov in dimension 3, Valtr's projection monotonicity ES_k(n) \u2264 ES_3(n), and the elementary estimate \u23082^{\u03b5n/2}\u2309 \u2264 2^{\u03b5n} for large n.",
+  "hypotheses": "k \u2265 3 allows transfer of the 3-dimensional bound by projection; \u03b5 > 0 is arbitrary and the ceiling in ES_3(n) \u2264 \u23082^{\u03b5'n}\u2309 is absorbed by halving \u03b5. The statement concerns f_k(n), a genuine minimum because cardSet k n is nonempty for k \u2265 2. It is an upper bound only, so it says nothing about lower bounds beyond subexponentialness.",
+  "intuition": "The notation 2^{o(n)} means being eventually below every exponential 2^{\u03b5n}. Dimensions k \u2265 3 are no harder than \u211d^3, and in fact no harder than the plane, because a generic projection preserves general position and convex position lifts back.",
+  "exercise": "Derived exercise: show that the statement is equivalent to limsup_{n\u2192\u221e} log_2 f_k(n)/n \u2264 0 (i.e. f_k(n) = 2^{o(n)}). Solution: if for every \u03b5 > 0 eventually f_k(n) \u2264 2^{\u03b5n}, then the limsup is at most \u03b5 for every \u03b5, hence at most 0; conversely if the limsup is at most 0, then for every \u03b5 > 0 eventually log_2 f_k(n) \u2264 \u03b5n, that is f_k(n) \u2264 2^{\u03b5n}.",
+  "job": "history-r0471-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ef101f70068d515923cef7f2867585308d9af187183ec267ac9d25fe34193c63"
+}

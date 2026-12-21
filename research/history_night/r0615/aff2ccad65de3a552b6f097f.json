@@ -1,0 +1,13 @@
+{
+  "id": "aff2ccad65de3a552b6f097f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L146",
+  "status": "unresolved",
+  "statement": "At least one of the Euler\u2013Mascheroni constant \u03b3 = lim_{n\u2192\u221e}(H_n \u2212 ln n) = 0.57721566\u2026 and the Gompertz constant \u03b4 = \u222b\u2080^\u221e e^(\u2212t)/(1+t) dt = 0.59634736\u2026 is transcendental over \u211a; equivalently, it is not the case that both \u03b3 and \u03b4 are algebraic numbers (matching the Lean statement `Transcendental \u211a eulerMascheroniConstant \u2228 Transcendental \u211a gompertzConstant`).",
+  "evidence": "Read research/history_night/r0615/source.lean lines 139\u2013149: the docstring says 'At least one of the Euler\u2013Mascheroni constant \u03b3 and the Gompertz constant \u03b4 is transcendental' and cites [Ri12] Rivoal, T. (2012), On the arithmetic nature of the values of the gamma function, Euler's constant, and Gompertz's constant, Michigan Mathematical Journal 61(2), 239\u2013254; the tag is [category research solved, AMS 11 33]; the Lean statement is the disjunction above with a `sorry` body. The assigned manifest row has no proof_links, and the job directory contains no local copy of the article. I did not access [Ri12], so I verified only the context (statement, tag, attribution), not the proof.",
+  "gap": "I did not access [Ri12] and cannot check or reproduce its argument. The disjunctive form means it suffices to rule out the case that both \u03b3 and \u03b4 are algebraic, but I have no elementary reduction for that: \u03b3 is not even known to be irrational (a famous open problem), and I know of no individual transcendence result for either constant that could be assumed. A proof necessarily uses Pad\u00e9-approximation / rational-approximation machinery applied to a simultaneous linear form in 1, \u03b3 and \u03b4, deriving a contradiction from the assumption that both are algebraic; I cannot reconstruct that construction rigorously. Precise missing evidence: an accessible statement and proof of Rivoal's theorem (or a sharper result about \u03b3 and \u03b4). The attribution is [Ri12] as given in the pinned source; I make no claim about the exact theorem number or its precise formulation beyond the disjunction stated in the source.",
+  "job": "history-r0615-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf"
+}

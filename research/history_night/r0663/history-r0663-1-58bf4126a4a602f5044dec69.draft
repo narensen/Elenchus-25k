@@ -1,0 +1,14 @@
+{
+  "id": "58bf4126a4a602f5044dec69",
+  "name": "erdos_1182.parts.iii",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1182.lean#L158",
+  "status": "proof_draft",
+  "statement": "With F(n) defined as the largest q<=C(n,2) such that every connected graph G on n vertices with at most q edges satisfies R(K_3,G)=2n-1 (and F(0)=0), the function n -> F(n)/n does not tend to +infinity as n tends to infinity.",
+  "evidence": "Read research/history_night/r0663/source.lean lines 144-162 (the statement and the comments citing Brandt [Br96] and Nikiforov-Rousseau [NiRo09]) and lines 232-241 (the statement of the 50n bound). Fetched https://www.erdosproblems.com/1182, which records F(n)<=84n from Brandt and says this resolves the final question in the negative.",
+  "locator": "research/history_night/r0663/source.lean lines 144-162 (erdos_1182.parts.iii) and lines 232-241 (erdos_1182.variants.nikiforov_rousseau). Nikiforov-Rousseau, Ramsey goodness and beyond, Combinatorica 29 (2009) 227-262, Theorem 5.1; Brandt, Expanding graphs and Ramsey numbers, Freie Universitaet Berlin preprint A 96-24 (1996), as recorded at https://www.erdosproblems.com/1182.",
+  "argument": "Assume for contradiction that F(n)/n tends to +infinity. By Nikiforov-Rousseau (source lines 232-241) there is N such that F(n)<50n for all n>=N. For n>=max(N,1) this gives F(n)/n<50. On the other hand, convergence to +infinity means that for every real M there is N_M such that F(n)/n>M for all n>=N_M. Taking M=50 yields F(n)/n>50 eventually, a contradiction. Hence F(n)/n does not tend to +infinity. The same contradiction works with Brandt's bound F(n)<=84n.",
+  "method": "Proof by contradiction: a linear upper bound on F makes the quotient bounded above eventually, whereas convergence to +infinity would force it eventually above every bound.",
+  "hypotheses": "F(n) is nonnegative. At n=0 the quotient F(0)/0 is 0/0, but the limit along atTop ignores finitely many terms and the argument only uses n>=1. The conclusion depends on the published linear upper bounds for F, not on the open exact asymptotic behaviour of F(n)/n.",
+  "intuition": "The question asks whether F grows faster than linearly. Since high-degree random regular graphs with linearly many edges are typically not 3-good, F is at most linear, so the quotient cannot escape to infinity.",
+  "exercise": "Derived exercise: show that if a_n is a real sequence with 0<=a_n<=C for all sufficiently large n, then a_n does not tend to +infinity. Solution: if a_n->+infinity, then for M=C+1 there is N such that a_n>M for all n>=N; but for n large enough we also have a_n<=C<M, a contradiction."
+}

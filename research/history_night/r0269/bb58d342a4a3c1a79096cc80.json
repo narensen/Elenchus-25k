@@ -1,0 +1,18 @@
+{
+  "id": "bb58d342a4a3c1a79096cc80",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1015.lean#L102",
+  "status": "disproof_draft",
+  "statement": "It is not the case that for every \u03b5 > 0, for all sufficiently large t and for all sufficiently large n, (f(t,n) : \u211d)^{1/t} \u2264 1+\u03b5.",
+  "evidence": "Read the pinned source.lean lines 97-106 (statement with sorry; the docstring asserts the answer is no via f(t,n) \u2265 R(t,t-1)-1 and R(t,t-1) \u2265 2^{(t-1)/2}) and the manifest entry. The docstring is not taken as evidence: the refutation below is derived from the BES lower-bound colouring and an explicit union-bound lower bound for R(t,t-1), with the limit computed. No Lean run.",
+  "locator": "Burr, Erd\u0151s, Spencer, Trans. AMS 209 (1975), Theorem 6 lower-bound colouring, p. 94; the Ramsey lower bound and the limit are proved directly in the argument. Pinned source lines 97-106.",
+  "argument": "Take \u03b5 = 1/10. For t \u2265 8, R(t,t-1) > 2^{(t-1)/2}: by the union bound, with n = floor(2^{(t-1)/2}) the expected number of monochromatic K_t or K_{t-1} in a random colouring is at most 2/t! + 2^{(t-1)/2+1}/(t-1)! < 1. For every n \u2265 R(t,t-1)-1 the BES lower-bound colouring (B of size R(t,t-1)-1 coloured with no red K_t and no blue K_{t-1}, B-to-rest blue, rest a red clique) gives f(t,n) \u2265 R(t,t-1)-1, hence f(t,n)^{1/t} \u2265 (2^{(t-1)/2}-1)^{1/t}. Now (2^{(t-1)/2}-1)^{1/t} = 2^{(t-1)/(2t)}\u00b7(1-2^{-(t-1)/2})^{1/t}: the first factor tends to \u221a2, and the second tends to 1 because its logarithm is -(1/t)\u00b7(-log(1-2^{-(t-1)/2})) and -log(1-2^{-(t-1)/2}) ~ 2^{-(t-1)/2} \u2192 0. Hence the product tends to \u221a2 > 1.1 = 1+\u03b5. Therefore for all sufficiently large t and all n \u2265 R(t,t-1)-1 we have f(t,n)^{1/t} > 1+\u03b5. The asserted statement would require that for this \u03b5, eventually in t and then eventually in n, the opposite inequality f(t,n)^{1/t} \u2264 1+\u03b5 holds, so it fails.",
+  "method": "Lower-bound colouring at the Ramsey threshold, the probabilistic Ramsey lower bound, and the t-th root limit (2^{(t-1)/2}-1)^{1/t} \u2192 \u221a2.",
+  "hypotheses": "\u03b5 = 1/10 is chosen below \u221a2-1; t \u2265 8 is used for the Ramsey bound; the eventually-in-t quantifier of the statement is refuted because the failure holds for every sufficiently large t, not merely frequently.",
+  "intuition": "The t-th root of f(t,n) is at least the t-th root of R(t,t-1)-1, and R(t,t-1) has exponential rate at least \u221a2, so the root has liminf at least \u221a2 and cannot tend to 1.",
+  "exercise": "Derived exercise: show (2^{(t-1)/2}-1)^{1/t} \u2192 \u221a2. Solution: write it as 2^{(t-1)/(2t)}\u00b7(1-2^{-(t-1)/2})^{1/t}; the first factor tends to \u221a2 and the second to 1 since -log(1-2^{-(t-1)/2})/t ~ 2^{-(t-1)/2}/t \u2192 0.",
+  "job": "history-r0269-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "4f4b5f50d23c76d5c9c91c9e85c86af645696c838fb3b158ead7d7bb66f92f14"
+}

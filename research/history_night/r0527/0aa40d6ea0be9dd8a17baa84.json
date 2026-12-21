@@ -1,0 +1,13 @@
+{
+  "id": "0aa40d6ea0be9dd8a17baa84",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/973.lean#L89",
+  "status": "unresolved",
+  "statement": "There exists a real C > 1 such that for every integer n >= 2 there is z : N -> C with z 1 = 1, |z i| <= 1 for all 1 <= i <= n, and |sum_{i=1..n} (z i)^k| < C^(-n) for all integers k with 2 <= k <= n+1. The pinned source notes that Erdos proved this (as described on p.35 of Turan 1984) with C about 1.32.",
+  "evidence": "Read the pinned source lines 85-96 (theorem erdos_973.variants.le_one, category solved, body sorry, no proof link either in the row or in the declaration) and the assigned row. No local copy of Turan's book [Tu84b] exists in this job directory, and the local reference file concerns only the exterior problem, so no proof of the construction is available here. The LYZ paper arXiv:2607.22017v1 (Introduction) and the erdosproblems.com/973 page both attribute the closed-disk construction and C about 1.32 to Erdos via Turan p.35, but neither contains the construction; a web search for the primary text was rate-limited (HTTP 429). I did not inspect the primary source and did not verify the constant.",
+  "gap": "Missing evidence: the actual construction (Erdos, as reported on p.35 of Turan 1984) and a check of C about 1.32. Precise mathematical obstacle: z_1 = 1 contributes 1 to every power sum, so the remaining n-1 points of modulus <= 1 must cancel it simultaneously for all k in [2, n+1]; I could not reconstruct a rigorous construction of that, and the exterior theorem of LYZ does not apply because its lower bound is for |z_j| >= 1 and says nothing about the closed disk. The statement is therefore recorded as unresolved instead of being inferred from its solved tag.",
+  "job": "history-r0527-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "d5ce353aff09bf5b09c5bf2ef806b9b1c2b0e89648e1f5aae27e0a081197f0ff"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "845d748efe33c416a748e7f5",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L157",
+  "status": "proof_draft",
+  "statement": "For every t \u2208 \u2124 with 2 \u2264 t and every \u03b1 \u2208 \u2124: \u00ac IsGoodPair (t : \u211d) (\u03b1 : \u211d). Concretely, with a_n = \u230at\u00b7\u03b1^n\u230b = t\u00b7\u03b1^n (n \u2208 \u2115), the sequence is not additively complete: it is not the case that every sufficiently large integer is a finite sum of distinct a_n. Assumption: 2 \u2264 t; \u03b1 is an arbitrary integer (possibly 0 or negative). Conclusion: the negation of additive completeness.",
+  "evidence": "Inspected the assigned pinned source research/history_night/r0554/source.lean, lines 151\u2013162 (docstring and declaration of int_coeff_ge_two_not_isGoodPair, line 160), and the pinned proof reference copy of FormalConjectures/ErdosProblems/349.lean at commit 19e39e33 (local file ce853541d375f826dcb7f319e5ec25f8aedc693fc9b85f7ee0e83ceb2bfb1444.txt), proof at lines 417\u2013442. Checked by hand; no Lean run.",
+  "locator": "FormalConjectures/ErdosProblems/349.lean, declaration int_coeff_ge_two_not_isGoodPair, assigned at commit c22ff4f line 157; proof lines 417\u2013442 of the pinned commit 19e39e33 copy (ce853541d375f826dcb7f319e5ec25f8aedc693fc9b85f7ee0e83ceb2bfb1444.txt).",
+  "argument": "Since t, \u03b1 \u2208 \u2124, t\u00b7\u03b1^n \u2208 \u2124 for every n, so \u230at\u00b7\u03b1^n\u230b = t\u00b7\u03b1^n and t divides every term. Hence every finite sum of distinct terms is divisible by t: if B is a finite subset of the range, each b \u2208 B equals t\u00b7\u03b1^{n_b}, so \u03a3_{b\u2208B} b = t\u00b7\u03a3_{b\u2208B} \u03b1^{n_b}. Suppose for contradiction that IsGoodPair t \u03b1. Then there is N \u2208 \u2124 such that every k \u2265 N lies in subsetSums(range(a)), hence t | k for every k \u2265 N. Applying this to k = N and k = N+1 gives t | N and t | N+1, so t | (N+1) \u2212 N = 1. A divisor of 1 has absolute value 1, contradicting t \u2265 2. Therefore \u00ac IsGoodPair t \u03b1.",
+  "method": "Divisibility obstruction: integrality of t\u00b7\u03b1^n removes the floors, every term and hence every subset sum lies in t\u2124, and t\u2124 contains no two consecutive integers when t \u2265 2. The eventual-covering property is used only at the two consecutive values N and N+1.",
+  "hypotheses": "2 \u2264 t is exactly what makes 't divides 1' impossible (with t > 0 this would give t \u2264 1). No hypothesis on \u03b1: sign, zero or negative powers do not affect integrality or divisibility by t. Nothing is claimed for t = 0, t = \u00b11 or negative t.",
+  "intuition": "An additively complete sequence must eventually hit every residue class, in particular two consecutive integers. If all terms are multiples of t, all subset sums lie in the single residue 0 modulo t. This is the parity obstruction (t = 2) generalized to an arbitrary modulus.",
+  "exercise": "Derived generalization: show that if some integer d \u2265 2 divides every term \u230at\u00b7\u03b1^n\u230b, then IsGoodPair t \u03b1 is false. Solution: every subset sum is then divisible by d, while d\u2124 contains no two consecutive integers; applying the eventual covering to N and N+1 forces d | 1, impossible for d \u2265 2. The assigned theorem is the case d = t with t, \u03b1 \u2208 \u2124.",
+  "job": "history-r0554-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0"
+}

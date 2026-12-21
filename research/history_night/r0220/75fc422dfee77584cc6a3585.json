@@ -1,0 +1,13 @@
+{
+  "id": "75fc422dfee77584cc6a3585",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/42.lean#L111",
+  "status": "unresolved",
+  "statement": "In dimension d = 8. There exists f : \u211d\u2078 \u2192 \u211d such that: (i) f is continuous and there are C > 0 and \u03b4 > 0 with |f(x)| \u2264 C/(1+\u2016x\u2016)^(8+\u03b4) and |f\u0302(t)| \u2264 C/(1+\u2016t\u2016)^(8+\u03b4) for all x, t \u2208 \u211d\u2078, where f\u0302(t) = Re \u222b_{\u211d\u2078} f(x) e^(\u22122\u03c0i\u27e8x,t\u27e9) dx; (ii) f is radial: f(x) = f(y) whenever \u2016x\u2016 = \u2016y\u2016; (iii) f(x) \u2264 0 for every \u2016x\u2016 \u2265 2; (iv) f\u0302(t) \u2265 0 for every t; (v) f(0) > 0 and f\u0302(0) > 0; (vi) f(0)/f\u0302(0) = 1/16. This is exactly CohnElkiesOptimal 8 (1/16), a dimension-specialized variant of green_42. The value 1/16 = (\u221a2/2)^8 is the center density of the E8 lattice (density \u03c0^4/384 with unit 8-ball volume \u03c0^4/24), the optimal 8-dimensional density.",
+  "evidence": "Read manifest.json and source.lean lines 109\u2013114. Declaration: theorem green_42.variants.dimension_eight : CohnElkiesOptimal 8 (1 / 16) := by sorry, tagged [category research solved, AMS 51 52] with formal_proof link to math-inc/Sphere-Packing-Lean .../SpherePacking/Dim8/MainTheorem.lean; the header cites [Vi17]. I did not access the linked Lean proof (outside this job) and the pinned source itself contains only sorry. I verified the arithmetic 1/16 = (\u221a2/2)^8 = (\u03c0^4/384)/(\u03c0^4/24), the center density of E8. The result of Viazovska (Ann. of Math. 2017, as cited in the file header) is known to prove the densest-packing claim in dimension 8, but I could not inspect its certificate or reproduce its construction here.",
+  "gap": "Missing: an explicit admissible radial f with f(0)/f\u0302(0) = 1/16 together with a check of conditions (iii)\u2013(v), i.e. the magic function for E8. The pinned source gives only sorry plus a link I did not access; no formula, certificate or numerical data are available, and the modular-form/Laplace-transform construction is too involved to reconstruct rigorously from the inspected material.",
+  "job": "history-r0220-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "d06528b574d6b94d4ac7a04ee1a3e2038d907d02b95667af5e5d5020a6b2f024"
+}

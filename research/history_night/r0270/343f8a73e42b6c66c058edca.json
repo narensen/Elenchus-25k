@@ -1,0 +1,13 @@
+{
+  "id": "343f8a73e42b6c66c058edca",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1129.lean#L235",
+  "status": "unresolved",
+  "statement": "There is an absolute constant C such that for every n >= 1 and every node set x : Fin n -> R (strictly increasing with values in [-1,1]) the Lebesgue constant Lambda(x) = max_{t in [-1,1]} sum_k |l_k(t)| satisfies (2/pi) log n - C < Lambda(x), where log is the natural logarithm. Equivalently, every n-node set in [-1,1] has Lebesgue constant at least (2/pi) log n - O(1).",
+  "evidence": "Read research/history_night/r0270/source.lean lines 228-239 (the assigned declaration Erdos1129.erdos_1129.variants.erdos_lower_bound; proof body `sorry`; the manifest row has no formal proof link). The docstring attributes the theorem to Faber [Fa14], Bernstein [Be31] and Erdos [Er61c, Theorem 1]. Fetched https://www.erdosproblems.com/1129, which states: Faber proved Lambda >> log n, Bernstein proved > (2/pi - o(1)) log n, and Erdos improved this to (2/pi) log n - O(1). I attempted to fetch the Erdos paper PDF at https://www.renyi.hu/~p_erdos/1961-20.pdf and the fetch failed, so I did not inspect a proof.",
+  "gap": "Missing evidence: the actual proof of Theorem 1 of [Er61c] (or an equivalent published proof). The Lean body is `sorry`, no proof link exists, and I could not access the paper. I can verify only the surrounding framework: Lambda is the operator norm of the Lagrange projection on C[-1,1], so Lambda >= ||P f||_inf/||f||_inf for every continuous f, but I did not find a choice of test function, valid for arbitrary nodes, whose interpolant has sup norm >= (2/pi) log n - O(1). The statement is a classical published theorem and is not in doubt, but no rigorous proof of it is contained in this note, and I did not want to invent one from the mention in the source.",
+  "job": "history-r0270-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "8f87cc59f5923c3cb68fcce38fb975f1d5fe2bbe252cdf7b09d19b347bea81a5"
+}

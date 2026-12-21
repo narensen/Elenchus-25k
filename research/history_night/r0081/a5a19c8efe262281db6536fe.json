@@ -1,0 +1,13 @@
+{
+  "id": "a5a19c8efe262281db6536fe",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/692.lean#L93",
+  "status": "unresolved",
+  "statement": "In namespace Erdos692, where exactlyOneDivisorIn n m := {x : \u2115 | {d \u2208 Set.Ioo n m | d \u2223 x}.ncard = 1} and IsDelta\u2081 n m \u03b4 := (exactlyOneDivisorIn n m).HasDensity \u03b4: \u2200 \u03b4 : \u2115 \u2192 \u2115 \u2192 \u211d, (\u2200 a b : \u2115, IsDelta\u2081 a b (\u03b4 a b)) \u2192 \u2203 c > 0, \u2203 C > 0, \u2200\u1da0 n : \u2115 in atTop, \u2200 m : \u2115, \u03b4 n m \u2264 C / (Real.log n)^c. That is, for every admissible choice of the densities there are constants c > 0 and C > 0 such that \u03b4\u2081(n,m) \u2264 C/(log n)^c uniformly in m for all sufficiently large n.",
+  "evidence": "Read research/history_night/r0081/manifest.json and source.lean, lines 88-97. Fetched erdosproblems.com/692, which attributes the bound to Erd\u0151s [Er79e] and mentions sharper range-dependent bounds by Ford [Fo08], and fetched arXiv:2501.10333 (Cambie), which quotes Ford's Theorem 4 as \u03b4\u2081(n,m) = O(log log(m/n)/log(m/n)) but does not prove the uniform all-m bound. I did not obtain or inspect a complete proof of the uniform theorem.",
+  "gap": "Missing evidence: a complete proof of Erd\u0151s's uniform bound. The mathematical obstacle is the range m = \u0398(n) (and m = \u0398(2n)), where the elementary periodicity or union bound gives only \u03a3_{d \u2208 (n,m)} 1/d \u2248 log(m/n), not a power of 1/log n, while the sharp estimates in that range come from Ford's distribution of divisors in an interval (Ann. of Math. 168 (2008), 367-433), whose argument I could not verify within this task. I found no derivation of the constants c and C that I can personally check, so the statement is left unresolved rather than asserted from its solved tag.",
+  "job": "history-r0081-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "77d69323e2357ce8b3530a4ad9dd260f5fafe6d91e6df75b9cd46c76a23390e2"
+}

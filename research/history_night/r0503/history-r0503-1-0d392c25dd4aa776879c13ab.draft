@@ -1,0 +1,13 @@
+{
+  "id": "0d392c25dd4aa776879c13ab",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/867.lean#L65",
+  "status": "proof_draft",
+  "statement": "There is a real constant C such that for every N : ℕ there exists A ⊆ {1,...,N} (A a Finset ℕ) that is consecutive-sum-free (for all m ≤ n, if A ∩ {m,...,n} has at least two elements then the sum of those elements is not in A) and satisfies N/2 - C ≤ |A| (N/2 taken in ℝ).",
+  "evidence": "Read research/history_night/r0503/source.lean lines 61-92. Unlike the other rows, the proof is present in full (no sorry): C is taken to be 0 and A = Finset.Icc (N/2+1) N; the subset goal is closed with simp/omega, the CSF goal with Finset.card_nsmul_le_sum and omega, and the cardinality goal with Nat.card_Icc and linarith. The manifest row has no proof_links because the proof is in the source file itself.",
+  "locator": "research/history_night/r0503/source.lean, declaration Erdos867.erdos_867.variants.lower_bound: docstring lines 61-64, theorem line 66, proof lines 69-91 (upstream FormalConjectures/ErdosProblems/867.lean, manifest line 65).",
+  "argument": "Witness C = 0 and A_N = Finset.Icc (N/2+1) N (empty for N = 0). (i) A_N ⊆ {1,...,N} since N/2+1 ≥ 1 and every element is ≤ N. (ii) A_N is CSF: let m ≤ n and T = A_N ∩ {m,...,n} with |T| ≥ 2. Every x ∈ T satisfies x ≥ N/2+1, so by Finset.card_nsmul_le_sum, |T|·(N/2+1) ≤ ∑_{x∈T} x, and since |T| ≥ 2 we get 2(N/2+1) ≤ ∑_{x∈T} x. But 2(N/2+1) > N (as 2⌊N/2⌋ ≥ N-1), while every element of A_N is ≤ N; hence the sum is not in A_N. (iii) |A_N| = N+1-(N/2+1) = N - N/2 ≥ N/2, so N/2 - 0 ≤ |A_N|.",
+  "method": "Direct extremal example (top half of the interval) with elementary estimates; formalized using Finset.card_nsmul_le_sum, Nat.card_Icc and omega/linarith.",
+  "hypotheses": "A ⊆ {1,...,N} and CSF; C = 0 suffices. No parity or size assumption on N is needed because N - N/2 = ⌈N/2⌉ ≥ N/2.",
+  "intuition": "The top half of {1,...,N} is automatically CSF: any two of its elements already sum to more than N, so a consecutive sum can never return into the set. It has essentially N/2 elements, which makes N/2 - O(1) a trivial lower bound for the maximal CSF subset and complements the 2/3 upper bound.",
+  "exercise": "Derived exercise: compute |Icc (N/2+1) N| exactly and check the claimed inequality for both parities. Solution: the interval has N - N/2 elements; if N = 2q this is q = N/2, and if N = 2q+1 it is q+1 = N/2 + 1/2. In both cases N - N/2 = ⌈N/2⌉ ≥ N/2, so the bound with C = 0 holds."
+}

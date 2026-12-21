@@ -1,0 +1,18 @@
+{
+  "id": "82947d6f7a4972ff3f9b5223",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/775.lean#L56",
+  "status": "proof_draft",
+  "statement": "Let H be a 3-uniform hypergraph on a finite vertex set V, and let c(H) be the number of distinct cardinalities of maximal complete subgraphs (cliques) of H. Then there exists a function f:\u2115\u2192\u2115 such that f(n)\u2192\u221e as n\u2192\u221e and, for all sufficiently large n, every 3-uniform hypergraph H on an n-element vertex set satisfies c(H)+f(n)\u2264n.",
+  "evidence": "Read research/history_night/r0579/source.lean lines 51-61. Fetched and read arXiv:2510.14804v3 (Jun Gao, On cliques in hypergraphs): Theorem 1.1 in Section 1, its proof in Section 2, and the Section 3 concluding remarks where f(n,k)=n\u2212g(n,k) is shown to tend to infinity for every fixed k\u22653. Also checked https://www.erdosproblems.com/775.",
+  "locator": "Jun Gao, On cliques in hypergraphs, arXiv:2510.14804v3, Theorem 1.1 and Section 3 concluding remarks; source.lean lines 51-61.",
+  "argument": "For n\u22651 let g(n) be the maximum of c(H) over all 3-uniform hypergraphs H on n vertices. The maximum exists because c(H) is a set of integers between 0 and n. Gao's Theorem 1.1 says that for every C there is N=N(C) such that every 3-uniform H on n\u2265N vertices satisfies c(H)\u2264n\u2212C. Hence g(n)\u2264n\u2212C for n\u2265N, so f(n)=n\u2212g(n) satisfies f(n)\u2265C eventually. Therefore f(n)\u2192\u221e. For n\u22651 and every H on n vertices, c(H)\u2264g(n), so c(H)+f(n)\u2264g(n)+(n\u2212g(n))=n. Since the required inequality is only eventual, the exceptional value at n=0 can be set to f(0)=0 (or any value); it does not affect either the limit or the eventual inequality. This is precisely the existential statement in the source.",
+  "method": "Define the extremal function g(n) and take f(n)=n\u2212g(n). Gao's uniform upper bound for every fixed C gives f(n)\u2265C eventually, while the definition of g makes c(H)+f(n)\u2264n immediate for every H.",
+  "hypotheses": "The hypergraph is 3-uniform and cliques are maximal complete subgraphs. The function f may depend on nothing else and is chosen after the extremal function g. The inequality is eventual in n, so the n=0 convention for f is irrelevant.",
+  "intuition": "The source statement is the positive formulation of Gao's negative answer: the unavoidable loss f(n)=n\u2212g(n) is not merely unbounded but tends to infinity. Choosing f as that loss makes the inequality c(H)+f(n)\u2264n hold by the definition of a maximum, and Gao's theorem supplies the divergence.",
+  "exercise": "Derived exercise: show that the existence of such an f is equivalent to lim_{n\u2192\u221e}(n\u2212g(n))=\u221e, where g(n)=max_H c(H). Solution: if f works, then for every H on n vertices c(H)+f(n)\u2264n, so g(n)+f(n)\u2264n and n\u2212g(n)\u2265f(n)\u2192\u221e. Conversely, if d(n)=n\u2212g(n)\u2192\u221e, take f(n)=d(n) for n\u22651 (and f(0)=0); then c(H)+f(n)\u2264g(n)+d(n)=n for n\u22651 and f(n)\u2192\u221e.",
+  "job": "history-r0579-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1ba1e27e1f5a1429557684035e3ac3a23c8ba4dff385dc9943065a1ab17b99d7"
+}

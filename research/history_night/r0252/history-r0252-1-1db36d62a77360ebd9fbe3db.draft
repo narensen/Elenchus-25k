@@ -1,0 +1,13 @@
+{
+  "id": "1db36d62a77360ebd9fbe3db",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/459.lean#L58",
+  "status": "proof_draft",
+  "statement": "Let f(u) be the least integer v>u such that every prime divisor of v divides u. For every prime number p, f(p)=p².",
+  "evidence": "Read the assigned pinned source FormalConjectures/ErdosProblems/459.lean, lines 1-62; the declaration erdos_459.variants.upper_tight at lines 58-60 has a sorry body. Fetched the linked Woett/Lean-files ErdosProblem459.lean and inspected theorems f_prime and f_bounds, and fetched erdosproblems.com/459. No Lean code was compiled; this is not a Lean-verification claim.",
+  "locator": "FormalConjectures/ErdosProblems/459.lean, lines 58-60, declaration erdos_459.variants.upper_tight; proof development https://github.com/Woett/Lean-files/blob/main/ErdosProblem459.lean, theorem f_prime; problem page https://www.erdosproblems.com/459 (checked 2026-12-22).",
+  "argument": "Let p be prime and let P(n) be the set of primes dividing n. Then P(p)={p}. If v>p is admissible, then P(v)⊆{p}; since v>1 has a prime divisor, all prime factors of v equal p, so unique factorization gives v=p^k for some k≥1. The inequality v>p forces k≥2, hence v≥p². Conversely p²>p and P(p²)={p}, so p² is admissible. Therefore the minimum admissible value is p², that is, f(p)=p².",
+  "method": "Support-set characterization plus unique factorization. For a prime p the only allowed prime is p, so admissible numbers are exactly the powers p^k; minimizing subject to p^k>p gives exponent 2.",
+  "hypotheses": "Primality of p makes the prime support a singleton. For composite u the equality u² can fail: for example f(4)=8<16. The formal statement is the forward direction only; the converse for u≥2 is a separate derived exercise below.",
+  "intuition": "A prime has only one prime available to it, so the next number supported on that prime is the next power of p. The first power strictly above p is p², making primes the extreme case where the general upper bound u² is attained.",
+  "exercise": "Derived exercise (not part of the pinned statement): prove the converse for u≥2, namely that f(u)=u² implies u is prime. Solution: if u is composite, let p be its least prime factor. Then p≤√u<u (composite u is at least 4), so up>u and P(up)⊆P(u); hence f(u)≤up<u², a contradiction. Therefore u is prime. For u=4 this gives f(4)=8."
+}

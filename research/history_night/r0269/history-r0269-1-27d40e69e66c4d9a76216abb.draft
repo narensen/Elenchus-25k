@@ -1,0 +1,13 @@
+{
+  "id": "27d40e69e66c4d9a76216abb",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1015.lean#L111",
+  "status": "proof_draft",
+  "statement": "There is a real number C such that for every integer t ≥ 1 and all sufficiently large n, (f(t,n) : ℝ) ≤ C·4^t.",
+  "evidence": "Read the pinned source.lean lines 108-114 (statement with sorry; the docstring attributes f(t) ≪ 4^t to Erdős [Er71] via comparison with the Ramsey number R(t)) and the manifest entry. The proof below is elementary and self-contained (maximal packing plus R(t,t) ≤ 2^{2t-2}), so no external source is needed; no Lean run.",
+  "locator": "Pinned source FormalConjectures/ErdosProblems/1015.lean lines 108-114 (erdos_1015.variants.upper); the argument is given in full here, using a maximal packing and R(t,t) ≤ C(2t-2,t-1) ≤ 4^{t-1}.",
+  "argument": "Take C = 1. Fix t ≥ 1, n and a red/blue colouring of K_n. Greedily delete monochromatic K_t's while possible; the remainder D contains no monochromatic K_t, so |D| ≤ R(t,t)-1 by the definition of the diagonal Ramsey number (every colouring of K_{R(t,t)} has a monochromatic K_t). Hence f(t,n) ≤ R(t,t)-1: the set of admissible b is nonempty (b = n works) and contains R(t,t)-1. Now R(s,t) ≤ C(s+t-2,s-1): indeed R(1,t) = R(s,1) = 1, and for s,t ≥ 2, splitting at a vertex v in a colouring of K_{R(s-1,t)+R(s,t-1)}, either v has at least R(s-1,t) red neighbours (a red K_{s-1} there plus v gives a red K_s, otherwise a blue K_t) or at least R(s,t-1) blue neighbours (a red K_s or a blue K_{t-1} plus v gives a blue K_t). So R(s,t) ≤ R(s-1,t)+R(s,t-1), which is Pascal's rule for the claimed binomial bound. With s = t, R(t,t) ≤ C(2t-2,t-1) ≤ 2^{2t-2} = 4^{t-1}. Therefore f(t,n) ≤ 4^{t-1}-1 < 4^t = C·4^t for every t ≥ 1 and every n.",
+  "method": "Maximal greedy packing of monochromatic K_t's plus the diagonal Ramsey estimate R(t,t) ≤ 2^{2t-2}, obtained by the standard Pascal induction.",
+  "hypotheses": "t ≥ 1 is arbitrary; C = 1 works and the bound actually holds for every n, not only eventually; the only input is Ramsey's theorem.",
+  "intuition": "Deleting K_t's until none remains leaves a K_t-free two-coloured complete graph, which has fewer than R(t,t) ≤ 4^{t-1} vertices, so the leftover is at most 4^{t-1}.",
+  "exercise": "Derived exercise: prove R(s,t) ≤ C(s+t-2,s-1) by induction and conclude R(t,t) ≤ 4^{t-1}. Solution: R(1,t) = R(s,1) = 1; splitting at a vertex gives R(s,t) ≤ R(s-1,t)+R(s,t-1), which is Pascal's identity for the binomial bound; then C(2t-2,t-1) ≤ 2^{2t-2} = 4^{t-1}."
+}

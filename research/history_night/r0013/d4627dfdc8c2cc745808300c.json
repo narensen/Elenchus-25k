@@ -1,0 +1,13 @@
+{
+  "id": "d4627dfdc8c2cc745808300c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/307.lean#L108",
+  "status": "unresolved",
+  "statement": "For all finite sets P, Q of prime natural numbers with (\u2211_{p\u2208P} 1/p)\u00b7(\u2211_{q\u2208Q} 1/q) = 1 in \u211a: #(P \u222a Q) \u2265 60. This strengthens the barrier of erdos_307.barrier (which gives at least 59) and is a necessary condition for a solution, not the existence claim.",
+  "evidence": "Inspected source.lean lines 99-114 and manifest.json. Fetched lean/Erdos307/Sixty.lean at commit 080164a8db2eeb20f65c362894ec93f12448609a and read it: erdos307_sixty proves 60 \u2264 #(P \u222a Q) by deriving #(P \u222a Q) = 59 from the \u2265 59 barrier, then (a) forcing every prime \u2264 167 to lie in the support U and every element of U to be \u2264 795, (b) deriving the Pythagorean identity csum(U) + 2\u00b7dprod(U) = (dprod P + dprod Q)\u00b2, and (c) running a pruned depth-first search over the 20-element subsets of a 99-prime pool, evaluated by native_decide (dfs_run). I also read the repository README, which says the enumeration excludes 49,961 admissible supports and that the \u2265 60 statement is proved by the paper together with this native_decide step. I did not run any code.",
+  "gap": "The decisive step is an exhaustive computation I cannot check: that for each of the 49,961 admissible 59-element supports U the integer csum(U) + 2\u00b7dprod(U) is not a perfect square. The archived proof evaluates the search with native_decide, which trusts compiled evaluation (and is not among the permitted axioms of the downstream pipeline); no human-readable certificate for the 49,961 non-squares is provided, and this job cannot execute Lean or the paper's exact-integer programs. Needed: an independently reproducible exact-arithmetic certificate (for example the supports with exact non-square tests), or a proof that avoids the enumeration.",
+  "job": "history-r0013-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "226b9308d37e2c12bcdf89e306aeb0ede3a3ef3b201d70afdb9bc9d419a0fabf"
+}

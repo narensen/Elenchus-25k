@@ -1,0 +1,13 @@
+{
+  "id": "1e714c71ca81628000975fd3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/51.lean#L102",
+  "status": "unresolved",
+  "statement": "For every real alpha with 0 < alpha <= 1 there is c > 0 such that, for all sufficiently large N, exp(c * sqrt(log N)) <= guaranteedMaxAPLength N alpha, where guaranteedMaxAPLength N alpha = inf over all Finsets A subset of {1,...,N} with alpha*N <= |A| of the supremum of the lengths l such that A + A contains an arithmetic progression of length l.",
+  "evidence": "Read the pinned copy research/history_night/r0545/source.lean (sha256 c74528b2a74397b2add5ff11e92c87b1bee40b5823c8701f44d780d0d22688eb), lines 93-107: Green51.green_51.lower_ap is declared at line 103, attributed [category research solved], with body `sorry` and, unlike its siblings, no formal_proof link at all (the manifest proof_links list for this ID is also empty). The docstring cites [Gr02] Green, Arithmetic progressions in sumsets, GAFA 12.3 (2002) 584-597, and [Ruz91] for the companion upper bound. There is no local copy of either paper and no proof text was inspected.",
+  "gap": "Missing evidence: a rigorous proof that A + A contains an arithmetic progression of length exp(c_alpha * sqrt(log N)) for every A subset of {1,...,N} of density alpha. Elementary tools give only fixed-length progressions: A + A is a positive-density subset of {1,...,2N}, so Szemeredi's theorem yields progressions of any fixed length k once N is large, which is far short of a length growing like exp(c*sqrt(log N)). Green's 2002 argument is a deep density-increment result that could not be reproduced or verified here, and no accessible copy of it was available.",
+  "job": "history-r0545-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "c74528b2a74397b2add5ff11e92c87b1bee40b5823c8701f44d780d0d22688eb"
+}

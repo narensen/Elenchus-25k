@@ -1,0 +1,13 @@
+{
+  "id": "879a9e1dec477b8ba01f2b81",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/247824.lean#L124",
+  "status": "unresolved",
+  "statement": "Let p(k) be the k-th prime (p(1) = 2) and, for n >= 1, let a(n) be the least positive integer m such that m + n divides p(m) + p(n); set a(0) = 0. The assigned target is the negation of Zhi-Wei Sun's conjectured bound: not (for all n in N, 2 < n implies a(n) < n*(n-1)), equivalently there exists n > 2 with a(n) >= n*(n-1).",
+  "evidence": "Read research/history_night/r0548/source.lean lines 105-126: theorem conjecture_2 (line 124) is exactly that negation and is sorry-filled in the pinned file; its docstring (lines 117-123) attributes a disproof to Khai-Hoan Nguyen-Dang (Oct 30 2026), claiming n = 1322164 with a(1322164) = 2636932401176 > 1748116320732 = 1322164*1322163. Fetched the OEIS A247824 text page (https://oeis.org/A247824, accessed 2026-12-22; entry last modified 2026-12-21): the COMMENTS section repeats the same assertion verbatim in substance ('The second part of the conjecture is not correct: a(1322164) = 2636932401176 > 1748116320732 = 1322164 * 1322163. - Khai-Hoan Nguyen-Dang, Oct 30 2026'), next to Sun's 2014 conjectures and computational verifications only up to n = 4*10^5. I checked the arithmetic by hand: 1322164^2 = 1748117642896 and 1748117642896 - 1322164 = 1748116320732, so the product and the inequality 2636932401176 > 1748116320732 are mutually consistent. The available b-file covers only n up to 100000 and lists a(n) values; no certificate or independent verification of a(1322164) was found in the local references directory (empty) or elsewhere.",
+  "gap": "The disproof rests entirely on the computational claim a(1322164) = 2636932401176. Confirming it would require (i) the exact 1322164-th prime and the exact 2636932401176-th prime (about 7.4*10^13), (ii) a check that 1322164 + 2636932401176 divides their sum, and (iii) an exhaustive minimality check excluding every smaller m, which is far beyond what the read/write tools in this environment can carry out or certify. The OEIS comment and the FormalConjectures docstring are unverified assertions, and the 'solved' category tag is metadata, not evidence, so the counterexample cannot be independently confirmed here.",
+  "job": "history-r0548-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "2eba5991d66517fa2b4ea30dd4400c81133196a551222d99fcedfcb10b3771a0"
+}

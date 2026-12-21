@@ -1,0 +1,13 @@
+{
+  "id": "585f5dd1de81bb9f4445e57f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L90",
+  "status": "unresolved",
+  "statement": "Let V be a finite set with |V| = n and let G\u2081, G\u2082 be simple graphs on V. If \u0394(G\u2081) \u2264 2 and (\u0394(G\u2081)+1)(\u0394(G\u2082)+1) \u2264 n+1, then G\u2081 and G\u2082 pack (there is a permutation \u03c3 of V such that G\u2081.Adj u v implies \u00acG\u2082.Adj (\u03c3 u) (\u03c3 v) for all u, v \u2208 V).",
+  "evidence": "Read research/history_night/r0513/source.lean lines 83\u201395 and the manifest row (source sha256 84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e). Fetched arXiv:2612.10346 (Kim\u2013Liu) and arXiv:2612.05794 (Lin\u2013Yang). Kim\u2013Liu \u00a71 attributes the case \u0394 \u2264 2 to Aigner\u2013Brandt [J. London Math. Soc. (2) 48 (1993) 39\u201351] and mentions Alon\u2013Fischer [Discrete Math. 152 (1996) 13\u201323] for minimum degree \u2265 2n/3 and large n; their Theorem 1.3 re-proves the exact bound for bounded \u0394 and large n. I did not obtain or inspect the Aigner\u2013Brandt proof, and I did not verify the 58-page Kim\u2013Liu argument.",
+  "gap": "Missing evidence: a checked proof covering the whole range n \u2265 3\u0394\u2082+2. The elementary Sauer\u2013Spencer swap/link count (see the sauer_spencer note) gives packing only when n > 2\u0394\u2081\u0394\u2082 = 4\u0394\u2082 for \u0394\u2081 \u2264 2, so the interval 3\u0394\u2082+2 \u2264 n \u2264 4\u0394\u2082 is not covered by any argument I checked. Closing it needs the Aigner\u2013Brandt theorem that every n-vertex host of minimum degree \u2265 (2n-1)/3 contains every n-vertex graph of maximum degree \u2264 2, i.e. an embedding of a prescribed disjoint union of paths and cycles; I did not reconstruct that proof.",
+  "job": "history-r0513-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e"
+}

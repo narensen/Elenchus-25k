@@ -1,0 +1,14 @@
+{
+  "id": "8b9854e594518c4d748bbfe4",
+  "name": "erdos_675.variants.brun",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/675.lean#L150",
+  "status": "unresolved",
+  "statement": "Let B subset N be pairwise coprime and suppose that the sum of 1/b over b in B with b < x is o(log log x) as x tends to infinity. Then A = {n in N : for every b in B, b does not divide n} has the translation property: for every n >= 1 there is t >= 1 such that, for all 1 <= a <= n, a in A if and only if a + t in A.",
+  "evidence": "Read FormalConjectures/ErdosProblems/675.lean lines 142-155 (the docstring only asserts 'this follows from Brun's sieve, as remarked on erdosproblems.com'). Fetched erdosproblems.com/675 and the forum thread 675: both only restate the assertion and note that Erd\u0151s did not know what happens if the sum condition is weakened or dropped. Fetched Ho's note text, which repeats the same remark, proves the translation property only for the case of convergent reciprocal sum (Proposition 1.1 / Section 4), and explicitly says it does not address the other parts of the problem. Web searches for a write-up of the divergent-sum case found none. No shell and no Lean compilation were used.",
+  "gap": "Missing evidence: no located source contains the actual Brun-sieve argument; the claim is only asserted on erdosproblems.com and in Erd\u0151s's 1979 remark. Precise mathematical obstacle from my own reconstruction: any admissible t must be divisible by every b in B with b <= N (take a = b), so t = P m with P the product of those b. Then one needs m such that b does not divide P m + a for all a <= N and all b in B with b > N. For each pair (a,b) this excludes one class modulo b, so the expected proportion of good m is the product over b > N of (1 - N/b), which equals 0 when the sum of 1/b over b > N diverges, and the union bound N X sum over N < b <= z of 1/b also diverges as z grows. The CRT counting argument that proves the convergent case therefore gives no positive lower bound here, and completing the proof requires a genuine Brun-sieve lower bound with a truncated sifting range together with a treatment of the moduli beyond the range, which I could neither find in a source nor carry out rigorously within the time budget. The statement is neither proved nor refuted by what I inspected.",
+  "job": "history-r0416-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "4a3cc51f1c19cb09a9c0c9de39e3d8c998fd9c45efc178c6944fef6021df9f32"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "39ca2c48a74465c83c1e105e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L86",
+  "status": "unresolved",
+  "statement": "Let n be a finite nonempty set with |n| \u2264 12 and let A \u2286 \ud835\udcab(n) be closed under union with A \u2260 {\u2205}. Then some i \u2208 n belongs to at least half of the members of A: (1/2)\u00b7|A| \u2264 |{X \u2208 A : i \u2208 X}|.",
+  "evidence": "Read research/history_night/r0523/source.lean lines 81-93 (theorem union_closed.variants.univ_card, citing Vu\u010dkovi\u0107 and \u017divkovi\u0107 [Vu17], IPSI BGD Transactions on Internet Research 13(1):65, 2017). Attempted the primary URL http://ipsitransactions.org/journals/papers/tir/2017jan/p9.pdf: direct fetch failed, and a reader fetch reached the host but was stopped by a BitNinja CAPTCHA (HTTP 403). The Wayback Machine CDX index confirms archived copies of that PDF (captures 20210412105642, 20220526201612, 20261212093451), but none could be rendered as text by the available fetchers. I then fetched and read arXiv:1207.3604 (Mari\u0107, \u017divkovi\u0107, Vu\u010dkovi\u0107, 'Formalizing Frankl's Conjecture: FC-families', CICM 2012): it formalizes in Isabelle/HOL the FC-family certificate machinery (weight functions, shares, hyper-shares, union-closed extensions, combinatorial search) and explicitly states that the 12-element case was 'already informally done by \u017divkovi\u0107 and Vu\u010dkovi\u0107 [17]' and that the formalization is 'a significant part' toward |\u22c3F| \u2264 11 and \u2264 12. It does not contain the 12-element proof itself.",
+  "gap": "The assigned theorem is a computer-assisted proof: a Java search over union-closed families on a 12-element universe, pruned with FC-families and producing certificates checkable by independent tools. The primary paper is unreachable (CAPTCHA/403) and its archived PDF could not be read, so the search reduction, the program and the certificates were not inspected. The only inspected derivative source, arXiv:1207.3604, verifies FC-family checking but not the 12-element enumeration; treating its remark as a proof of the theorem would be inferring a proof from metadata. Independent confirmation would require the p9.pdf text or the original programs/certificates, plus a check that the search really covers all union-closed families on at most 12 elements.",
+  "job": "history-r0523-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "7d64d52ad40dc113abb9ea49",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1076.lean#L99",
+  "status": "unresolved",
+  "statement": "For n in N and k >= 5 let exUpTo(n,k) be the maximum number of edges of a 3-uniform hypergraph on n vertices which, for every j with 4 <= j <= k, contains no j vertices spanning j-2 or more edges. Then for every fixed k >= 5, exUpTo(n,k) ~ n^2/6 as n -> infinity, i.e. exUpTo(n,k) = (1+o(1))n^2/6.",
+  "evidence": "Read the pinned source research/history_night/r0499/source.lean lines 91-102 (docstring and declaration erdos_1076.variants.up_to). Fetched the full text of arXiv:1802.04227 (Glock, Kuhn, Lo, Osthus, On a conjecture of Erdos on locally sparse Steiner triple systems, Combinatorica 2020) via ar5iv and read the introduction: definitions of (j,l)-configuration, forbidden configuration (j vertices, j-2 edges), k-sparse, and Theorem 1.2 (for every fixed k and n -> infinity there is a k-sparse partial Steiner triple system on n vertices with (1/6-o(1))n^2 triples). Also read arXiv:1809.02100 Section 1.1, where the same asymptotic statement is attributed independently to Bohman-Warnke [BoWa19] and to [GKLO20], and Glock's Theorem 8 (ex(n; F(5,3) union F(6,4)) = (1/6 +/- o(1))n^2). The solved tag was not used as evidence.",
+  "gap": "The upper bound and the case k = 5 can be proved here, but the lower bound for general k cannot. What is proved: (a) exUpTo(n,k) <= C(n,2)/3, because j = 4 is forbidden, so every pair has codegree at most 1 and 3e <= C(n,2); (b) for k = 5, exUpTo(n,5) = ex(n,4) ~ n^2/6, since a linear 3-graph automatically has no 5 vertices spanning 3 edges (three triples on at most 5 points would have two sharing a pair). What is missing: for each fixed k, a 3-graph with (1/6-o(1))n^2 edges in which no j vertices span j-2 edges for all 4 <= j <= k. This is exactly the existence of high-girth (k-sparse) partial Steiner triple systems, Theorem 1.2 of [GKLO20] (independently [BoWa19]). Its proof is a long analysis of a random greedy process (differential equation method plus Freedman's inequality); I verified the theorem statement in the primary source but could not reproduce the proof, so a self-contained argument for the lower bound is the precise missing piece.",
+  "job": "history-r0499-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "199e76d77d00ba703a14b0b3d00bf094ebc5a833738bc3f62eeed0fde914389c"
+}

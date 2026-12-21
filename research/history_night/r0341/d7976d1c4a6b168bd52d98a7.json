@@ -1,0 +1,13 @@
+{
+  "id": "d7976d1c4a6b168bd52d98a7",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/615.lean#L78",
+  "status": "unresolved",
+  "statement": "Let f : \u2115 \u2192 \u211d be nonnegative with f(n) = o(\u221a(log n / log log n)), formally f(n)/\u221a(log n/log log n) \u2192 0. The assigned statement erdos_615.variants.fox_loh_zhao says: for every \u03b5 > 0, for all sufficiently large n there is a graph G on n vertices with G.CliqueFree 4, \u03b1(G) \u2264 n\u00b7e^{-f(n)} and (1/8 - \u03b5)\u00b7n\u00b2 \u2264 |E(G)|. Equivalently rt(n;4, n e^{-f(n)}) \u2265 (1/8 - o(1))n\u00b2. It is the quantitative form of the negative answer to the n/log n question, since f(n) = log log n is admissible and n e^{-log log n} = n/log n.",
+  "evidence": "Read research/history_night/r0341/source.lean lines 68-86 (statement and docstring). A web search of the FLZ paper (arXiv:1208.3276v3, published as Combinatorica 35 (2015) 435-476) located Theorem 1.10 on preprint p. 4: if m = e^{-o((log n/log log n)^{1/2})}\u00b7n then RT(n,K4,m) \u2265 (1/8-o(1))n\u00b2, which is the same assertion. The search excerpts show that the theorem is proved from the quantitative Bollob\u00e1s\u2013Erd\u0151s construction via Sections 8-9 (Corollary 8.9 and Corollary 9.2), but I did not read or check those proofs. No proof link is given for this row. I also checked the easy implication for f(n) = log log n, recorded in gap.",
+  "gap": "No verified proof of the general f statement is available in the provided material. A complete argument requires the full FLZ quantitative analysis of the Bollob\u00e1s\u2013Erd\u0151s graph: the sphere isoperimetric estimate for the independence number, the optimization of the dimension and angle parameters, and a dispersion bound for the binomial distribution, to obtain \u03b1 \u2264 n e^{-f} at density (1/8-o(1))n\u00b2 simultaneously for every f = o(\u221a(log n/log log n)). This row has no proof link, and the paper's Sections 8-9, Corollary 8.9, Corollary 9.2 and the passage from S(n,m) to RT(n,K4,m) were not inspected line by line. The only part I checked is the special case f(n) = log log n: then e^{-f} = 1/log n and f/\u221a(log n/log log n) = (log log n)^{3/2}/\u221a(log n) \u2192 0, so the row reduces to the headline disproof; that special case is supported by the construction in job 8066ef25cbef552193a4eaf4, but it does not establish the general statement.",
+  "job": "history-r0341-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "92a8b29d82ccdcc4a751e861d729465a9efb0da622985e88336764d719484c3d"
+}

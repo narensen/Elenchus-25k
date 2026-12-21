@@ -1,0 +1,18 @@
+{
+  "id": "0d392c25dd4aa776879c13ab",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/867.lean#L65",
+  "status": "proof_draft",
+  "statement": "There is a real constant C such that for every N : \u2115 there exists A \u2286 {1,...,N} (A a Finset \u2115) that is consecutive-sum-free (for all m \u2264 n, if A \u2229 {m,...,n} has at least two elements then the sum of those elements is not in A) and satisfies N/2 - C \u2264 |A| (N/2 taken in \u211d).",
+  "evidence": "Read research/history_night/r0503/source.lean lines 61-92. Unlike the other rows, the proof is present in full (no sorry): C is taken to be 0 and A = Finset.Icc (N/2+1) N; the subset goal is closed with simp/omega, the CSF goal with Finset.card_nsmul_le_sum and omega, and the cardinality goal with Nat.card_Icc and linarith. The manifest row has no proof_links because the proof is in the source file itself.",
+  "locator": "research/history_night/r0503/source.lean, declaration Erdos867.erdos_867.variants.lower_bound: docstring lines 61-64, theorem line 66, proof lines 69-91 (upstream FormalConjectures/ErdosProblems/867.lean, manifest line 65).",
+  "argument": "Witness C = 0 and A_N = Finset.Icc (N/2+1) N (empty for N = 0). (i) A_N \u2286 {1,...,N} since N/2+1 \u2265 1 and every element is \u2264 N. (ii) A_N is CSF: let m \u2264 n and T = A_N \u2229 {m,...,n} with |T| \u2265 2. Every x \u2208 T satisfies x \u2265 N/2+1, so by Finset.card_nsmul_le_sum, |T|\u00b7(N/2+1) \u2264 \u2211_{x\u2208T} x, and since |T| \u2265 2 we get 2(N/2+1) \u2264 \u2211_{x\u2208T} x. But 2(N/2+1) > N (as 2\u230aN/2\u230b \u2265 N-1), while every element of A_N is \u2264 N; hence the sum is not in A_N. (iii) |A_N| = N+1-(N/2+1) = N - N/2 \u2265 N/2, so N/2 - 0 \u2264 |A_N|.",
+  "method": "Direct extremal example (top half of the interval) with elementary estimates; formalized using Finset.card_nsmul_le_sum, Nat.card_Icc and omega/linarith.",
+  "hypotheses": "A \u2286 {1,...,N} and CSF; C = 0 suffices. No parity or size assumption on N is needed because N - N/2 = \u2308N/2\u2309 \u2265 N/2.",
+  "intuition": "The top half of {1,...,N} is automatically CSF: any two of its elements already sum to more than N, so a consecutive sum can never return into the set. It has essentially N/2 elements, which makes N/2 - O(1) a trivial lower bound for the maximal CSF subset and complements the 2/3 upper bound.",
+  "exercise": "Derived exercise: compute |Icc (N/2+1) N| exactly and check the claimed inequality for both parities. Solution: the interval has N - N/2 elements; if N = 2q this is q = N/2, and if N = 2q+1 it is q+1 = N/2 + 1/2. In both cases N - N/2 = \u2308N/2\u2309 \u2265 N/2, so the bound with C = 0 holds.",
+  "job": "history-r0503-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "3c20b699a1702b9f5f3f3326427b36fd171120f54b0343c3b717a7a04cb606a3"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "304f0cfd7282c55674334cc3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L146",
+  "status": "unresolved",
+  "statement": "For \u03b8 \u2208 (0,1] and x \u2208 (0,1) let \u03c1_\u03b8(x) = {\u03b8/x} be the fractional part of \u03b8/x, and let S = {\u03a3_{\u03bd=1}^{n} c_\u03bd \u03c1_{\u03b8_\u03bd} : n \u2265 0, c_\u03bd \u2208 \u211d, \u03b8_\u03bd \u2208 (0,1], \u03a3_{\u03bd=1}^{n} c_\u03bd \u03b8_\u03bd = 0}. Then S is dense in L\u00b2(0,1) with respect to Lebesgue measure.",
+  "evidence": "Read research/history_night/r0104/manifest.json (entry 304f0cfd7282c55674334cc3: name beurling_nyman_criterion_rhs, path FormalConjectures/Paper/RiemannHypothesisEquivalents.lean, line 146, category 'solved', no proof_links) and source.lean lines 145-150, which contains theorem beurling_nyman_criterion_rhs : Dense {fractScalarInvSumL2 n c \u03b8 | \u03b8_\u03bd \u2208 Ioc 0 1, \u03a3_\u03bd c_\u03bd \u03b8_\u03bd = 0} := by sorry. It is exactly the right-hand side of beurling_nyman_criterion (lines 140-142), which Beurling (PNAS 41 (1955) 312-314, Theorem on p. 312) proved equivalent to the absence of zeros of \u03b6 with Re s > 1/p, i.e. (p = 2) to RH. The 'solved' tag describes that equivalence, not this proposition.",
+  "gap": "No unconditional proof is known: the assertion is equivalent to the Riemann Hypothesis (Nyman 1950 for RH \u27f9 density; Beurling 1955 for density \u27f9 RH), which is open. Partial results: the equivalences of the criterion are proven; B\u00e1ez-Duarte (2003) showed that \u03b8 ranging over {1/n} already suffices; for the natural version with \u03b8 = 1/n, Burnol (2002) proved the lower bound d_N\u00b2 \u2265 (2 + \u03b3 \u2212 log(4\u03c0) + o(1))/log N for the squared distance d_N\u00b2 of 1 to the span with n \u2264 N, and the sharper asymptotic d_N\u00b2 ~ C/log N is conjectured. Missing: a proof that d_N \u2192 0, equivalently a proof of RH.",
+  "job": "history-r0104-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a06d9f83686060eaaf5f2d2014a2369c5e027bcbba72518ec753f6536053fcbf"
+}

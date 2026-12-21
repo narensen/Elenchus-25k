@@ -1,0 +1,18 @@
+{
+  "id": "f534441b8c175f0682903123",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1085.lean#L72",
+  "status": "proof_draft",
+  "statement": "For d >= 4 put p = floor(d/2). There is a real constant C such that for every n, ((p-1)/(2p)) n^2 - C <= f_d(n), where f_d(n) is the maximum number of unit-distance pairs among n points in R^d.",
+  "evidence": "Read research/history_night/r0404/source.lean lines 70-77 (theorem erdos_1085.variants.lower_d4_lenz with hypothesis 4 <= d). Fetched https://www.erdosproblems.com/1085 on 2026-12-21; it states that the Lenz construction, taking points on orthogonal circles, gives f_d(n) >= ((p-1)/(2p)) n^2 - O(1) for d >= 4 with p = floor(d/2). I did not inspect the Palomar registry entry listed in the manifest, and I make no Lean-verification claim. The construction and counting below are my own derivation.",
+  "locator": "research/history_night/r0404/source.lean lines 70-77, declaration erdos_1085.variants.lower_d4_lenz; statement context at https://www.erdosproblems.com/1085 (accessed 2026-12-21), Lenz construction.",
+  "argument": "Let p = floor(d/2) >= 2 and identify R^(2p) with the orthogonal direct sum of p copies of R^2 (embedded in R^d if d > 2p). In each summand take the circle S_i of radius 1/sqrt(2) centered at the origin. For u in S_i and v in S_j with i != j, the vector u-v has squared norm 1/2 + 1/2 = 1 because the summands are orthogonal; hence every cross pair is a unit pair. Given n, choose n_i points on S_i with n_i in {floor(n/p), ceil(n/p)} and sum n_i = n. Then the number of cross pairs is sum_{i<j} n_i n_j = (n^2 - sum_i n_i^2)/2. Since sum_i n_i^2 = n^2/p + (1/p) sum_{i<j} (n_i-n_j)^2 and |n_i-n_j| <= 1, we have sum_i n_i^2 <= n^2/p + (p-1)/2. Therefore the number of unit pairs is at least ((p-1)/(2p)) n^2 - (p-1)/4, so C = (p-1)/4 works.",
+  "method": "Lenz construction: p pairwise orthogonal circles of radius 1/sqrt(2); orthogonality makes every cross-circle distance exactly 1. A balanced distribution of the n points among the p circles optimizes the number of cross pairs.",
+  "hypotheses": "d >= 4 gives p >= 2. The circles lie in pairwise orthogonal 2-planes; the argument only needs d >= 2p, and for odd d one embeds R^(2p) in R^d. Points on the same circle may also be at distance 1, but the bound only counts cross pairs, so it is unaffected. The constant C depends on d through p.",
+  "intuition": "Two points on perpendicular circles of radius 1/sqrt(2) form a right triangle with the origin, so their mutual distance is sqrt(1/2+1/2) = 1. Splitting the points as evenly as possible among p mutually orthogonal circles makes the cross pairs, which are all unit pairs, nearly a (1-1/p)/2 fraction of all pairs.",
+  "exercise": "Derived exercise: in R^4 (p = 2), show the construction gives at least n^2/4 - 1/4 unit distances. Solution: two orthogonal circles of radius 1/sqrt(2); with n_1 = floor(n/2) and n_2 = ceil(n/2), all n_1 n_2 cross pairs are unit pairs, and n_1 n_2 >= n^2/4 - 1/4.",
+  "job": "history-r0404-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a85dc031599456212d729dad882d4353db6107a002aebc48dae49d41a3221e61"
+}

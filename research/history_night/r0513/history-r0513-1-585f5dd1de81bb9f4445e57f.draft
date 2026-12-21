@@ -1,0 +1,8 @@
+{
+  "id": "585f5dd1de81bb9f4445e57f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L90",
+  "status": "unresolved",
+  "statement": "Let V be a finite set with |V| = n and let G₁, G₂ be simple graphs on V. If Δ(G₁) ≤ 2 and (Δ(G₁)+1)(Δ(G₂)+1) ≤ n+1, then G₁ and G₂ pack (there is a permutation σ of V such that G₁.Adj u v implies ¬G₂.Adj (σ u) (σ v) for all u, v ∈ V).",
+  "evidence": "Read research/history_night/r0513/source.lean lines 83–95 and the manifest row (source sha256 84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e). Fetched arXiv:2612.10346 (Kim–Liu) and arXiv:2612.05794 (Lin–Yang). Kim–Liu §1 attributes the case Δ ≤ 2 to Aigner–Brandt [J. London Math. Soc. (2) 48 (1993) 39–51] and mentions Alon–Fischer [Discrete Math. 152 (1996) 13–23] for minimum degree ≥ 2n/3 and large n; their Theorem 1.3 re-proves the exact bound for bounded Δ and large n. I did not obtain or inspect the Aigner–Brandt proof, and I did not verify the 58-page Kim–Liu argument.",
+  "gap": "Missing evidence: a checked proof covering the whole range n ≥ 3Δ₂+2. The elementary Sauer–Spencer swap/link count (see the sauer_spencer note) gives packing only when n > 2Δ₁Δ₂ = 4Δ₂ for Δ₁ ≤ 2, so the interval 3Δ₂+2 ≤ n ≤ 4Δ₂ is not covered by any argument I checked. Closing it needs the Aigner–Brandt theorem that every n-vertex host of minimum degree ≥ (2n-1)/3 contains every n-vertex graph of maximum degree ≤ 2, i.e. an embedding of a prescribed disjoint union of paths and cycles; I did not reconstruct that proof."
+}

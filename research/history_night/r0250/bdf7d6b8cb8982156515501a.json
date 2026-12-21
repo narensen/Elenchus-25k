@@ -1,0 +1,13 @@
+{
+  "id": "bdf7d6b8cb8982156515501a",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L92",
+  "status": "unresolved",
+  "statement": "There exists a natural number C such that every finite simple graph G satisfies chi''(G) <= Delta(G) + C; Molloy and Reed (Combinatorica 18 (1998) 241-280) prove this, with C = 10^26 according to the pinned source.",
+  "evidence": "Read the pinned source research/history_night/r0250/source.lean lines 84-96 (docstring and declaration total_coloring_conjecture.variants.molloy_reed). I did not inspect the Molloy-Reed paper and no proof steps were checked; I only have the statement as summarized in the source.",
+  "gap": "Missing evidence: the proof itself. A greedy bound on the total graph only gives chi'' <= 2*Delta + 1 (the total graph has maximum degree at most 2*Delta), which yields no uniform additive constant. The Molloy-Reed argument is a long probabilistic one: after a Vizing edge-coloring with Delta + 1 colors, vertices must be colored while avoiding incident edge colors and neighbor colors, and a delicate Lovasz Local Lemma analysis with careful counting lemmas is needed to extract an absolute constant. I cannot reproduce all essential steps or validate the constant 10^26, so no proof is claimed.",
+  "job": "history-r0250-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "5a7c74c63e7a59c557e00b13669ef40e78fc0506764e2254bacdda3b7909b437"
+}

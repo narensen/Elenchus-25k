@@ -1,0 +1,13 @@
+{
+  "id": "eefb3a942caa26b2cd144c97",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/868.lean#L63",
+  "status": "unresolved",
+  "statement": "Let A \u2286 \u2115 and let f_A(n) be the number of pairs (a,b) with a,b \u2208 A, a \u2264 b and a+b = n. The formal claim is the negation of: for every A \u2286 \u2115 and every \u03b5 > 0, if A is an asymptotic basis of order 2 and f_A(n) > \u03b5 log n for all sufficiently large n, then A contains a minimal asymptotic basis of order 2. Equivalently: there exist A \u2286 \u2115 and \u03b5 > 0 such that A is an asymptotic basis of order 2, f_A(n) > \u03b5 log n for all sufficiently large n, and no B \u2286 A is a minimal asymptotic basis of order 2.",
+  "evidence": "Read the manifest entry and the pinned declaration (line 63, theorem erdos_868.parts.ii, body := by sorry). Checked https://www.erdosproblems.com/868: the second question asks exactly this with an arbitrary fixed \u03b5 > 0, and the page records that Erd\u0151s\u2013Nathanson (1979) proved a positive result for c > (log(4/3))^{-1} while Larsen and Larsen (2026) announced a counterexample with r_A(m) > c log m. Read the arXiv abstract of 2601.18507, whose Theorem 1 is exactly the required counterexample (with \u03b5 > 0 and A having no minimal subbasis of order 2). I verified that this theorem implies this item: f_A \u2265 r_A > \u03b5 log m eventually. I did not verify the theorem itself.",
+  "gap": "Missing: a checked proof of Larsen\u2013Larsen Theorem 1. Its proof is a multi-stage probabilistic construction (random subsets of dyadic-like intervals I_n, fragile sets B_n, deletions and replacements, Chernoff bounds, Borel\u2013Cantelli), and I did not verify its lemmas or estimates line by line. The pinned file has only sorry, and the manifest's evidence for this ID is a solved tag and an abstract, which cannot establish the statement.",
+  "job": "history-r0152-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "6f77794e9581006c99da26fa7377e9b027c7526f7f1077780ef9b302e2fba106"
+}

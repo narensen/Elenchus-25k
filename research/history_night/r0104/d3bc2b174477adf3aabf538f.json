@@ -1,0 +1,13 @@
+{
+  "id": "d3bc2b174477adf3aabf538f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L109",
+  "status": "unresolved",
+  "statement": "Let \u03b6 be the Riemann zeta function, let \u03c1 run over its nontrivial zeros (0 < Re \u03c1 < 1, with multiplicity), put a_\u03c1 = 1 \u2212 1/\u03c1, and for n \u2265 1 set \u03bb_n = \u03a3_\u03c1 (1 \u2212 a_\u03c1^n) = \u03a3_{Im \u03c1 > 0} 2\u00b7Re(1 \u2212 (1 \u2212 1/\u03c1)^n). Then \u03bb_n > 0 for every integer n \u2265 1.",
+  "evidence": "Read research/history_night/r0104/manifest.json (entry d3bc2b174477adf3aabf538f: name li_criterion_rhs, path FormalConjectures/Paper/RiemannHypothesisEquivalents.lean, line 109, category 'solved', no proof_links) and source.lean lines 108-110, which contains theorem li_criterion_rhs {n : \u2115} (hn : 0 < n) : 0 < lambda n := by sorry. The proposition is exactly the right-hand side of li_criterion (line 105), which Li (1997) proved equivalent to the Riemann Hypothesis; the 'solved' tag describes that equivalence, not this proposition, and I did not infer a proof from it. Checked Bombieri-Lagarias, J. Number Theory 77 (1999) 274-287, whose Corollary 1 states that \u03bb_n \u2265 0 for all n is equivalent to Re \u03c1 = 1/2 for all zeros.",
+  "gap": "No unconditional proof is known. By Li's theorem (Li 1997; Bombieri-Lagarias 1999) the assertion \u2200 n \u2265 1, \u03bb_n > 0 is equivalent to the Riemann Hypothesis, which is open. Partial evidence: \u03bb_n > 0 has been verified computationally for all n in a large finite range, and Bombieri-Lagarias derive arithmetic formulas and growth estimates for \u03bb_n (via the Guinand-Weil explicit formula) under the assumption of RH; none of this establishes positivity for all n. Missing: a proof of RH, or an independent proof that \u03bb_n > 0 for every n (strictly, the equivalence also shows that a single n with \u03bb_n < 0 would disprove RH).",
+  "job": "history-r0104-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a06d9f83686060eaaf5f2d2014a2369c5e027bcbba72518ec753f6536053fcbf"
+}

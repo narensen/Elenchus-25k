@@ -1,0 +1,18 @@
+{
+  "id": "a32e6cd7890542edac4c381f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/700.lean#L227",
+  "status": "proof_draft",
+  "statement": "For all primes p<q, f(pq)=p, where f(n)=min{ gcd(n,C(n,k)) : k\u2208\u2115, 1<k\u2264n/2 }.",
+  "evidence": "Read research/history_night/r0224/source.lean lines 222-299 on 2026-12-22: erdos_700.variants.prime_mul is declared with a docstring (lines 222-226) attributing f(pq)=p to Erd\u0151s\u2013Szekeres and sketching the Lucas argument, followed by a complete Lean proof body (lines 229-299, no sorry). I read the full proof script and reconstructed the mathematical argument from it, including the auxiliary lemma prime_dvd_of_not_dvd_choose at lines 153-166, the witness k=q for the upper bound, and the lower bound via g\u22601. I did not run Lean.",
+  "locator": "research/history_night/r0224/source.lean lines 222-299 (erdos_700.variants.prime_mul; auxiliary lemma prime_dvd_of_not_dvd_choose at lines 153-166).",
+  "argument": "Upper bound: k=q satisfies 1<q and q\u2264pq/2 because p\u22652. By Lucas mod q, since pq\u22610 and q\u22610 mod q, C(pq,q)\u2261C(0,0)\u00b7C(p,1)=p mod q; as 0<p<q, q\u2224C(pq,q). Also p|C(pq,q): otherwise, as p|pq, Lucas gives C(pq,q)\u2261C(0,q mod p)\u00b7C(q,q/p) mod p, and q mod p\u22600 because q is a prime different from p, so C(pq,q)\u22610 mod p, contradiction. Hence gcd(pq,C(pq,q))=p and f(pq)\u2264p. Lower bound: fix any k with 1<k\u2264pq/2 and g=gcd(pq,C(pq,k)). If g=1 then p\u2224C(pq,k) and q\u2224C(pq,k). Lemma: if s is prime, s|m and s\u2224C(m,k), then s|k; indeed C(m,k)\u2261C(m mod s,k mod s)\u00b7C(m/s,k/s) mod s, m mod s=0, and k mod s>0 would make C(0,k mod s)=0, so s|C(m,k). Applying with s=p and s=q gives p|k and q|k, hence pq|k, contradicting 0<k\u2264pq/2. So g>1. Since g|pq, every prime divisor of g is p or q, hence at least p, so g\u2265p. Thus f(pq)\u2265p, and therefore f(pq)=p.",
+  "method": "Lucas's theorem in the form C(m,k)\u2261C(m mod s,k mod s)\u00b7C(\u230am/s\u230b,\u230ak/s\u230b) mod s, coprimality of distinct primes, and the sInf definition of f with k=q as witness.",
+  "hypotheses": "p and q distinct primes with p<q. Primality gives the divisor structure of pq and the base-prime Lucas computations; p<q identifies the smaller factor, gives q\u2224p in the upper bound and p\u22652 makes k=q admissible (q\u2264pq/2). The identity says semiprimes with distinct prime factors are hits for part (a): f(pq)=pq/P(pq).",
+  "intuition": "For n=pq the gcd can only be 1, p, q or pq. If it were 1, both primes would be missed by C(pq,k), and Lucas forces a missed prime to divide k; then pq|k, impossible for k\u2264pq/2. So at least one prime divides, the gcd is at least p, and k=q achieves exactly p.",
+  "exercise": "Derived exercise (not in the source): show that for primes p<q, gcd(pq,C(pq,q))=p and conclude that infinitely many composite n satisfy f(n)=n/P(n) with P the largest prime factor. Solution: q\u2224C(pq,q) since C(pq,q)\u2261p mod q; p|C(pq,q) since otherwise the lemma would give p|q; these are the only prime factors of pq, so the gcd is p. Then f(pq)=p=pq/q=pq/P(pq), and the infinitely many prime pairs p<q give infinitely many distinct n=pq.",
+  "job": "history-r0224-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "d66011e8bf7bffa5e077652d9cb65863dd7134731e110dfda5751700c55ba4d6"
+}

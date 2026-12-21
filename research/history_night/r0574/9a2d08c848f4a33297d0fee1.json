@@ -1,0 +1,13 @@
+{
+  "id": "9a2d08c848f4a33297d0fee1",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BooneHigmanConjecture.lean#L106",
+  "status": "unresolved",
+  "statement": "Let n \u2208 \u2115 and R \u2286 FreeGroup(Fin n), and let G = PresentedGroup R = \u27e8Fin n | R\u27e9. If G has a decidable word problem, then there exist a group S with a finite presentation such that S is simple, and an injective group homomorphism G \u2192 S (equivalently, G embeds into a finitely presented simple group).",
+  "evidence": "Read research/history_night/r0574/source.lean lines 96\u2013112 (declaration `boone_higman_conjecture`, hypothesis hwp : HasDecidableWordProblem rels, conclusion \u2203 a finitely presented simple group with an injective \u03c6, proof body `sorry`). Web search was unavailable (Firecrawl daily limit); the Wikipedia article on the word problem for groups (fetched 2026-12-22) states the Boone\u2013Higman theorem and remarks that it is widely believed the simple group can be taken finitely presented, without a proof. The job reference directory research/history_night/r0574/references/history-r0574-1 was empty; the cited [OAI26] preprint and the Belk\u2013Bleak\u2013Matucci\u2013Zaremsky survey were not accessed.",
+  "gap": "No verified proof. The pinned declaration is tagged `category research solved` and its proof body is `sorry`, and a solved tag or `sorry` is not evidence of a proof. The file's comment attributes a September 2026 proof to [OAI26] (an OpenAI preprint with a Lean proof at a pinned commit), but I did not inspect that preprint or its formalization, and independently checking a proof of the Boone\u2013Higman conjecture is far beyond this note's budget. Historically the conjecture (Boone\u2013Higman 1973/1974) was a long-standing open problem with partial results surveyed in Belk\u2013Bleak\u2013Matucci\u2013Zaremsky (EMS Surv. Math. Sci. 2025). Missing: an independently checked proof of the general statement, or a verified reduction to a proved theorem.",
+  "job": "history-r0574-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "695354d1faa19afc0203e1620df7e58446b73928345d36b9224cfdb14753668a"
+}

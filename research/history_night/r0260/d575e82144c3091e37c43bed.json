@@ -1,0 +1,13 @@
+{
+  "id": "d575e82144c3091e37c43bed",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/387.lean#L51",
+  "status": "unresolved",
+  "statement": "There is no real constant c > 0 such that, for all n, k \u2208 \u2115 with 1 \u2264 k < n, the binomial coefficient C(n,k) has a divisor d \u2208 \u2115 with c\u00b7n < d \u2264 n. Equivalently, for every c > 0 there are n, k \u2208 \u2115 with 1 \u2264 k < n such that every divisor d \u2208 \u2115 of C(n,k) with d \u2264 n satisfies d \u2264 c\u00b7n. This is exactly the negation of the question in the source docstring, not a separate variant.",
+  "evidence": "Read research/history_night/r0260/source.lean lines 45-54 (pinned FormalConjectures/ErdosProblems/387.lean at commit c22ff4f): the declaration erdos_387 is closed by sorry and its docstring attributes a negative answer to Bui, Naprienko, Pratt and Zaharescu [BNPZ26]. Fetched the arXiv abstract page of arXiv:2605.21221 (v3, 30 Sep 2026, 57 pages, math.NT, 'Binomial coefficients with divisors avoiding an interval'): the abstract states that for k small compared to n there are binomial coefficients having no divisors \u2264 n that are close to n, while for k sufficiently large such a close divisor always exists. Fetched https://www.erdosproblems.com/387 (last edited 02 July 2026), which records the precise BNPZ26 result: infinitely many C(n,k) with k \u224d sqrt(log log n) having no divisors in ((loglogloglog n / logloglog n)\u00b7n, n], plus a positive result for exp((log n)^{2/3+\u03b5}) \u2264 k \u2264 n/2. I did not inspect the proofs in the paper.",
+  "gap": "The counterexample family cannot be verified from what I inspected. The pinned Lean declaration is sorry-closed, so the source contains no formal disproof, and the BNPZ26 argument (a restricted covering problem with residue classes, sieve methods and exponential-sum estimates, 57 pages) is only summarized in the abstract and the problem page. Missing evidence: an explicit infinite sequence (n_j, k_j) with k_j \u224d sqrt(log log n_j) together with a proof that every divisor d \u2264 n_j of C(n_j,k_j) satisfies d \u2264 n_j\u00b7(loglogloglog n_j / logloglog n_j). The explicit example recorded in the source (lines 56-58: n = 99215, k = 15, no divisor in (99200, 99215]) and on erdosproblems.com only rules out constants c \u2264 99200/99215 for that single pair; it does not rule out every c > 0 because the question quantifies over all n and k.",
+  "job": "history-r0260-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ad16f2e6abb7a5c3754c4c5fae72c1d01dd7b0a45519f1c962744eeb60535367"
+}

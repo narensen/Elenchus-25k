@@ -1,0 +1,13 @@
+{
+  "id": "43d1bc262a61f3bde0c3eef9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L103",
+  "status": "unresolved",
+  "statement": "Let n be a nonempty type with decidable equality and A a finite family of finite subsets of n that is closed under union, with A \u2260 {\u2205}. If |A| \u2264 50, then there is i \u2208 n with (1/2)\u00b7|A| \u2264 |{X \u2208 A : i \u2208 X}|.",
+  "evidence": "Read research/history_night/r0523/source.lean lines 95-110: the docstring attributes the case |A| \u2264 46 to Roberts and Simpson (Australas. J. Combin. 47 (2010) 265-267) and states that their method combined with the 12-element case of Vuckovic and Zivkovic gives |A| \u2264 50, but the declaration union_closed.variants.family_card (lines 104-109) is proved only by sorry (line 110). I listed research/history_night/r0523/references/history-r0523-2: no local copy of either paper. A web search for the Roberts-Simpson paper was rate limited (HTTP 429) and a fetch attempt failed, so I could not inspect the papers. I also checked the surrounding file: union_closed.variants.univ_card_two (line 117) is proved by decide for Fin 2 only, and no other declaration or lemma in the file supplies the |A| \u2264 50 case.",
+  "gap": "The claim is a computer-assisted literature theorem and I have no verified derivation of it. Missing evidence: (1) the Roberts-Simpson case analysis for all union-closed families with |A| \u2264 46, a computer search whose code, certificate and output I have not inspected; (2) the reduction from |A| \u2264 50 to a ground-set bound of 12 so that the Vuckovic-Zivkovic theorem applies - the pinned docstring asserts this extension without argument, and neither paper was available locally or through the web tools in this job; (3) any independent check that the exact Lean statement (no bound on the ground set, A \u2260 {\u2205}, |A| \u2264 50) matches those theorems' hypotheses. The source proof is sorry and the 'solved' category tag is metadata, not a proof. What I can verify myself is only elementary: adding \u2205 preserves union-closure and the counts of sets containing each element, so a counterexample can be assumed to contain \u2205, and then |\u22c3A| \u2264 |A| \u2212 1 \u2264 50, which is far from the required ground-set bound. Without the papers' search and reduction I cannot state a rigorous proof, so I mark this unresolved rather than paraphrase unverified assertions.",
+  "job": "history-r0523-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "4c4463f8fefda6e18a41f317",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/865.lean#L53",
+  "status": "unresolved",
+  "statement": "There exists a constant C > 0 such that for every sufficiently large N \u2208 \u2115, every subset A \u2286 {1,\u2026,N} with |A| \u2265 (5/8)N + C contains pairwise distinct a, b, c \u2208 A with a+b \u2208 A, a+c \u2208 A and b+c \u2208 A.",
+  "evidence": "Read research/history_night/r0245/source.lean (pinned source, sha256 9ed8c231a7711faa53afe33378b5fa6ed458e8f8f0af703a89b0764533b63ba4). In it erdos_865 (line 56) has proof sorry. The docstring (lines 40\u201351) asserts the statement is true, says the linked proof gives the contrapositive form 8|A| \u2264 5N + C for all triple-free A, shows sharpness via triple-free sets of size (5N+16)/8 when 8 divides N, and cites Choi\u2013Erd\u0151s\u2013Szemer\u00e9di [CES75] and Cipollini [Ci26] (arXiv:2606.29361), together with two external Lean proof links. I inspected only the pinned source; I did not inspect the paper or the external Lean repositories, and no Lean toolchain is available here to check them.",
+  "gap": "The pinned source contains no proof (only sorry), and the docstring's assertion that the result is true is not itself evidence of a proof. The affirmative argument lives in [Ci26] and two external Lean files that I could neither read within the per-ID budget nor compile; the 5/8-threshold extremal argument is long and I cannot rigorously reconstruct it without the primary source. The sharpness construction is likewise only asserted, not proved, in the material I saw.",
+  "job": "history-r0245-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "9ed8c231a7711faa53afe33378b5fa6ed458e8f8f0af703a89b0764533b63ba4"
+}

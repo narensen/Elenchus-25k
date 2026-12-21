@@ -1,0 +1,13 @@
+{
+  "id": "78730367ef7b8a3afec33820",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/103885.lean#L98",
+  "status": "unresolved",
+  "statement": "Let a : \u2115 \u2192 \u2115 be defined by a(0) = 1 and, for n \u2265 1, a(n) = \u2211_{k=0}^{n} C(n,k)\u00b7C(2n+k\u22121, n\u22121) (OEIS A103885; a(0..4) = 1, 2, 16, 146, 1408). For every integer m \u2265 1 there exist P, Q \u2208 \u211d[x] with deg P = deg Q = 2m such that, writing b(n) = a(mn), for all n \u2265 1: (\u220f_{k=1}^{2m} (2mn+k))\u00b7P(n)\u00b7b(n+1) + (\u22121)^m\u00b7(\u220f_{k=1}^{2m} (2mn\u2212k))\u00b7P(\u2212n)\u00b7b(n\u22121) = Q(n\u00b2)\u00b7b(n), and moreover (i) P(x) = P(1\u2212x) for all x \u2208 \u211d, (ii) every complex zero z of P is real and satisfies 0 \u2264 z \u2264 1, and (iii) every z \u2208 \u2102 with Q(z\u00b2) = 0 is real and satisfies \u22121 \u2264 z \u2264 1.",
+  "evidence": "Inspected manifest.json for 78730367ef7b8a3afec33820 (source FormalConjectures/OEIS/103885.lean line 98, category 'solved', formal_proof link to an epoch-research LeanOpenProblems submission, split research_only) and the pinned source.lean (122 lines): it defines the sequence a and aSubsequenceReal and states theorem conjecture ending in 'sorry'; no proof or derivation is present in the pinned source. I checked the m=1 instance of the recurrence by hand using the docstring's P(t) = 5t\u00b2\u22125t+1 and Q(t) = 4(55t\u00b2\u221234t+3): at n=1 both sides equal 192 and at n=2 both sides equal 47808 (using a(0)=1, a(1)=2, a(2)=16, a(3)=146). For m=1, P(t)=P(1\u2212t), the zeros of P are (5\u00b1\u221a5)/10 \u2248 0.276 and 0.724, both in [0,1], and the zeros of Q(x\u00b2) are x \u2248 \u00b10.327 and \u00b10.715, all in [\u22121,1]. I did not read the linked Lean submission and I cannot run Lean here.",
+  "gap": "No proof for general m: I could neither construct the degree-2m polynomials P and Q for m \u2265 2 nor prove the recurrence for all n, the symmetry P(x)=P(1\u2212x), or the zero-location claims. The pinned source supplies no argument, and the sole claimed witness is a formal submission I could not independently check (no Lean execution available; not audited). The precise obstacle is that b(n)=a(mn) is an m-section of a second-order P-recursive sequence, and the asserted second-order recurrence with degree-2m coefficients, its symmetry and its root locations must be derived and proved for every m.",
+  "job": "history-r0113-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "de668b50112addb454c0f277471b26c3ec0b2c6512df9b68862d9ef396f35a38"
+}

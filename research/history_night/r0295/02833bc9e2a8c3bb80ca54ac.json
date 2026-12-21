@@ -1,0 +1,18 @@
+{
+  "id": "02833bc9e2a8c3bb80ca54ac",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/917.lean#L163",
+  "status": "proof_draft",
+  "statement": "For every natural number k >= 6 with 3 not dividing k, the function n |-> f_k(n) is not asymptotic to n |-> (1/2)(1 - 1/floor(k/3))*n^2 as n tends to infinity, where f_k(n) is the maximum number of edges of an n-vertex k-critical graph.",
+  "evidence": "Read research/history_night/r0295/source.lean L158-L167 (the declaration, body 'sorry'), L141-L156 (lower_construction) and L89-L92 (delta); read the assignment manifest; read erdosproblems.com/917, which says the Stiebitz constructions 'disprove Erd\u0151s' conjectured asymptotic for k not = 0 mod 3'; read arXiv:2301.01656 HTML section 1 for the same lower-bound formula.",
+  "locator": "FormalConjectures/ErdosProblems/917.lean L163-L167 (declaration only, body sorry), depending on erdos_917.variants.lower_construction L151-L156. The underlying construction is in Toft [To70] and Stiebitz [St87], as reported in erdosproblems.com/917 and arXiv:2301.01656 section 1.",
+  "argument": "Let q = floor(k/3) >= 2 and g(n) = (1/2)(1 - 1/q)n^2. Since 3 does not divide k, delta_k is 1/7 or 8/23, hence delta_k > 0 and theta := (1 - 1/(q + delta_k))/(1 - 1/q) > 1 (both numerator and denominator are positive because q >= 2). By lower_construction there are infinitely many n with f_k(n) >= (1/2)(1 - 1/(q + delta_k))n^2 = theta*g(n). Along that subsequence f_k(n) - g(n) >= (theta - 1)g(n), and (theta - 1)g(n) is not o(g(n)) since theta - 1 > 0 and g(n) = Omega(n^2). Lean's asymptotic equivalence f ~[atTop] g is equivalent to (f - g) = o g (with g eventually bounded below), so the equivalence fails. Equivalently limsup f_k(n)/g(n) >= theta > 1, whereas f_k(n) ~ g(n) forces f_k(n)/g(n) -> 1. No assertion is made about whether lim f_k(n)/n^2 exists.",
+  "method": "Compare the improved lower bound with the conjectured limit along an infinite subsequence: a fixed multiplicative excess (limsup of the quotient > 1) contradicts convergence of the quotient to 1.",
+  "hypotheses": "h3 : not (3 | k) is what makes delta_k positive; k >= 6 gives q >= 2, so g(n) > 0 for n > 0 and theta is well defined. The conclusion is one-sided: it excludes asymptotic equivalence but not any other limit behaviour.",
+  "intuition": "Asymptotic equivalence means the quotient tends to 1. A construction that is a fixed factor better infinitely often makes the quotient exceed 1 by a fixed amount, so the limit cannot be 1.",
+  "exercise": "Derived exercise: compute theta for k = 7 and k = 8. Solution: k=7: q=2, delta=1/7, theta = (1 - 7/15)/(1/2) = (8/15)*2 = 16/15 > 1. k=8: q=2, delta=8/23, theta = (1 - 23/54)/(1/2) = (31/54)*2 = 31/27 > 1.",
+  "job": "history-r0295-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e7ae6cd8cd606ca01e4fb63720d7f91d87508080d73ee875ac95851c100857ca"
+}

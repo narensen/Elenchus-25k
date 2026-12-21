@@ -1,0 +1,13 @@
+{
+  "id": "daae3aba400edb33fccab5fa",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DescartesNumber.lean#L151",
+  "status": "unresolved",
+  "statement": "For all m w : \u2115, if w is composite (Mathlib Nat.Composite), m\u00b7w is odd, gcd(m,w) = 1, \u03c3(m)\u00b7(w+1) = 2\u00b7m\u00b7w (\u03c3 = sum of divisors) and m\u00b7w \u2260 198585576189, then 10^12 < m.",
+  "evidence": "Read research/history_night/r0518/source.lean lines 149-155 (assigned declaration descartes_non_example_factor_gt_ten_pow_twelve, proof body sorry) and descartesExample := 198585576189 at line 49. Located the statement in T\u00f3th, On the Density of Spoof Odd Perfect Numbers, arXiv:2101.09718 (fetched from https://ar5iv.labs.arxiv.org/html/2101.09718): Theorem 1 states that for an odd spoof perfect number D = p\u00b7q with q \u2208 S, p the pseudo-prime factor and D \u2260 198585576189, one has q > 10^12; section 2 describes the computational method. S is the set of odd n with 2n/\u03c3(n) - 1 = 1/x for some positive integer x, and a Descartes factorization gives 2m/\u03c3(m) - 1 = 1/w, so the source's m is T\u00f3th's q and the source's w is his p. The journal version cited by the source ([To21], Comput. Methods Sci. Technol. 27, 25-31) could not be fetched from cmst.eu.",
+  "gap": "The published proof is a machine computation rather than a hand proof: T\u00f3th enumerates every odd n \u2264 10^12 lying in S (a naive loop over all odd n using Mathematica DivisorSigma), finds no odd spoof perfect number p\u00b7q other than 22021\u00b79018009, and concludes q > 10^12; the paper reports about 88 months of CPU time on a 6-core i7-7800X and extends OEIS A222263 to 10^12. So the missing evidence is a reproducible, independently checkable computation, or a non-computational argument; I can neither run nor verify that exhaustive search here, and I found no hand proof. The elementary part I can check: for a Descartes factorization (w+1)/2 | m and w | \u03c3(m), so m \u2208 S with x = w, and the hypothesis m\u00b7w \u2260 198585576189 is exactly what excludes the known solution m = 9018009, w = 22021.",
+  "job": "history-r0518-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "4a7c5f58e9c6821c345f7e3fdf4bc2fad3ca00722b5de6a52d43b05571d545f2"
+}

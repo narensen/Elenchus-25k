@@ -1,0 +1,13 @@
+{
+  "id": "0de21c6aaa67fe3c173bb67a",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/413.lean#L80",
+  "status": "unresolved",
+  "statement": "Let \u03a9(m) be the total number of prime factors of m counted with multiplicity. Then 99840 is the greatest integer n<10^5 that is a barrier for \u03a9, where n is a barrier means m+\u03a9(m)\u2264n for every m<n; equivalently 99840<10^5, 99840 is a barrier, and for every n with 99840<n<10^5 there exists m<n with m+\u03a9(m)>n.",
+  "evidence": "Read source lines 73-83 of research/history_night/r0293/source.lean: the \u03a9-barrier definition and erdos_413.variants.bigOmega_largest_barrier_lt_100k, marked solved but closed by sorry, with the docstring 'Selfridge computed that the largest \u03a9-barrier below 10^5 is 99840' and no proof link. I verified by hand that 99840 is a barrier: for m\u226499823, \u03a9(m)\u2264log_2 m<17, so m+\u03a9(m)\u226499823+16=99839\u226499840; for 99824\u2264m\u226499839 I factored each m and checked m+\u03a9(m)\u226499840. I found no published table for \u03a9-barriers: OEIS A005236 is for \u03c9-barriers only, and an OEIS search for \u03a9-barriers returned nothing. The 'Selfridge computed' attribution is an unchecked docstring assertion.",
+  "gap": "Maximality below 10^5 is unverified: one must show for every n with 99840<n<10^5 some m<n with m+\u03a9(m)>n, equivalently max_{m<n}(m+\u03a9(m))>n. That requires an exhaustive computation over all n<10^5, which is unavailable in this text-only job, and no authoritative published verification of the 99840 bound was located. My hand check covers only that 99840 itself is a barrier, not the IsGreatest claim.",
+  "job": "history-r0293-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ccfb6b9d2e905279b56d251b25e00afb7640e12887e09d1d389977b3f203f4b5"
+}

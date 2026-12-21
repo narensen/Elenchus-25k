@@ -1,0 +1,18 @@
+{
+  "id": "bf7cd913e060e96deb7a511c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/129365.lean#L128",
+  "status": "proof_draft",
+  "statement": "For all n \u2265 1, primes p and 0 \u2264 k < p: ord_p(a(n\u00b7p)) = ord_p(a(n\u00b7p + k)), where ord_p = padicValRat p is the p-adic valuation on \u211a and a is OEIS A129365.",
+  "evidence": "Read the pinned target in research/history_night/r0626/source.lean (conjecture3 at lines 114-133 with its proof summary) and the local reference copy at research/history_night/r0626/references/history-r0626-1/91e54b4d78ff67baed4a591e94e49909e6745dfc14d9b42ba0d3ea04dba69db5.txt (padicValRat_a at 315-326, mul_add_div_pow at 330-336, conjecture3 at 344-356). Checked the floor identity by hand, including the case k = p where it fails.",
+  "locator": "research/history_night/r0626/references/history-r0626-1/91e54b4d78ff67baed4a591e94e49909e6745dfc14d9b42ba0d3ea04dba69db5.txt, declaration OeisA129365Proof.conjecture3 at lines 344-356, using padicValRat_a (315-326) and mul_add_div_pow (330-336); local copy of https://raw.githubusercontent.com/KitaKen1/oeis-a129365-conjectures/9c0201540c337733d6b8afb2aff209f5489c122a/lean/OeisA129365FC.lean (hint lines 234-395).",
+  "argument": "For any N \u2265 1 and R > log_p N, the master identity gives v_p(a(N)) = \u2211_{r=1}^{R-1} b(\u230aN/p^r\u230b), a finite sum with b \u2265 0 whose terms vanish once p^r > N (then b(0) = 0). Fix k < p and r \u2265 1. Since k < p, (n\u00b7p + k)/p = n, hence \u230a(n\u00b7p + k)/p^r\u230b = \u230a((n\u00b7p + k)/p)/p^(r-1)\u230b = \u230an/p^(r-1)\u230b by the div-div identity; and \u230an\u00b7p/p^r\u230b = \u230an/p^(r-1)\u230b directly (for r = 1 both sides are n). Choosing R larger than both log_p(n\u00b7p) and log_p(n\u00b7p + k) plus 1, both valuations equal the same finite sum \u2211_{r\u22651} b(\u230an/p^(r-1)\u230b) = \u2211_{i\u22650} b(\u230an/p^i\u230b), hence they are equal.",
+  "method": "Block invariance of floors: n\u00b7p and n\u00b7p + k lie in the same block of p consecutive integers, so \u230a(n\u00b7p + k)/p^r\u230b = \u230an\u00b7p/p^r\u230b = \u230an/p^(r-1)\u230b for every r \u2265 1. Applied termwise to the master valuation identity, with a common range R chosen for both arguments.",
+  "hypotheses": "0 < n makes a(n\u00b7p) and a(n\u00b7p + k) nonzero so the valuations are finite and well defined. p prime is needed for the valuation identity. k < p is essential and cannot be dropped: for k = p one has (n\u00b7p + p)/p = n + 1, so the r = 1 term changes from b(n) to b(n+1); e.g. n = 2, p = 2, k = 2 gives v_2(a(4)) = b(2) + b(1) = 0 while v_2(a(6)) = b(3) + b(1) = 1. The claim is an equality of valuations only, not of the values a(n\u00b7p) and a(n\u00b7p + k).",
+  "intuition": "The p-adic valuation of a(m) depends only on the iterated quotients \u230am/p^i\u230b. Within a block of p consecutive integers all these quotients coincide for i \u2265 1, so the valuation is constant on each block [n\u00b7p, n\u00b7p + p).",
+  "exercise": "Derived exercise: check the floor identity at n = 5, p = 3, k = 2, r = 2. Solution: n\u00b7p + k = 17 and \u230a17/9\u230b = 1 = \u230a15/9\u230b = \u230a5/3\u230b = \u230an/p^(r-1)\u230b. Also check the failure at the boundary: n = 1, p = 3, k = 3, r = 1 gives \u230a6/3\u230b = 2 but \u230a3/3\u230b = 1.",
+  "job": "history-r0626-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b0cca385e5013c55d5bd5e7fc857731c859e27a6ea0662399874beec964c5a74"
+}

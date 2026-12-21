@@ -1,0 +1,18 @@
+{
+  "id": "df298a2c869963d88c84bb94",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L130",
+  "status": "proof_draft",
+  "statement": "For every finite set V and all simple graphs G\u2081, G\u2082 on V: if the maximum degree of G\u2082 is 0 (\u0394(G\u2082) = 0), then G\u2081 and G\u2082 pack, i.e. there is a permutation \u03c3 of V such that for all u, v \u2208 V, G\u2081.Adj u v implies \u00acG\u2082.Adj (\u03c3 u) (\u03c3 v). In fact the identity permutation already works.",
+  "evidence": "Read research/history_night/r0513/source.lean lines 120\u2013138 and the manifest row (source sha256 84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e). The pinned source contains a complete proof of this declaration (no sorry): it takes the identity permutation and refutes any G\u2082-edge uv via 1 \u2264 card(neighborFinset u) = degree u \u2264 maxDegree G\u2082 = 0. I checked this argument by hand; I did not run Lean.",
+  "locator": "research/history_night/r0513/source.lean, lines 130\u2013138, declaration BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.edgeless (upstream https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L130); the proof is complete in the pinned source, and I reproduce and check it below.",
+  "argument": "Assume \u0394(G\u2082) = 0. Claim: G\u2082 has no edge. Indeed, if u and v were adjacent in G\u2082, then v \u2208 N_{G\u2082}(u), so 1 \u2264 |N_{G\u2082}(u)| = deg_{G\u2082}(u) \u2264 \u0394(G\u2082) = 0, a contradiction. Now let \u03c3 be the identity permutation of V (any permutation works). For u, v \u2208 V with G\u2081.Adj u v we have \u00acG\u2082.Adj u v because G\u2082 has no edges at all. Hence Packs G\u2081 G\u2082 holds. (If V is empty the statement is vacuous.)",
+  "method": "Direct argument: \u0394(G\u2082) = 0 forces G\u2082 to be edgeless, and then the identity placement is a packing.",
+  "hypotheses": "The only hypothesis used is \u0394(G\u2082) = 0; G\u2081 is arbitrary and its maximum degree plays no role. V is finite so that the maximum degree and permutations of V exist. No relation between the two graphs is needed.",
+  "intuition": "Packing only forbids putting G\u2081-edges on G\u2082-edges; a graph of maximum degree 0 has no edges, so every placement of G\u2081 is safe. This is the extreme case \u0394\u2082 = 0 of the BEC inequality, where (\u0394\u2081+1)(0+1) \u2264 n+1 is automatic for \u0394\u2081 \u2264 n.",
+  "exercise": "Derived exercise (not from a source). Show that for a finite graph G the condition \u0394(G) = 0 is equivalent to G being edgeless, so the hypothesis of this theorem is exactly 'G\u2082 has no edges'. Solution: if G has an edge uv then deg(u) \u2265 1 hence \u0394(G) \u2265 1; conversely if \u0394(G) \u2265 1 some vertex has a neighbour, which yields an edge.",
+  "job": "history-r0513-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e"
+}

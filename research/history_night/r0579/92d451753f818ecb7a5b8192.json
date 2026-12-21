@@ -1,0 +1,13 @@
+{
+  "id": "92d451753f818ecb7a5b8192",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/775.lean#L67",
+  "status": "unresolved",
+  "statement": "Let G be a finite simple graph on a vertex set V, let a clique be a maximal complete subgraph, and let c(G) be the number of distinct cardinalities of cliques of G. Then there exists C\u2208\u211d such that for every n\u2208\u2115 there is a simple graph G on an n-element vertex set with c(G)\u2265n\u2212log\u2082 n\u2212C. Here log\u2082 is the usual real logarithm for n\u22651, and the source uses Mathlib's Real.logb convention log\u2082 0=0 at n=0.",
+  "evidence": "Read research/history_night/r0579/source.lean lines 63-71. Checked Gao, arXiv:2510.14804v3, Section 1, which states g(n,2)>n\u2212log\u2082 n\u2212O(1) and attributes it to Spencer [Sp71]. Checked Yang, Yu and Zhang, arXiv:2607.27837v3, Section 1, which states \u230alog n\u230b\u2264f(n,2)\u2264\u230alog n\u230b+4 and again attributes the upper bound on f(n,2) to Spencer. Checked the Springer record for J. H. Spencer, On cliques in graphs, Israel J. Math. 9 (1971), 419-421, DOI 10.1007/BF02771457; its abstract confirms sharp bounds but the full text is paywalled and no construction was inspected.",
+  "gap": "Spencer's actual construction and proof were not available in the inspected sources. The secondary citations establish only that the bound is attributed to Spencer; they do not exhibit a graph family or prove c(G)\u2265n\u2212log\u2082 n\u2212C. A rigorous derivation or the primary paper's construction is still needed.",
+  "job": "history-r0579-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1ba1e27e1f5a1429557684035e3ac3a23c8ba4dff385dc9943065a1ab17b99d7"
+}

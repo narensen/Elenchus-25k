@@ -1,0 +1,13 @@
+{
+  "id": "da33d0dd832fbabd7069d2e2",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/802.lean#L104",
+  "status": "unresolved",
+  "statement": "For every r in N there is c > 0 such that for every n in N and every simple graph G on Fin n, if for every vertex v the induced subgraph on the neighbourhood N(v) is (r-2)-colorable, then alpha(G) >= c * n * log t / t, where t = 2|E(G)|/n is the average degree and alpha(G) is the independence number. Here r-2 is truncated subtraction in N, so for r <= 2 the hypothesis is 0-colorability of every neighbourhood (empty neighbourhoods); for r = 3 it says every neighbourhood is an independent set (i.e. G is triangle-free), so the r = 3 case of this variant implies erdos_802.variants.r_eq_three. In the pinned file this is declaration erdos_802.variants.alon (lines 104-108).",
+  "evidence": "Read research/history_night/r0581/source.lean lines 99-108: the docstring attributes the result to Alon [Al96b] and the declaration ends in `sorry`. Fetched https://www.erdosproblems.com/802 on 2026-12-22: it states that Alon proved the conjectured bound replacing K_r-free by the stronger assumption that every vertex neighbourhood has chromatic number <= r-2. Crossref resolves DOI 10.1002/(SICI)1098-2418(199610)9:3<271::AID-RSA1>3.0.CO;2-U to Noga Alon, Independence numbers of locally sparse graphs and a Ramsey type problem, Random Structures and Algorithms 9(3) (1996) 271-278. The Wiley page was blocked and Crossref stores no abstract for this record, so the abstract and full text were not inspected.",
+  "gap": "Missing evidence: neither the abstract nor the proof of [Al96b] was accessible, and no independent proof was completed. Precise mathematical obstacle: the local chromatic hypothesis must be converted into an edge-removal gain that beats the K_r-free estimate; when a neighbourhood is q-colorable, one can bound edges inside it by Turan's (1-1/q)d^2/2, but plugging that into the greedy-deletion differential inequality does not by itself yield log t/t with a verified invariant, and the colouring condition also has to be maintained or exploited recursively after vertices are deleted. To resolve: obtain Random Structures and Algorithms 9 (1996) 271-278 or a published exposition, check Alon's argument and its constants, reconcile the r <= 2 degenerate cases, then re-draft.",
+  "job": "history-r0581-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e561835c94732327d0b13f5a63635f83f39a9617edba7b9248d65be245c82c07"
+}

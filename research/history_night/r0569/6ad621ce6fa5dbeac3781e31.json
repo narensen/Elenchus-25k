@@ -1,0 +1,13 @@
+{
+  "id": "6ad621ce6fa5dbeac3781e31",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/138.lean#L113",
+  "status": "unresolved",
+  "statement": "For all k \u2208 \u2115, W(k) \u2264 2^(2^(2^(2^(2^(k+9))))), i.e. W(k) \u2264 2^{2^{2^{2^{2^{k+9}}}}}, where W(k) = monoAPNumber 2 k is the two-color van der Waerden number (Gowers' quantitative upper bound).",
+  "evidence": "Read research/history_night/r0569/source.lean lines 110-115: theorem erdos_138.variants.upper with the comment citing Gowers [Go01] for W(k) \u2264 2^{2^{2^{2^{2^{k+9}}}}}, no proof link. Fetched https://www.erdosproblems.com/138, which states the same bound attributed to Gowers. Fetched Gowers' publication list at https://www.dpmms.cam.ac.uk/~wtg10/papers.html: 'A new proof of Szemer\u00e9di's theorem' is 129 pages and is summarized there as giving an estimate 'doubly exponential in 1/delta and quintuply exponential in k', which matches the five-level tower in the statement. The paper itself is only offered there as a .dvi file, which I could not read as text, and no theorem number or page was personally checked. I did not run Lean.",
+  "gap": "A proof of the stated bound requires Gowers' proof of Szemer\u00e9di's theorem with explicit quantitative bounds (density increment, Gowers norms, the inverse theorem for the uniformity norms, and the bookkeeping that yields the five-fold exponential dependence on k), which is a 129-page argument and cannot be reproduced or independently checked within this note. What is missing: a personally verified statement of the exact exponent form in the primary source (GAFA 11 (2001) 465-588) plus the proof. The only evidence available here is the secondary erdosproblems.com summary and the author's abstract, which are not proofs. No counterexample or refutation is suggested; the statement is not in doubt, only its verification.",
+  "job": "history-r0569-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7a6ac5aa725b93d559ee10bfea8780f8a8d51df4109579c92f6864503c970d19"
+}

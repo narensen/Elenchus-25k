@@ -1,0 +1,13 @@
+{
+  "id": "a66cf6e92445a6e872422785",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/781.lean#L76",
+  "status": "unresolved",
+  "statement": "For every integer k \u2265 1, k^2-k+1 \u2264 f(k) \u2264 (k^3-4k+9)/3, where f(k) is the least n such that every 2-colouring of {1,...,n} contains a monochromatic k-term descending wave x_1 < ... < x_k with x_j \u2265 (x_{j-1}+x_{j+1})/2 for 1 < j < k.",
+  "evidence": "Read pinned source.lean lines 75-80: declaration erdos_781.variants.brown_erdos_freedman with a proof pointer to Palomar entry PALOMAR-2026-12-15-000047. Fetched https://www.erdosproblems.com/781, which states that Brown, Erd\u0151s and Freedman proved k^2-k+1 \u2264 f(k) \u2264 (k^3-4k+9)/3. Fetched the Palomar entry data at https://data.palomar-registry.org/entries/PALOMAR-2026-12-15-000047-v1.json: it is a registry record of a Lean-verified submission whose theorem list includes Erdos781.erdos_781.variants.brown_erdos_freedman and whose provenance cites Brown-Erd\u0151s-Freedman, Theorem 4, Section 4, J. Combin. Theory Ser. A 53 (1990) 81-95; it contains no readable proof text. Attempted to read the authors' copy of the paper at https://sfu.ca/~vjungic/tbrown/tom-35.tex and https://www.sfu.ca/~vjungic/tbrown/tom-35.pdf; both fetches failed with the available tools. MathWorld's Descending Wave page (secondary source) attributes the upper bound (k^3-4k+9)/3 for k \u2265 2 to Brown et al.",
+  "gap": "No inspectable proof of the two exact-constant bounds. Missing evidence: (a) Brown-Erd\u0151s-Freedman's construction of a 2-colouring of {1,...,k^2-k} in which neither colour class contains a k-term descending wave, which gives k^2-k+1 \u2264 f(k); (b) their argument for f(k) \u2264 (k^3-4k+9)/3. Precise mathematical obstacle: I cannot reconstruct (a) - a naive block-parity colouring fails, since for k = 4 with alternating blocks of length 3 the sequence 1 < 7 < 8 < 9 is a monochromatic concave 4-wave with gaps 6,1,1 - and the greedy argument I can verify independently yields only f(k) \u2264 8k^3+1, whose cubic constant is 24 times the claimed k^3/3 in the upper bound. The only cited proof artifact is a Lean registry entry that I cannot read as a proof, and the paper copies are unreachable with the available tools, so I can verify neither bound.",
+  "job": "history-r0195-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "40e63b21880ac950b88e429de83f04bd84688b1cea3ef298f6fe8566fafb7c71"
+}

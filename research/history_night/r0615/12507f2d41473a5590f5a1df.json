@@ -1,0 +1,13 @@
+{
+  "id": "12507f2d41473a5590f5a1df",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L179",
+  "status": "unresolved",
+  "statement": "The real number \u0393(1/3) = 2.6789385347\u2026 (the Gamma function at the rational argument 1/3, matching the Lean statement `Transcendental \u211a (1 / 3 : \u211d).Gamma`) is transcendental over \u211a: it is not a root of any non-zero polynomial with rational coefficients.",
+  "evidence": "Read research/history_night/r0615/source.lean lines 174\u2013181: the docstring says '\u0393(1/3) is transcendental' and cites [Ch84] Chudnovsky, Contributions to the theory of transcendental numbers (1984); the tag is [category research solved, AMS 33]; the Lean statement is `Transcendental \u211a (1 / 3 : \u211d).Gamma` with a `sorry` body. The assigned manifest row has no proof_links, and the job directory contains no local copy of the paper or of a proof. I did not access [Ch84], so I verified only the context (statement, tag, attribution), not the proof.",
+  "gap": "The primary source [Ch84] is not accessible to me, so I cannot check the claimed proof, and I cannot supply one myself. The only rigorous statement I can derive is a reduction: the reflection formula gives \u0393(1/3)\u0393(2/3) = \u03c0/sin(\u03c0/3) = 2\u03c0/\u221a3, with \u0393(1/3) > 0. This constrains a product, not either factor, so it yields no transcendence conclusion (the product is transcendental whatever happens to the individual factors, since \u03c0 is transcendental). Proving that \u0393(1/3) is transcendental requires Chudnovsky's Pad\u00e9-approximation theory for values of \u0393 at rational arguments (hypergeometric/G-function methods), which I cannot reproduce or check with confidence. Precise missing evidence: an accessible, checkable proof of the transcendence of \u0393(1/3) (or of a stronger algebraic-independence statement implying it). Context: the general statement '\u0393(1/n) is transcendental for n \u2265 2' is open in the source (lines 201\u2013206), so this row is the special case n = 3 which the source tags as solved; \u0393(1/6) is related to \u0393(1/3) through the duplication/triplication formulas.",
+  "job": "history-r0615-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf"
+}

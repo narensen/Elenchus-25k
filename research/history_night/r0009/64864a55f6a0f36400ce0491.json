@@ -1,0 +1,18 @@
+{
+  "id": "64864a55f6a0f36400ce0491",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/542.lean#L68",
+  "status": "proof_draft",
+  "statement": "For n = 5 and A = {2,3,5}: A \u2286 {1,\u2026,5}, lcm(a,b) > 5 for all distinct a,b \u2208 A, and \u2211_{a\u2208A} 1/a = 1/2 + 1/3 + 1/5 = 31/30 in \u211d. Lean form: IsLcmFree 5 {2, 3, 5} \u2227 \u2211 a \u2208 ({2, 3, 5} : Finset \u2115), (1 : \u211d) / a = 31 / 30.",
+  "evidence": "Read research/history_night/r0009/manifest.json for id 64864a55f6a0f36400ce0491 (same source file, line 68) and source.lean lines 43-45 and 66-72 (erdos_542.variants.sharp with proof sorry). Computed the three pairwise lcms and the reciprocal sum by hand with exact rational arithmetic. Cross-checked the equality case against the OCR text of Schinzel\u2013Szekeres (1959), Th\u00e9or\u00e8me 1, p. 222, which states that equality in \u2211 1/a_i \u2264 31/30 is attained only for a_1 = 2, a_2 = 3, a_3 = 5 = n. No shell in this job; nothing was compiled.",
+  "locator": "Pinned declaration: FormalConjectures/ErdosProblems/542.lean, erdos_542.variants.sharp, lines 66\u201372 at commit c22ff4f30473e4e396a5c7acafea00fee4ae8fac. Supporting primary source: Schinzel\u2013Szekeres, Th\u00e9or\u00e8me 1, p. 222 (equality case {2,3,5}, n = 5), scan http://acta.bibl.u-szeged.hu/13886/1/math_020_221-229.pdf.",
+  "argument": "1. {2,3,5} \u2286 {1,2,3,4,5}. 2. For distinct a,b \u2208 {2,3,5}: lcm(2,3) = 6 > 5, lcm(2,5) = 10 > 5, lcm(3,5) = 15 > 5, so the pairwise condition holds. 3. 1/2 + 1/3 + 1/5 = 15/30 + 10/30 + 6/30 = 31/30. Therefore IsLcmFree 5 {2,3,5} \u2227 \u2211_{a\u2208{2,3,5}} 1/a = 31/30.",
+  "method": "Direct verification: 2, 3, 5 are distinct primes, so their pairwise lcm is the product, and the reciprocal sum is evaluated over the common denominator 30.",
+  "hypotheses": "The lcm condition is checked only at n = 5: for n \u2265 6 the same set fails it because lcm(2,3) = 6 \u2264 n, so this is an equality case at the boundary. The identity 1/2+1/3+1/5 = 31/30 is exact in \u211d (and in \u211a). This statement is the sharpness (equality) companion of parts.i: it shows the constant 31/30 cannot be lowered, not an independent upper bound.",
+  "intuition": "To maximize \u2211 1/a among lcm-free sets one wants the smallest possible elements, since 1/a is largest there, but two small elements tend to have a small lcm. {2,3,5} is the extremal packing: its pairwise lcms (6, 10, 15) all just exceed 5, and its reciprocal sum exactly meets the Schinzel\u2013Szekeres bound.",
+  "exercise": "Derived exercise (not from the source): verify that A = {3,4,5,7,11} is lcm-free for n = 11 and compute \u2211_{a\u2208A} 1/a; conclude that some lcm-free set has reciprocal sum > 1, so the constant in parts.i cannot be replaced by 1. Solution: the pairwise lcms are 12, 15, 21, 33, 20, 28, 44, 35, 55, 77, all > 11. The sum is 1/3+1/4+1/5+1/7+1/11 = (1540+1155+924+660+420)/4620 = 4699/4620 \u2248 1.01710 > 1. (Schinzel\u2013Szekeres mention this as the only other sequence they know with sum > 1.)",
+  "job": "history-r0009-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "91a7566c2f25d64a87fd7b277f421f5775d1f63c3ab80fab7cb2cea8dbebf4f4"
+}

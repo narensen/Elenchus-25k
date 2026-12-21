@@ -1,0 +1,13 @@
+{
+  "id": "121909862bd5ef914d1980b9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L52",
+  "status": "unresolved",
+  "statement": "For every integer n > 5040, \u03c3(n) < e^\u03b3 \u00b7 n \u00b7 log(log n), where \u03c3(n) = \u2211_{d | n} d is the sum-of-divisors function and \u03b3 is the Euler\u2013Mascheroni constant.",
+  "evidence": "Read the manifest entry and the pinned source.lean lines 51-55: theorem robin_criterion_rhs {n : \u2115} (hn : n > 5040) : \u03c3 1 n < exp eulerMascheroniConstant * n * log (log n), with proof `sorry`. The manifest lists no proof_links for this ID. I fetched the data record https://data.palomar-registry.org/entries/PALOMAR-2026-12-10-000035-v1.json for the proof link of the sibling equivalence: its theorem_names are exactly RiemannHypothesis.robin_criterion and RiemannHypothesis.lagarias_criterion, so it does not certify this statement. I also read Lagarias, arXiv:math/0008177v2, \u00a72-\u00a73, which quotes Robin's Theorem 1, Robin's Theorem 2 and \u00a74 Proposition 1.",
+  "gap": "This is exactly the right-hand side of the sibling equivalence robin_criterion (ID 54424dc8e62ec3f2acd1dc6d), hence equivalent to the Riemann Hypothesis: RH implies it (Robin's Theorem 1) and it implies RH (Robin's \u00a74 Proposition 1). RH is open, so no unconditional proof is known, and a proof would settle the Millennium Prize problem. What is known unconditionally: Robin's Theorem 2 gives \u03c3(n) < e^\u03b3 n log log n + 0.6482 n/log log n for all n \u2265 3; the inequality has been verified computationally over large finite ranges (I did not verify any specific bound); and it fails for infinitely many n if RH is false. The `solved` category in the manifest is unsupported for this ID: there is no proof link and the source proof is `sorry`. Missing evidence: any unconditional proof of Robin's inequality, which would prove RH.",
+  "job": "history-r0104-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a06d9f83686060eaaf5f2d2014a2369c5e027bcbba72518ec753f6536053fcbf"
+}

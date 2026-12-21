@@ -1,0 +1,13 @@
+{
+  "id": "18a2f5e42c79b41ab13cc7c4",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/865.lean#L122",
+  "status": "unresolved",
+  "statement": "Let f(N,k) be the least m such that every A \u2286 {1,\u2026,N} with |A| \u2265 m contains a k-element subset S \u2286 A with x+y \u2208 A for all distinct x, y \u2208 S. Then for every k \u2265 3 there is \u03b5 > 0 such that f(N,k) \u2264 (2/3 \u2212 \u03b5)N for all sufficiently large N.",
+  "evidence": "Read research/history_night/r0245/source.lean: f is defined at lines 101\u2013103 via sInf, and erdos_865.variants.upper_bound (lines 123\u2013125) has proof sorry. The docstring (lines 118\u2013121) attributes the inequality for all k \u2265 3 to Choi, Erd\u0151s and Szemer\u00e9di [CES75], 'Some additive and multiplicative problems in number theory', Acta Arith. (1975), 37\u201350. I did not inspect that paper.",
+  "gap": "No proof appears in the pinned source, and I did not read [CES75], so the \u03b5_k argument is not established here. A rigorous development would also need the elementary but unproved facts that the set whose sInf defines f is nonempty (otherwise sInf is degenerate) and that f is monotone in N and k; I could not reconstruct a correct proof of the CES75 bound within the per-ID budget. A solved tag or a citation is not a proof.",
+  "job": "history-r0245-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "9ed8c231a7711faa53afe33378b5fa6ed458e8f8f0af703a89b0764533b63ba4"
+}

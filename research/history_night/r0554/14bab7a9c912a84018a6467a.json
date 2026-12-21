@@ -1,0 +1,18 @@
+{
+  "id": "14bab7a9c912a84018a6467a",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L145",
+  "status": "proof_draft",
+  "statement": "For every k \u2208 \u2115: IsGoodPair (1/2^k) 2, i.e. the sequence a_n = \u230a2^n/2^k\u230b (n \u2208 \u2115, floors into \u2124) is additively complete: every sufficiently large integer is a finite sum of distinct a_n. Formally \u2200 k : \u2115, IsAddComplete (Set.range (fun n : \u2115 \u21a6 \u230a(1/2^k : \u211d)\u00b72^n\u230b)). No further hypotheses.",
+  "evidence": "Inspected the assigned pinned source research/history_night/r0554/source.lean, lines 140\u2013149 (docstring and declaration of dyadic_two_isGoodPair, line 148), and the pinned proof reference copy of FormalConjectures/ErdosProblems/349.lean at commit 19e39e33 (local file ce853541d375f826dcb7f319e5ec25f8aedc693fc9b85f7ee0e83ceb2bfb1444.txt), proof at lines 389\u2013410. Checked by hand; no Lean run and no external source consulted.",
+  "locator": "FormalConjectures/ErdosProblems/349.lean, declaration dyadic_two_isGoodPair, assigned at commit c22ff4f line 145; proof lines 389\u2013410 of the pinned commit 19e39e33 copy (ce853541d375f826dcb7f319e5ec25f8aedc693fc9b85f7ee0e83ceb2bfb1444.txt).",
+  "argument": "Let d = 2^k > 0. For m \u2208 \u2115 take n = m + k: (1/d)\u00b72^{m+k} = 2^{m+k}/2^k = 2^m, an integer, hence \u230a(1/d)\u00b72^{m+k}\u230b = 2^m. Therefore S = {2^m : m \u2208 \u2115} \u2286 T = range(a). By one_two_isGoodPair, S is additively complete. Monotonicity: if S is additively complete and S \u2286 T then T is additively complete, because every finite subset of S is a finite subset of T with the same sum, so subsetSums S \u2286 subsetSums T and the eventual covering of all large integers transfers (IsAddComplete.mono). Hence IsGoodPair (1/2^k) 2. For k = 0, 1/2^0 = 1 and the claim is one_two_isGoodPair.",
+  "method": "Exact index shift n = m + k showing that the dyadic coefficient 1/2^k removes no power of two from the range, followed by monotonicity of additive completeness under supersets of the term set (IsAddComplete.mono).",
+  "hypotheses": "k : \u2115 is arbitrary; d = 2^k > 0 makes the division legitimate. The argument is specific to \u03b1 = 2 and dyadic t; it gives no information for non-dyadic t (the module records that (3/2, 2) is not good). The case k = 0 reduces to (1, 2).",
+  "intuition": "At \u03b1 = 2 the term t\u00b72^n is a power of two times t; choosing t = 1/2^k merely shifts the index, so for n \u2265 k the terms are exactly the powers of two. Adding extra terms to a complete set cannot destroy completeness, so every dyadic coefficient over \u03b1 = 2 is good.",
+  "exercise": "Derived generalization (not verbatim in the source): prove that IsGoodPair t 2 implies IsGoodPair (t/2^k) 2 for every real t and every k \u2208 \u2115. Solution: for each m \u2208 \u2115, n = m + k gives (t/2^k)\u00b72^{m+k} = t\u00b72^m, so \u230a(t/2^k)\u00b72^{m+k}\u230b = \u230at\u00b72^m\u230b; hence range(\u230at\u00b72^m\u230b) \u2286 range(\u230a(t/2^k)\u00b72^n\u230b), and IsAddComplete.mono gives the claim. The assigned theorem is the case t = 1.",
+  "job": "history-r0554-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0"
+}

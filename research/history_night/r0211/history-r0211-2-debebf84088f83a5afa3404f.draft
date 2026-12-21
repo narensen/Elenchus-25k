@@ -1,0 +1,13 @@
+{
+  "id": "debebf84088f83a5afa3404f",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1130.lean#L171",
+  "status": "proof_draft",
+  "statement": "There is an absolute real constant C such that for every n ≥ 1 and every node set x_1 < ... < x_n in [-1,1], with x_0 = -1, x_{n+1} = 1 and Υ(x) = min_{0≤i≤n} max_{t∈[x_i,x_{i+1}]} Σ_{k=1}^n |l_k(t)|, one has Υ(x) ≤ (2/π) log n + C.",
+  "evidence": "I read research/history_night/r0211/source.lean, lines 166-175. I consulted Ibrahimoglu (2016), Section 3.7, for the minimax inequality and the optimal Lebesgue constant, the Erdős Problems library page for Erdős (1947), p. 1171, which records the Chebyshev-node value (2/π) log n + O(1), and Vértesi's survey Theorem 2.4 consequence Λ_n* = (2/π) log n + χ + o(1). I did not read Erdős (1961) directly and did not run Lean.",
+  "locator": "research/history_night/r0211/source.lean, lines 171-175, declaration erdos_1130.variants.log_bound; Ibrahimoglu (2016), DOI 10.1186/s13660-016-1030-3, Section 3.7; P. Erdős, Problems and results on the theory of interpolation II, Acta Math. Acad. Sci. Hungar. 12 (1961), p. 236, as cited by the pinned source; Vértesi survey Theorem 2.4, p. 716 (read via the Erdős Problems library).",
+  "argument": "Fix n ≥ 1 and a node set x. The n-node sets in [-1,1] form a compact set and Λ is continuous, so a Lebesgue minimiser y exists. By erdos_1130.variants.erdos_inequality, Υ(x) ≤ Λ(y) = Λ_n*. The Chebyshev nodes are a node set, and the classical computation of their Lebesgue function gives Λ(Chebyshev_n) ≤ (2/π) log n + C_0 for an absolute C_0 (Erdős 1961, p. 236; equivalently Λ_n* = (2/π) log n + O(1)). Hence Λ_n* ≤ (2/π) log n + C_0. Combining the two inequalities gives Υ(x) ≤ (2/π) log n + C_0. Enlarging C_0 if necessary to cover n = 1 gives the stated C.",
+  "method": "Compose the minimax inequality Υ(X) ≤ Λ_n* with the explicit Chebyshev upper bound on Λ_n*.",
+  "hypotheses": "n ≥ 1 and x is a node set in [-1,1]. The constant C is absolute, independent of n and x. The only external analytic input is the classical Chebyshev bound; the minimax inequality reduces an arbitrary x to Λ_n*.",
+  "intuition": "Υ is the best gap of an arbitrary node set and is never worse than the optimal Lebesgue constant. Chebyshev nodes have Lebesgue constant of order (2/π) log n, so Υ is O(log n) with that constant.",
+  "exercise": "Derived exercise. Show that for canonical x the bound is trivial. Solution. If x_1 = -1 and x_n = 1, the outer gaps are single points where the Lebesgue function equals 1, so Υ(x) ≤ 1 ≤ (2/π) log n + C for any C ≥ 1."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "02aaebedbdb57dbd8bef5cb3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/228304.lean#L84",
+  "status": "unresolved",
+  "statement": "For n in N let c(n) = sum_{k=0}^{n} (-1)^k * binom(n,k)^2 * binom(2k,k) * binom(2(n-k), n-k) (an integer). For every prime p with p != 2, let C be the p x p matrix over Z whose (i,j) entry is c(i+j) for i,j in {0,...,p-1}. Then det(C) = 1 (mod p).",
+  "evidence": "Read the pinned source research/history_night/r0246/source.lean: lines 57-62 define c(n); lines 84-89 state conjecture_2 exactly as above with a `sorry` proof and a `category research solved` tag pointing at the same Palomar entry PALOMAR-2026-12-13-000005, which is not itself a proof. Read the OEIS A228304 entry: it states the same C(p) = 1 (mod p) conjecture for the c(i+j) Hankel determinants, attributed to Zhi-Wei Sun (2013), with no variant or negation, and cites arXiv:2608.11941 p. 16 Appendix A for a proof abstract. Fetched the arXiv abstract page of 2608.11941 (no proof content there). Hand arithmetic: c(0..8) = 1, 0, -4, 0, 156, 0, -5440, 0, 229260 (odd-index terms vanish in the computed range); for p = 3 the determinant of [[1,0,-4],[0,-4,0],[-4,0,156]] is -560 = 1 (mod 3); for p = 5 the parity blocks give det(E) = -1 = 4 and det(O) = -1 = 4 (mod 5), hence det = 1 (mod 5).",
+  "gap": "No general proof was obtained or personally checked. The cited proof is Appendix A (p. 16) of arXiv:2608.11941, which I could not read: the arXiv HTML (v1 and v2) was truncated before the A228304 entry, the PDF fetch failed, and the Palomar entry is JavaScript-only so its Lean certificate was not inspected. Precise obstacle: one needs an exact Hankel-determinant evaluation for the sequence c(n) (which is a convolution of central binomial coefficients with an alternating squared-binomial kernel, so its generating function is a Hadamard/convolution type) and then a mod-p evaluation of det(c(i+j))_{0<=i,j<=p-1} = 1 for every odd prime. I did not establish this; the p = 3 and p = 5 checks are finite evidence only, not a proof for all odd primes.",
+  "job": "history-r0246-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "2c4732c0c1846e6e262cd84419a6695c9318198952b1f88d24c366cc8863e5eb"
+}

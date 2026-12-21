@@ -1,0 +1,13 @@
+{
+  "id": "39e8ffc5ec6490f69b68af4e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/651.lean#L151",
+  "status": "proof_draft",
+  "statement": "For every k ≥ 3 and every c > 0 there is n_0 such that for every n ≥ n_0, f_k(n) ≤ (1+c)^n, where f_k(n) is the least N such that every N-point set in general position in ℝ^k contains n points in convex position.",
+  "evidence": "Read research/history_night/r0471/source.lean lines 145-154 (declaration erdos_651.variants.subexponential and its docstring deriving it from the Pohoata-Zakharov variant). Read the full arXiv HTML text of arXiv:2208.04878: Theorem 1.1 (ES_3(n) = 2^{o(n)}) and Section 1 inequality (1) (ES_d(n) ≤ ES_{d-1}(n)). No proof link was supplied for this row and no Lean verification is claimed.",
+  "locator": "https://arxiv.org/abs/2208.04878, Theorem 1.1 and Section 1 inequality (1) (checked in the HTML full text); source declaration FormalConjectures/ErdosProblems/651.lean lines 145-154; sibling record 769ebeb6b0549c401b628493 in this job.",
+  "argument": "Apply the Pohoata-Zakharov variant (record 769ebeb6b0549c401b628493 in this job, itself from Theorem 1.1 of [PoZa22] and the projection inequality (1)) with ε = log_2(1+c) > 0: for all sufficiently large n, f_k(n) ≤ 2^{εn}. Since 2^{log_2(1+c)·n} = (1+c)^n for real powers, this gives f_k(n) ≤ (1+c)^n for all large n.",
+  "method": "Change of base in an exponential upper bound: (1+c)^n = 2^{εn} with ε = log_2(1+c), combined with the subexponential bound f_k(n) = 2^{o(n)} of Pohoata-Zakharov and the projection monotonicity in the dimension.",
+  "hypotheses": "c > 0 is equivalent to ε > 0; k ≥ 3 is needed for the subexponential bound. The result is an upper bound, so it only shows that the exponential lower bound of the question fails eventually. The definition of f as sInf is harmless since cardSet k n is nonempty for k ≥ 2.",
+  "intuition": "Any fixed exponential base 1+c is 2^ε after rescaling ε, and the subexponential bound beats every fixed exponential. Thus in dimension at least 3 the number of points forcing n convex ones grows slower than any (1+c)^n.",
+  "exercise": "Derived exercise: show that for every c > 0 the strict inequality (1+c)^n < f_k(n) fails for all sufficiently large n, not merely infinitely often. Solution: the theorem gives f_k(n) ≤ (1+c)^n eventually; for such n both (1+c)^n < f_k(n) and f_k(n) ≤ (1+c)^n cannot hold."
+}

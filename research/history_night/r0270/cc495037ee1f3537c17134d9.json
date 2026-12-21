@@ -1,0 +1,13 @@
+{
+  "id": "cc495037ee1f3537c17134d9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1129.lean#L154",
+  "status": "unresolved",
+  "statement": "For every n \u2208 \u2115 the following holds. A node set is a strictly increasing map x : Fin n \u2192 \u211d with x_i \u2208 [-1,1] for all i; write l_k(t) = \u220f_{i\u2260k} (t-x_i)/(x_k-x_i), L_x(t) = \u03a3_k |l_k(t)| and \u039b(x) = max_{t\u2208[-1,1]} L_x(t). Call x a minimiser if it is a node set and \u039b(x) \u2264 \u039b(y) for every node set y : Fin n \u2192 \u211d. With x_0 = -1 and x_{n+1} = 1, let \u03bb_i = max_{t\u2208[x_i,x_{i+1}]} L_x(t) for 0 \u2264 i \u2264 n. The theorem asserts that the set of minimisers equals the set of node sets x such that \u03bb_1 = ... = \u03bb_{n-1} (vacuous when n \u2264 2) and L_x(-1) \u2264 \u03bb_1 and L_x(1) \u2264 \u03bb_1.",
+  "evidence": "Read research/history_night/r0270/source.lean lines 60-157 (definitions IsNodeSet, lebesgueFunction, lebesgueConstant, extendedNodes, gapMax, IsCanonical, IsMinimiser, Equioscillates, erdos_1129.answer, and the declaration Erdos1129.erdos_1129). Fetched https://www.erdosproblems.com/1129, which attributes the equioscillation conjecture to Bernstein and Erd\u0151s, existence to Kilgore-Cheney, necessity to Kilgore [Ki77], canonical uniqueness to de Boor-Pinkus [dBPi78], and gives explicit optimal nodes only for n \u2264 4. Fetched the Ren26 README at github.com/CollinYuanjieRen/awards (commit 791bf61df4366b60b6b47b9e062661ee65b3143b), which states the root minimizer_iff_equioscillating_and_controlled_tails and says canonical uniqueness is used internally. I did not compile or audit the Lean proof and did not access the primary papers.",
+  "gap": "No independent proof of the full equivalence for n \u2265 3. The necessity direction is Kilgore's theorem and the canonical core is de Boor-Pinkus; the free-node tail bridge exists only in the unrefereed Lean submission [Ren26], which I could not compile. I checked directly only n \u2264 2: for n \u2264 1 every node set minimises; for n = 2, L_x = 1 on [x_1,x_2] and \u039b(x) = max(1, 1+2(x_1+1)/(x_2-x_1), 1+2(1-x_2)/(x_2-x_1)), so \u039b(x) \u2265 1 with equality iff x = (-1,1), which is exactly the answer set. Missing: a rigorous proof that for n \u2265 3 the minimisers are exactly the equioscillating node sets with controlled endpoint values.",
+  "job": "history-r0270-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "8f87cc59f5923c3cb68fcce38fb975f1d5fe2bbe252cdf7b09d19b347bea81a5"
+}

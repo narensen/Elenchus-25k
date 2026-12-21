@@ -1,0 +1,13 @@
+{
+  "id": "69d3270546ce4f234ce830d5",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/704.lean#L101",
+  "status": "unresolved",
+  "statement": "Let G_n be the unit-distance graph on R^n (x adjacent to y iff |x-y| = 1). For every real epsilon > 0, for all sufficiently large n, and for every k in N: if G_n is k-colourable then (1 - epsilon) * 1.2^n <= k. Equivalently chi(G_n) >= (1 - o(1)) * 1.2^n, i.e. chi(G_n)^{1/n} >= 1.2 - o(1). This is the Frankl-Wilson lower bound; it is weaker than the Raigorodskii (1.239) and Davies (2) lower bounds stated elsewhere in the same file, and is a lower-bound statement only.",
+  "evidence": "Read the assigned source (pinned FormalConjectures/ErdosProblems/704.lean, sha256 b66c1fed...), lines 97-106: the docstring says Frankl and Wilson [FrWi81] proved chi(G_n) >= (1+o(1))1.2^n, and the Lean statement is the epsilon-version above. Fetched https://www.erdosproblems.com/704, which states the same inequality and attributes it to [FrWi81]. No cached copy of [FrWi81] existed in research/history_night/r0555/references/history-r0555-1 and I did not inspect that paper.",
+  "gap": "The exact constant 1.2 comes from an optimization inside Frankl-Wilson [FrWi81] (Intersection theorems with geometric consequences, Combinatorica 1 (1981) 357-368), which I cannot inspect and could not reconstruct. The argument I can verify (the residue-class linear algebra method on the family of all (2p-1)-subsets of [4p-1], with the graph at distance sqrt(2p)) gives only chi(G_{4p-1}) >= C(4p-1,2p-1)/sum_{i=0}^{p-1}C(4p-1,i) = (2^{1-H(1/4)} + o(1))^{4p-1} = (1.1398...+o(1))^{4p-1}. Since 1.1398 < 1.2, that argument does not prove the formal statement, and no inspected source contains the 1.2 proof. Missing: the full Frankl-Wilson construction and its constant optimization, or an authoritative exposition reproducing them.",
+  "job": "history-r0555-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b66c1fed04ba1f4d60f2b955b8cd30b7db9d4fd19a3423d2b8ee95b9df2cecda"
+}

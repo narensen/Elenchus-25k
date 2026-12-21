@@ -1,0 +1,13 @@
+{
+  "id": "89c3bfe1f371f78f9d12f674",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/6a.lean#L82",
+  "status": "unresolved",
+  "statement": "Let T \u2286 \u211d consist of the reals c such that for every finite family A of finite subsets of \u2115 with A \u2260 {\u2205} and (X \u2208 A and Y \u2208 A \u21d2 X \u222a Y \u2208 A) there is i \u2208 \u2115 with c\u00b7|A| \u2264 |{x \u2208 A : i \u2208 x}|, and let C6a := sup T. Then 0.38271 \u2264 C6a (equivalently 38271/100000 \u2264 C6a).",
+  "evidence": "Read research/history_night/r0285/source.lean lines 81-84: declaration c6a_lower_bound : 0.38271 \u2264 C6a, tagged @[category research solved, AMS 5], body `sorry`, docstring attributing it to Liu [L2023]; the manifest has no proof_links. Fetched and read the arXiv abstract of Liu, arXiv:2306.08824: the approach uses conditionally i.i.d. coupling and finite-dimensional optimization, and the abstract says that under numerically verified hypotheses the lower bound can be improved to approximately 0.38271, a number defined as the solution of an analytic equation, with a basic instance coming from a numerically solved 9-dimensional optimization. I did not read the full paper and did not check any numerical step. The claim strengthens c6a_lower_bound_intermediate (0.38234) and c6a_lower_bound_first; the open question c6a_lower_bound_improved asks whether 0.38272 < C6a.",
+  "gap": "Missing evidence: a rigorous, personally checked proof of 0.38271 \u2264 C6a. Liu's own abstract establishes the constant only 'under numerically verified hypotheses' for a 9-dimensional optimization plus an analytic equation, so the inequality depends on numerical verification I did not perform and cannot reproduce without computation. The pinned Lean source contains only `sorry`, and I did not inspect the analytic equation defining 0.38271 or the coupling argument. A proof would need the full optimization analysis and its numerical certification from [L2023].",
+  "job": "history-r0285-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "6c7e59410531d8550a808cf503cb2145a015d8f5f74a04d2091fd094b9b6fcd1"
+}

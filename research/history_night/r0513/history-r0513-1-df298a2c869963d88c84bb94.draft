@@ -1,0 +1,13 @@
+{
+  "id": "df298a2c869963d88c84bb94",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L130",
+  "status": "proof_draft",
+  "statement": "For every finite set V and all simple graphs G₁, G₂ on V: if the maximum degree of G₂ is 0 (Δ(G₂) = 0), then G₁ and G₂ pack, i.e. there is a permutation σ of V such that for all u, v ∈ V, G₁.Adj u v implies ¬G₂.Adj (σ u) (σ v). In fact the identity permutation already works.",
+  "evidence": "Read research/history_night/r0513/source.lean lines 120–138 and the manifest row (source sha256 84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e). The pinned source contains a complete proof of this declaration (no sorry): it takes the identity permutation and refutes any G₂-edge uv via 1 ≤ card(neighborFinset u) = degree u ≤ maxDegree G₂ = 0. I checked this argument by hand; I did not run Lean.",
+  "locator": "research/history_night/r0513/source.lean, lines 130–138, declaration BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.edgeless (upstream https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L130); the proof is complete in the pinned source, and I reproduce and check it below.",
+  "argument": "Assume Δ(G₂) = 0. Claim: G₂ has no edge. Indeed, if u and v were adjacent in G₂, then v ∈ N_{G₂}(u), so 1 ≤ |N_{G₂}(u)| = deg_{G₂}(u) ≤ Δ(G₂) = 0, a contradiction. Now let σ be the identity permutation of V (any permutation works). For u, v ∈ V with G₁.Adj u v we have ¬G₂.Adj u v because G₂ has no edges at all. Hence Packs G₁ G₂ holds. (If V is empty the statement is vacuous.)",
+  "method": "Direct argument: Δ(G₂) = 0 forces G₂ to be edgeless, and then the identity placement is a packing.",
+  "hypotheses": "The only hypothesis used is Δ(G₂) = 0; G₁ is arbitrary and its maximum degree plays no role. V is finite so that the maximum degree and permutations of V exist. No relation between the two graphs is needed.",
+  "intuition": "Packing only forbids putting G₁-edges on G₂-edges; a graph of maximum degree 0 has no edges, so every placement of G₁ is safe. This is the extreme case Δ₂ = 0 of the BEC inequality, where (Δ₁+1)(0+1) ≤ n+1 is automatic for Δ₁ ≤ n.",
+  "exercise": "Derived exercise (not from a source). Show that for a finite graph G the condition Δ(G) = 0 is equivalent to G being edgeless, so the hypothesis of this theorem is exactly 'G₂ has no edges'. Solution: if G has an edge uv then deg(u) ≥ 1 hence Δ(G) ≥ 1; conversely if Δ(G) ≥ 1 some vertex has a neighbour, which yields an edge."
+}

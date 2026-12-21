@@ -1,0 +1,18 @@
+{
+  "id": "cda0ac7794df3b5f7d4ec85b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L60",
+  "status": "proof_draft",
+  "statement": "Let H be a complex normed space (NormedAddCommGroup H, Module \u2102 H, NormedSpace \u2102 H). If H is finite-dimensional over \u2102 and 2 \u2264 Module.rank \u2102 H, then every bounded \u2102-linear operator T : H \u2192L[\u2102] H has a nontrivial closed invariant subspace: there is a \u2102-submodule W of H with W \u2260 \u22a5, W \u2260 \u22a4, W closed in H, and W.map T.toLinearMap \u2264 W (equivalently Nonempty (ClosedInvariantSubspace T)).",
+  "evidence": "Read the pinned source research/history_night/r0258/source.lean (FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean; manifest sha256 dd04f38b5228488965429e30f85f837b433955adbeb948d2d45253646c434772): declaration Invariant_subspace_problem_finite_dimensional at line 60 has a complete proof at lines 63-86 with no sorry. I did not run Lean.",
+  "locator": "FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, declaration Invariant_subspace_problem_finite_dimensional, lines 60-86 (proof lines 63-86), pinned at commit c22ff4f3 in the assigned manifest.",
+  "argument": "Because \u2102 is algebraically closed and H is finite-dimensional over \u2102, the \u2102-linear endomorphism underlying T has an eigenvalue c (Module.End.exists_eigenvalue), with an eigenvector v \u2260 0 (exists_hasEigenvector). Let W = span_\u2102 {v}. Then W \u2260 \u22a5 since v \u2260 0, and W \u2260 \u22a4 since finrank W = 1 (finrank_span_singleton) while 2 \u2264 rank H = finrank H. W is closed because it is finite-dimensional in a normed space (Submodule.closed_of_finiteDimensional). Finally T v = c \u2022 v \u2208 W, so T(W) \u2286 W. Hence W is a nontrivial closed T-invariant subspace.",
+  "method": "Existence of an eigenvalue for an endomorphism of a finite-dimensional vector space over an algebraically closed field, then take the eigenline; finite-dimensional subspaces of a normed space are automatically closed.",
+  "hypotheses": "FiniteDimensional \u2102 H is what yields an eigenvalue (via rank = finrank it also yields finrank H \u2265 2). The bound 2 \u2264 Module.rank \u2102 H gives both Nontrivial H and properness of the 1-dimensional eigenline. NormedSpace \u2102 H makes the eigenline closed: the source docstring notes that with a bare Module \u2102 H structure unrelated to the norm, finite-dimensional subspaces need not be closed and the statement fails already in complex dimension 2. Boundedness of T is part of the type H \u2192L[\u2102] H.",
+  "intuition": "Over an algebraically closed field every finite-dimensional operator has an eigenvector; the line through it is the smallest invariant subspace, and when the ambient dimension is at least 2 that line is neither zero nor everything.",
+  "exercise": "Derived exercise (not from the source): show the hypothesis 2 \u2264 Module.rank \u2102 H is sharp. Solution: if rank H \u2264 1, the only \u2102-subspaces of H are \u22a5 and \u22a4, both excluded by ne_bot and ne_top, so ClosedInvariantSubspace T is empty for every T; no weaker lower bound can make the theorem true.",
+  "job": "history-r0258-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "dd04f38b5228488965429e30f85f837b433955adbeb948d2d45253646c434772"
+}
