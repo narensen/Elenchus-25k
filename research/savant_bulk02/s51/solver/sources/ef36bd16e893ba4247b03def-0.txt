@@ -1,0 +1,19 @@
+ID: ef36bd16e893ba4247b03def-0
+Source: Mathlib/Tactic/ComputeAsymptotics/Multiseries/Basic.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Locators:
+- Basic.lean:235 `theorem monomialRpow_approximates {basis : Basis} {n : Fin (List.length basis)} {r : ℝ} (h_basis : WellFormedBasis basis) : (monomialRpow basis n r).Approximates`
+- Basic.hd uses `WellFormedBasis.tail` and `WellFormedBasis.tail_pow_majorized_head`
+- Defs.lean:822 `coinductive Approximates : {basis : Basis} → (ms : MultiseriesExpansion basis) → Prop`
+- Defs.lean:876 `Approximates.elim_cons` (extracts `Majorized f basis_hd exp`)
+- Majorized.lean:37 `def Majorized (f b : ℝ → ℝ) (exp : ℝ) : Prop := ∀ exp' > exp, f =o[atTop] (b ^ exp')`
+- Majorized.lean:53 `Majorized.self (h : Tendsto f atTop atTop) : Majorized (f ^ exp) f exp`
+- Asymptotics/Arith.lean:342 `isLittleO_zero_right_iff : (f =o[l] fun _ => 0) ↔ f =ᶠ[l] 0`
+- Basis.lean:38 `def WellFormedBasis (basis : Basis) : Prop := basis.Pairwise (...) ∧ ∀ f ∈ basis, Tendsto f atTop atTop`
+
+Deleted premise: `h_basis : WellFormedBasis basis`.
+Counterexample:
+- basis := [fun _ : ℝ => 0], n := ⟨0, by simp⟩, r := 0.
+- monomialRpow [0] 0 0 = mk (cons 0 one nil) ((fun _ => 0)^0) = mk (cons 0 one nil) 1.
+- If Approximates held, elim_cons gives Majorized 1 (fun _ => 0) 0.
+- Take exp' = 1 > 0. Then (fun _ => 0)^1 = 0, so 1 =o[atTop] 0, which forces (fun _ => 1) =ᶠ[atTop] 0, impossible.
+- WellFormedBasis [0] fails because the constant zero function does not tend to atTop.

@@ -1,0 +1,40 @@
+d1751e964a99aae18b1a30d0-0  (shard s46, solver, draft only)
+
+SOURCE
+- Declaration: sub_mem_posTangentConeAt_of_segment_subset
+- File: Mathlib/Analysis/Calculus/LocalExtr/Basic.lean:84
+- Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Signature: theorem sub_mem_posTangentConeAt_of_segment_subset
+    (h : segment ℝ x y ⊆ s) : y - x ∈ posTangentConeAt s x
+  with {E : Type u} [NormedAddCommGroup E] [NormedSpace ℝ E] {s : Set E} {x y : E}
+- Dropped premise: h : segment ℝ x y ⊆ s
+
+DEFINITIONS INSPECTED
+- posTangentConeAt s x := tangentConeAt NNReal s x
+  (Mathlib/Analysis/Calculus/TangentCone/Defs.lean:135).
+- tangentConeAt s x := {y | ClusterPt y ((⊤ : Filter R) • 𝓝[(x + ·) ⁻¹' s] 0)}
+  (Defs.lean:69); ClusterPt x F := NeBot (𝓝 x ⊓ F).
+- The source proof goes through openSegment: x + t • (y - x) ∈ s for t ∈ (0, 1) gives
+  frequently-membership, hence the cone membership
+  (sub_mem_posTangentConeAt_of_openSegment_subset, Real.lean:38).
+
+WHY THE MUTATION IS FALSE
+- For s = ∅, (x + ·) ⁻¹' ∅ = ∅, so 𝓝[∅] 0 = ⊥, (⊤ : Filter NNReal) • ⊥ = ⊥ and
+  ClusterPt y ⊥ is false (𝓝 y ⊓ ⊥ = ⊥ is not NeBot).
+- Hence posTangentConeAt ∅ x = ∅ and y - x ∉ posTangentConeAt ∅ x for x = y = 0,
+  although segment ℝ 0 0 = {0} is not a subset of ∅.
+
+COUNTEREXAMPLE USED IN CODE
+- E = ULift.{u} ℝ (NormedAddCommGroup and NormedSpace ℝ instances are inherited),
+  s = ∅, x = y = 0. The universe u of the target is preserved by ULift.
+- joint: ∃ (E : Type u) (_ : NormedAddCommGroup E) (_ : NormedSpace ℝ E) (s : Set E)
+  (x y : E), ¬ (segment ℝ x y ⊆ s) ∧ y - x ∉ posTangentConeAt s x,
+  witnessed by the same data (0 ∈ segment ℝ 0 0 but 0 ∉ ∅).
+
+LOCAL CHECKS
+- Compiled in ~/ElenchusPilot under Lean 4.37.1 + pinned Mathlib, lean lock 2.
+- Replay-style meta check against the installed declaration (drop binder h,
+  isDefEq with mkNot expected): passed.
+- #print axioms claim / joint: [propext, Classical.choice, Quot.sound].
+- Verdict: BROKEN.

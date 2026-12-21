@@ -1,0 +1,6 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Basic/ENNReal/BigOperators.lean
+Checked declarations/lines:
+- WithTop.sum_eq_top and sum_lt_top, BigOperators.lean lines 92-105
+- ENNReal.lt_top_of_sum_ne_top, lines 99-102 (mutated source)
+Notes: ENNReal is ℝ≥0∞. With s = Finset.univ on ULift Unit, f = constant ⊤, a = the unique element, retain a ∈ s and refute f a < ⊤ while the dropped sum finiteness statement ∑ x∈s, f x ≠ ⊤ is also false because ∑ = ⊤.

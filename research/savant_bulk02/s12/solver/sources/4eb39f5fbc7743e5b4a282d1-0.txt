@@ -1,0 +1,27 @@
+ID: 4eb39f5fbc7743e5b4a282d1-0
+mutation: premise deletion
+dropped: h : ∀ (i₁ i₂ i₃ : I) (hi : i₁ + i₂ + i₃ = j),
+  ιTensorObj₃ X₁ X₂ X₃ i₁ i₂ i₃ j hi ≫ f = ιTensorObj₃ X₁ X₂ X₃ i₁ i₂ i₃ j hi ≫ g
+source: Mathlib/CategoryTheory/GradedObject/Monoidal.lean:225-234
+local_name: CategoryTheory.GradedObject.Monoidal.tensorObj₃_ext
+signature: lemma tensorObj₃_ext {j : I} {A : C} (f g : tensorObj X₁ (tensorObj X₂ X₃) j ⟶ A)
+    [H : HasGoodTensorTensor₂₃ X₁ X₂ X₃]
+    (h : ∀ (i₁ i₂ i₃ : I) (hi : i₁ + i₂ + i₃ = j),
+      ιTensorObj₃ X₁ X₂ X₃ i₁ i₂ i₃ j hi ≫ f = ιTensorObj₃ X₁ X₂ X₃ i₁ i₂ i₃ j hi ≫ g) :
+      f = g
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Mathlib v4.37.1)
+source_path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/CategoryTheory/GradedObject/Monoidal.lean
+proof_dependency: same file, mapBifunctorBifunctor₂₃MapObj_ext (Trifunctor.lean:592)
+  uses the colimit cocone isColimitCofan₃MapBifunctorBifunctor₂₃MapObj for H.
+counterexample: one-object monoidal category C = PUnit with Hom = ULift.{v_1} ℚ under
+  multiplication (commutative monoid), tensor = scalar multiplication; index I = PUnit;
+  X₁ = X₂ = X₃ = constant graded object at the unique object; j = A = default;
+  f = ULift.up 1, g = ULift.up 0.
+  - HasTensor instances exist because every coproduct is over a singleton index and is
+    the unique object itself (explicit Cofan built in the code).
+  - HasGoodTensorTensor₂₃ holds because curried tensor is the identity on the unique object.
+  - conclusion f = g is false since 1 ≠ 0 in ℚ.
+  - dropped premise is false: it would give ι ≫ 1 = ι ≫ 0; the ext lemma for the
+    colimit cofan (H) turns this into f = g, contradicting f ≠ g.
+notes: BROKEN; both claim (negation of the mutated target) and joint (existential witness
+  with retained assumptions, false conclusion, false dropped premise) are in the code.

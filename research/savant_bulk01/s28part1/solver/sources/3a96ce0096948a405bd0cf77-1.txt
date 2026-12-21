@@ -1,0 +1,20 @@
+ID: 3a96ce0096948a405bd0cf77-1
+Source: Mathlib/MeasureTheory/Function/LpSeminorm/LpNorm.lean:191
+Declaration: MeasureTheory.lpNorm_le_lpNorm_add_lpNorm_sub'
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Definitions inspected:
+- MeasureTheory.lpNorm (Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean:198):
+  lpNorm f p μ = (eLpNorm f p μ).toReal
+- MeasureTheory.eLpNorm, eLpNorm_const, eLpNorm_indicator_const
+  (Mathlib/MeasureTheory/Function/LpSeminorm/Basic.lean, Indicator.lean)
+- MeasureTheory.MemLp (Defs.lean:310), memLp_iff_eLpNorm_of_isFiniteMeasure
+
+Counterexample used:
+- α = Bool with counting measure (ULift Bool in claim), E = ℝ (ULift ℝ in claim),
+  p = 1/2, f = constant 1, g = indicator {true} 1.
+- eLpNorm f = (2)^2 = 4, eLpNorm g = 1^2 = 1, eLpNorm (f - g) = 1^2 = 1.
+- MemLp g holds since eLpNorm g = 1 < ∞.
+- The claimed inequality would read 4 ≤ 1 + 1, which is false; 1 ≤ 1/2 also fails.
+No external source needed beyond the pinned Mathlib definitions above.

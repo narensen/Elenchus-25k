@@ -1,0 +1,8 @@
+ID: 29caaa071ba22abe4b6fc5e0-1
+Source: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean:324
+Decl: InnerProductSpace.gramSchmidtOrthonormalBasis_apply_of_orthogonal
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hi : f i ≠ 0 (premise deletion)
+Target fragment: {f : ι → E} (hf : Pairwise fun i j => ⟪f i, f j⟫ = 0) {i : ι} : gramSchmidtOrthonormalBasis h f i = (‖f i‖⁻¹ : 𝕜) • f i
+Verdict: UNSOLVED
+Reason: When f i = 0 the Gram-Schmidt vector is zero, but the orthonormal basis is a choice extension and its value at i is not computable from the API; neither a proof nor a refutation is certifiable in budget.

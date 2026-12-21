@@ -1,0 +1,11 @@
+ID 6500707d8614663b3c3132a6-2
+Source LinearMap.IsReflective.reflective_reflection
+Path Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean:96
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hy : IsReflective B y
+Verdict BROKEN
+Witness R = M = Z, B(x,y) = x*y, x = 1, y = 0
+Reason B(1,1) = 1 is regular so x = 1 is reflective; reflection in its coroot sends y = 0 to 0; but B(0,0) = 0 is not regular in Z, so 0 is not reflective.
+Definitions inspected LinearMap.IsReflective (LinearAlgebra/RootSystem/OfBilinear.lean), IsReflective.coroot, IsReflective.coroot_apply_self, IsReflective.isOrthogonal_reflection, Module.reflection (LinearAlgebra/Reflection.lean), IsRegular (Algebra/Regular/Defs.lean).
+Local checks Lean counterexample compiled (claim at universes u_1 u_2 via ULift, joint at Type 0).
+Note The raw target prints the reflection argument as an ellipsis; explicit_target spells it out as (Module.reflection (IsReflective.coroot_apply_self B hx)).

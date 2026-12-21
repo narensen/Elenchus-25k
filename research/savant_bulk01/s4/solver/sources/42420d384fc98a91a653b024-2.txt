@@ -1,0 +1,9 @@
+id: 42420d384fc98a91a653b024-2
+source_id: 42420d384fc98a91a653b024
+declaration: isCoatom_stabilizer
+source: Mathlib/GroupTheory/Perm/MaximalSubgroups.lean:395
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hα : Nat.card α ≠ 2 * s.ncard
+verdict: UNSOLVED
+reason: Refutation identified but not formalized within budget: for alpha = Fin 4 and s = {0,1} (so Nat.card alpha = 2 * s.ncard), the set stabilizer is S2 x S2, which lies strictly below the subgroup preserving the pair {s, s^c} (a copy of S2 wr S2), itself proper in S4. Hence IsCoatom fails. Proving the strict chain and the intermediate subgroup in Lean needs the SetLike.isCoatom_iff characterization and several concrete membership computations; not completed in the item budget.

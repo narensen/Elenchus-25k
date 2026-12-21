@@ -1,0 +1,16 @@
+{
+  "1a4604d259bd9b516042026a": {
+    "path": "FormalConjectures/Wikipedia/Mersenne.lean",
+    "line": 258,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mersenne.lean#L258",
+    "name": "rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1a4604d259bd9b516042026a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mersenne.lean",
+    "source_sha256": "4c2af664cbf3b695d4b1e13527ccfc16e1779f19be3e57307d21a9fcc90ba722",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0922/1a4604d259bd9b516042026a.json"
+  }
+}

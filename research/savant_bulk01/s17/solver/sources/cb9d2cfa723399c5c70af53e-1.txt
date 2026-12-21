@@ -1,0 +1,13 @@
+ID: cb9d2cfa723399c5c70af53e-1
+Source: Mathlib/Data/Finset/Max.lean:104
+Local name: notMem_of_max_lt
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₂ : s.max = ↑b
+Retained hypothesis: h₁ : b < a
+Verdict: BROKEN
+Witness: α = ℕ, s = {5}, a = 5, b = 0.
+  - 0 < 5.
+  - 5 ∈ {5}.
+  - s.max = 5 ≠ 0.
+Lean check: /tmp/opencode/s17/r35.lean compiled with core Lean 4.37.1 + Mathlib.

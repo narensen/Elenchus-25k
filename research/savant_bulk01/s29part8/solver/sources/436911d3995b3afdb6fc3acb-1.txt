@@ -1,0 +1,19 @@
+Source: Mathlib/Algebra/Polynomial/Eval/Degree.lean:234
+Declaration: Polynomial.isUnit_of_isUnit_leadingCoeff_of_isUnit_map
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma isUnit_of_isUnit_leadingCoeff_of_isUnit_map (hf : IsUnit f.leadingCoeff)
+    (H : IsUnit (map φ f)) : IsUnit f
+  with variables {R : Type u} {S : Type v} [Semiring R] [CommRing S] [IsDomain S] (φ : R →+* S)
+Dropped hypothesis: H : IsUnit (map φ f)
+Installed declaration (same revision, verified in ~/ElenchusPilot):
+  Polynomial.isUnit_of_isUnit_leadingCoeff_of_isUnit_map {R : Type u} {S : Type v} [Semiring R]
+    [CommRing S] [IsDomain S] (φ : R →+* S) {f : Polynomial R} (hf : IsUnit f.leadingCoeff)
+    (H : IsUnit (map φ f)) : IsUnit f
+Counterexample: R = ULift.{u} ℚ, S = ULift.{v} ℚ, φ = ULift.ringEquiv.symm.toRingHom.comp
+  ULift.ringEquiv.toRingHom, f = Polynomial.X. Then f.leadingCoeff = 1 is a unit, yet f = X is
+  not a unit, and map φ X = X is not a unit either.
+Facts used: Polynomial.leadingCoeff_X, Polynomial.map_X, Polynomial.not_isUnit_X
+  (Polynomial.not_isUnit_X {R : Type u} [Semiring R] [Nontrivial R] : ¬ IsUnit X),
+  ULift.ringEquiv : ULift R ≃+* R (Mathlib/Data/ULift or Algebra/Ring/ULift).
+Dependency audit: not_isUnit_X is proved from the coefficient/evaluation structure of X and does not
+  reference isUnit_of_isUnit_leadingCoeff_of_isUnit_map; ULift.ringEquiv is the standard ring equivalence.

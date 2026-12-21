@@ -1,0 +1,27 @@
+ID: 1ac4a968bc05f9b0a202a319-mpr
+Mutation: iff_direction, direction mpr (IsLUB union -> IsLUB range)
+Source declaration: isLUB_iUnion_iff_of_isLUB
+Source locator: Mathlib/Order/Bounds/Lattice.lean:39 (checked out in ~/ElenchusPilot/.lake/packages/mathlib)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Domain: Order
+Verdict: PROVEN
+
+Relevant definitions and lemmas inspected at the installed revision:
+- IsLUB / IsLeast: Mathlib/Order/Bounds/Defs.lean lines 52-59
+  (IsLUB s a = IsLeast (upperBounds s) a; upperBounds s = {x | ∀ b ∈ s, b ≤ x}).
+- upperBounds_iUnion: Mathlib/Order/Bounds/Lattice.lean line 31.
+- isLUB_congr: Mathlib/Order/Bounds/Basic.lean.
+- Set.range_eq_iUnion and Set.upperBounds_singleton: Mathlib/Data/Set/Lattice.lean.
+- The source proof: `refine isLUB_congr ?_; simp_rw [range_eq_iUnion, upperBounds_iUnion,
+  upperBounds_singleton, (hs _).upperBounds_eq]`.
+
+Notes:
+- The mpr direction is a genuine implication: from IsLUB (⋃ i, s i) c and hs derive IsLUB (Set.range u) c.
+- Both halves use the minimality in hs; no premise is dropped (direction task).
+- Universe polymorphism preserved: α : Type u_1, ι : Sort u_2 (a Sort, not Type).
+- Local check: flock /tmp/elen-lean-2 lake env lean on the exact claim compiled (only an
+  unused-variable linter warning for the Preorder instance).
+- scripts/replay_mathlib.py and scripts/prompt_replay.py run on a one-row temp shard: see
+  HANDOFF-style local logs; both ok=true.

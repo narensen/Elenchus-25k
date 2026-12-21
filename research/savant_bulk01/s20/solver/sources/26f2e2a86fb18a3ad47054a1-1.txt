@@ -1,0 +1,4 @@
+source: Mathlib/Topology/ExtendFrom.lean:59 continuousOn_extendFrom
+dropped: hf : forall x in B, exists y, Tendsto f (nhdsWithin x A) (nhds y)
+target: [RegularSpace Y] {f : X -> Y} {A B : Set X} (hB : B subset closure A) : ContinuousOn (extendFrom A f) B
+disposition: UNSOLVED. Concrete failure on R (A = Ioi 0, f x = x^-1, B = Ici 0) is proven locally, but target is universe-polymorphic in X and Y; ULift transfer uncompleted in budget.

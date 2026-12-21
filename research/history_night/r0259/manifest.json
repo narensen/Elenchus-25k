@@ -1,0 +1,16 @@
+{
+  "998b5af88123a536438b3bb1": {
+    "path": "FormalConjectures/OEIS/34693.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/34693.lean#L72",
+    "name": "exists_k_best_possible",
+    "category": "solved",
+    "proof_links": [],
+    "id": "998b5af88123a536438b3bb1",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/34693.lean",
+    "source_sha256": "fa66bdbfe51c39051d2be4b1a20bda883dcb79fc0839cc93c485a270ae38ec03",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0259/998b5af88123a536438b3bb1.json"
+  }
+}

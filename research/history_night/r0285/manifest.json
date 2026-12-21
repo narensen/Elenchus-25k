@@ -1,0 +1,58 @@
+{
+  "38e60fb220fd73e4d02ce040": {
+    "path": "FormalConjectures/OptimizationConstants/6a.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/6a.lean#L61",
+    "name": "c6a_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "38e60fb220fd73e4d02ce040",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/6a.lean",
+    "source_sha256": "6c7e59410531d8550a808cf503cb2145a015d8f5f74a04d2091fd094b9b6fcd1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0285/38e60fb220fd73e4d02ce040.json"
+  },
+  "d6e3d19e469c2cebfdc0f3b0": {
+    "path": "FormalConjectures/OptimizationConstants/6a.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/6a.lean#L72",
+    "name": "c6a_lower_bound_first",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d6e3d19e469c2cebfdc0f3b0",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/6a.lean",
+    "source_sha256": "6c7e59410531d8550a808cf503cb2145a015d8f5f74a04d2091fd094b9b6fcd1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0285/d6e3d19e469c2cebfdc0f3b0.json"
+  },
+  "923510a3ab2bc32649723c7b": {
+    "path": "FormalConjectures/OptimizationConstants/6a.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/6a.lean#L77",
+    "name": "c6a_lower_bound_intermediate",
+    "category": "solved",
+    "proof_links": [],
+    "id": "923510a3ab2bc32649723c7b",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/6a.lean",
+    "source_sha256": "6c7e59410531d8550a808cf503cb2145a015d8f5f74a04d2091fd094b9b6fcd1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0285/923510a3ab2bc32649723c7b.json"
+  },
+  "89c3bfe1f371f78f9d12f674": {
+    "path": "FormalConjectures/OptimizationConstants/6a.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/6a.lean#L82",
+    "name": "c6a_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "89c3bfe1f371f78f9d12f674",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/6a.lean",
+    "source_sha256": "6c7e59410531d8550a808cf503cb2145a015d8f5f74a04d2091fd094b9b6fcd1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0285/89c3bfe1f371f78f9d12f674.json"
+  }
+}

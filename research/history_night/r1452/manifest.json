@@ -1,0 +1,32 @@
+{
+  "89fada4ba9a99943d6d7f8c5": {
+    "path": "FormalConjectures/ErdosProblems/94.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/94.lean#L53",
+    "name": "erdos_94",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos94.lean"
+    ],
+    "id": "89fada4ba9a99943d6d7f8c5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/94.lean",
+    "source_sha256": "736e9919ecb8e97a94dfcd19d1337ebd991d7d4cb28baf2a5bac46f52b3b9d42",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1452/89fada4ba9a99943d6d7f8c5.json"
+  },
+  "21946068cd358304f626c587": {
+    "path": "FormalConjectures/ErdosProblems/94.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/94.lean#L71",
+    "name": "erdos_94.variants.no_three_on_a_line",
+    "category": "solved",
+    "proof_links": [],
+    "id": "21946068cd358304f626c587",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/94.lean",
+    "source_sha256": "736e9919ecb8e97a94dfcd19d1337ebd991d7d4cb28baf2a5bac46f52b3b9d42",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1452/21946068cd358304f626c587.json"
+  }
+}

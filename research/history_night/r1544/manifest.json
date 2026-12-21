@@ -1,0 +1,32 @@
+{
+  "949613eb1ba5a1d50aad072b": {
+    "path": "FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean#L71",
+    "name": "gyarfas_sumner_conjecture.variants.path",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052"
+    ],
+    "id": "949613eb1ba5a1d50aad072b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean",
+    "source_sha256": "42706843e3dc6ee3d9b26c49b9407c61a3668ca311f38b5fbde8312c53b6cce5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1544/949613eb1ba5a1d50aad072b.json"
+  },
+  "8c2922b5908925233466ba27": {
+    "path": "FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean#L86",
+    "name": "gyarfas_sumner_conjecture.variants.radius_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8c2922b5908925233466ba27",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean",
+    "source_sha256": "42706843e3dc6ee3d9b26c49b9407c61a3668ca311f38b5fbde8312c53b6cce5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1544/8c2922b5908925233466ba27.json"
+  }
+}

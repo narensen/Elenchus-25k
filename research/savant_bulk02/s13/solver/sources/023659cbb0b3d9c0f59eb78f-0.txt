@@ -1,0 +1,14 @@
+id: 023659cbb0b3d9c0f59eb78f-0
+source id: 023659cbb0b3d9c0f59eb78f
+Mathlib path: Mathlib/Dynamics/OmegaLimit.lean line 338 declaration omegaLimit_omegaLimit
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain leanprover/lean4:v4.37.1
+installed file: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Dynamics/OmegaLimit.lean
+installed signature: theorem omegaLimit_omegaLimit (hf : ∀ t, Tendsto (t + ·) f f) : ω f ϕ (ω f ϕ s) ⊆ ω f ϕ s
+mutation: premise deletion  drop=['hf', '∀ t, Tendsto (t + ·) f f']
+deleted premise: hf : ∀ t, Filter.Tendsto (fun x => t + x) f f
+counterexample: τ = α = ULift ℤ with the discrete topology, f = Filter.principal {1,2},
+ϕ t x = t + x, s = {0}. Then ω f ϕ s = {1,2} and ω f ϕ (ω f ϕ s) = {2,3,4}, so
+ω(ω(s)) ⊄ ω(s) (3 escapes). The deleted premise fails at t = 1 because 1 + {1,2} = {2,3}
+is not contained in {1,2}.
+omegaLimit definition: Mathlib/Dynamics/OmegaLimit.lean line 52, omegaLimit f ϕ s = ⋂ u ∈ f, closure (image2 ϕ u s).

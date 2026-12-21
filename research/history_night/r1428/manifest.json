@@ -1,0 +1,18 @@
+{
+  "dd0fcf52b78b889dcf2e3479": {
+    "path": "FormalConjectures/OEIS/108.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/108.lean#L85",
+    "name": "catalanReciprocalSum_fracPart_inj",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/108.wip.lean#L255"
+    ],
+    "id": "dd0fcf52b78b889dcf2e3479",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/108.lean",
+    "source_sha256": "33d75245f6410541c49ac83c13d412a2b45db10b6e11dc5bd2142170c0dfef72",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1428/dd0fcf52b78b889dcf2e3479.json"
+  }
+}

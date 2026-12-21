@@ -1,0 +1,11 @@
+ID: 41295b5c17b2c91e88c8e6fd-0
+Source: Mathlib/Basic/Nontrivial/Basic.lean, line 25 (revision 3b556f8), local name nontrivial_of_lt
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (Nontrivial.nontrivial_of_lt)
+Scope: premise deletion of h : x < y. Verdict: BROKEN.
+Counterexample: α = PUnit.{u_1+1} (inhabits Type u_1) with its preorder, x = y = PUnit.unit.
+  ¬ Nontrivial PUnit: a supposed pair a b with a ≠ b is refuted by Subsingleton.elim a b.
+  ¬ (x < y): lt_irrefl _.
+Retained assumptions: [Preorder α] only.
+Facts used: Subsingleton.elim, lt_irrefl.
+Independent compile: yes, Lean 4.37.1 + Mathlib 58f6e1ab; #print axioms claim/joint only
+  propext, Classical.choice, Quot.sound.

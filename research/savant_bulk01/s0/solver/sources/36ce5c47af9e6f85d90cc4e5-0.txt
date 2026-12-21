@@ -1,0 +1,9 @@
+ID 36ce5c47af9e6f85d90cc4e5-0
+Source ciSup_mul_le_ciSup_mul_ciSup
+Path Mathlib/Order/ConditionallyCompleteLattice (declaration in pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hf : BddAbove (range f).
+Inspected Real.sSup_def (junk value 0 for unbounded sets) and ciSup_of_not_bddAbove.
+Local counterexample (universes pinned to Type 0 because ULift NNReal lacks the lattice instance):
+α = NNReal, ι = ℕ, f n = n, g n = 1/(n+1). g bounded; f unbounded so ⨆f = 0;
+⨆ n*(1/(n+1)) ≥ 1/2, so the inequality fails.

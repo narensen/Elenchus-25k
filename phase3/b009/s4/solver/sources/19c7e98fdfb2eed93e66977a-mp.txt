@@ -1,0 +1,5 @@
+Source: Mathlib/Algebra/Order/Monovary.lean, line 334 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: monovaryOn_inv₀
+Mutation: iff_direction mp (positivity of f and g on s, MonovaryOn f⁻¹ g⁻¹ s -> MonovaryOn f g s).
+Checked definitions: Mathlib/Order/Monotone/Monovary.lean lines 43-56 define MonovaryOn f g s := ∀ ⦃i⦄ (_ : i∈s) ⦃j⦄ (_ : j∈s), g i < g j → f i ≤ f j. Mathlib/Algebra/Order/Group/PosStrictMono or Order/Field: inv_lt_inv₀, inv_le_inv₀.
+Dependency provenance: proof directly uses inv_lt_inv₀ and inv_le_inv₀ on strictly positive values plus the MonovaryOn definition; it does not invoke monovaryOn_inv₀, monovaryOn_inv_left₀, antivaryOn_inv_right₀ or aliases. Axioms: propext, Classical.choice, Quot.sound.

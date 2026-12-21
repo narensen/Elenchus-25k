@@ -1,0 +1,10 @@
+id: 9c6d91599902439f4363594f-1
+declaration: Finsupp.support_add_single
+source: Mathlib/Algebra/Group/Finsupp.lean:166
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hb', 'b ≠ 0']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: SOLVED
+verdict BROKEN. Witness a = ULift.up (), b = ULift.up 0, f = 0. support (0 + single a 0) = ∅ but cons a ∅ ha = {a}. Both claim and joint compiled in ~/ElenchusPilot.

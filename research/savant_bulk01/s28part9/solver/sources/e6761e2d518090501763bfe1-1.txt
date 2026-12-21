@@ -1,0 +1,20 @@
+ID: e6761e2d518090501763bfe1-1
+Source: private lemma SchwartzMap.seminorm_smulLeft_sub_le
+File: Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean, line 42 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: _private.Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport.0.SchwartzMap.seminorm_smulLeft_sub_le
+Dropped hypothesis: hr : |ε| ≤ 1
+
+Relevant definitions inspected:
+- SchwartzMap.seminorm and le_seminorm: for x, ‖x‖ ^ k * ‖iteratedFDeriv ℝ n f x‖ ≤ f.seminorm 𝕜 k n.
+- SchwartzMap.smulLeftCLM_apply_apply: (smulLeftCLM F φ) f x = φ x • f x.
+- iteratedFDeriv_comp_const_smul: the n-th derivative of x ↦ g (ε • x) is ε^n • (D^n g)(ε • x).
+
+Why hr matters: in the source proof the only use of hr is
+  have : |ε| ^ (i + 1) ≤ |ε| := by grw [pow_succ, pow_le_one₀ (by simp) hr]; simp
+for i ∈ Finset.range n. For n ≥ 2 and |ε| > 1 this inequality is false, and the bound is
+expected to fail. With k = 0, n = 2 and f = g even with g 0 = 1, g'(0) = 0:
+  seminorm 𝕜 0 2 ((g(ε • ·) - 1) • g) ≥ ‖(d²/dx²) ((g(ε x) - 1) g(x))|_{x=0}‖ = ε² |g''(0)|,
+which grows quadratically, while the right-hand side is only linear in |ε| (for exp(-x²) it is
+about 4.2|ε| against 2ε²). Formalizing the required seminorm bounds for a concrete Schwartz
+function was not completed within the 5-minute budget, so no counterexample was formalized.

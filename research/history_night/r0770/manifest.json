@@ -1,0 +1,19 @@
+{
+  "13b16074d4d3826258175f14": {
+    "path": "FormalConjectures/ErdosProblems/689.lean",
+    "line": 43,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/689.lean#L43",
+    "name": "erdos_689",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/54f272582dd71321ab9d458663d675edd3d0a463/erdos-689/Solution.lean#L18",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-20-000002"
+    ],
+    "id": "13b16074d4d3826258175f14",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/689.lean",
+    "source_sha256": "a376b5e60e060adc83253b39c1e4aa6ab2555d12c835cd5710088d8afc8ac74d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0770/13b16074d4d3826258175f14.json"
+  }
+}

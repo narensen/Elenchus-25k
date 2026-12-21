@@ -1,0 +1,4 @@
+source: Mathlib/Analysis/Asymptotics/ExpGrowth.lean:273 expGrowthInf_of_eventually_ge
+dropped: h : eventually (b * u n <= v n) atTop
+target: b != 0 -> expGrowthInf u <= expGrowthInf v
+disposition: BROKEN. u = top, v = 1, b = 1: expGrowthInf top = top, expGrowthInf 1 = 0, top <= 0 false; 1 * top not eventually <= 1.

@@ -1,0 +1,34 @@
+{
+  "a8750d36b7e302b2427be1d3": {
+    "path": "FormalConjectures/OEIS/141057.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/141057.lean#L63",
+    "name": "conjecture1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/epoch-research/LeanOpenProblems-results/blob/f02efd9a8c5fc6a735d2a90c33e24f7278ce0ffc/runs/oeis-full-50usd-ant-j0j0g4uzligm1k41/oeis_a141057_supercongruence_conjecture/Submission/Spec.lean#L955"
+    ],
+    "id": "a8750d36b7e302b2427be1d3",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/141057.lean",
+    "source_sha256": "c5db401b1b3e0d86b3987b9ba5b9c581d002d46462c9c9490bc3816691ec16e5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1126/a8750d36b7e302b2427be1d3.json"
+  },
+  "d5d70c5323936345679f88af": {
+    "path": "FormalConjectures/OEIS/141057.lean",
+    "line": 100,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/141057.lean#L100",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/JENW1N/complete-math-solutions/blob/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23/proofs/BalaA141057Conjecture.lean#L1416"
+    ],
+    "id": "d5d70c5323936345679f88af",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/141057.lean",
+    "source_sha256": "c5db401b1b3e0d86b3987b9ba5b9c581d002d46462c9c9490bc3816691ec16e5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1126/d5d70c5323936345679f88af.json"
+  }
+}

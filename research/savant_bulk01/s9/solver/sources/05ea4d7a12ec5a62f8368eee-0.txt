@@ -1,0 +1,7 @@
+source: Mathlib/Analysis/Complex/BorelCaratheodory.lean:50
+local_name: norm_two_mul_div_one_add_le
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+declaration: _private.Mathlib.Analysis.Complex.BorelCaratheodory.0.Complex.norm_two_mul_div_one_add_le
+drop: ['hM', '0 < M']

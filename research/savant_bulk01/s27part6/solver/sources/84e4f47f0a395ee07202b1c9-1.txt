@@ -1,0 +1,19 @@
+ID: 84e4f47f0a395ee07202b1c9-1
+Source: Submodule.map₂_le_map₂
+File: Mathlib/Algebra/Module/Submodule/Bilinear.lean, line 93 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Submodule.map₂_le_map₂
+Dropped premise hq : q₁ ≤ q₂.
+
+Definitions inspected (same file):
+- Submodule.map₂ and its membership lemmas map₂_le, apply_mem_map₂.
+- map₂_bot_right (line 82): map₂ f p bottom = bottom.
+- The source proof: map₂_le.2 fun m hm n hn => apply_mem_map₂ f (hp hm) (hq hn).
+
+Counterexample: R = M = N = P = Z, f = LinearMap.lsmul Z Z (multiplication), p1 = p2 = top,
+q1 = top, q2 = bottom. The retained hypothesis top <= top holds. But f 1 1 = 1 is in
+map₂ f top top, while map₂ f top bottom = bottom, so map₂ f top top <= map₂ f top bottom fails.
+The dropped hypothesis top <= bottom fails as well.
+
+Universe handling: for arbitrary u_1..u_4 the draft uses ULift at each universe for R, M, N, P
+and the corresponding multiplication bilinear map.

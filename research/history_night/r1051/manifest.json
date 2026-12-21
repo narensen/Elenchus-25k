@@ -1,0 +1,16 @@
+{
+  "e3cd099150dd15582495d752": {
+    "path": "FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L87",
+    "name": "conjecture_1_4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e3cd099150dd15582495d752",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean",
+    "source_sha256": "92657c3bcaf929d15936d4b5524cd6c5bd7add07d9211109025d267332702a96",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1051/e3cd099150dd15582495d752.json"
+  }
+}

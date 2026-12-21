@@ -1,0 +1,9 @@
+Source locator for 0738b62d4946fee2504c81ed-mpr
+- Manifest source_id: 0738b62d4946fee2504c81ed
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/Combinatorics/SimpleGraph/Acyclic.lean lines 380-421:
+    reachable_eq_of_maximal_isAcyclic, maximal_isAcyclic_iff_reachable_eq (installed line 409)
+  - Mathlib/Order/Minimal.lean line 188: exists_gt_of_not_maximal
+- Independent proof of the mpr implication repeats the structural argument from the source proof without calling maximal_isAcyclic_iff_reachable_eq or aliases; uses edgeSet_strict_mono, isAcyclic_iff_forall_isBridge, and isBridge_iff.

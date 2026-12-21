@@ -1,0 +1,30 @@
+{
+  "2cee0fc36067d747dc28a271": {
+    "path": "FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L65",
+    "name": "isDecidable_completeTheory_real_orderedField",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2cee0fc36067d747dc28a271",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean",
+    "source_sha256": "cee8fb2a2eca8d675d78c2735529904ca56a29f6c8ae0bda374db71a0ae808a3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1224/2cee0fc36067d747dc28a271.json"
+  },
+  "6e00a99140c1a0817739a020": {
+    "path": "FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean",
+    "line": 111,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean#L111",
+    "name": "isDecidable_completeTheory_realExp_of_realSchanuelConjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6e00a99140c1a0817739a020",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean",
+    "source_sha256": "cee8fb2a2eca8d675d78c2735529904ca56a29f6c8ae0bda374db71a0ae808a3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1224/6e00a99140c1a0817739a020.json"
+  }
+}

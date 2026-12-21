@@ -1,0 +1,12 @@
+ID: 552d9b54269c10bfefe0b32e-1
+Source: Mathlib/Analysis/Normed/Group/InfiniteSum.lean (summable_finsetProd_of_summable_nonneg)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hfs : Summable f.
+Verdict: BROKEN.
+Witness: ι = ULift ℕ, f = const 1.
+Nonnegative; the finite products are all 1 and Finset (ULift ℕ) is infinite, so not summable;
+f is constant 1 over ULift ℕ, also not summable.
+Uses Finite.of_summable_const (Topology/Algebra/InfiniteSum/Order.lean:582).
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

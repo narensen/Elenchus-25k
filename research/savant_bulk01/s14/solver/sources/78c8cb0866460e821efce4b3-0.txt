@@ -1,0 +1,13 @@
+Source: Mathlib/RingTheory/Polynomial/IsIntegral.lean:45 (local_name isIntegral_coeff_of_factors)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma isIntegral_coeff_of_factors (p : S[X])
+    (hpmon : IsIntegral R p.leadingCoeff) (hp : p.Splits)
+    (hpr : ∀ x, p.IsRoot x → IsIntegral R x) (i : ℕ) : IsIntegral R (p.coeff i)
+Mutation: delete hpmon.
+Notes: hpmon is used to make every factor of p integral (roots plus leading coefficient). A
+constant polynomial p = C c splits with no roots, so the mutation would force every coefficient,
+in particular c, to be integral for arbitrary c: false with R = Z, S = Q, c = 1/2.
+A verified Lean counterexample at arbitrary universes (ULift transport of IsIntegral) was not
+completed within budget.
+Decision: UNSOLVED.

@@ -1,0 +1,9 @@
+id: bd6dc7cfb7d9afb80df8c82b-2
+source: Mathlib/Analysis/Calculus/LHopital.lean:121
+declaration: lhopital_zero_left_on_Ioc
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ["hgg'", "∀ x ∈ Ioo a b, HasDerivAt g (g' x) x"]
+disposition: UNSOLVED. lhopital_zero_left_on_Ioc drops hgg' : ∀ x ∈ Ioo a b, HasDerivAt g (g' x) x. Differentiability of g is used to relate f/g to f'/g' via the mean value theorem; without it the conclusion has no reason to hold. Building an explicit nondifferentiable counterexample was out of budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

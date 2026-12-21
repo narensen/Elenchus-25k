@@ -1,0 +1,60 @@
+{
+  "5d9421a86e2f72b370bc2021": {
+    "path": "FormalConjectures/ErdosProblems/888.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/888.lean#L57",
+    "name": "erdos_888",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/dfe2d78128b493c572cf525b1b8edf4897fb7664/src/latest/ErdosProblems/Erdos888.lean#L47"
+    ],
+    "id": "5d9421a86e2f72b370bc2021",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/888.lean",
+    "source_sha256": "16478741667edc80ec3b4e40b516b70512f3204a639cc6530d7f7d3c29c6d1b8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1414/5d9421a86e2f72b370bc2021.json"
+  },
+  "0693f89ad0c0892a51fdc609": {
+    "path": "FormalConjectures/ErdosProblems/888.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/888.lean#L69",
+    "name": "erdos_888.variants.sarkozy",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0693f89ad0c0892a51fdc609",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/888.lean",
+    "source_sha256": "16478741667edc80ec3b4e40b516b70512f3204a639cc6530d7f7d3c29c6d1b8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1414/0693f89ad0c0892a51fdc609.json"
+  },
+  "19e53a75f1ca648c97d3116b": {
+    "path": "FormalConjectures/ErdosProblems/888.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/888.lean#L78",
+    "name": "erdos_888.variants.primes",
+    "category": "solved",
+    "proof_links": [],
+    "id": "19e53a75f1ca648c97d3116b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/888.lean",
+    "source_sha256": "16478741667edc80ec3b4e40b516b70512f3204a639cc6530d7f7d3c29c6d1b8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1414/19e53a75f1ca648c97d3116b.json"
+  },
+  "6d8da9fda2d51af9aa928803": {
+    "path": "FormalConjectures/ErdosProblems/888.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/888.lean#L88",
+    "name": "erdos_888.variants.semiprimes",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6d8da9fda2d51af9aa928803",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/888.lean",
+    "source_sha256": "16478741667edc80ec3b4e40b516b70512f3204a639cc6530d7f7d3c29c6d1b8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1414/6d8da9fda2d51af9aa928803.json"
+  }
+}

@@ -1,0 +1,8 @@
+Source: Mathlib/Data/Multiset/Fintype.lean:298 Multiset.coe_consEquiv_of_eq_of_eq
+Pinned revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Signature: lemma coe_consEquiv_of_eq_of_eq {v : alpha} (x : v :: m) (hx : (x : alpha) = v)
+  (hx2 : x.2 = m.count v) : consEquiv x = none
+Dropped hypotheses: hx2 : x.2 = m.count v
+Key definitions consulted: Multiset.ToType (Data/Multiset/Fintype.lean:48), Multiset.consEquiv (:252),
+  Multiset.count_cons_self, Multiset.coe_consEquiv_of_eq_of_lt (:303)
+Counterexample: m = {1}, v = 1, x = (1, 0) in 1 :: {1}; x.1 = v but index 0 != count 1 = 1.

@@ -1,0 +1,30 @@
+ID: 0132dd3b130ac8f9664c97bb-2
+Source: Mathlib/MeasureTheory/Function/LpSeminorm/TriangleInequality.lean:32 (manifest line 29)
+Declaration: MeasureTheory.eLpNorm'_add_le
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem eLpNorm'_add_le (hf : AEStronglyMeasurable f μ) (hg : AEStronglyMeasurable g μ)
+    (hq1 : 1 ≤ q) : eLpNorm' (f + g) q μ ≤ eLpNorm' f q μ + eLpNorm' g q μ
+
+Dropped premise: hq1 : 1 ≤ q
+
+Locators consulted:
+- Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean:76:
+  eLpNorm' f q μ = (∫⁻ a, ‖f a‖ₑ ^ q ∂μ) ^ (1 / q)
+- Mathlib/MeasureTheory/Function/LpSeminorm/TriangleInequality.lean:32: the theorem,
+  proved with ENNReal.lintegral_Lp_add_le.
+- Mathlib/MeasureTheory/Function/LpSeminorm/TriangleInequality.lean:40:
+  eLpNorm'_add_le_of_le_one (the correct q ≤ 1 bound).
+
+Counterexample (mathematical):
+α a two-point space with μ = δ_a + δ_b, ε = ULift ℝ, and q = 1/2.
+Take f = 1 at a and 0 at b, g = 0 at a and 1 at b. Then
+- eLpNorm' f (1/2) = (∫ ‖f‖^(1/2))^2 = (1)^2 = 1, and likewise for g;
+- (f + g) is identically 1, so eLpNorm' (f+g) (1/2) = (∫ 1)^2 = 2^2 = 4.
+Thus 4 ≤ 1 + 1 is false, while q = 1/2 violates 1 ≤ q.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

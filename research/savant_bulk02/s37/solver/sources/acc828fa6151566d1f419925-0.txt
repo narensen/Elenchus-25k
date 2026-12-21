@@ -1,0 +1,9 @@
+ID acc828fa6151566d1f419925-0
+Source: Mathlib/Control/Monad/Cont.lean:122 (ContT.ext)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original: protected theorem ext {x y : ContT r m α} (h : ∀ f, x.run f = y.run f) : x = y
+Dropped: h : ∀ f, x.run f = y.run f
+Verdict: BROKEN. Counterexample with r = ULift Bool, m = fun _ => ULift Bool, alpha = ULift Bool,
+x f = f (up true), y f = f (up false). The continuation f b = up b.down separates them.
+Joint witness: x != y and not (forall f, x.run f = y.run f).
+Lean check: compiled; #print axioms uses only propext.

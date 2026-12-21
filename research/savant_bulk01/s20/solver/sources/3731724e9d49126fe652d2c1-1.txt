@@ -1,0 +1,3 @@
+source: Mathlib/Data/Nat/Factorial/Basic.lean:149 Nat.add_factorial_lt_factorial_add
+dropped: hn; 1 ≤ n
+disposition: BROKEN. i=2,n=0: 2+0!=3 not< (2+0)!=2; 1<=n fails.

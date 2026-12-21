@@ -1,0 +1,16 @@
+{
+  "961ee1fa0b5c8e0e8f497c95": {
+    "path": "FormalConjectures/Wikipedia/RowlandSequence.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RowlandSequence.lean#L72",
+    "name": "rowland_diff_eq_one_or_prime",
+    "category": "solved",
+    "proof_links": [],
+    "id": "961ee1fa0b5c8e0e8f497c95",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RowlandSequence.lean",
+    "source_sha256": "e02ffc70e9ba60085f34b8efad795380fb8c57eec028e074c049b2a454770ca7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0307/961ee1fa0b5c8e0e8f497c95.json"
+  }
+}

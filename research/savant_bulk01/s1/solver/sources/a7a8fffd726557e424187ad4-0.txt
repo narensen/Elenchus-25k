@@ -1,0 +1,8 @@
+Source: Mathlib/Order/SetAccumulate.lean:82
+Declaration: Set.disjoint_accumulate
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: Pairwise (Disjoint on s)
+
+Counterexample s constant {x}, i=1 < j=2: accumulate s 1 contains x and s 2 contains x, so not disjoint; the family is not pairwise disjoint. Kernel-checked.

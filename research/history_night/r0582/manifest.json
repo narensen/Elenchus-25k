@@ -1,0 +1,78 @@
+{
+  "309af93a5a4b46d4e1dc4e42": {
+    "path": "FormalConjectures/Wikipedia/Mills.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mills.lean#L57",
+    "name": "exists'",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000032"
+    ],
+    "id": "309af93a5a4b46d4e1dc4e42",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mills.lean",
+    "source_sha256": "c10ec678c76a163ad56f16a891b29c937e51ca8fc90f83282da934c76b07beff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0582/309af93a5a4b46d4e1dc4e42.json"
+  },
+  "095fb0c2a667f9cedba19b4d": {
+    "path": "FormalConjectures/Wikipedia/Mills.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mills.lean#L71",
+    "name": "exists_least",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000032"
+    ],
+    "id": "095fb0c2a667f9cedba19b4d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mills.lean",
+    "source_sha256": "c10ec678c76a163ad56f16a891b29c937e51ca8fc90f83282da934c76b07beff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0582/095fb0c2a667f9cedba19b4d.json"
+  },
+  "3086fa6202c6af064767cb00": {
+    "path": "FormalConjectures/Wikipedia/Mills.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mills.lean#L79",
+    "name": "irrational",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3086fa6202c6af064767cb00",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mills.lean",
+    "source_sha256": "c10ec678c76a163ad56f16a891b29c937e51ca8fc90f83282da934c76b07beff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0582/3086fa6202c6af064767cb00.json"
+  },
+  "e165f314aac8950575141346": {
+    "path": "FormalConjectures/Wikipedia/Mills.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mills.lean#L88",
+    "name": "lower_bound_of_RH",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000045"
+    ],
+    "id": "e165f314aac8950575141346",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mills.lean",
+    "source_sha256": "c10ec678c76a163ad56f16a891b29c937e51ca8fc90f83282da934c76b07beff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0582/e165f314aac8950575141346.json"
+  },
+  "fc6a51d70f8f516ae1876c28": {
+    "path": "FormalConjectures/Wikipedia/Mills.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mills.lean#L98",
+    "name": "mem_Ioo",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fc6a51d70f8f516ae1876c28",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mills.lean",
+    "source_sha256": "c10ec678c76a163ad56f16a891b29c937e51ca8fc90f83282da934c76b07beff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0582/fc6a51d70f8f516ae1876c28.json"
+  }
+}

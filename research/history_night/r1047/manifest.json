@@ -1,0 +1,16 @@
+{
+  "fd4fdcf2abcff2119927473e": {
+    "path": "FormalConjectures/Wikipedia/DensityHypothesis.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DensityHypothesis.lean#L109",
+    "name": "guth_maynard_zero_density",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fd4fdcf2abcff2119927473e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DensityHypothesis.lean",
+    "source_sha256": "5ab947102ba48eb33f06e6d8d8aaaf7e178865fb6e001a1f49d6b9c80b878bfa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1047/fd4fdcf2abcff2119927473e.json"
+  }
+}

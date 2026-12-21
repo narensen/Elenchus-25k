@@ -1,0 +1,16 @@
+{
+  "a87d84c847eaf28a83767a28": {
+    "path": "FormalConjectures/Paper/EuclideanRamseyCircle.lean",
+    "line": 36,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/EuclideanRamseyCircle.lean#L36",
+    "name": "at_most_five_circle_points_ramsey",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a87d84c847eaf28a83767a28",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/EuclideanRamseyCircle.lean",
+    "source_sha256": "ca7f3ac6e43591fd476e5a098b9a50e6750cc7c4033ba2450218038db94a26ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0231/a87d84c847eaf28a83767a28.json"
+  }
+}

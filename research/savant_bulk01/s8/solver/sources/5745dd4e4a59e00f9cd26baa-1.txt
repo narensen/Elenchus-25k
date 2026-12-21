@@ -1,0 +1,9 @@
+id: 5745dd4e4a59e00f9cd26baa-1
+source: Mathlib/Analysis/Normed/Group/SemiNormedGrp.lean:159
+declaration: iso_isometry_of_normNoninc
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h2', 'i.inv.hom.NormNoninc']
+disposition: UNSOLVED. iso_isometry_of_normNoninc drops h2 : i.inv.hom.NormNoninc. A bijective norm-noninc map need not be an isometry: on the additive group of reals the isomorphism x ↦ x/2 is norm-noninc but not isometric because its inverse doubles norms. A complete Lean formalization in SemiNormedGrp was not finished within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,32 @@
+Source locator
+==============
+ID: ffaa76fd456cf4bcbb2077ac-0
+Family: 55044c2dfc55989ea882a9fa921a7f536b2873bab8074be3c60604053cc30e1c
+Declared source: Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean:835
+  (ContDiffMapSupportedIn.seminorm_monoLM_eq)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Inspected definitions and nearby lemmas
+--------------------------------------
+- Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean:358 monoLM:
+  if n₂ ≤ n₁ ∧ K₁ ≤ K₂ then f else 0.
+- same file:633 seminorm i = (normSeminorm 𝕜 (E →ᵇ (E [×i]→L[ℝ] F))).comp
+  (structureMapLM 𝕜 n i).
+- same file:509 structureMapLM_apply:
+  structureMapLM 𝕜 n i f = if i ≤ n then iteratedFDeriv ℝ i f else 0.
+- same file:674 seminorm_apply: N[𝕜]_{K,n,i} f = ‖structureMapCLM 𝕜 n i f‖.
+- same file:690 seminorm_le_iff.
+- same file:835 seminorm_monoLM_eq (h₁ : n₁ = n₂) (h₂ : K₁ ≤ K₂) (f) :
+  N[𝕜]_{K₂,n₂,i} (monoLM 𝕜 f) = N[𝕜]_{K₁,n₁,i} f.
+
+Counterexample used
+-------------------
+𝕜 = ULift.{u_1} ℝ (locally built NontriviallyNormedField),
+E = ULift.{u_2} ℝ, F = ULift.{u_3} ℝ,
+K₁ = K₂ = closedBall 0 2, n₁ = 0, n₂ = 1, i = 0,
+f = tent function max 0 (1 - ‖x‖) (continuous, vanishes off closedBall 0 1, f 0 = 1).
+- Retained premise: K₁ ≤ K₂ (reflexivity).
+- Conclusion fails: n₂ = 1 ≰ 0 = n₁, so monoLM f = 0 and the left seminorm is 0,
+  while the right seminorm is the sup norm of f, which is ≥ ‖f 0‖ = 1.
+- Deleted premise fails: ¬ (n₁ = n₂), as 0 ≠ 1.
+Verdict: BROKEN. No source locator beyond Mathlib needed.

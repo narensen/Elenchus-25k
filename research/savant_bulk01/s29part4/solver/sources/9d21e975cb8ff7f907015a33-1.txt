@@ -1,0 +1,15 @@
+ID: 9d21e975cb8ff7f907015a33-1
+Source: Mathlib.List.not_nodup_of_get_eq_of_ne
+File: Mathlib/Data/List/Nodup.lean, line 121 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: not_nodup_of_get_eq_of_ne (namespace List)
+Deleted hypothesis: hne : n ≠ m
+
+Relevant definitions inspected:
+- List.not_nodup_of_get_eq_of_ne (xs : List α) (n m : Fin xs.length)
+  (h : xs.get n = xs.get m) (hne : n ≠ m) : ¬ Nodup xs
+- Original proof: rw [nodup_iff_injective_get]; exact fun hinj => hne (hinj h).
+- List.nodup_iff_injective_get : Nodup xs ↔ Function.Injective xs.get.
+
+Necessity check: xs = [ULift.up ()], n = m = ⟨0, _⟩: entries equal by rfl, Nodup holds,
+and n = m violates hne. Hence hne is necessary.

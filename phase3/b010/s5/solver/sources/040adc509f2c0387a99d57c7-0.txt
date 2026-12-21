@@ -1,0 +1,21 @@
+id: 040adc509f2c0387a99d57c7-0
+source_id: 040adc509f2c0387a99d57c7
+declaration: Rat.AbsoluteValue.one_lt_of_not_bounded
+mathlib_path: Mathlib/NumberTheory/Ostrowski.lean
+source_line: 295 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed_line: 297 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: lemma one_lt_of_not_bounded (notbdd : ¬ ∀ n : ℕ, f n ≤ 1) {n₀ : ℕ}
+    (hn₀ : 1 < n₀) : 1 < f n₀
+dropped_hypothesis: notbdd : ¬ ∀ n : ℕ, f n ≤ 1
+pinned_definitions:
+- Rat.AbsoluteValue namespace (Ostrowski.lean:82), variable {f g : AbsoluteValue ℚ ℝ} (line 90)
+- Rat.AbsoluteValue.one_lt_of_not_bounded (Ostrowski.lean:297)
+- AbsoluteValue.trivial (Mathlib/Algebra/Order/AbsoluteValue/Basic.lean:307) :
+  protected def trivial : AbsoluteValue R S
+- AbsoluteValue.trivial_apply (Basic.lean:326) : x ≠ 0 → trivial x = 1
+solver_model: opencode-go/subq-savant-1.4-free
+notes: The dropped hypothesis is the unboundedness of f on Nat. The trivial
+absolute value is bounded by 1 on Nat, so with n₀ = 2 the conclusion 1 < f 2
+fails (f 2 = 1) while 1 < 2 holds. No external source is needed: the pinned
+definitions decide the example.

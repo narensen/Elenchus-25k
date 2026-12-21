@@ -1,0 +1,7 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean, lemma smul_mem_smul_iff₀ (line 144): source of the iff_direction mutation, direction mp.
+- Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean, lemma smul_mem_smul_iff_of_isUnit (line 139) and protected def AffineSubspace.mulAction: the pointwise action is the set-level action coerced to AffineSubspace.
+- Mathlib/Algebra/Group/Pointwise/Set/Scalar.lean, lemma Set.mem_smul_set (line 168): x ∈ a • s ↔ ∃ y ∈ s, a • y = x.
+- Mathlib/Algebra/GroupWithZero/Action/... and Mathlib/Algebra/Group/Units/...: isUnit_iff_ne_zero and IsUnit.smul_left_cancel.
+
+Lineage: the mp direction is proved directly from Set.mem_smul_set and cancellation of the unit a; the source equivalence smul_mem_smul_iff₀ is not used.

@@ -1,0 +1,32 @@
+{
+  "b39220bbeadb4f6036580e8c": {
+    "path": "FormalConjectures/Wikipedia/LinearArboricityConjecture.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L103",
+    "name": "linear_arboricity_conjecture.variants.cubic",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052"
+    ],
+    "id": "b39220bbeadb4f6036580e8c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LinearArboricityConjecture.lean",
+    "source_sha256": "b36c0982cd604c84f248f9d3f3271ff75f461a16f3e10a6cfb85fa89744bc467",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1437/b39220bbeadb4f6036580e8c.json"
+  },
+  "b6b2e4560c9c1309b4c59d7b": {
+    "path": "FormalConjectures/Wikipedia/LinearArboricityConjecture.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L119",
+    "name": "linear_arboricity_conjecture.variants.alon",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b6b2e4560c9c1309b4c59d7b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LinearArboricityConjecture.lean",
+    "source_sha256": "b36c0982cd604c84f248f9d3f3271ff75f461a16f3e10a6cfb85fa89744bc467",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1437/b6b2e4560c9c1309b4c59d7b.json"
+  }
+}

@@ -1,0 +1,8 @@
+Source: Mathlib/Analysis/LocallyConvex/AbsConvex.lean:171 (local_name closedAbsConvexHull_min)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem closedAbsConvexHull_min {s t : Set E} (hst : s ⊆ t) (h_conv : AbsConvex 𝕜 t)
+    (h_closed : IsClosed t) : closedAbsConvexHull 𝕜 s ⊆ t
+Mutation: drop ['h_closed', 'IsClosed t'].
+Why unresolved: the deleted closedness of t is what allows the minimum over the closed convex hull to be attained inside t and compared with points outside; for a non-closed t the infimum can escape.
+Decision: UNSOLVED.

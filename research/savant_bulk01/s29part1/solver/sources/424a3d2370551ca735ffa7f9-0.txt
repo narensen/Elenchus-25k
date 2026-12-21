@@ -1,0 +1,17 @@
+ID 424a3d2370551ca735ffa7f9-0
+Source Mathlib.NumberTheory.WellApproximable.approxOrderOf.smul_eq_of_mul_dvd
+Path Mathlib/NumberTheory/WellApproximable.lean:136 (installed file, matches manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hn : 0 < n
+Retained hypotheses A seminormed commutative group, a : A, δ : ℝ, orderOf a ^ 2 ∣ n
+Verdict BROKEN
+Reason n = 0 is allowed and orderOf a ^ 2 ∣ 0 holds for every a. Witness A = ULift (Multiplicative ℤ),
+  a = ofAdd 1, δ = 1/2: approxOrderOf A 0 (1/2) = A \ {1} because orderOf y = 0 iff y has infinite order
+  (orderOf_eq_zero_iff, Mathlib/GroupTheory/OrderOfElement.lean:213) and distinct integers are at distance >= 1.
+  Then a • S = A \ {a} and a ≠ 1, so 1 ∈ a • S but 1 ∉ S.
+Supporting locators:
+  approxOrderOf def: Mathlib/NumberTheory/WellApproximable.lean:86
+  mem_approxOrderOf_iff: Mathlib/NumberTheory/WellApproximable.lean:77
+  Multiplicative seminormed comm group instance: Mathlib/Analysis/Normed/Group/Constructions.lean:163
+  Int.abs_lt_one_iff: Mathlib/Algebra/Order/Group/Unbundled/Int.lean:78
+  Int.norm_eq_abs: Mathlib/Analysis/Normed/Group/Int.lean:33

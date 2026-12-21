@@ -1,0 +1,22 @@
+ID: 218353d01ca880fdafd9aacb-mpr
+Declaration: Equiv.forall_congr (namespace Equiv, Mathlib.Logic.Equiv.Defs)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Logic/Equiv/Defs.lean
+Manifest source line: 677
+Installed line: 680
+Signature (installed): protected lemma forall_congr (h : ∀ a, p a ↔ q (e a)) : (∀ a, p a) ↔ ∀ b, q b
+Hypotheses: h : ∀ a, p a ↔ q (e a)
+Mutation: iff_direction, direction mpr
+Target: ∀ {α : Sort u} {β : Sort v} {p : α → Prop} {q : β → Prop} (e : α ≃ β),
+  (∀ (a : α), p a ↔ q (e a)) → (∀ (b : β), q b) → ∀ (a : α), p a
+
+Locators / notes:
+- Read the installed declaration at Mathlib/Logic/Equiv/Defs.lean:680. Its proof is
+  e.forall_congr_left.trans (by simp [h]); forall_congr_left is e.symm.forall_congr_right.symm.
+- The mpr direction is the reverse implication of the displayed Iff. It does not need the
+  inverse equivalence: given hq : ∀ b, q b and a : α, apply (h a).mpr to hq (e a).
+- The Lean proof was checked standalone in the pinned environment, and the claim type was
+  checked with isDefEq against the source telescope plus mkArrow b a (the replay construction).
+- Universes: α : Sort u and β : Sort v are kept as separate universe parameters exactly as in
+  the source signature; no specialization to Type was performed.

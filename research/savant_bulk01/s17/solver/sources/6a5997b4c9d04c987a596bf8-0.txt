@@ -1,0 +1,18 @@
+ID: 6a5997b4c9d04c987a596bf8-0
+Source: Mathlib/LinearAlgebra/SModEq/Basic.lean:140
+Local name: SModEq.sub
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hxy₁ : x₁ ≡ y₁ [SMOD U]
+Retained hypothesis: hxy₂ : x₂ ≡ y₂ [SMOD U]
+
+Definitions inspected: SModEq U x y := (Submodule.Quotient.mk x : M ⧸ U) = Submodule.Quotient.mk y;
+SModEq.sub_mem : x ≡ y [SMOD U] ↔ x - y ∈ U; SModEq.bot : x ≡ y [SMOD ⊥] ↔ x = y.
+
+Verdict: BROKEN
+Witness: R = M = ℤ, U = ⊥, x₁ = 1, x₂ = 0, y₁ = 0, y₂ = 0.
+  - x₂ ≡ y₂ [SMOD ⊥] holds (0 = 0).
+  - x₁ - x₂ = 1 is not ≡ 0 = y₁ - y₂ modulo ⊥.
+  - x₁ ≡ y₁ [SMOD ⊥] fails (1 ≠ 0).
+Lean check: /tmp/opencode/s17/r18.lean compiled with core Lean 4.37.1 + Mathlib.

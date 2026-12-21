@@ -1,0 +1,20 @@
+Source: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean:82
+Declaration: Submodule.inner_left_of_mem_orthogonal
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem inner_left_of_mem_orthogonal {u v : E} (hu : u ∈ K) (hv : v ∈ Kᗮ) :
+    ⟪v, u⟫ = 0
+  with variables {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜] [NormedAddCommGroup E]
+    [InnerProductSpace 𝕜 E] {K : Submodule 𝕜 E}
+Dropped hypothesis: hu : u ∈ K
+Installed declaration (same revision, verified in ~/ElenchusPilot):
+  Submodule.inner_left_of_mem_orthogonal {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜]
+    [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] {K : Submodule 𝕜 E} {u v : E}
+    (hu : u ∈ K) (hv : v ∈ Kᗮ) : inner 𝕜 v u = 0
+Universe-0 counterexample (compiled, preserved): research/savant_bulk01/s29part8/solver/attempts/
+  9128c3736df97d01f3171277-0_universe0.lean
+  E = ℝ, K = ⊥, u = 1, v = 1: v ∈ ⊥ᗮ = ⊤, inner ℝ 1 1 = 1 ≠ 0, and u = 1 ∉ ⊥.
+Blocker at arbitrary universes: RCLike has instances only for ℝ and ℂ (both Type 0) at this revision;
+  ULift.{u_1} ℝ has StarRing, NormedAlgebra and CompleteSpace instances but no NormedField,
+  DenselyNormedField or RCLike instance, and there is no RCLike transfer lemma. All comparable
+  RCLike + Type u records in this corpus are UNSOLVED for the same reason.
+Dependency audit: the base counterexample uses only ⊥ᗮ = ⊤ and inner_self on ℝ.

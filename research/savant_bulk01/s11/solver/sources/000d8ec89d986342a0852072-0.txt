@@ -1,0 +1,5 @@
+source: Mathlib/Combinatorics/SetFamily/Compression/UV.lean:194 (local_name le_of_mem_compression_of_notMem)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h : a ∈ 𝓒 u v s
+notes: Counterexample in Finset (ULift (Fin 1)): s = ∅, u = {0}, v = ∅, a = ∅. Then a ∉ s, ¬ u ≤ a, and a ∉ UV.compression u v s because compression of the empty family is empty.

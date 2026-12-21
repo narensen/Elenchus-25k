@@ -1,0 +1,7 @@
+ID 965452e59b9ba090f0fe3e7d-2
+Source CategoryTheory.MorphismProperty.exists_hom_of_isFinitelyPresentable
+Path Mathlib/CategoryTheory/MorphismProperty/Ind.lean:67
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : ∀ (j : J), s.app j ≫ c.ι.app j = p ≫ f
+Verdict UNSOLVED
+Reason Deleting h from exists_hom_of_isFinitelyPresentable. The conclusion requires a factorization q of f through a colimit leg that also matches s; without h the comparison s.app j ≫ c.ι.app j = p ≫ f is unavailable. Planned counterexample: one-object category C with endomorphism monoid ULift (Multiplicative (ZMod 2)), X = A = the unique object, p = 𝟙, s constant at the nontrivial endomorphism, f = 𝟙, J one-object filtered. hp should follow from initiality of Under.mk (𝟙 X) via IsCardinalPresentable.mk. Not completed in Lean within budget.

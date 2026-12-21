@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/Group/Int/Even.lean:72
+Declaration: Int.even_pow' (mp direction)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma even_pow' {n : ℕ} (h : n ≠ 0) : Even (m ^ n) ↔ Even m
+Direction: mp (Even (m ^ n) → Even m)
+Independent facts used: even_iff_two_dvd (Even a ↔ 2 ∣ a in a semiring), Nat.exists_eq_succ_of_ne_zero, Int.prime_two (Prime (2 : ℤ)), Prime.dvd_of_dvd_pow (Mathlib/Algebra/Prime/Defs.lean:80)
+Dependency audit: even_iff_two_dvd is a parity lemma about Even and divisibility; Int.prime_two is primality of 2 in ℤ; dvd_of_dvd_pow is Euclid's lemma for prime elements. None references even_pow', even_pow, or their aliases; the source equivalence is never invoked.

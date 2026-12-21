@@ -1,0 +1,7 @@
+ID: 3dfec5fa695d834b4e9adc69-mpr
+Source: Mathlib/RingTheory/Polynomial/SmallDegreeVieta.lean:104
+Declaration: Polynomial.aroots_quadratic_eq_pair_iff_of_ne_zero'
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Mutation: iff_direction mpr
+Related: Mathlib/Algebra/Polynomial/Roots.lean aroots_def, roots_mul, roots_X_sub_C, roots_C
+Note: proved independently from the coefficient identities; source iff not used.

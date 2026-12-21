@@ -1,0 +1,18 @@
+id: 7fdb6c07dbc3536c1e1f56ee-1
+source: Mathlib/GroupTheory/Commutator/Basic.lean:166
+declaration: Subgroup.commutator_mono
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- commutator_mem_commutator, line 160 (namespace Subgroup)
+- commutator_le, line 165
+- commutator_mono, line 166
+- commutator_bot_right, line 285
+- commutator_mono_left, line 169
+- element commutator notation: open scoped commutatorElement (Mathlib/GroupTheory/Commutator/Basic.lean:32)
+mutation: multiple (premise deletion), dropped h₂ : H₂ ≤ K₂
+disposition: BROKEN. Witness G = Equiv.Perm (ULift.{u_1} (Fin 3)) (= S_3 lifted),
+  H₁ = K₁ = H₂ = ⊤, K₂ = ⊥. Retained H₁ ≤ K₁ holds; conclusion [⊤,⊤] ≤ [⊤,⊥] = ⊥ fails because
+  the commutator of two transpositions is a 3-cycle ≠ 1; dropped premise ⊤ ≤ ⊥ fails.
+local verification: flock /tmp/elen-lean-0 lake env lean on the record code; exit 0.

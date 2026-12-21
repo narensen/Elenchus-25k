@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Measure/Content.lean:311 MeasureTheory.Content.outerMeasure_pos_of_is_mul_left_invariant
+dropped: h3; ∀ (g : G) {K : Compacts G}, μ (K.map _ <| continuous_const_mul g) = μ K
+disposition: UNSOLVED. Building a Content concentrated away from a nonempty open set (to keep μ K ≠ 0 while outerMeasure U = 0) exceeded the per-item budget.

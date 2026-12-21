@@ -1,0 +1,7 @@
+source: Mathlib/Data/Set/Prod.lean:731
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Set.union_pi_inter
+signature: theorem union_pi_inter (ht1 : forall i notin s1, t1 i = univ) (ht2 : forall i notin s2, t2 i = univ) : (s1 union s2).pi (fun i => t1 i inter t2 i) = s1.pi t1 inter s2.pi t2
+mutation: drop ht1 (forall i notin s1, t1 i = univ)
+notes: Set.pi s t = {f | forall i in s, f i in t i}; the source proof is by grind.
+witness: iota = ULift PUnit, alpha = fun _ => ULift PUnit, s1 = empty, s2 = univ, t1 = fun _ => empty, t2 = fun _ => univ; ht2 vacuous, left side empty, right side univ.

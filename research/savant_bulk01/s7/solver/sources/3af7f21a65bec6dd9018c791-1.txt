@@ -1,0 +1,6 @@
+ID: 3af7f21a65bec6dd9018c791-1
+Declaration: FractionalIdeal.constant_factor_ne_zero
+Source: Mathlib/RingTheory/FractionalIdeal/Operations.lean:794 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: haJ : I = spanSingleton R⁰ ((algebraMap R K) a)⁻¹ * ↑J
+Verdict: UNSOLVED
+Reason: Mutation drops haJ, the relation I = spanSingleton (algebraMap a)⁻¹ * J. Without it I is unrelated to a, so constantFactor I = a can fail; formalizing a FractionalIdeal counterexample was not completed within budget.

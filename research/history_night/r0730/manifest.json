@@ -1,0 +1,32 @@
+{
+  "c9665f2602a8fb973a0520a3": {
+    "path": "FormalConjectures/Wikipedia/PerfectNumbers.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PerfectNumbers.lean#L93",
+    "name": "odd_perfect_number.lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c9665f2602a8fb973a0520a3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PerfectNumbers.lean",
+    "source_sha256": "d853a672e2bfb965874b5c242a97bff668c5b7c98d7ba091dcb786c35791ccc8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0730/c9665f2602a8fb973a0520a3.json"
+  },
+  "def96307279dfcfa9838b393": {
+    "path": "FormalConjectures/Wikipedia/PerfectNumbers.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PerfectNumbers.lean#L108",
+    "name": "odd_perfect_number.euler_form",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mzhorvath1/formal-conjectures/blob/7deed78f7babe2ae9ea13969a8dfa26854982407/FormalConjectures/Wikipedia/PerfectNumbers.lean#L110"
+    ],
+    "id": "def96307279dfcfa9838b393",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PerfectNumbers.lean",
+    "source_sha256": "d853a672e2bfb965874b5c242a97bff668c5b7c98d7ba091dcb786c35791ccc8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0730/def96307279dfcfa9838b393.json"
+  }
+}

@@ -1,0 +1,7 @@
+source: Mathlib/RingTheory/Int/Basic.lean:43
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Int.sq_of_gcd_eq_one
+signature: theorem sq_of_gcd_eq_one {a b c : ℤ} (h : Int.gcd a b = 1) (heq : a * b = c ^ 2) :
+    ∃ a0 : ℤ, a = a0 ^ 2 ∨ a = -a0 ^ 2
+mutation: drop h (Int.gcd a b = 1)
+notes: counterexample a = b = c = 2. Then a * b = 4 = 2^2, Int.gcd 2 2 = 2 ≠ 1, and 2 is neither a square nor minus a square: squares mod 4 are 0 or 1, while 2 ≡ 2 and -2 ≡ 2 mod 4. Formalized via ZMod 4 case analysis.

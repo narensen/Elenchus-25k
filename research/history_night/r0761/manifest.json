@@ -1,0 +1,44 @@
+{
+  "fa42f389b8ed9b15477b83be": {
+    "path": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean#L58",
+    "name": "hyperbolic_residuallyFinite",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fa42f389b8ed9b15477b83be",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "source_sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0761/fa42f389b8ed9b15477b83be.json"
+  },
+  "2416c48c37a41276c3f3a3d5": {
+    "path": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean#L72",
+    "name": "hyperbolic_exists_finiteIndex_ne_top",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2416c48c37a41276c3f3a3d5",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "source_sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0761/2416c48c37a41276c3f3a3d5.json"
+  },
+  "652c96c2f1d33eca6f16ba53": {
+    "path": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean#L84",
+    "name": "hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top",
+    "category": "solved",
+    "proof_links": [],
+    "id": "652c96c2f1d33eca6f16ba53",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
+    "source_sha256": "d8a5c9c44aed83aacb18c3ad52dbb2389845ea9de3a60928255300fca105d2dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0761/652c96c2f1d33eca6f16ba53.json"
+  }
+}

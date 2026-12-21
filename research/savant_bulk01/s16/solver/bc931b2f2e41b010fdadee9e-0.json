@@ -1,0 +1,1 @@
+{"id": "bc931b2f2e41b010fdadee9e-0", "verdict": "UNSOLVED", "target": "∀ {R : Type u_1} [inst : Semiring R] [IsLocalRing R] {a b : R}, b ∈ nonunits R → a + b ∈ nonunits R", "reason": "Budget expired. Without a ∈ nonunits R the sum of nonunits can be a unit (e.g. 1 + (-1) = 1 in ℤ); the formulation of nonunits and the local-ring API were not completed."}

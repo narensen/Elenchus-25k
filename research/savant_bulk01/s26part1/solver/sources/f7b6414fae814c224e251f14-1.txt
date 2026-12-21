@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/Coxeter/Inversion.lean:371
+Declaration: CoxeterSystem.isRightInversion_of_mem_rightInvSeq
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Inspected: CoxeterSystem (Basic.lean:155), CoxeterMatrix structure (Matrix.lean), CoxeterMatrix.toCoxeterSystem, IsRightInversion (Inversion.lean:127), IsReduced (Length.lean:79), rightInvSeq, wordProd_nil, length_one.
+Dropped premise: ht : t in ris omega. Retained: homega : cs.IsReduced omega.
+Counterexample: B = ULift (Fin 0) (empty), W = ULift PUnit (trivial group), M the empty Coxeter matrix, cs the corresponding Coxeter system, omega = [], t = 1. IsReduced [] holds; IsRightInversion (wordProd []) 1 requires length 1 * 1 < length 1, i.e. 0 < 0, false; and 1 is not in ris [] = [].
+Verdict: BROKEN. Certificate compiled in ~/ElenchusPilot; axioms propext, Classical.choice, Quot.sound only.

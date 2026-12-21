@@ -1,0 +1,18 @@
+{
+  "a89b85ccae88e521eb95e84a": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture146.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture146.lean#L78",
+    "name": "conjecture146",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/akakabrian/WOW-146/blob/f9e0ad75d829170804ce1d8f9fd4c1d4a0085203/WOW146/Conjecture146.lean"
+    ],
+    "id": "a89b85ccae88e521eb95e84a",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture146.lean",
+    "source_sha256": "5019a28acf441c79a2ec58188a62b213571038f250ddfcd487c9145c5f3f1c54",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0640/a89b85ccae88e521eb95e84a.json"
+  }
+}

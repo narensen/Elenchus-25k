@@ -1,0 +1,44 @@
+{
+  "62e7d3faa456a8f51ad993c1": {
+    "path": "FormalConjectures/GreensOpenProblems/13.lean",
+    "line": 105,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/13.lean#L105",
+    "name": "green_13.variants.deng_tidor_zhao",
+    "category": "solved",
+    "proof_links": [],
+    "id": "62e7d3faa456a8f51ad993c1",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/13.lean",
+    "source_sha256": "f805cd070e4d2ff0d42faeb07c04ff1fa67cf9ed90c91e97fb375d66c450a87b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1338/62e7d3faa456a8f51ad993c1.json"
+  },
+  "c9a9521ce9819f2007fb4dc5": {
+    "path": "FormalConjectures/GreensOpenProblems/13.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/13.lean#L114",
+    "name": "green_13.variants.shi_dong",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c9a9521ce9819f2007fb4dc5",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/13.lean",
+    "source_sha256": "f805cd070e4d2ff0d42faeb07c04ff1fa67cf9ed90c91e97fb375d66c450a87b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1338/c9a9521ce9819f2007fb4dc5.json"
+  },
+  "94cf9e546dc645adebcec514": {
+    "path": "FormalConjectures/GreensOpenProblems/13.lean",
+    "line": 147,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/13.lean#L147",
+    "name": "green_13.variants.of_symmetricColouringConjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "94cf9e546dc645adebcec514",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/13.lean",
+    "source_sha256": "f805cd070e4d2ff0d42faeb07c04ff1fa67cf9ed90c91e97fb375d66c450a87b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1338/94cf9e546dc645adebcec514.json"
+  }
+}

@@ -1,0 +1,26 @@
+ID: 550c1d808de0c39da1dcafba-0
+Source: Mathlib/NumberTheory/LSeries/WeakPNT.lean:167
+Declaration: Nat.isEquivalent_card_prime_modEq
+Signature: theorem isEquivalent_card_prime_modEq {q a : ℕ} [NeZero q] (ha : a.Coprime q) :
+    (fun x : ℝ ↦ (#{p ∈ Ioc 0 ⌊x⌋₊ | p.Prime ∧ p ≡ a [MOD q]} : ℝ)) ~[atTop]
+      fun x ↦ x / (φ q * Real.log x)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: ha, a.Coprime q
+Target (mutated): ∀ {q a : ℕ} [NeZero q],
+  Asymptotics.IsEquivalent Filter.atTop (fun x => ↑{p ∈ Finset.Ioc 0 ⌊x⌋₊ | Nat.Prime p ∧ p ≡ a [MOD q]}.card) fun x =>
+    x / (↑q.totient * Real.log x)
+
+Checked facts / locators:
+- Nat.Prime.eq_two_or_odd : p.Prime -> p = 2 ∨ p % 2 = 1.
+- Nat.dvd_of_mod_eq_zero, Nat.mod_eq_zero_of_dvd : 2 ∣ p versus p % 2.
+- Nat.ModEq is equality of remainders, so p ≡ 0 [MOD 2] gives p % 2 = 0.
+- Real.isLittleO_log_id_atTop : Real.log =o[atTop] id, hence log x / x -> 0.
+- Asymptotics.IsEquivalent definition is (u - v) =o[l] v
+  (Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean:78), so IsLittleO.tendsto_div_nhds_zero
+  turns it into (u - v) / v -> 0.
+- Nat.totient 2 = 1 by evaluation.
+
+Counterexample: q = 2, a = 0. The class p ≡ 0 [MOD 2] contains only p = 2, so the counting
+function equals 1 for x ≥ 2. Meanwhile x / (φ 2 * log x) = x / log x, and
+(1 - x/log x)/(x/log x) = log x/x - 1 -> -1 ≠ 0. Also ¬ 0.Coprime 2.
+Verdict: BROKEN.

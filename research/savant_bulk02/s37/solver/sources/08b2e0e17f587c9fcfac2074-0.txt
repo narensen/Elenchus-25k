@@ -1,0 +1,11 @@
+ID 08b2e0e17f587c9fcfac2074-0
+Source: Mathlib/Condensed/Light/Basic.lean:42 (LightCondensed.hom_ext)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original: lemma hom_ext {X Y : LightCondensed.{u} C} (f g : X ⟶ Y)
+  (h : ∀ S, f.hom.app S = g.hom.app S) : f = g
+Dropped: h : ∀ S, f.hom.app S = g.hom.app S
+Verdict: UNSOLVED. The mutation is false (LightCondensed.hom_ext is an extensionality principle),
+but a witness for arbitrary universes v, w did not close in the item budget. See the submitted
+record reason. Related API inspected: Mathlib/CategoryTheory/Sites/Sheaf.lean
+(Presheaf.IsSheaf, Sheaf := ObjectProperty.FullSubcategory, isSheaf_of_isTerminal,
+Sheaf.terminal) and Mathlib/Condensed/Light/Functors.lean (lightProfiniteToLightCondSet).

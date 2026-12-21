@@ -1,0 +1,46 @@
+{
+  "82e4ada8861ecb8cb0be55ba": {
+    "path": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RotaBasisConjecture.lean#L93",
+    "name": "rota_basis_conjecture.variants.rank_le_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000060"
+    ],
+    "id": "82e4ada8861ecb8cb0be55ba",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "source_sha256": "cfe9820f38204e368680a0a1369299e25456c96aa42fd0d2bb9d5eee75aa4305",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0692/82e4ada8861ecb8cb0be55ba.json"
+  },
+  "ed001ff659c0b8a566a26f85": {
+    "path": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RotaBasisConjecture.lean#L107",
+    "name": "rota_basis_conjecture.variants.prime_sub_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ed001ff659c0b8a566a26f85",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "source_sha256": "cfe9820f38204e368680a0a1369299e25456c96aa42fd0d2bb9d5eee75aa4305",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0692/ed001ff659c0b8a566a26f85.json"
+  },
+  "f96f529cb28d0926a69cb20c": {
+    "path": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RotaBasisConjecture.lean#L120",
+    "name": "rota_basis_conjecture.variants.halfway",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f96f529cb28d0926a69cb20c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RotaBasisConjecture.lean",
+    "source_sha256": "cfe9820f38204e368680a0a1369299e25456c96aa42fd0d2bb9d5eee75aa4305",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0692/f96f529cb28d0926a69cb20c.json"
+  }
+}

@@ -1,0 +1,8 @@
+Declaration: Function.zero_of_even_and_odd
+Pinned Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Mathlib/Algebra/Group/EvenFunction.lean:147 (source declaration)
+- Mathlib/Algebra/Group/EvenFunction.lean:61 (Function.Even definition)
+- Mathlib/Algebra/Group/EvenFunction.lean:71 (Function.Odd definition)
+- Mathlib/Algebra/Group/Monoid.lean:603 (HasUniqueDiv class)
+- Mathlib/Algebra/Group/Int/Defs.lean:58 (HasUniqueDiv Z)
+Counterexample: alpha = ULift Z, beta = ULift Z, f x = up x.down; f is odd, f != 0, and f is not even, while the target's retained hypothesis Odd f holds.

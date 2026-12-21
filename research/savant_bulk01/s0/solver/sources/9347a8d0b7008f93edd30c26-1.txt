@@ -1,0 +1,10 @@
+ID 9347a8d0b7008f93edd30c26-1
+Source exists_covby_infinite_Ici_of_infinite_Ici
+Path Mathlib/Order/Atoms.lean (CovBy / IsStronglyAtomic)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hfin : {x | a ⋖ x}.Finite.
+Inspected CovBy (a < b ∧ no element between), IsStronglyAtomic
+(exists_covBy_le_of_lt), Set.Ici.
+Local counterexample (universe-generic): StarOrder = ULift ℕ with the flat order
+x ≤ y ↔ x.down = 0 ∨ x.down = y.down, a = bot. Ici bot = univ infinite; every cover b ≠ 0 has
+Ici b = {b} finite; the cover set is infinite.

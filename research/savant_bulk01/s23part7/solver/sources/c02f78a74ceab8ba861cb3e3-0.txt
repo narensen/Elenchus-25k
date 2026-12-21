@@ -1,0 +1,14 @@
+ID c02f78a74ceab8ba861cb3e3-0
+Source DirectSum.degree_eq_of_mem_mem
+Path Mathlib/Algebra/DirectSum/Decomposition.lean:144 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hxi : x ∈ ℳ i.
+Inspected DirectSum.Decomposition (Decomposition.lean:58), DirectSum.IsInternal (Basic.lean:448),
+decompose_of_mem_same, decompose_of_mem_ne and the source proof, which rewrites x at i with
+decompose_of_mem_same hxi, turns it into 0 using decompose_of_mem_ne hxj (i ≠ j), contradicting hx.
+Mathematical counterexample (universe-generic): ι = ULift Bool, M = ULift ℤ, σ = ULift Bool with
+SetLike into M sending true to ⊤ and false to ⊥ (AddSubmonoidClass from the corresponding
+AddSubmonoids), ℳ b = b with the evident two-term internal direct sum. Take x = 1, j = true,
+i = false: x ∈ ℳ j, x ≠ 0, but i ≠ j, and x ∈ ℳ i is false since 1 ∉ ⊥.
+Lean check: joint and claim compiled under the pinned toolchain in a fresh process;
+#print axioms gives only [propext, Classical.choice, Quot.sound].

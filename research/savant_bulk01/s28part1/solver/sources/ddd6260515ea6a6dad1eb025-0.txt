@@ -1,0 +1,20 @@
+ID: ddd6260515ea6a6dad1eb025-0
+Source: Mathlib/MeasureTheory/OuterMeasure/Caratheodory.lean:144
+Declaration: MeasureTheory.OuterMeasure.isCaratheodory_iUnion_of_disjoint
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Definitions inspected:
+- MeasureTheory.OuterMeasure.IsCaratheodory (Caratheodory.lean:57):
+  IsCaratheodory m s := ∀ t, m t = m (t ∩ s) + m (t \ s)
+- MeasureTheory.OuterMeasure structure (OuterMeasure/Defs.lean:55):
+  measureOf : Set α → ℝ≥0∞, empty, mono, iUnion_nat
+
+Counterexample used:
+- α = ULift Bool (universe-lifted in claim; Bool in joint).
+- m(t) = 0 if t = ∅, m(t) = 1 otherwise. Outer measure: monotone, and
+  countably subadditive since a nonempty union has a nonempty member.
+- s 0 = {true}, s i = ∅ for i > 0: pairwise disjoint with union {true}.
+- {true} is not Carathéodory: test t = univ gives m univ = 1 but
+  m (univ ∩ {true}) + m (univ \ {true}) = 1 + 1 = 2.
+No external source needed beyond the pinned Mathlib definitions above.

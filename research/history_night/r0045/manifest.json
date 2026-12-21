@@ -1,0 +1,48 @@
+{
+  "ae11bb52be1c92c005b36ba1": {
+    "path": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "line": 52,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L52",
+    "name": "finrank_adjoin_pair_le",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000115"
+    ],
+    "id": "ae11bb52be1c92c005b36ba1",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "source_sha256": "27d5c4af27c962b82c67708fdfe3c743fc350e204d841165a232c02faf8d59ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0045/ae11bb52be1c92c005b36ba1.json"
+  },
+  "e9921831e1516f31a02298be": {
+    "path": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L65",
+    "name": "finrank_adjoin_triple_le",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000010"
+    ],
+    "id": "e9921831e1516f31a02298be",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "source_sha256": "27d5c4af27c962b82c67708fdfe3c743fc350e204d841165a232c02faf8d59ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0045/e9921831e1516f31a02298be.json"
+  },
+  "cda2f199d5dc514f93f2f9fe": {
+    "path": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L80",
+    "name": "exists_finrank_adjoin_quadruple_gt",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cda2f199d5dc514f93f2f9fe",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/GerstenhaberThreeMatrices.lean",
+    "source_sha256": "27d5c4af27c962b82c67708fdfe3c743fc350e204d841165a232c02faf8d59ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0045/cda2f199d5dc514f93f2f9fe.json"
+  }
+}

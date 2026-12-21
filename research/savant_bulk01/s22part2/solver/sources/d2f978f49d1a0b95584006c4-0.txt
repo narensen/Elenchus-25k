@@ -1,0 +1,20 @@
+ID: d2f978f49d1a0b95584006c4-0
+Source declaration: VectorField.lieBracketWithin_smul_right
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+Source file: Mathlib/Analysis/Calculus/VectorField.lean, line 126
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators inspected:
+- Mathlib/Analysis/Calculus/VectorField.lean:68 (def lieBracketWithin V W s x :=
+  fderivWithin k W s x (V x) - fderivWithin k V s x (W x))
+- Mathlib/Analysis/Calculus/VectorField.lean:100-110 (lieBracketWithin_const_smul_left/right API)
+- Mathlib/Analysis/Calculus/VectorField.lean:126 (lemma lieBracketWithin_smul_right with hf retained)
+- Mathlib/Analysis/Calculus/FDeriv/Basic.lean (fderivWithin_zero_of_not_differentiableWithinAt,
+  fderivWithin_id, fderivWithin_const_apply)
+- Mathlib/Analysis/Normed/Module/Basic.lean:143 (ULift.normedSpace), Mathlib/Algebra/Module/ULift.lean:153
+  (ULift.module), Mathlib/Analysis/Normed/Group/Constructions.lean:43 (ULift.norm)
+
+Counterexample (checked in Lean): k = E = ULift R, V = 1, W = id, s = univ, x = 0,
+f y = 5 if y = 0 else 1. f is discontinuous at 0, so fderivWithin k f univ 0 = 0 and f is not
+differentiable there; but f y • y = y for all y. Left side [V, id](0) = 1, right side
+0 * 0 + 5 * 1 = 5. Mutation: drop hf. Verdict: BROKEN.

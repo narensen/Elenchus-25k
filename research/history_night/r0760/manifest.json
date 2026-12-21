@@ -1,0 +1,18 @@
+{
+  "71a76372414817ff070f5211": {
+    "path": "FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean#L78",
+    "name": "firsching_four.variants.fifteen",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039"
+    ],
+    "id": "71a76372414817ff070f5211",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean",
+    "source_sha256": "758b3f6aced8918f92f2889aba65d77a95fdd5ecc70a7e81e499e0d07e4123ef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0760/71a76372414817ff070f5211.json"
+  }
+}

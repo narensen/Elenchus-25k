@@ -1,0 +1,5 @@
+ID: 4d21354e6d4f6e654e9def78-0
+Declaration: Real.hasSum_ofDigitsTerm_digits
+Source: Mathlib/Analysis/Real/OfDigits.lean:149 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hb : 1 < b
+Verdict: BROKEN

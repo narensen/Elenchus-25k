@@ -1,0 +1,11 @@
+ID: 2ae21efa10ce2eab7f31512d-mpr
+Source: Mathlib/Algebra/Ring/Action/Pointwise/Finset.lean:35 (lemma Finset.zero_mem_smul_finset_iff)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: Finset.zero_mem_smul_finset_iff
+Mutation: iff_direction mpr (0 ∈ t → 0 ∈ r • t under r ≠ 0)
+Supporting lemma inspected: Mathlib/Algebra/Group/Pointwise/Finset/Scalar.lean:179,
+  Finset.smul_mem_smul_finset : b ∈ s → a • b ∈ a • s
+The mpr direction needs only pointwise scaling: r • t = t.image (r • ·) and r • 0 = 0.
+The reverse direction uses r ≠ 0 and Module.IsTorsionFree.
+Axioms of claim: propext, Classical.choice, Quot.sound only.

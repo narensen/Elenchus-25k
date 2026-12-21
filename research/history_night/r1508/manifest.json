@@ -1,0 +1,50 @@
+{
+  "e08a3ae5cf6551a597d16864": {
+    "path": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HajosConjecture.lean#L70",
+    "name": "hajos_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000041&version=1"
+    ],
+    "id": "e08a3ae5cf6551a597d16864",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "source_sha256": "18947cdb340fbfa7846a7bd78e9978bdb16729d9ecda61069f508fd8b53cbff5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1508/e08a3ae5cf6551a597d16864.json"
+  },
+  "04f6d0cdc02ee7ae0c07435c": {
+    "path": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HajosConjecture.lean#L85",
+    "name": "hajos_conjecture.variants.le_four",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000050"
+    ],
+    "id": "04f6d0cdc02ee7ae0c07435c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "source_sha256": "18947cdb340fbfa7846a7bd78e9978bdb16729d9ecda61069f508fd8b53cbff5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1508/04f6d0cdc02ee7ae0c07435c.json"
+  },
+  "a33f5753ed41558901ab9786": {
+    "path": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HajosConjecture.lean#L110",
+    "name": "hajos_conjecture.variants.catlin",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000037&version=1"
+    ],
+    "id": "a33f5753ed41558901ab9786",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HajosConjecture.lean",
+    "source_sha256": "18947cdb340fbfa7846a7bd78e9978bdb16729d9ecda61069f508fd8b53cbff5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1508/a33f5753ed41558901ab9786.json"
+  }
+}

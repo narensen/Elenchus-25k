@@ -1,0 +1,14 @@
+# Source locators for cee5da559a20701677d36adc-mp
+
+- Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Source declaration: isGroupLikeElem_iff_of_mul_eq_one
+- File: Mathlib/RingTheory/Bialgebra/GroupLike.lean, line 57
+- Definition consulted: IsGroupLikeElem, Mathlib/RingTheory/Coalgebra/GroupLike.lean, line 40
+  (fields `counit_eq_one : counit a = 1` and `comul_eq_tmul_self : comul a = a ⊗ₜ a`)
+- Mutation: iff_direction, direction mp (group-like a implies group-like b)
+
+Independent ingredients used in the proof (none is the source equivalence or a direction of it):
+- Bialgebra.counit_mul, Bialgebra.comul_mul, Bialgebra.counit_one, Bialgebra.comul_one
+- Algebra.TensorProduct.tmul_mul_tmul, Algebra.TensorProduct.one_def
+- left_inv_eq_right_inv, Mathlib/Algebra/Group/Monoid.lean, line 425

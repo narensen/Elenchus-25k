@@ -1,0 +1,5 @@
+source: Mathlib/Probability/ProbabilityMassFunction/Basic.lean:253 (toMeasure_apply_eq_of_inter_support_eq)
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, lean 4.37.1
+mutation: drop hs : MeasurableSet s
+finding: BROKEN. α=ULift R with ⊥, p=δ_a, s={c} (c≠a), t=∅. s∩supp=t∩supp=∅ and t measurable, but toMeasure {c} = 1 (only measurable superset is univ) while toMeasure ∅ = 0. {c} not ⊥-measurable.

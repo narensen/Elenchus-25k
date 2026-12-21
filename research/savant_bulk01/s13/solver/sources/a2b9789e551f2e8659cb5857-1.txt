@@ -1,0 +1,26 @@
+ID: a2b9789e551f2e8659cb5857-1
+Source: Mathlib/Algebra/MvPolynomial/Expand.lean (manifest line as registered)
+Declaration: MvPolynomial.of_irreducible_expand
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem of_irreducible_expand {R σ : Type*} [CommRing R] {p : ℕ} (hp : p ≠ 0) {f : MvPolynomial σ R}
+    (hf : Irreducible (expand p f)) : Irreducible f
+
+Dropped premise: hf : Irreducible (expand p f)
+
+Locators consulted:
+- Mathlib/Algebra/MvPolynomial/Expand.lean: MvPolynomial.expand, expand_one
+- Mathlib/Algebra/MvPolynomial/...: not_irreducible_one
+
+Counterexample:
+R = ULift Z, σ = ULift PUnit, p = 1, f = 1.
+- p ≠ 0 holds.
+- f = 1 is a unit, hence not irreducible.
+- expand 1 1 = 1 by expand_one, also not irreducible.
+So the conclusion Irreducible f fails while the retained hypothesis holds.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

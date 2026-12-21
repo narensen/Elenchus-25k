@@ -1,0 +1,25 @@
+Source notes for e5a310dbe47d9c8f46ca4e78-1 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Source declaration: AlgebraicGeometry.IsOpenImmersion.isPullback
+  Mathlib/AlgebraicGeometry/OpenImmersion.lean:753 (source revision 3b556f81...)
+  statement: {U V X Y : Scheme.{u}} (g : U ⟶ V) (iU : U ⟶ X) (iV : V ⟶ Y) (f : X ⟶ Y)
+    [IsOpenImmersion iU] [IsOpenImmersion iV] (H : iU ≫ f = g ≫ iV)
+    (H' : f ⁻¹ᵁ iV.opensRange = iU.opensRange) : IsPullback g iU iV f
+  proof uses isoOfRangeEq built from H' and the pullback of iV along f.
+
+Relevant definitions inspected:
+- AlgebraicGeometry.IsOpenImmersion (MorphismProperty Scheme; reducible): f ↦ LocallyRingedSpace.IsOpenImmersion f.toLRSHom
+  Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.lean
+- Scheme.Hom.opensRange (f : X ⟶ Y) [IsOpenImmersion f] : Y.Opens := ⟨range f, isOpen_range⟩
+  Mathlib/AlgebraicGeometry/OpenImmersion.lean:80
+- Scheme.Opens.ι : ↑U ⟶ X, instance IsOpenImmersion U.ι, opensRange_ι : U.ι.opensRange = U
+  Mathlib/AlgebraicGeometry/Restrict.lean:57, 65, 99
+- notation f ⁻¹ᵁ U := (Opens.map f.base).obj U  (Mathlib/AlgebraicGeometry/Scheme.lean:97)
+
+Analysis: H only gives iU.opensRange ≤ f ⁻¹ᵁ iV.opensRange. Pullback of the open immersion
+iV along f is the open subscheme f ⁻¹ᵁ iV.opensRange; the square is a pullback iff the induced
+map U → f ⁻¹ᵁ iV.opensRange is an iso, which needs H'. Counterexample: U = ⊥ (empty open)
+inside nonempty X = Spec (ULift ℤ), V = X, iV = 𝟙 X, f = 𝟙 X, g = U.ι. Then H holds, H' fails,
+and the pullback cone (id, id) cannot lift since U is empty. Verdict: BROKEN.

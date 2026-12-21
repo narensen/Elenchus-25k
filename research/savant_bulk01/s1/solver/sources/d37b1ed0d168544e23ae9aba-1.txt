@@ -1,0 +1,8 @@
+Source: Mathlib/MeasureTheory/Measure/MutuallySingular.lean:103
+Declaration: MeasureTheory.Measure.MutuallySingular.mono_ac
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: μ₂ ≪ μ₁
+
+Counterexample mu1=delta_1, mu2=nu1=nu2=delta_0: delta_1 is mutually singular with delta_0, delta_0 is absolutely continuous with itself, but delta_0 is not mutually singular with itself and delta_0 is not absolutely continuous with delta_1. Kernel-checked.

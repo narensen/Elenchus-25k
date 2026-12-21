@@ -1,0 +1,16 @@
+{
+  "eaee85578e578717d639e0c8": {
+    "path": "FormalConjectures/OEIS/38552.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/38552.lean#L85",
+    "name": "starkHeegner_classNumberOne",
+    "category": "solved",
+    "proof_links": [],
+    "id": "eaee85578e578717d639e0c8",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/38552.lean",
+    "source_sha256": "c2bb6b87a566aae05767f4d344542f4f8fcb10c09680f6bb4e1586b013711a99",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0614/eaee85578e578717d639e0c8.json"
+  }
+}

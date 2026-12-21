@@ -1,0 +1,9 @@
+id: b76c6dd6942b90c29031e1e5-3
+source_id: b76c6dd6942b90c29031e1e5
+declaration: repr_mul_isIntegral
+source: Mathlib/RingTheory/Adjoin/PowerBasis.lean:127
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hmin : minpoly S B.gen = (minpoly R B.gen).map (algebraMap R S)
+verdict: UNSOLVED
+reason: Dropping hmin removes the only link between the minimal polynomials over R and over S; the coordinate integrality of x*y over R then no longer follows from IsIntegral R B.gen and the coordinate hypotheses. Constructing a concrete PowerBasis with a tower R -> S -> A where the minpoly identity fails and some coordinate of x*y is non-integral is a substantial ring-theoretic formalization (and requires the PowerBasis, minpoly and integrality APIs at three universes); not completed within the item budget.

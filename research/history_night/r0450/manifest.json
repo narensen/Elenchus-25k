@@ -1,0 +1,58 @@
+{
+  "1223951a16ef4d23790c81ff": {
+    "path": "FormalConjectures/ErdosProblems/187.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/187.lean#L110",
+    "name": "monochromaticAP_above",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1223951a16ef4d23790c81ff",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/187.lean",
+    "source_sha256": "fe8e784fc8ca8ae1caf261240300231578a004d6e2279fa6bd68dc288a456a5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0450/1223951a16ef4d23790c81ff.json"
+  },
+  "3028148241fec2d028d54e2b": {
+    "path": "FormalConjectures/ErdosProblems/187.lean",
+    "line": 123,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/187.lean#L123",
+    "name": "constant_isAdmissible",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3028148241fec2d028d54e2b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/187.lean",
+    "source_sha256": "fe8e784fc8ca8ae1caf261240300231578a004d6e2279fa6bd68dc288a456a5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0450/3028148241fec2d028d54e2b.json"
+  },
+  "6f5c6329c44b8cc1ed95f243": {
+    "path": "FormalConjectures/ErdosProblems/187.lean",
+    "line": 160,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/187.lean#L160",
+    "name": "exists_uniform_difference_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6f5c6329c44b8cc1ed95f243",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/187.lean",
+    "source_sha256": "fe8e784fc8ca8ae1caf261240300231578a004d6e2279fa6bd68dc288a456a5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0450/6f5c6329c44b8cc1ed95f243.json"
+  },
+  "91c2317bcd8a9af36386a3d7": {
+    "path": "FormalConjectures/ErdosProblems/187.lean",
+    "line": 263,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/187.lean#L263",
+    "name": "exists_admissible_tendsto",
+    "category": "solved",
+    "proof_links": [],
+    "id": "91c2317bcd8a9af36386a3d7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/187.lean",
+    "source_sha256": "fe8e784fc8ca8ae1caf261240300231578a004d6e2279fa6bd68dc288a456a5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0450/91c2317bcd8a9af36386a3d7.json"
+  }
+}

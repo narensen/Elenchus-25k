@@ -1,0 +1,1 @@
+{"id": "0c279c6fab2638480b7ee717-0", "verdict": "UNSOLVED", "reason": "Dropping Integrable f is plausible but not immediate: without integrability the Bochner integral is not additive, so the subtraction step breaks. A concrete Lean counterexample needed a nonmeasurable or infinite-measure f together with the integral conventions and was not completed within budget."}

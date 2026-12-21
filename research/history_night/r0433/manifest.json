@@ -1,0 +1,16 @@
+{
+  "b147a6cd028d9662b37a9d9d": {
+    "path": "FormalConjectures/ErdosProblems/137.lean",
+    "line": 47,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/137.lean#L47",
+    "name": "erdos_137.variants.perfect_power",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b147a6cd028d9662b37a9d9d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/137.lean",
+    "source_sha256": "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0433/b147a6cd028d9662b37a9d9d.json"
+  }
+}

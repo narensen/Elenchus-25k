@@ -1,0 +1,16 @@
+ID: 06adf5fe6342e333943ddd8d-1
+Source: Mathlib/NumberTheory/NumberField/Ostrowski.lean:133 (manifest locator; installed file has it at line 143)
+Declaration: NumberField.apply_eq_one_of_adicAbv_eq_one
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hx : (heightOneSpectrumOfAbsoluteValue hfna hf_nontriv).adicAbv hb x = 1
+Retained: hfna : IsNonarchimedean ⇑f; hf_nontriv : f.IsNontrivial; [NumberField K]; hb : 1 < b
+
+Relevant declarations inspected:
+- Ostrowski.lean:143 apply_eq_one_of_adicAbv_eq_one (installed)
+- Ostrowski.lean:93 exists_num_denom_of_adicAbv_eq_one (used by the original proof)
+- RingTheory/DedekindDomain/AdicValuation/Valuation.lean:649 HeightOneSpectrum.adicAbv : AbsoluteValue K ℝ
+- Algebra/Order/AbsoluteValue/Basic.lean:342 AbsoluteValue.IsNontrivial
+- NumberTheory/Ostrowski.lean:117 Rat.AbsoluteValue.padic : AbsoluteValue ℚ ℝ
+
+Verdict: BROKEN. Witness K = ULift ℚ (arbitrary universe), f = 2-adic absolute value composed with ULift.down, b = 2, x = 0. All retained hypotheses hold and f 0 = 0 ≠ 1, while the deleted premise is also false since adicAbv 0 = 0.

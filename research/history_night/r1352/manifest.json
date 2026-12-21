@@ -1,0 +1,18 @@
+{
+  "e44b86164fbf301f3df51548": {
+    "path": "FormalConjectures/Wikipedia/KeithNumber.lean",
+    "line": 179,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/KeithNumber.lean#L179",
+    "name": "klazar_luca_keith_counting_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059"
+    ],
+    "id": "e44b86164fbf301f3df51548",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/KeithNumber.lean",
+    "source_sha256": "3b8ea8f877acaaa0046084dfc61b8e9f52b98dbe7c62c33f0dee587e0213810d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1352/e44b86164fbf301f3df51548.json"
+  }
+}

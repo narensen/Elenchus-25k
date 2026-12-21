@@ -1,0 +1,18 @@
+{
+  "bc941302a3848f0bcd14ddd1": {
+    "path": "FormalConjectures/ErdosProblems/454.lean",
+    "line": 44,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/454.lean#L44",
+    "name": "erdos_454.variants.two_le_limsup",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087"
+    ],
+    "id": "bc941302a3848f0bcd14ddd1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/454.lean",
+    "source_sha256": "5b5d6cb71018a288d32d23d26f13334568043d0c3231af2237e8d640344e0b12",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0048/bc941302a3848f0bcd14ddd1.json"
+  }
+}

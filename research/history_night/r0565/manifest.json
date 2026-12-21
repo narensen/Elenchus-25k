@@ -1,0 +1,58 @@
+{
+  "87e1b8c315b486137a69bb92": {
+    "path": "FormalConjectures/Paper/LatinSquare.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/LatinSquare.lean#L70",
+    "name": "oddOrderLeq9LatinSquareTransversal",
+    "category": "solved",
+    "proof_links": [],
+    "id": "87e1b8c315b486137a69bb92",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/LatinSquare.lean",
+    "source_sha256": "3647a77e0702a492fa64cb4ee9f3ab4109de98b01565ec6c6b18057c03ddec6f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0565/87e1b8c315b486137a69bb92.json"
+  },
+  "e65af8bc4156c8002652907e": {
+    "path": "FormalConjectures/Paper/LatinSquare.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/LatinSquare.lean#L176",
+    "name": "numTransversalsZn",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e65af8bc4156c8002652907e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/LatinSquare.lean",
+    "source_sha256": "3647a77e0702a492fa64cb4ee9f3ab4109de98b01565ec6c6b18057c03ddec6f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0565/e65af8bc4156c8002652907e.json"
+  },
+  "8b927db2596739a1a0b9fd88": {
+    "path": "FormalConjectures/Paper/LatinSquare.lean",
+    "line": 195,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/LatinSquare.lean#L195",
+    "name": "growthRateZn",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8b927db2596739a1a0b9fd88",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/LatinSquare.lean",
+    "source_sha256": "3647a77e0702a492fa64cb4ee9f3ab4109de98b01565ec6c6b18057c03ddec6f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0565/8b927db2596739a1a0b9fd88.json"
+  },
+  "420d174d74d03f759d20db77": {
+    "path": "FormalConjectures/Paper/LatinSquare.lean",
+    "line": 213,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/LatinSquare.lean#L213",
+    "name": "maxTransversalsBound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "420d174d74d03f759d20db77",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/LatinSquare.lean",
+    "source_sha256": "3647a77e0702a492fa64cb4ee9f3ab4109de98b01565ec6c6b18057c03ddec6f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0565/420d174d74d03f759d20db77.json"
+  }
+}

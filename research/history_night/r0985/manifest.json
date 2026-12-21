@@ -1,0 +1,30 @@
+{
+  "973253642d4b0882d114ba5f": {
+    "path": "FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean",
+    "line": 182,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L182",
+    "name": "tfnp_no_complete_problem.variants.exists_of_NP_eq_coNP",
+    "category": "solved",
+    "proof_links": [],
+    "id": "973253642d4b0882d114ba5f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean",
+    "source_sha256": "e735caec4d36927aa2da40dd359a47867eaf467db406d0033fab0600bebfe9b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0985/973253642d4b0882d114ba5f.json"
+  },
+  "b3f0c534ce516d19e96319d9": {
+    "path": "FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean",
+    "line": 190,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L190",
+    "name": "tfnp_no_complete_problem.variants.NP_ne_coNP",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b3f0c534ce516d19e96319d9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean",
+    "source_sha256": "e735caec4d36927aa2da40dd359a47867eaf467db406d0033fab0600bebfe9b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0985/b3f0c534ce516d19e96319d9.json"
+  }
+}

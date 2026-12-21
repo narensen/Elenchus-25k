@@ -1,0 +1,3 @@
+source: Mathlib/Data/List/Chain.lean:162 (isChain_of_isChain_pmap)
+mutation: drop hl₂ : IsChain S (pmap f l hl₁)
+finding: BROKEN. l=[x,y], f=id, S=R=False, p=True: H vacuous, IsChain R l false, pmap not S-chain.

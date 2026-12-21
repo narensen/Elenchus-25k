@@ -1,0 +1,7 @@
+ID 2142908a72c718764826dc99-1
+Source Function.locallyFinsuppWithin.finite_support_of_logCounting_isBigO_log
+Path Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Asymptotic.lean:116
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hO : logCounting D =O[atTop] Real.log
+Verdict UNSOLVED
+Reason Deleting hO : logCounting D =O[atTop] Real.log from finite_support_of_logCounting_isBigO_log. The target becomes 0 ≤ D → D.support.Finite, which is false for a nonnegative locally finite D with infinite support (for example the indicator of ℕ inside ℝ). I did not complete the locallyFinsupp/logCounting construction in Lean within budget.

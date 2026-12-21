@@ -1,0 +1,6 @@
+ID: 69b37a964dfa7384694bbd0e-1
+Declaration: one_div_mul_sub_mul_one_div_eq_one_div_add_one_div
+Source: Mathlib/Algebra/Field/Basic.lean:115 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hb
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hb' was not completed and verified in this run. No unverified record is submitted.

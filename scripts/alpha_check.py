@@ -1,7 +1,7 @@
 """Find equal elaborated propositions modulo binder names, before verdict negation."""
 import json, subprocess,sys,tempfile
 from pathlib import Path
-mathlib=sys.argv[1:] in (['--b001'],['--b002'],['--b003'],['--b004'],['--b005'],['--b006'],['--b007'])
+mathlib=sys.argv[1:] in (['--b001'],['--b002'],['--b003'],['--b004'],['--b005'],['--b006'],['--b007'],['--b008'],['--b009'])
 batch=sys.argv[1][2:] if mathlib else None
 phase2=mathlib or sys.argv[1:]==['--phase2']
 if phase2 or sys.argv[1:]==['--release3']:
@@ -24,7 +24,7 @@ if mathlib:
         if f.parent.parent.name>batch:continue
         x=json.loads(f.read_text())
         rows.append(dict(id='mathlib/'+x['id'],target=x['code'].split('theorem claim : '+('¬ ' if x['verdict']=='BROKEN' else ''),1)[1].split(' := by')[0]))
-for label in ('b004','b005','b006','b007'):
+for label in ('b004','b005','b006','b007','b008','b009'):
     if not mathlib or label>batch:continue
     b=Path('phase3')/label
     added=[]
@@ -33,7 +33,7 @@ for label in ('b004','b005','b006','b007'):
         i=m['id']
         if (d/'corrected/solver'/f'{i}.json').exists(): d=d/'corrected'
         r=next(x for x in map(json.loads,(d/'prompts_checked.jsonl').open()) if x['id']==i)
-        if label in ('b006','b007'):
+        if label in ('b006','b007','b008','b009'):
             review=json.loads((d/'review'/f'{i}.json').read_text())
             if review['status']=='quarantine':continue
             assert review['status']=='pass' and r['ok']
@@ -42,7 +42,7 @@ for label in ('b004','b005','b006','b007'):
         if 'preamble' not in r and '.{u}' in r['target']:header+='universe u\n'
         added.append(dict(id=label+'/'+i,target=r['target'],header=header))
     assert len(added)==len({r['id'] for r in added})
-    if label not in ('b006','b007'): assert len(added)==(97 if label=='b004' else 98)
+    if label not in ('b006','b007','b008','b009'): assert len(added)==(97 if label=='b004' else 98)
     rows.extend(added)
 for i,r in enumerate(rows):
     if 'header' in r:

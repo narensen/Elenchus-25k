@@ -1,0 +1,8 @@
+ID: a95483517d57d48ca2b05450-0
+Source: Mathlib/Algebra/Order/Group/CompleteLattice.lean, line 25 (revision 3b556f8), local name ciSup_mul
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (ciSup_mul)
+Scope: premise deletion of hf (BddAbove (range f)). Verdict: UNSOLVED.
+Analysis: the statement is false in the additive group R with the usual order: f n = n is unbounded, ⨆ n = sSup ∅ = 0, and ⨆ (n + a) = 0, so 0 + a = 0 fails for a = 2.
+  The proof needs Group, ConditionallyCompleteLattice and MulRightMono on the same type; Mathlib has no such native instance.
+Universe obstacle: the witness type lives at u_2 = 0 while replay_mathlib requires the claim at the exact source binders (target mismatch verified locally).
+Budget: one repair attempted; no universe-exact witness within the 5 minute item budget.

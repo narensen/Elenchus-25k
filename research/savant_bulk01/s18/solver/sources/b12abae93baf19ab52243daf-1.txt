@@ -1,0 +1,14 @@
+ID: b12abae93baf19ab52243daf-1
+Source: Mathlib/Topology/MetricSpace/Similarity.lean:330 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: similar_of_dist_mul_eq_dist_mul_eq
+Signature: theorem similar_of_dist_mul_eq_dist_mul_eq (h_ne : dist a b ≠ 0) (h_ne' : dist a' b' ≠ 0)
+    (heq1 : dist a b * dist b' c' = dist b c * dist a' b')
+    (heq2 : dist a b * dist c' a' = dist c a * dist a' b') : Similar ![a, b, c] ![a', b', c']
+Dropped premise: h_ne' : dist a' b' ≠ 0
+Retained premises: h_ne : dist a b ≠ 0, heq1, heq2
+Locator checked: Similar is defined at line 46 as exists r != 0 with edist v1 i j = r * edist v2 i j.
+Counterexample: P1 = P2 = R, (a,b,c) = (0,1,2), (a',b',c') = (0,0,0). h_ne: dist 0 1 = 1 != 0.
+  heq1/heq2 hold since distances in the second triangle vanish. Similar fails because edist 0 1 = 1 but r * edist 0 0 = 0.
+  Dropped premise fails: dist 0 0 = 0.
+Standalone universe note: witness taken at ULift R so the quantified pseudo-metric spaces keep their universes; the ULift pseudo-metric instance is the inherited one.

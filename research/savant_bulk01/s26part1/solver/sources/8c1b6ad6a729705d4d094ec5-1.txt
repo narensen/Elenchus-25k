@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/ResiduallyFinite.lean:85
+Declaration: Group.exists_finiteIndexNormalSubgroup_of_residuallyFinite
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Inspected: ResiduallyFinite (ResiduallyFinite.lean:36), residuallyFinite_iff_exists_finiteIndexNormalSubgroup, instance [Finite G] : ResiduallyFinite G (:107), FiniteIndexNormalSubgroup.
+Dropped premise: hgh : g != h. Retained: [ResiduallyFinite G].
+Counterexample: G = ULift (Multiplicative (ZMod 2)) with g = h = 1. For every finite-index normal subgroup H the quotient classes of g and h coincide, so no H separates them; and g != h fails.
+Verdict: BROKEN. Certificate compiled in ~/ElenchusPilot; axioms propext, Classical.choice, Quot.sound only.

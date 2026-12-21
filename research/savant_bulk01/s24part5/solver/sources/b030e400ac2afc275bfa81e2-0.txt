@@ -1,0 +1,20 @@
+ID: b030e400ac2afc275bfa81e2-0
+Source: Mathlib.MeasureTheory.Measure.comapₗ_apply
+File: Mathlib/MeasureTheory/Measure/Comap.lean, line 54 (declaration), definition comapₗ at line 40
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: MeasureTheory.Measure.comapₗ_apply
+
+Relevant definitions inspected:
+- Measure.comapₗ (Comap.lean:40): noncomputable def comapₗ [MeasurableSpace α] [MeasurableSpace β]
+  (f : α → β) : Measure β →ₗ[ℝ≥0∞] Measure α :=
+  if hf : Injective f ∧ ∀ s, MeasurableSet s → MeasurableSet (f '' s) then
+    liftLinear (OuterMeasure.comap f) ...
+  else 0
+- The docstring states: "Note that if `f` is not injective, this definition assigns
+  `Set.univ` measure zero."
+- comapₗ_apply takes hfi : Injective f as its first explicit hypothesis and rewrites with
+  `comapₗ, dite_eq_left` using `⟨hfi, hf⟩`.
+
+Counterexample used in the draft: α = ULift Bool, β = ULift Unit, f constant, μ = Dirac at
+the unique point, s = {ULift.up true}. The conditional takes the `else 0` branch, so the left
+side is 0 while μ (f '' s) = 1.

@@ -1,0 +1,8 @@
+ID: e2dd893a6c18160a69d892d5-2
+Source: Mathlib/Tactic/NormNum/Ineq.lean:105 (Mathlib.Meta.NormNum.isNNRat_le_false)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h : decide (nb * da < na * db)
+Verdict: UNSOLVED
+Reason: The mutation is false in general (e.g. a = 0, b = 1 represented as 0/1 and 1/1 satisfy the retained IsNNRat hypotheses while a ≤ b holds), but the refutation needs a concrete ordered ring in an arbitrary universe. ULift ℚ has Semiring and LinearOrder instances yet Mathlib provides no IsStrictOrderedRing instance for it, and also lacks the Invertible (1 : ULift ℚ) instance needed to build IsNNRat witnesses. Constructing those instances by hand was not completed within the item budget.

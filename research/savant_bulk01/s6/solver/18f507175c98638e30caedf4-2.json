@@ -1,0 +1,1 @@
+{"id": "18f507175c98638e30caedf4-2", "verdict": "UNSOLVED", "reason": "Budget expired without a verified counterexample or proof for mul_induction_on (dropped: ha; ∀ x y, C x → C y → C (x + y))."}

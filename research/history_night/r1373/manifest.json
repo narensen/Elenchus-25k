@@ -1,0 +1,16 @@
+{
+  "898acdfa95ab81810fab97c7": {
+    "path": "FormalConjectures/Wikipedia/SatoTateConjecture.lean",
+    "line": 168,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SatoTateConjecture.lean#L168",
+    "name": "satoTate_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "898acdfa95ab81810fab97c7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SatoTateConjecture.lean",
+    "source_sha256": "47305f3ce59626692addd68cf2f04d11069b10ac9bd28ba87f23f1d216154ad3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1373/898acdfa95ab81810fab97c7.json"
+  }
+}

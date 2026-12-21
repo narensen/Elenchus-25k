@@ -1,0 +1,7 @@
+Source: Mathlib/Probability/HasCondDistrib.lean:117 (manifest source revision; installed revision line 120)
+Declaration: ProbabilityTheory.indepFun_iff_condDistrib_ae_eq_const
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem indepFun_iff_condDistrib_ae_eq_const (hX : AEMeasurable X P) (hY : AEMeasurable Y P) : X ⟂ᵢ[P] Y ↔ condDistrib Y X P =ᵐ[P.map X] Kernel.const 𝓧 (P.map Y)
+Direction: mp (IndepFun X Y P → condDistrib Y X P =ᵐ[P.map X] Kernel.const 𝓧 (P.map Y))
+Independent proof: indepFun_iff_hasCondDistrib_const (installed line 86) forward direction, then hasCondDistrib_iff_condDistrib_ae_eq (installed line 106) forward direction
+Dependency audit: both used theorems are declared earlier in HasCondDistrib.lean than indepFun_iff_condDistrib_ae_eq_const; neither references the source equivalence or aliases; proof term does not contain the source declaration; #print axioms reports only propext, Classical.choice, Quot.sound.

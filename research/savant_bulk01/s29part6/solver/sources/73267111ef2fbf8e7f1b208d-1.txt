@@ -1,0 +1,8 @@
+pinned Mathlib: /home/naren/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dataset source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+file: Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean:254
+declaration: trapezoidal_error_le_of_c2
+inspected: trapezoidal_error and trapezoidal_integral definitions (TrapezoidalRule.lean:55-65), trapezoidal_integral_one (:100), trapezoidal_error_le_of_c2 (:254), trapezoidal_error_le (:237)
+supporting lemma: integral_pow, Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean:175
+mutation: dropped fpp_bound (for all x, |iteratedDerivWithin 2 f [[a, b]] x| <= zeta)
+counterexample: f x = x^2, a = 0, b = 1, N = 1, zeta = 0; error = 1/6 > 0 = RHS

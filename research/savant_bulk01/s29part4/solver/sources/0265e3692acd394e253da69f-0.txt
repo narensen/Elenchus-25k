@@ -1,0 +1,20 @@
+ID: 0265e3692acd394e253da69f-0
+Source: Mathlib.Complex.circleTransformDeriv_bound
+File: Mathlib/MeasureTheory/Integral/CircleTransform.lean, line 118 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: circleTransformDeriv_bound (namespace Complex)
+Deleted hypothesis: hR : 0 < R
+
+Relevant definitions inspected:
+- Complex.circleTransformDeriv_bound {R : ℝ} (hR : 0 < R) {z x : ℂ} {f : ℂ → ℂ}
+  (hx : x ∈ ball z R) (hf : ContinuousOn f (sphere z R)) :
+  ∃ B ε : ℝ, 0 < ε ∧ ball x ε ⊆ ball z R ∧
+    ∀ (t : ℝ), ∀ y ∈ ball x ε, ‖circleTransformDeriv R z y f t‖ ≤ B
+- Metric.mem_ball : x ∈ ball y ε ↔ dist x y < ε
+- dist_nonneg : 0 ≤ dist x y
+
+Necessity check: hR is used in the original proof (sphere nonemptiness for the maximum
+of ‖f‖ on the sphere, and circleMap_mem_sphere needs hR.le), but it is derivable from hx:
+dist x z < R and 0 ≤ dist x z give 0 < R. For R ≤ 0 the ball is empty and hx is
+unsatisfiable. The deletion therefore leaves an equivalent statement; the draft proves
+it by supplying the derived positivity proof to the original theorem.

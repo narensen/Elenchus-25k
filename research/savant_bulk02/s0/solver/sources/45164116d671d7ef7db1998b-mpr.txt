@@ -1,0 +1,28 @@
+ID: 45164116d671d7ef7db1998b-mpr
+Declaration: Submonoid.mem_nonunits_iff_of_ne_zero (Mathlib.RingTheory.Ideal.Nonunits)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/RingTheory/Ideal/Nonunits.lean
+Manifest source line: 105
+Installed line: 108
+Signature (installed): theorem mem_nonunits_iff_of_ne_zero (ha : (a : α) ≠ 0) :
+  a ∈ nonunits S ↔ (a : α)⁻¹ ∉ S
+Hypotheses: ha : (a : α) ≠ 0
+Mutation: iff_direction, direction mpr
+Target: ∀ {α : Type u_2} {C : Type u_4} [inst : SetLike C α] [inst_1 : GroupWithZero α]
+  [inst_2 : SubmonoidClass C α] {S : C} {a : ↥S}, ↑a ≠ 0 → (↑a)⁻¹ ∉ S → a ∈ nonunits ↥S
+
+Locators / notes:
+- Context: [GroupWithZero α] [SubmonoidClass C α], S : C, a : ↥S, and nonunits is
+  def nonunits (α : Type*) [Monoid α] : Set α := { a | ¬ IsUnit a } (RingTheory/Ideal/Nonunits.lean:30).
+- The source proof is rw [mem_nonunits_iff_or, or_iff_right ha].
+- The general characterization used instead for the mpr direction is
+  mem_nonunits_iff_or : a ∈ nonunits S ↔ (a : α) = 0 ∨ (a : α)⁻¹ ∉ S,
+  which is not the source equivalence. From (a : α)⁻¹ ∉ S we get the right disjunct directly,
+  so the mpr direction does not even need ha; ha is needed by the mp direction to discard the
+  left disjunct (a : α) = 0.
+- The target string uses ↑a; the standalone explicit_target writes (a : α), which is the same
+  coercion and elaborates without the OfNat ↥S ambiguity. The raw target was tested and fails
+  to elaborate standalone, hence explicit_target is recorded.
+- The claim type was checked with isDefEq against the source telescope plus mkArrow b a.
+- Universes: α : Type u_2 and C : Type u_4 kept exactly as in the source; no specialization.

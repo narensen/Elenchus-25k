@@ -1,0 +1,66 @@
+{
+  "2c38f59bfc1ebe41bece2ab8": {
+    "path": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L103",
+    "name": "reconstruction_conjecture.variants.tree",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000053"
+    ],
+    "id": "2c38f59bfc1ebe41bece2ab8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "source_sha256": "f48948b7d5a8ea457e5cd0cf4088cb42a1565580cf9d2343dc0ca100971b4d04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0667/2c38f59bfc1ebe41bece2ab8.json"
+  },
+  "f4fb0375c60f4e380ff91169": {
+    "path": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L116",
+    "name": "reconstruction_conjecture.variants.disconnected",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000007"
+    ],
+    "id": "f4fb0375c60f4e380ff91169",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "source_sha256": "f48948b7d5a8ea457e5cd0cf4088cb42a1565580cf9d2343dc0ca100971b4d04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0667/f4fb0375c60f4e380ff91169.json"
+  },
+  "5f2567fe05308a86466c4070": {
+    "path": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L166",
+    "name": "edge_reconstruction_conjecture.variants.lovasz",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000007"
+    ],
+    "id": "5f2567fe05308a86466c4070",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "source_sha256": "f48948b7d5a8ea457e5cd0cf4088cb42a1565580cf9d2343dc0ca100971b4d04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0667/5f2567fe05308a86466c4070.json"
+  },
+  "4d69cd4624d4166e33691054": {
+    "path": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "line": 181,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L181",
+    "name": "edge_reconstruction_conjecture.variants.mueller",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000007"
+    ],
+    "id": "4d69cd4624d4166e33691054",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReconstructionConjecture.lean",
+    "source_sha256": "f48948b7d5a8ea457e5cd0cf4088cb42a1565580cf9d2343dc0ca100971b4d04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0667/4d69cd4624d4166e33691054.json"
+  }
+}

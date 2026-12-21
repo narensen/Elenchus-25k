@@ -1,0 +1,14 @@
+Source locator for af63674386f6e58a069b11c2-mp
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+path: Mathlib/Algebra/Ring/Action/Pointwise/Set.lean
+line: 55
+declaration: Set.zero_mem_smul_set_iff
+local_name: zero_mem_smul_set_iff
+signature: lemma zero_mem_smul_set_iff (ha : a ≠ 0) : (0 : β) ∈ a • t ↔ (0 : β) ∈ t
+mutation: iff_direction, direction mp
+notes:
+- Uses Set.mem_smul_set (Pointwise scoped SMul on sets) and smul_eq_zero.
+- smul_eq_zero needs Module.IsTorsionFree R M and IsCancelMulZero R; the latter follows from IsDomain.
+- The reverse direction needs no torsion-freeness: 0 = a • 0.
+- Independent proof does not invoke Set.zero_mem_smul_set_iff or aliases.

@@ -1,0 +1,30 @@
+{
+  "7f301327a9a43f70e4b8d096": {
+    "path": "FormalConjectures/ErdosProblems/1045.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1045.lean#L64",
+    "name": "erdos_1045.variants.even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7f301327a9a43f70e4b8d096",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1045.lean",
+    "source_sha256": "0701332eee7ce0b41dd95146f824d4cde9882dd36253e25366743eb33cb32623",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1275/7f301327a9a43f70e4b8d096.json"
+  },
+  "f8d0dd48a597a3be21148d05": {
+    "path": "FormalConjectures/ErdosProblems/1045.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1045.lean#L87",
+    "name": "erdos_1045.variants.pommerenke",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f8d0dd48a597a3be21148d05",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1045.lean",
+    "source_sha256": "0701332eee7ce0b41dd95146f824d4cde9882dd36253e25366743eb33cb32623",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1275/f8d0dd48a597a3be21148d05.json"
+  }
+}

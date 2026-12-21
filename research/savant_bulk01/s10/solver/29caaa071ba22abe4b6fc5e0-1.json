@@ -1,0 +1,1 @@
+{"id": "29caaa071ba22abe4b6fc5e0-1", "verdict": "UNSOLVED", "reason": "When f i = 0 the Gram-Schmidt vector is zero, but the orthonormal basis is a choice extension and its value at i is not computable from the API; neither a proof nor a refutation is certifiable in budget."}

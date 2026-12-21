@@ -1,0 +1,82 @@
+{
+  "e5a0ed3d6953dd8479d8c64a": {
+    "path": "FormalConjectures/OEIS/179524.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/179524.lean#L59",
+    "name": "conjecture1",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000032&version=1"
+    ],
+    "id": "e5a0ed3d6953dd8479d8c64a",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/179524.lean",
+    "source_sha256": "3babebe74316bb6ec07028692d3bf33cd10a559712e0c2d7f77e67d687ead80f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0650/e5a0ed3d6953dd8479d8c64a.json"
+  },
+  "bdf936d729b80ef6652d759d": {
+    "path": "FormalConjectures/OEIS/179524.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/179524.lean#L72",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000032&version=1"
+    ],
+    "id": "bdf936d729b80ef6652d759d",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/179524.lean",
+    "source_sha256": "3babebe74316bb6ec07028692d3bf33cd10a559712e0c2d7f77e67d687ead80f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0650/bdf936d729b80ef6652d759d.json"
+  },
+  "8e3c7227afb773fe0c500c80": {
+    "path": "FormalConjectures/OEIS/179524.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/179524.lean#L85",
+    "name": "conjecture3",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000040&version=1"
+    ],
+    "id": "8e3c7227afb773fe0c500c80",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/179524.lean",
+    "source_sha256": "3babebe74316bb6ec07028692d3bf33cd10a559712e0c2d7f77e67d687ead80f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0650/8e3c7227afb773fe0c500c80.json"
+  },
+  "b8a7dfd9b4eda73d0796ad7c": {
+    "path": "FormalConjectures/OEIS/179524.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/179524.lean#L98",
+    "name": "conjecture4",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000037&version=1"
+    ],
+    "id": "b8a7dfd9b4eda73d0796ad7c",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/179524.lean",
+    "source_sha256": "3babebe74316bb6ec07028692d3bf33cd10a559712e0c2d7f77e67d687ead80f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0650/b8a7dfd9b4eda73d0796ad7c.json"
+  },
+  "a953bcb07daff7b3f5d80f3f": {
+    "path": "FormalConjectures/OEIS/179524.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/179524.lean#L108",
+    "name": "conjecture5",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000074&version=1"
+    ],
+    "id": "a953bcb07daff7b3f5d80f3f",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/179524.lean",
+    "source_sha256": "3babebe74316bb6ec07028692d3bf33cd10a559712e0c2d7f77e67d687ead80f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0650/a953bcb07daff7b3f5d80f3f.json"
+  }
+}

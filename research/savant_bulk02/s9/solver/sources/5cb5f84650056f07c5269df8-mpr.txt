@@ -1,0 +1,18 @@
+ID: 5cb5f84650056f07c5269df8-mpr
+Source: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Projection.lean:23
+Declaration: isIdempotentElem_iff_quasispectrum_subset
+Signature: theorem isIdempotentElem_iff_quasispectrum_subset [NonUnitalRing A] [StarRing A]
+    [Module R A] [IsScalarTower R A A] [SMulCommClass R A A]
+    [NonUnitalContinuousFunctionalCalculus R A p] (a : A) (ha : p a) :
+    IsIdempotentElem a ↔ quasispectrum R a ⊆ {0, 1}
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Mutation: iff_direction, direction mpr (quasispectrum R a ⊆ {0,1} → IsIdempotentElem a)
+Locators consulted:
+- Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Projection.lean:23 (source)
+- Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean:334 (cfcₙ_id'),
+  351 (cfcₙ_congr), 395 (cfcₙ_mul)
+- Mathlib/Algebra/Group/Idempotent.lean:40 (def IsIdempotentElem := a * a = a)
+- Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean:179 (IsIdempotentElem.quasispectrum_subset)
+Notes: mpr proved independently without the source iff or its aliases. The
+quasispectrum subset hypothesis makes the two continuous functions x and x*x
+agree on the quasispectrum, so cfcₙ_congr identifies their functional calculi.

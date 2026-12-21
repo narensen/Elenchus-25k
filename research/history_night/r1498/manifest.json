@@ -1,0 +1,18 @@
+{
+  "f8573bf50a9a0364043be89e": {
+    "path": "FormalConjectures/OEIS/91669.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/91669.lean#L82",
+    "name": "prime_and_primitive_root_of_dvd",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/91669.wip.lean#L250"
+    ],
+    "id": "f8573bf50a9a0364043be89e",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/91669.lean",
+    "source_sha256": "6488c558574b1a64260fbbc3575d188443bfa407042b978a36781922296a8b92",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1498/f8573bf50a9a0364043be89e.json"
+  }
+}

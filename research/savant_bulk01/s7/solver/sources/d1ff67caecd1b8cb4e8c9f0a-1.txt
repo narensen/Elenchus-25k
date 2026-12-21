@@ -1,0 +1,9 @@
+ID: d1ff67caecd1b8cb4e8c9f0a-1
+Declaration: Polynomial.leadingCoeff_sum_of_degree_eq
+Source: Mathlib/Algebra/Polynomial/BigOperators.lean:72
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hf : ∑ k ∈ s, (f k).leadingCoeff ≠ 0
+Inspected: Polynomial.leadingCoeff_X_add_C, leadingCoeff_C, leadingCoeff_neg,
+  degree_X_add_C (Mathlib/Algebra/Polynomial/Degree/Operations.lean:605).
+Counterexample: S = ℤ, s = {0,1}, f 0 = X + 1, f 1 = -X, d = 1; leadingCoeff of the
+  sum is 1 but the sum of leadingCoeffs is 0.

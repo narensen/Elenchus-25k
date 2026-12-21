@@ -1,0 +1,16 @@
+{
+  "558b52bee7f9452f3a196b3a": {
+    "path": "FormalConjectures/GreensOpenProblems/23.lean",
+    "line": 38,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/23.lean#L38",
+    "name": "green_23",
+    "category": "solved",
+    "proof_links": [],
+    "id": "558b52bee7f9452f3a196b3a",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/23.lean",
+    "source_sha256": "5840d5530c36f0fa413de328c147a880228015d0fad3feba55162201e1e009c7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1440/558b52bee7f9452f3a196b3a.json"
+  }
+}

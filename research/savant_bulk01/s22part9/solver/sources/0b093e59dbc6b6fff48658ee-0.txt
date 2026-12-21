@@ -1,0 +1,19 @@
+ID: 0b093e59dbc6b6fff48658ee-0
+Source: Mathlib/Algebra/Polynomial/Mirror.lean:189
+Local name: Polynomial.irreducible_of_mirror
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+
+Signature (installed):
+theorem irreducible_of_mirror (h1 : ¬IsUnit f)
+    (h2 : ∀ k, f * f.mirror = k * k.mirror → k = f ∨ k = -f ∨ k = f.mirror ∨ k = -f.mirror)
+    (h3 : IsRelPrime f f.mirror) : Irreducible f
+
+Definitions inspected:
+- Polynomial.mirror (Mirror.lean: coefficient reversal after X^n), Polynomial.mirror_C, Polynomial.natDegree_mul_mirror (2 * p.natDegree over a NoZeroDivisors ring).
+- IsRelPrime (Mathlib/Algebra/Divisibility/Units.lean:152): ∀ d, d ∣ x → d ∣ y → IsUnit d.
+- Irreducible (Mathlib/Algebra/Group/Irreducible/Defs.lean:57): ¬IsUnit p ∧ ∀ a b, p = a * b → IsUnit a ∨ IsUnit b; not_irreducible_one at line 62.
+- IsUnit: units of a monoid.
+
+Mutation: drop h1 : ¬IsUnit f.
+Disposition: BROKEN. Witness R = ℤ (universe lift for the standalone claim), f = 1.
+Checks: f.mirror = 1; h2 reduces to k * k.mirror = 1 → k = ±1, proved by natDegree_mul_mirror, eq_C_of_natDegree_eq_zero and the domain identity (c-1)(c+1) = 0; h3 is isRelPrime_one_left; ¬ Irreducible 1 is not_irreducible_one; the dropped premise fails because 1 is a unit.

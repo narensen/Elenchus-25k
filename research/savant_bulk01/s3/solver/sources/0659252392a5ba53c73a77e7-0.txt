@@ -1,0 +1,10 @@
+id: 0659252392a5ba53c73a77e7-0
+declaration: nat_mul_inj'
+source: Mathlib/Algebra/Ring/CharZero.lean:106
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h', '(n : R) * a = (n : R) * b']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: SOLVED
+verdict BROKEN. Witness R = MvPolynomial (ULift Empty) ℤ, n = 1, a = 1, b = 0. n ≠ 0 holds but a ≠ b and (n:R)*a ≠ (n:R)*b. Both claim and joint compiled.

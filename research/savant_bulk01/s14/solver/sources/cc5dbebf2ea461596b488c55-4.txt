@@ -1,0 +1,18 @@
+Source: Mathlib/NumberTheory/Padics/PadicNumbers.lean:409
+  (local_name _private...PadicSeq.norm_eq_of_equiv_aux)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+private theorem norm_eq_of_equiv_aux {f g : PadicSeq p} (hf : ¬f ≈ 0) (hg : ¬g ≈ 0) (hfg : f ≈ g)
+    (h : padicNorm p (f (stationaryPoint hf)) ≠ padicNorm p (g (stationaryPoint hg)))
+    (hlt : padicNorm p (g (stationaryPoint hg)) < padicNorm p (f (stationaryPoint hf))) : False
+Mutation: delete hlt.
+Decision: PROVEN. The retained statement is true because the two norms are actually equal.
+Proof in Lean:
+  have h1 : f.norm = g.norm := norm_equiv hfg
+  simp only [PadicSeq.norm, hf, hg, dite_false] at h1
+  exact h h1
+`norm_equiv` (line 441) is the public norm-invariance theorem, independent of the mutated
+private aux lemma. `PadicSeq.norm` unfolds to padicNorm at the stationary point exactly when the
+sequence is not equivalent to 0.
+Lean check: claim compiles under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound.

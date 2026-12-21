@@ -1,0 +1,13 @@
+ID: 836031fb7ed9fefb622163ad-1
+Source: MeasureTheory.VectorMeasure.continuousOn_of_dominated
+File: Mathlib/MeasureTheory/VectorMeasure/Integral.lean, line 763
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+
+Attempt summary (UNSOLVED for this run):
+- The dropped hypothesis is h_bound : ∀ x ∈ s, ∀ᵐ a ∂μ.variation, ‖F x a‖ ≤ bound a.
+- Without it the family F x need not be dominated, and the vector integral ∫ᵛ a, F x a ∂[B; μ]
+  can be discontinuous in x even when each x ↦ F x a is continuous a.e. in a.
+- A candidate witness needs a vector measure μ with infinite variation and a family that is
+  pointwise-continuous in the parameter but not uniformly integrable (e.g. a spike concentrating
+  as x → 0). No concrete VectorMeasure with computable setToFun was found in the pinned API
+  within the budget, so no Lean certificate was produced.

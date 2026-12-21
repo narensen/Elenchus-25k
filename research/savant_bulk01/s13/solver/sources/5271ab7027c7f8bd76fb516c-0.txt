@@ -1,0 +1,33 @@
+ID: 5271ab7027c7f8bd76fb516c-0
+Source: Mathlib/NumberTheory/LSeries/DirichletContinuation.lean:255 (manifest line 252)
+Declaration: DirichletCharacter.differentiableAt_completedLFunction
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma differentiableAt_completedLFunction (χ : DirichletCharacter ℂ N) (s : ℂ)
+    (hs₀ : s ≠ 0 ∨ N ≠ 1) (hs₁ : s ≠ 1 ∨ χ ≠ 1) :
+    DifferentiableAt ℂ (completedLFunction χ) s
+
+Dropped premise: hs₀ : s ≠ 0 ∨ N ≠ 1
+
+Locators consulted:
+- Mathlib/NumberTheory/LSeries/DirichletContinuation.lean:255 (the theorem),
+  :243 completedLFunction_modOne_eq, :249-251 docstring ("best possible").
+- Mathlib/NumberTheory/LSeries/RiemannZeta.lean:70 completedRiemannZeta,
+  :87 completedRiemannZeta_eq (Λ s = Λ₀ s - 1/s - 1/(1-s)), :92 differentiable_completedZeta₀,
+  :108 completedRiemannZeta_one_sub, :113 completedRiemannZeta_residue_one.
+
+Counterexample:
+N = 1, χ = 1 (the unique character mod 1), s = 0.
+- s ≠ 1 ∨ χ ≠ 1 holds because 0 ≠ 1.
+- completedLFunction χ = completedRiemannZeta.
+- completedRiemannZeta is not differentiable at 0: if it were, then by
+  completedRiemannZeta_one_sub it would be differentiable at 1; continuity at 1 would give
+  (s - 1) * Λ s → 0 as s → 1, while completedRiemannZeta_residue_one gives the same
+  expression tending to 1, a contradiction.
+- s ≠ 0 ∨ N ≠ 1 fails since s = 0 and N = 1.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

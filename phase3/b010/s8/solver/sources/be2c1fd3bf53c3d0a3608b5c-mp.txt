@@ -1,0 +1,16 @@
+# Source locators for be2c1fd3bf53c3d0a3608b5c-mp
+
+- Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Source declaration: NormedSpace.sameRay_iff_normalize_eq_of_ne
+- File: Mathlib/Analysis/Normed/Module/Normalize.lean, line 77
+- Definition consulted: NormedSpace.normalize, same file, line 33 (`normalize x = ‖x‖⁻¹ • x`)
+- Mutation: iff_direction, direction mp (SameRay implies equal normalize)
+
+Independent ingredients used in the proof (none is the source equivalence or a direction of it):
+- SameRay.exists_eq_smul, Mathlib/LinearAlgebra/Ray.lean
+- NormedSpace.normalize_smul_of_pos, Mathlib/Analysis/Normed/Module/Normalize.lean
+- lt_of_le_of_ne
+
+The proof does not call sameRay_iff_normalize_eq_of_ne nor its mp alias
+SameRay.normalize_eq, and it does not call sameRay_iff_inv_norm_smul_eq_of_ne.

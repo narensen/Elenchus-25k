@@ -1,0 +1,8 @@
+Source: Mathlib/Data/Sum/Basic.lean:208
+Declaration: Sum.LiftRel.exists_of_isRight_left
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: x.isRight
+
+Disposition: UNSOLVED. Not solved within the item budget: a relation/lift counterexample needs the specific LiftRel API.

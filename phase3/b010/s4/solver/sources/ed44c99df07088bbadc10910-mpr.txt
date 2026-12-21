@@ -1,0 +1,14 @@
+Source: Mathlib/Analysis/Calculus/InverseFunctionTheorem/Analytic.lean:38
+Declaration: analyticAt_comp_iff_of_deriv_ne_zero
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: lemma analyticAt_comp_iff_of_deriv_ne_zero (hf : AnalyticAt 𝕜 f x) (hf' : deriv f x ≠ 0) :
+    AnalyticAt 𝕜 (g ∘ f) x ↔ AnalyticAt 𝕜 g (f x)
+Direction: mpr (AnalyticAt 𝕜 g (f x) → AnalyticAt 𝕜 (g ∘ f) x)
+Independent facts used: AnalyticAt.comp (Analysis/Analytic/Composition.lean:859).
+Dependency audit: AnalyticAt.comp states that the composition of analytic functions is
+analytic, proved from HasFPowerSeriesAt.comp and the absolute convergence of the composed
+formal multilinear series. It lives in the Analysis/Analytic library, imported by the source
+file, and does not mention analyticAt_comp_iff_of_deriv_ne_zero (defined later at
+InverseFunctionTheorem/Analytic.lean:38). The derivative assumption is not used in this
+direction; it is only needed for the forward direction via the local inverse function theorem.

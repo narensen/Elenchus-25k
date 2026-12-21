@@ -1,0 +1,21 @@
+ID: 26dbce2cb2df4859c6a741c9-0
+Source: AkraBazziRecurrence.differentiableAt_one_sub_smoothingFn
+File: Mathlib/Computability/AkraBazzi/SumTransform.lean, line 343
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: AkraBazziRecurrence.differentiableAt_one_sub_smoothingFn
+Mutation: premise deletion of hx : 1 < x
+
+Relevant definitions inspected:
+- AkraBazziRecurrence.smoothingFn (SumTransform.lean:273): noncomputable def smoothingFn (n : ℝ) : ℝ := 1 / log n, with local notation ε.
+- differentiableAt_smoothingFn (SumTransform.lean:334): 1 < x → DifferentiableAt ℝ ε x, proved with Real.log_ne_zero_of_pos_of_ne_one and DifferentiableAt.inv.
+- differentiableOn_one_sub_smoothingFn (SumTransform.lean:346): differentiability on Set.Ioi 1.
+- Real.log_ne_zero_of_pos_of_ne_one (Mathlib/Analysis/SpecialFunctions/Log/Basic.lean:271)
+- Real.continuousAt_log (Mathlib/Analysis/SpecialFunctions/Log/Basic.lean:386): ContinuousAt log x ↔ x ≠ 0 in Mathlib/Analysis/SpecialFunctions/Log/Basic.lean:390.
+
+Verdict: BROKEN. Counterexample x = 1. Since log 1 = 0 and 1 / 0 = 0 in Lean's junk-value
+convention, smoothingFn 1 = 0 and 1 - smoothingFn 1 = 1. On the punctured neighbourhood of 1,
+log z * (1 - smoothingFn z) = log z - 1, which tends to -1, while at z = 1 the product is
+0 * 1 = 0. Differentiability at 1 would imply continuity of this product, forcing -1 = 0.
+The joint witness is x = 1: the conclusion fails and the dropped premise ¬ (1 < 1) holds.
+Local check: claim and joint compile; #print axioms reports only propext, Classical.choice,
+Quot.sound.

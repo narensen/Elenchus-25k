@@ -1,0 +1,23 @@
+ID: 37eefac37ed5dc728a6334c9-mp
+Source: Nat.coprime_factorial_iff (mp direction)
+File: Mathlib/Data/Nat/Prime/Factorial.lean, line 31
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Nat.coprime_factorial_iff
+
+Relevant definitions inspected (same file and Mathlib/Data/Nat/Prime/Basic.lean):
+- theorem Prime.dvd_factorial : Prime p → (p ∣ n ! ↔ p ≤ n)
+- Nat.minFac_prime {n : ℕ} (n1 : n ≠ 1) : Prime n.minFac
+- Nat.minFac_dvd (n : ℕ) : n.minFac ∣ n
+- def Nat.Coprime (m n : ℕ) : Prop := m.gcd n = 1
+
+Source proof: rw [← not_le, iff_not_comm, Nat.Prime.not_coprime_iff_dvd]; the mp half goes
+m.Coprime n! → ¬ n < m.minFac → m.minFac ∣ n! (Prime.dvd_factorial with minFac ≤ n) and
+m.minFac ∣ m, so m.minFac ∣ gcd m n! = 1, contradicting primality.
+
+Independent certificate: contrapositive. Assume minFac m ≤ n. Then minFac m divides
+n! (Prime.dvd_factorial) and m (minFac_dvd), hence divides gcd m n! = 1 by the Coprime
+hypothesis, so minFac m = 1 by Nat.dvd_one, contradicting primality of minFac m
+(needs hm : m ≠ 1 for Nat.minFac_prime). Note m = 0 is included: minFac 0 = 2.
+The target compiles standalone and `#print axioms claim` reports only
+[propext, Classical.choice, Quot.sound].

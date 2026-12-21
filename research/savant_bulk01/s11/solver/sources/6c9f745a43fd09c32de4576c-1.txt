@@ -1,0 +1,5 @@
+source: Mathlib/AlgebraicGeometry/Sites/Small.lean:44 (local_name map_functorPullback_mem_coverings)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hR : R ∈ ((precoverage P).over S).coverings ((MorphismProperty.Over.forget Q ⊤ S).obj X)
+notes: Counterexample P=⊥, Q=⊤, S=Spec(ULift ℚ) nonempty, X=Over.mk (𝟙 S) in ⊤.Over ⊤ S, R=⊥. Then (⊥.functorPullback F).map F = ⊥ and ⊥ is not a covering since a covering family must be jointly surjective on a nonempty scheme. Verified with bot_not_mem_precoverage under flock /tmp/elen-lean-3.

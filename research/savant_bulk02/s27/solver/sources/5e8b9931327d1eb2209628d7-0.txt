@@ -1,0 +1,27 @@
+ID: 5e8b9931327d1eb2209628d7-0
+Source: TopCat.Sheaf.IsFlasque.epi_of_shortExact
+File: Mathlib/Topology/Sheaves/Flasque.lean, line 109
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: TopCat.Sheaf.IsFlasque.epi_of_shortExact
+Mutation: premise deletion, dropped hS : S.ShortExact
+Target: ∀ {X : TopCat} {U : TopologicalSpace.Opens ↑X} {S : CategoryTheory.ShortComplex (TopCat.Sheaf AddCommGrpCat X)}
+  [S.X₁.IsFlasque], CategoryTheory.Epi (S.g.hom.app (Opposite.op U))
+
+Relevant definitions inspected:
+- TopCat.Sheaf.IsFlasque (Flasque.lean:52): abbrev for Presheaf.IsFlasque F.obj; class field epi : forall {U V} (i : U ⟶ V), Epi (F.map i) (Flasque.lean:48).
+- TopCat.Sheaf.IsFlasque.of_shortExact_of_isFlasque12 (Flasque.lean:176): downstream user of the source theorem.
+- ShortComplex.ShortExact (Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean:36): structure with exact : S.Exact, [mono_f : Mono S.f], [epi_g : Epi S.g].
+- AddCommGrpCat.epi_iff_surjective (Mathlib/Algebra/Category/Grp/EpiMono.lean, to_additive): Epi f <-> Function.Surjective f.
+- Mathlib/Topology/Sheaves/Skyscraper.lean: skyscraperSheaf, skyscraperPresheaf_obj; Flasque.lean:232 isFlasque_skyscraperSheaf_of_hasZeroObject.
+- CategoryTheory.Limits.IsZero (Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean) and CategoryTheory.Limits.IsZero.of_epi_eq_zero.
+
+Verdict: BROKEN.
+Counterexample: X = TopCat.of PUnit (one-point space), U = top,
+  F = skyscraperSheaf (PUnit.unit) (AddCommGrpCat.of (ULift Z)),
+  S = ShortComplex.mk (0 : F ⟶ top) (0 : top ⟶ F).
+  S.X1 = F is flasque by isFlasque_skyscraperSheaf_of_hasZeroObject.
+  F(top) = ULift Z, so S.g(top) : 0 ⟶ ULift Z is not surjective (1 is not in its range).
+  S is not short exact: S.g = 0 is not epi because F is nonzero (its value at top is ULift Z).
+Removed premise violated: not S.ShortExact.
+Universe handling: X : TopCat.{u} using PUnit.{u+1}; F and S live at universe u; the source has a single universe u.
+Axioms: claim and joint depend only on propext, Classical.choice, Quot.sound (checked by replay).

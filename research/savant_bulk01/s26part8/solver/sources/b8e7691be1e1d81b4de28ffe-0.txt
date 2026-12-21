@@ -1,0 +1,26 @@
+ID: b8e7691be1e1d81b4de28ffe-0
+verdict: BROKEN (premise deletion of hi)
+source: Mathlib/Algebra/Notation/Pi/Basic.lean:107
+declaration: Pi.mulSingle_congr
+signature: lemma mulSingle_congr {i₁ i₂ : ι} (hi : i₁ = i₂)
+    {x₁ x₂ : M} (hx : x₁ = x₂) {j₁ j₂ : ι} (hj : j₁ = j₂) :
+    (mulSingle i₁ x₁ : ι → M) j₁ = (mulSingle i₂ x₂ : ι → M) j₂
+dropped premise: hi : i₁ = i₂
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+
+Definitions and lemmas inspected (pinned Mathlib checkout):
+- Pi.mulSingle_apply, Mathlib/Algebra/Notation/Pi/Basic.lean:116
+    (mulSingle i x : ι → M) i' = if i' = i then x else 1
+- Function.update_apply, Function.update
+- Pi.mulSingle (nondependent case), Mathlib/Algebra/Notation/Pi/Basic.lean
+
+Witness: iota = Bool, M = N with One = 1, i1 = true, i2 = false, x1 = x2 = 2,
+  j1 = j2 = true.
+- x1 = x2 and j1 = j2 hold.
+- LHS = mulSingle true 2 true = 2, RHS = mulSingle false 2 true = 1 (since true != false).
+- deleted premise fails: true != false.
+
+Diagnostics: /tmp/opencode/s26part8/id3.lean compiles rc 0 with
+  flock /tmp/elen-lean-0 lake env lean (from ~/ElenchusPilot, lock 0 as assigned).
+Claim and joint are both checked in the file.

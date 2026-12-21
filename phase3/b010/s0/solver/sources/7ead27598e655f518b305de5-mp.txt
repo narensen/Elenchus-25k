@@ -1,0 +1,7 @@
+Source: Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean:142
+Declaration: norm_eq_iInf_iff_real_inner_le_zero
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem norm_eq_iInf_iff_real_inner_le_zero {K : Set F} (h : Convex ℝ K) {u : F} {v : F} (hv : v ∈ K) : (‖u - v‖ = ⨅ w : K, ‖u - w‖) ↔ ∀ w ∈ K, ⟪u - v, w - v⟫_ℝ ≤ 0
+Direction: mp (‖u - v‖ = ⨅ w : K, ‖u - ↑w‖ → ∀ w ∈ K, inner ℝ (u - v) (w - v) ≤ 0)
+Independent proof: ciInf_le for the minimizer inequality; convexity gives θ • w + (1 - θ) • v ∈ K; norm_sub_sq_real, inner_smul_right and norm_smul expand the squared distance; the sign of p is extracted by splitting on q = 0 or instantiating θ = min 1 (p / q).
+Dependency audit: the proof does not reference norm_eq_iInf_iff_real_inner_le_zero or any alias. It uses only generic facts: ciInf_le, the definition of Convex through StarConvex, norm_sub_sq_real, inner_smul_right, norm_smul, mul_self_le_mul_self, le_add_iff_nonneg_right, nonneg_of_mul_nonneg_right and div_mul_cancel₀. #print axioms reports only propext, Classical.choice and Quot.sound.

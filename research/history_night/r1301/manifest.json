@@ -1,0 +1,18 @@
+{
+  "7afbf9cd27fa769190605a6f": {
+    "path": "FormalConjectures/OEIS/3625.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/3625.lean#L77",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a003625-irreducibility/blob/d6c9f90827805142d81eee4e3d9099c8b48cbcc8/lean/OeisA3625FC.lean#L103-L104"
+    ],
+    "id": "7afbf9cd27fa769190605a6f",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/3625.lean",
+    "source_sha256": "fe0df576d559a2b2a8f9b2d987028eb98b70ea95b319eebce7f52add0f4f9ee3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1301/7afbf9cd27fa769190605a6f.json"
+  }
+}

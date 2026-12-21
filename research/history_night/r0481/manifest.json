@@ -1,0 +1,44 @@
+{
+  "6a523203d64cfc8d902ea095": {
+    "path": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L176",
+    "name": "symbol_length_problem.variants.degree_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6a523203d64cfc8d902ea095",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "source_sha256": "c8cf6857403b568c97f038fb03715d3a8d4e4e7dee58ad39a4fc0ec9375e508e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0481/6a523203d64cfc8d902ea095.json"
+  },
+  "48d5e79ca8c6839c8f4f9643": {
+    "path": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "line": 189,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L189",
+    "name": "symbol_length_problem.variants.degree_two_ge",
+    "category": "solved",
+    "proof_links": [],
+    "id": "48d5e79ca8c6839c8f4f9643",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "source_sha256": "c8cf6857403b568c97f038fb03715d3a8d4e4e7dee58ad39a4fc0ec9375e508e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0481/48d5e79ca8c6839c8f4f9643.json"
+  },
+  "5f4923da404455d5704a54b1": {
+    "path": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "line": 216,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L216",
+    "name": "symbol_length_problem.variants.zero_mem_of_lt",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5f4923da404455d5704a54b1",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+    "source_sha256": "c8cf6857403b568c97f038fb03715d3a8d4e4e7dee58ad39a4fc0ec9375e508e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0481/5f4923da404455d5704a54b1.json"
+  }
+}

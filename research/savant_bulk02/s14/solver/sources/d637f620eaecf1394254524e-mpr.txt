@@ -1,0 +1,25 @@
+ID: d637f620eaecf1394254524e-mpr
+Mutation: iff_direction, direction mpr (f = 0 -> integral f = 0)
+Source declaration: MeasureTheory.lintegral_eq_zero_of_isMulLeftInvariant
+Source locator: Mathlib/MeasureTheory/Group/LIntegral.lean:89 (checked out in ~/ElenchusPilot/.lake/packages/mathlib)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Domain: MeasureTheory
+
+Relevant definitions and lemmas inspected at the installed revision:
+- MeasureTheory.lintegral_eq_zero_of_isMulLeftInvariant: the source equivalence
+  `[Regular μ] [NeZero μ] {f : G → ℝ≥0∞} (hf : Continuous f) : ∫⁻ x, f x ∂μ = 0 ↔ f = 0`.
+- MeasureTheory.lintegral_zero / simp lemma for the integral of the zero function.
+- MeasureTheory.lintegral_eq_zero_iff (measurability of f): ∫⁻ f = 0 ↔ f =ᵐ[μ] 0, the key input to the
+  converse direction.
+- Continuous.ae_eq_iff_eq: upgrades f =ᵐ[μ] 0 to f = 0 under regularity and NeZero μ, using
+  continuity of f and of the zero function.
+
+Notes:
+- The mpr direction is measure-agnostic; none of [Regular μ], [NeZero μ], [μ.IsMulLeftInvariant],
+  [IsTopologicalGroup G] or Continuous f is needed after rewriting f = 0.
+- Local check: `flock /tmp/elen-lean-2 lake env lean` on the exact claim in
+  /tmp/opencode/s14/id1.lean compiled successfully (only unused-variable warnings).
+- The raw target elaborates standalone with universe u_1 declared; translation view ends with the
+  exact raw target string.

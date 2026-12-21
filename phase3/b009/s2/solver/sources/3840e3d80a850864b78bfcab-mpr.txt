@@ -1,0 +1,21 @@
+Pinned Mathlib source audit for 3840e3d80a850864b78bfcab-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/LinearAlgebra/LinearIndependent/Basic.lean
+Line: 341
+Declaration: Submodule.span_le_span_iff (manifest local_name span_le_span_iff)
+Signature:
+  theorem span_le_span_iff [Nontrivial R] {s t u : Set M}
+      (hl : LinearIndependent R ((↑) : u → M)) (hsu : s ⊆ u) (htu : t ⊆ u) :
+      span R s ≤ span R t ↔ s ⊆ t
+Direction assigned: mpr, i.e. from s ⊆ t to Submodule.span R s ≤ Submodule.span R t,
+retaining hl, hsu and htu. The eliminated hypothesis is the equivalence package itself,
+not a premise of the implication.
+Independent proof used: Submodule.span_mono hst.
+Dependency provenance:
+- Submodule.span_mono is declared independently at Mathlib/LinearAlgebra/Span/Defs.lean:85
+  as @[gcongr] theorem span_mono (h : s ⊆ t) : span R s ≤ span R t.
+- It is a monotonicity theorem for Submodule.span and does not invoke span_le_span_iff,
+  its aliases, or linear independence.
+The retained hypotheses hl, hsu, htu are not needed for this direction, which matches the
+source proof's second component span_mono. Verified by kernel replay and #print axioms.

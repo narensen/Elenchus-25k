@@ -1,0 +1,1 @@
+{"id": "54bc6da7d33658261ec7a2ac-1", "verdict": "UNSOLVED", "reason": "Dropped is_lax_milgram and the inner product identification of f. The Lax-Milgram equivalence needs both; without them the equality f = C v fails for arbitrary f, but the coercive form API counterexample was not completed within budget."}

@@ -1,0 +1,18 @@
+{
+  "e87b43fed3f9ac61bcad0221": {
+    "path": "FormalConjectures/Randomstrasse/KLS.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Randomstrasse/KLS.lean#L90",
+    "name": "kannan_lovasz_simonovits",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000014&version=2"
+    ],
+    "id": "e87b43fed3f9ac61bcad0221",
+    "split": "research_only",
+    "family": "FormalConjectures/Randomstrasse/KLS.lean",
+    "source_sha256": "b87018e8b85b71c3edbdd9bbd6b5a611597356815ab76dda6dc35690715768f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1487/e87b43fed3f9ac61bcad0221.json"
+  }
+}

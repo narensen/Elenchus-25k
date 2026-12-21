@@ -1,0 +1,17 @@
+ID: a872849f6df79721364a67fc-mp
+Source: Mathlib/Analysis/ODE/Transform.lean:143
+Declaration: isIntegralCurveAt_comp_mul_ne_zero
+Signature: lemma isIntegralCurveAt_comp_mul_ne_zero {a : ℝ} (ha : a ≠ 0) :
+    IsIntegralCurveAt (γ ∘ (· * a)) (a • v ∘ (· * a)) (t₀ / a) ↔ IsIntegralCurveAt γ v t₀
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Mutation: iff_direction, direction mp
+  (IsIntegralCurveAt (γ ∘ (·*a)) (a • v ∘ (·*a)) (t₀/a) → IsIntegralCurveAt γ v t₀)
+Locators consulted:
+- Mathlib/Analysis/ODE/Transform.lean:143 (source)
+- Mathlib/Analysis/ODE/Transform.lean:132 (IsIntegralCurveAt.comp_mul_ne_zero, proved earlier)
+- Mathlib/Analysis/ODE/Basic.lean:53 (def IsIntegralCurveAt)
+Notes: mp proved independently of the source iff using the one-directional
+reparametrization lemma with a⁻¹; the resulting curve, field and base point are
+then identified with the originals using a ≠ 0. No use of the source iff or
+aliases; comp_mul_ne_zero is proved earlier in the same file and does not
+depend on the equivalence.

@@ -1,0 +1,18 @@
+{
+  "2c96005d978c17063093590f": {
+    "path": "FormalConjectures/ErdosProblems/371.lean",
+    "line": 41,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/371.lean#L41",
+    "name": "erdos_371",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/JointDickman/PaperMain.lean#L21"
+    ],
+    "id": "2c96005d978c17063093590f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/371.lean",
+    "source_sha256": "a42413ec91f6425a8ab56a61232bed2e2b91f4e39379ee2b3bbbf1645f6a2ef1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0346/2c96005d978c17063093590f.json"
+  }
+}

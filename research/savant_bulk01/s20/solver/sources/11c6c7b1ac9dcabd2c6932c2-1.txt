@@ -1,0 +1,3 @@
+source: Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean:91 _private.Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations.0.RootPairing.GeckConstruction.lie_e_f_same_aux
+dropped: hki'; k ≠ P.reflectionPerm i i
+disposition: UNSOLVED. A private GeckConstruction lemma; resolving dependencies and constructing a counterexample at the root-pairing universes exceeded the per-item budget.

@@ -1,0 +1,26 @@
+ID: fc9da25d74dea804e4d4c16e-0
+Declaration: Group.IsAbelianization.isMulCommutative (GroupTheory.Abelianization.Defs)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/GroupTheory/Abelianization/Defs.lean
+Manifest source line: 249
+Installed line: 252
+Signature (installed): theorem isMulCommutative (hf : IsAbelianization f) : IsMulCommutative A
+Dropped premise: hf : IsAbelianization f
+Target: ∀ {G : Type u_1} {A : Type u_2} [inst : Group G] [inst_1 : Group A] {f : G →* A},
+  IsMulCommutative A
+
+Locators / notes:
+- IsAbelianization (Defs.lean:81) is a Prop structure with fields surjective : Surjective f
+  and ker_eq : f.ker = commutator G. The source proof goes through
+  IsAbelianization.mulEquiv : Abelianization G ≃* A (Defs.lean:234), so A is a quotient of G
+  by the commutator and is commutative.
+- IsMulCommutative (Mathlib/Algebra/Group/Semigroup.lean:184) has field is_comm :
+  Std.Commutative (· * ·), and Std.Commutative.comm : ∀ a b, op a b = op b a.
+- Counterexample: G = Perm (ULift.{u_1} (Fin 3)), A = Perm (ULift.{u_2} (Fin 3)), f = 1.
+  Perm α is a Group at the universe of α, and it is noncommutative for three letters:
+  swap 0 1 and swap 1 2 disagree when applied to 0 (1 vs 2).
+- The joint witness at the small universe also records ¬ IsAbelianization (1) because the
+  trivial homomorphism is not surjective (swap 0 1 is outside its range).
+- Claim type checked with isDefEq against the source telescope minus hf, wrapped in mkNot;
+  #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

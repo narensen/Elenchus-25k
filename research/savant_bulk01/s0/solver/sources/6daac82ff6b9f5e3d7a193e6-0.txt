@@ -1,0 +1,7 @@
+ID 6daac82ff6b9f5e3d7a193e6-0
+Source MeasureTheory.LocallyIntegrable.mul_continuous
+Path Mathlib/MeasureTheory/Function/LocallyIntegrable.lean:829
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hg : Continuous g
+Verdict UNSOLVED
+Reason Deleting hg : Continuous g from LocallyIntegrable.mul_continuous. The natural witness is f = 1 and g the indicator of a non-measurable set, whose product is not a.e. strongly measurable. Producing a non-measurable set and proving non-integrability was not completed in budget.

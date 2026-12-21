@@ -1,0 +1,18 @@
+{
+  "403ff6441ab04dedca6bc0a7": {
+    "path": "FormalConjectures/Paper/SizeOrderConnectedDomination.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/SizeOrderConnectedDomination.lean#L54",
+    "name": "mukwembi_theorem_2_1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/henrykmichalewski/formal-conjectures/blob/238fcea04077aee1d63c9201aa4b4b794f3a674d/FormalConjectures/Paper/SizeOrderConnectedDomination.lean#L156"
+    ],
+    "id": "403ff6441ab04dedca6bc0a7",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/SizeOrderConnectedDomination.lean",
+    "source_sha256": "4adeade795542a8d1242cb90c7fc06456d6bf1bf967b95b97799d78b2394f2fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1500/403ff6441ab04dedca6bc0a7.json"
+  }
+}

@@ -1,0 +1,21 @@
+ID 71c2fd4d0372d33c26946df8-0
+Source nonempty_indParallelPairPresentation
+Path Mathlib/CategoryTheory/Limits/Indization/ParallelPair.lean line 148 (installed checkout)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hA : IsIndObject A.
+Inspected IsIndObject (Mathlib/CategoryTheory/Limits/Indization/IndObject.lean:135,
+  a structure wrapping Nonempty (IndObjectPresentation A)), IndObjectPresentation (line 61,
+  a filtered diagram F : I ⥤ C with a colimit cocone on F ⋙ yoneda with point A),
+  IndParallelPairPresentation (ParallelPair.lean:37, contains isColimit₁ for A and isColimit₂
+  for B), IsFiltered (Mathlib/CategoryTheory/Filtered/Basic.lean:115, includes Nonempty I).
+Key point: an IndParallelPairPresentation f g yields an IndObjectPresentation A (via
+  IndObjectPresentation.ofCocone (Cocone.mk A P.ι₁) P.isColimit₁), so a presentation can only
+  exist when A is an ind-object.
+Counterexample: C is a one-object category at the assigned universes (hom types
+  ULift.{v} (PLift (A = B)), all subsingleton), A is the constant presheaf at ULift.{v} Empty,
+  B is the constant presheaf at ULift.{v} PUnit (isomorphic to a representable presheaf, hence
+  an ind-object), and f = g is induced by the empty map. A is not an ind-object: for any
+  presentation P, filteredness gives i : P.I and P.ι.app i (𝟙 (P.F.obj i)) is an element of
+  A.obj (op (P.F.obj i)) = ULift Empty, impossible.
+Local check /tmp/opencode/s23part2/item3_code.lean compiles under the pinned toolchain;
+  #print axioms claim and joint report [propext, Classical.choice, Quot.sound].

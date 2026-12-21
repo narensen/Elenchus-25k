@@ -1,0 +1,18 @@
+ID: dcd005d28fdde7644b42fd8d-0
+Source: Mathlib/Analysis/Asymptotics/Theta.lean (isTheta_of_tendsto_ratio; manifest path recorded)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: h : Tendsto (fun x => g x / f x) l (𝓝 c)
+Retained hypothesis: hc : c ≠ 0
+
+Definitions inspected: IsTheta l f g := IsBigO l f g ∧ IsBigO l g f;
+isTheta_zero_right : (f =Θ[l] fun _ => 0) ↔ f =ᶠ[l] 0;
+isTheta_zero_left : ((fun _ => 0) =Θ[l] g) ↔ g =ᶠ[l] 0.
+
+Verdict: BROKEN
+Witness: 𝕜 = ℚ, α = ℕ, l = atTop, c = 1, f = fun _ => 1, g = fun _ => 0.
+  - c = 1 ≠ 0.
+  - ¬ f =Θ[l] g: the right side is eventually 0, so Theta would force f =ᶠ 0, but f ≡ 1.
+  - g/f ≡ 0 does not tend to 1.
+Lean check: /tmp/opencode/s17/r27.lean compiled with core Lean 4.37.1 + Mathlib.

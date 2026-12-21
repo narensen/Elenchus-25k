@@ -1,0 +1,9 @@
+id: 47e94a82592e7cd190933e72-0
+source: Mathlib/CategoryTheory/Comma/Basic.lean:126
+declaration: hom_ext
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₁', 'f.left = g.left']
+disposition: UNSOLVED. hom_ext drops h₁ : f.left = g.left. A morphism of comma categories is determined by both components, so equality of the right components alone cannot imply f = g. A concrete counterexample in a comma category was not formalized within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

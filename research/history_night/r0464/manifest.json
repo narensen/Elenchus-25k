@@ -1,0 +1,18 @@
+{
+  "2e82f913a73b73586de54cdc": {
+    "path": "FormalConjectures/Wikipedia/CernyConjecture.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CernyConjecture.lean#L70",
+    "name": "shitov_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000042"
+    ],
+    "id": "2e82f913a73b73586de54cdc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CernyConjecture.lean",
+    "source_sha256": "11f84a2b0cae10412870d0709031fd9c0a84fe0d9106d55743ecba936931c54f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0464/2e82f913a73b73586de54cdc.json"
+  }
+}

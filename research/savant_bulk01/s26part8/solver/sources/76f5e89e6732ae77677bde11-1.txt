@@ -1,0 +1,34 @@
+ID: 76f5e89e6732ae77677bde11-1
+verdict: UNSOLVED (genuine attempt, budget expired)
+source: Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean:389
+declaration: CategoryTheory.ShortComplex.SnakeInput.isIso_δ
+signature: theorem isIso_δ (h₀ : IsZero S.L₀.X₂) (h₃ : IsZero S.L₃.X₂) : IsIso S.δ
+dropped premise: h₃ : IsZero S.L₃.X₂
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+
+Definitions and lemmas inspected (pinned Mathlib checkout):
+- ShortComplex.SnakeInput structure, Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean:79
+  fields L₀ L₁ L₂ L₃, v₀₁ v₁₂ v₂₃, h₀ : IsLimit (KernelFork.ofι v₀₁ w₀₂),
+  h₃ : IsColimit (CokernelCofork.ofπ v₂₃ w₁₃), L₁_exact, epi_L₁_g, L₂_exact, mono_L₂_f
+- ShortComplex.SnakeInput.δ, SnakeLemma.lean:270
+- ShortComplex.SnakeInput.mono_δ, SnakeLemma.lean:381  (needs only h₀)
+- ShortComplex.SnakeInput.epi_δ, SnakeLemma.lean:384  (needs h₃)
+- ShortComplex.SnakeInput.isIso_δ, SnakeLemma.lean:387
+- ShortComplex.exact_of_f_is_kernel / exact_of_g_is_cokernel, Mathlib/Algebra/Homology/ShortComplex/Exact.lean:425,435
+- CategoryTheory.kernelIsKernel, Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean:329
+
+Mathematical counterexample plan:
+  Let C = ModuleCat Z. Take L₀ = L₁ = the zero short complex (all objects 0),
+  L₂ = L₃ = (0 -> Z --id--> Z), v₁₂ = 0 (so L₀ = kernel of v₁₂ = L₁ with ι = id),
+  v₂₃ = id. Then L₀.X₂ = 0 but L₃.X₂ = Z is not zero, so h₃ fails.
+  δ : L₀.X₃ = 0 ⟶ L₃.X₁ = Z is a map from the zero object, hence not an iso
+  (an iso would make Z a zero object, contradicting 1 ≠ 0).
+  mono_δ only uses h₀, and epi_δ genuinely needs h₃, so dropping h₃ is the defect.
+
+Verified fragment: /tmp/opencode/s26part8/id4p.lean compiles rc 0 with
+  flock /tmp/elen-lean-0 lake env lean (from ~/ElenchusPilot, lock 0 as assigned):
+  L4 := (0 -> Z --id--> Z) and Z4 := the zero short complex over ModuleCat.of Z PUnit.
+Not completed: h₀/h₃ IsLimit/IsColimit obligations for the kernel/cokernel forks,
+L₁_exact/L₂_exact, and the final ¬ IsIso S4.δ proof. Further attempts on the
+fork/cofork API were cut at the 5 minute budget.

@@ -1,0 +1,9 @@
+id: 5e861a567ba55641f40dad33-1
+source: Mathlib/CategoryTheory/ObjectProperty/Extensions.lean:92
+declaration: prop_biprod
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₂', 'P X₂']
+disposition: UNSOLVED. prop_biprod drops h₂ : P X₂. With P = IsZero, X₁ = 0 and X₂ a nonzero module, the retained h₁ holds while X₁ ⊞ X₂ ≃ X₂ is not zero, so the conclusion fails; the instance IsClosedUnderExtensions IsZero exists. A complete Lean counterexample (universe-polymorphic over the module category) was not finished within the 5 minute budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

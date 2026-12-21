@@ -1,0 +1,16 @@
+{
+  "50797d177eaecf255168c0fb": {
+    "path": "FormalConjectures/ErdosProblems/325.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/325.lean#L64",
+    "name": "erdos_325.variants.wooley",
+    "category": "solved",
+    "proof_links": [],
+    "id": "50797d177eaecf255168c0fb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/325.lean",
+    "source_sha256": "bf1092f4c1b24dd9e8173338b697c8d40b69bfe6f3d073f169cb099916a52c45",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0397/50797d177eaecf255168c0fb.json"
+  }
+}

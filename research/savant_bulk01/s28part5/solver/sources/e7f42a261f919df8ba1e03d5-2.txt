@@ -1,0 +1,18 @@
+Source locator for e7f42a261f919df8ba1e03d5-2
+
+Origin: Mathlib/NumberTheory/FLT/MasonStothers.lean line 29, declaration
+  _private.Mathlib.NumberTheory.FLT.MasonStothers.0.abc_subcall
+  (private theorem abc_subcall in namespace Mathlib.NumberTheory.FLT.MasonStothers)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local checkout: ~/ElenchusPilot/.lake/packages/mathlib
+
+Relevant supporting definitions (same pinned checkout):
+- Mathlib/RingTheory/Polynomial/Wronskian.lean:46 def wronskian (a b : R[X]) := a * derivative b - derivative a * b
+- Mathlib/RingTheory/Polynomial/Wronskian.lean:114 natDegree_wronskian_lt_add (hw : wronskian a b ≠ 0)
+- wronskian_zero_right : wronskian a 0 = 0 (simp lemma)
+- radical_mul_divRadical, divRadical_ne_zero, radical_ne_zero (UniqueFactorizationMonoid / EuclideanDomain)
+
+Mutation: premise hb : b ≠ 0 deleted. Retained hypotheses: hw, wab, ha, hc, abc_dr_dvd_w.
+Local check: solver/work/e7f42a261f919df8ba1e03d5-2.lean elaborates; #print axioms claim
+reports only propext, Classical.choice, Quot.sound.

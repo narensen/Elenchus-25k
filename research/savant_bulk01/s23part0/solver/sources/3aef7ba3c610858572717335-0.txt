@@ -1,0 +1,14 @@
+id: 3aef7ba3c610858572717335-0
+source_id: 3aef7ba3c610858572717335
+declaration: TrivSqZeroExt.ext
+path: Mathlib/Algebra/TrivSqZeroExt/Basic.lean
+line: 112
+local_name: ext
+signature: theorem ext {x y : tsze R M} (h1 : x.fst = y.fst) (h2 : x.snd = y.snd) : x = y
+revision (source): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h1', 'x.fst = y.fst']
+target_fragment: {x y : tsze R M} (h2 : x.snd = y.snd) : x = y
+
+Disposition: BROKEN. Counterexample: R = ULift Bool, M = ULift Unit, x = (false, ()), y = (true, ()). x.snd = y.snd by rfl, x != y since the first components differ, and x.fst != y.fst. The deleted hypothesis h1 : x.fst = y.fst is essential.

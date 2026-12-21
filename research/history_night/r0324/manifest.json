@@ -1,0 +1,48 @@
+{
+  "4434a570251677d6aa0cd85b": {
+    "path": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InscribedSquare.lean#L75",
+    "name": "exists_inscribed_rectangle",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000086"
+    ],
+    "id": "4434a570251677d6aa0cd85b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "source_sha256": "be5bbb2e0d6b6b1cd5c25e2af2b0c8780e6d38df8b030d0753877f19ca00f0a3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0324/4434a570251677d6aa0cd85b.json"
+  },
+  "9213142f23b88ded16da71a7": {
+    "path": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InscribedSquare.lean#L86",
+    "name": "exists_inscribed_rectangle_of_smooth",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9213142f23b88ded16da71a7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "source_sha256": "be5bbb2e0d6b6b1cd5c25e2af2b0c8780e6d38df8b030d0753877f19ca00f0a3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0324/9213142f23b88ded16da71a7.json"
+  },
+  "b4394c7bd3d502cf1a4cccca": {
+    "path": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InscribedSquare.lean#L97",
+    "name": "exists_inscribed_square_of_C2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000038&version=1"
+    ],
+    "id": "b4394c7bd3d502cf1a4cccca",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InscribedSquare.lean",
+    "source_sha256": "be5bbb2e0d6b6b1cd5c25e2af2b0c8780e6d38df8b030d0753877f19ca00f0a3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0324/b4394c7bd3d502cf1a4cccca.json"
+  }
+}

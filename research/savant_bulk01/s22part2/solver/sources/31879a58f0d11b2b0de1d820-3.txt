@@ -1,0 +1,18 @@
+ID: 31879a58f0d11b2b0de1d820-3
+Source declaration: Frullani.norm_integral_inv_smul_sub_le
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+Source file: Mathlib/Analysis/SpecialFunctions/FrullaniIntegral.lean, line 68
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators inspected:
+- Mathlib/Analysis/SpecialFunctions/FrullaniIntegral.lean:68 (lemma norm_integral_inv_smul_sub_le,
+  signature with hδ : 0 ≤ δ retained, then h : ∀ x ∈ uIoc a b, ‖f x - V‖ ≤ δ)
+- Mathlib/Order/Interval/Set/UnorderedInterval.lean:379 (Set.nonempty_uIoc : (uIoc a b).Nonempty ↔ a ≠ b,
+  used to derive δ ≥ 0 from a point of the unoriented interval when a ≠ b)
+
+Definitions relied on: MeasureTheory.LocallyIntegrableOn, Set.uIoc (unoriented Ioc = Ioc (min a b) (max a b)),
+intervalIntegral (∫ x in a..b), Real.log.
+
+No external authoritative source needed: the argument is a case split plus the pinned estimate.
+Mutation: drop hδ ("0 ≤ δ"). Verdict: PROVEN (hδ is implied by the retained pointwise bound when
+uIoc a b is nonempty, and trivial when a = b because log(b/a) = 0).

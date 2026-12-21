@@ -1,0 +1,10 @@
+id: d8c1f4458b3367f82c80c805-1
+declaration: Polynomial.integralNormalization_eval₂_eq_zero_of_commute
+source: Mathlib/RingTheory/Polynomial/IntegralNormalization.lean:155
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h₁', 'Commute (f p.leadingCoeff) z']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping Commute (f p.leadingCoeff) z: no counterexample for the integral normalization evaluation was completed within budget.

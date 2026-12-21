@@ -1,0 +1,23 @@
+Source: Mathlib/Algebra/Homology/QuasiIso.lean, line 49 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: quasiIsoAt_iff'
+Statement inspected:
+lemma quasiIsoAt_iff' (f : K ⟶ L) (i j k : ι) (hi : c.prev j = i) (hk : c.next j = k)
+    [K.HasHomology j] [L.HasHomology j] [(K.sc' i j k).HasHomology] [(L.sc' i j k).HasHomology] :
+    QuasiIsoAt f j ↔ ShortComplex.QuasiIso ((shortComplexFunctor' C c i j k).map f)
+
+Mutation: iff_direction, direction mpr. The target keeps the complex morphism, indices, index equalities and all four HasHomology instances and asks for ShortComplex.QuasiIso ((shortComplexFunctor' C c i j k).map f) → QuasiIsoAt f j.
+
+Source proof inspected (same declaration):
+  rw [quasiIsoAt_iff]
+  exact ShortComplex.quasiIso_iff_of_arrow_mk_iso _ _ (Arrow.isoOfNatIso (natIsoSc' C c i j k hi hk) (Arrow.mk f))
+The submitted proof keeps this structure but displays the two short-complex morphisms explicitly, so that the lemma's HasHomology instance arguments are inferred from the short complexes rather than from the left/right projections of an Arrow.
+
+Independent facts used:
+- quasiIsoAt_iff (Mathlib/Algebra/Homology/QuasiIso.lean:38): QuasiIsoAt f i ↔ ShortComplex.QuasiIso ((shortComplexFunctor C c i).map f)
+- CategoryTheory.ShortComplex.quasiIso_iff_of_arrow_mk_iso (Mathlib/Algebra/Homology/ShortComplex/QuasiIso.lean:98)
+- HomologicalComplex.natIsoSc' (Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean:91)
+- CategoryTheory.Arrow.isoOfNatIso
+
+Dependency audit: quasiIsoAt_iff is the definitional unfolding of the class QuasiIsoAt (its field is exactly the quasi-isomorphism of the unprimed short complex). quasiIso_iff_of_arrow_mk_iso is proved from quasiIso_of_arrow_mk_iso, which writes the target morphism as φ' = α ≫ φ ≫ β with α, β the components of the arrow isomorphism and uses closure of quasi-isomorphisms under composition and isomorphism; it does not reference quasiIsoAt_iff'. natIsoSc' is the canonical natural isomorphism built from the index equalities. No fact used depends on the source equivalence.
+
+Standalone elaboration: the raw target elaborates without changes, so no explicit_target is needed.

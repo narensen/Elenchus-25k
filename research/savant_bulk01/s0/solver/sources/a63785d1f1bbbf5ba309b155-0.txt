@@ -1,0 +1,7 @@
+ID a63785d1f1bbbf5ba309b155-0
+Source GenContFract.IntFractPair.succ_nth_stream_b_le_nth_stream_fr_inv
+Path Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean:107
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise nth_stream_eq : IntFractPair.stream v n = some ifp_n
+Verdict UNSOLVED
+Reason Deleting nth_stream_eq : IntFractPair.stream v n = some ifp_n from succ_nth_stream_b_le_nth_stream_fr_inv. Without it the stream at n may be none while ifp_n is arbitrary. Constructing such a pair in the continued-fraction API was not completed in budget.

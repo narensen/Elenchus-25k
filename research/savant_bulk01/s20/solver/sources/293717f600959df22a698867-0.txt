@@ -1,0 +1,3 @@
+source: Mathlib/Topology/Algebra/Module/FiniteDimension.lean:107 unique_topology_of_t2
+dropped: h₁; @IsTopologicalAddGroup 𝕜 t _
+disposition: UNSOLVED. A second T2 topology on 𝕜 (e.g. discrete) needs NontriviallyNormedField and ContinuousSMul instances on ULift ℝ at universe u; not assembled within budget.

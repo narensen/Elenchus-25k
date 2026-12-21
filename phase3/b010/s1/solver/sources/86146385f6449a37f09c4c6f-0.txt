@@ -1,0 +1,9 @@
+Source: Mathlib/Probability/Kernel/Basic.lean:404 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: ProbabilityTheory.Kernel.exists_ae_eq_isMarkovKernel
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma exists_ae_eq_isMarkovKernel {μ : Measure α} (h : ∀ᵐ a ∂μ, IsProbabilityMeasure (κ a)) (h' : μ ≠ 0) : ∃ (η : Kernel α β), (κ =ᵐ[μ] η) ∧ IsMarkovKernel η
+Deletion: h, the almost-everywhere probability-measure hypothesis
+Definitions inspected: ProbabilityTheory.Kernel (Defs.lean, CoeFun to α → Measure β), ProbabilityTheory.IsMarkovKernel (Defs.lean:142, field isProbabilityMeasure : ∀ a, IsProbabilityMeasure (κ a)), MeasureTheory.IsProbabilityMeasure (field measure_univ), MeasureTheory.Measure.dirac, MeasureTheory.ae_dirac_eq (Dirac/Basic.lean:58)
+Witness: α = β = ULift Unit, κ = 0, μ = Measure.dirac (ULift.up ())
+Checks: μ ≠ 0 by Measure.dirac_ne_zero; κ =ᵐ[μ] η forces η at the atom to be 0 via ae_dirac_eq; IsMarkovKernel η forces η at the atom univ = 1; zero measure univ = 0. The deleted premise also fails at the atom because the zero measure is not a probability measure.
+Dependencies: the refutation uses Measure.dirac_ne_zero, Measure.ae_dirac_eq, IsMarkovKernel.isProbabilityMeasure and IsProbabilityMeasure.measure_univ; it does not invoke the deleted-hypothesis theorem. #print axioms reports only propext, Classical.choice, Quot.sound.

@@ -1,0 +1,78 @@
+{
+  "0b94e56985007a019118b9e3": {
+    "path": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L60",
+    "name": "inverse_galois_problem.variants.cyclic",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000039"
+    ],
+    "id": "0b94e56985007a019118b9e3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1123/0b94e56985007a019118b9e3.json"
+  },
+  "2c2d3be883949a4b26e0ab09": {
+    "path": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L70",
+    "name": "inverse_galois_problem.variants.abelian",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000039"
+    ],
+    "id": "2c2d3be883949a4b26e0ab09",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1123/2c2d3be883949a4b26e0ab09.json"
+  },
+  "10f71f6b63cd989a73fe5cce": {
+    "path": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L81",
+    "name": "inverse_galois_problem.variants.symmetric_group",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/4e37e8779287010f34ffc6c817ea45fc26d8ba0a/Proofs/T_InverseGalois_inverse_galois_problem_variants_symmetric_group.lean#L392"
+    ],
+    "id": "10f71f6b63cd989a73fe5cce",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1123/10f71f6b63cd989a73fe5cce.json"
+  },
+  "d40205ad1cc4632c0fe74497": {
+    "path": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L91",
+    "name": "inverse_galois_problem.variants.complex_rational_functions",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d40205ad1cc4632c0fe74497",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1123/d40205ad1cc4632c0fe74497.json"
+  },
+  "c97d7c481ee46d608612645c": {
+    "path": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L101",
+    "name": "inverse_galois_problem.variants.complex_function_field",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c97d7c481ee46d608612645c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/InverseGalois.lean",
+    "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1123/c97d7c481ee46d608612645c.json"
+  }
+}

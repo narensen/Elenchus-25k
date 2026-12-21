@@ -1,0 +1,44 @@
+{
+  "c270f3ec1aab8f744b4de045": {
+    "path": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BooneHigmanConjecture.lean#L88",
+    "name": "boone_higman_characterization",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c270f3ec1aab8f744b4de045",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "source_sha256": "695354d1faa19afc0203e1620df7e58446b73928345d36b9224cfdb14753668a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0574/c270f3ec1aab8f744b4de045.json"
+  },
+  "9a2d08c848f4a33297d0fee1": {
+    "path": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BooneHigmanConjecture.lean#L106",
+    "name": "boone_higman_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9a2d08c848f4a33297d0fee1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "source_sha256": "695354d1faa19afc0203e1620df7e58446b73928345d36b9224cfdb14753668a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0574/9a2d08c848f4a33297d0fee1.json"
+  },
+  "b9aa8fd72035019a109f0d86": {
+    "path": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BooneHigmanConjecture.lean#L119",
+    "name": "boone_higman_conjecture.variants.finitely_presented",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b9aa8fd72035019a109f0d86",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BooneHigmanConjecture.lean",
+    "source_sha256": "695354d1faa19afc0203e1620df7e58446b73928345d36b9224cfdb14753668a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0574/b9aa8fd72035019a109f0d86.json"
+  }
+}

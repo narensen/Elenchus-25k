@@ -1,0 +1,50 @@
+{
+  "727de78a289910f2aa6a19c0": {
+    "path": "FormalConjectures/OEIS/368630.lean",
+    "line": 152,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/368630.lean#L152",
+    "name": "conjecture_mod_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000013"
+    ],
+    "id": "727de78a289910f2aa6a19c0",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/368630.lean",
+    "source_sha256": "70960f3294537e1c897f5b29f20cbbe6da08fc1c3bd484bc6df1c32565e9d616",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0801/727de78a289910f2aa6a19c0.json"
+  },
+  "724139c65d431f76390c1683": {
+    "path": "FormalConjectures/OEIS/368630.lean",
+    "line": 163,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/368630.lean#L163",
+    "name": "conjecture_even",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000013"
+    ],
+    "id": "724139c65d431f76390c1683",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/368630.lean",
+    "source_sha256": "70960f3294537e1c897f5b29f20cbbe6da08fc1c3bd484bc6df1c32565e9d616",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0801/724139c65d431f76390c1683.json"
+  },
+  "609c21091f2ee736366800de": {
+    "path": "FormalConjectures/OEIS/368630.lean",
+    "line": 174,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/368630.lean#L174",
+    "name": "conjecture_odd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000013"
+    ],
+    "id": "609c21091f2ee736366800de",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/368630.lean",
+    "source_sha256": "70960f3294537e1c897f5b29f20cbbe6da08fc1c3bd484bc6df1c32565e9d616",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0801/609c21091f2ee736366800de.json"
+  }
+}

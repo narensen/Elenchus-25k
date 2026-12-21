@@ -1,0 +1,17 @@
+id: 84e938e527a5726c91f95c9c-mpr
+mutation: iff_direction, direction mpr
+source: Mathlib/CategoryTheory/Localization/SmallHom.lean, line 85
+declaration: CategoryTheory.Localization.hasSmallLocalizedHom_iff_target
+signature: lemma hasSmallLocalizedHom_iff_target {Y Y' : C} (f : Y ⟶ Y') (hf : W f) :
+  HasSmallLocalizedHom.{w} W X Y ↔ HasSmallLocalizedHom.{w} W X Y'
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+universe names in scope: w'' w w' v₁ ... u₁ ... (C : Type u₁, Category.{v₁, u₁} C)
+target: ∀ {C : Type u₁} [inst : CategoryTheory.Category.{v₁, u₁} C] (W : CategoryTheory.MorphismProperty C) (X : C) {Y Y' : C}
+  (f : Y ⟶ Y'),
+  W f → CategoryTheory.Localization.HasSmallLocalizedHom W X Y' → CategoryTheory.Localization.HasSmallLocalizedHom W X Y
+notes: HasSmallLocalizedHom is a Prop class with field small : Small.{w} (W.Q.obj X ⟶ W.Q.obj Y).
+  For mpr, assume HasSmallLocalizedHom.{w} W X Y' and W f; the localization functor sends f to an
+  isomorphism W.Q.obj Y ≅ W.Q.obj Y' (Localization.isoOfHom). Post-composition gives an equivalence
+  of hom types, and Small transports across equivalences (small_congr). The source iff and its
+  aliases are not used. The direction is true (PROVEN).

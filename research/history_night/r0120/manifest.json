@@ -1,0 +1,34 @@
+{
+  "60226252c05db3e3e4a8e5f6": {
+    "path": "FormalConjectures/ErdosProblems/309.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/309.lean#L65",
+    "name": "erdos_309",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos309.lean#L374"
+    ],
+    "id": "60226252c05db3e3e4a8e5f6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/309.lean",
+    "source_sha256": "38a206a6fa286bb1d1ac52235dc502859892f695b784e086b98758c817049ced",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0120/60226252c05db3e3e4a8e5f6.json"
+  },
+  "964dae0d78a28a883ca5cc3b": {
+    "path": "FormalConjectures/ErdosProblems/309.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/309.lean#L73",
+    "name": "erdos_309.variants.asymptotic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos309.lean#L374"
+    ],
+    "id": "964dae0d78a28a883ca5cc3b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/309.lean",
+    "source_sha256": "38a206a6fa286bb1d1ac52235dc502859892f695b784e086b98758c817049ced",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0120/964dae0d78a28a883ca5cc3b.json"
+  }
+}

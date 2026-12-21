@@ -1,0 +1,8 @@
+ID: 37cedfe92ba1af5211742fe9-5
+Source: Mathlib/Analysis/Convex/StrictConvexSpace.lean:145
+Decl: combo_mem_ball_of_ne
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hab : a + b = 1 (premise deletion)
+Target fragment: (hx : x ∈ closedBall z r) (hy : y ∈ closedBall z r) (hne : x ≠ y) (ha : 0 < a) (hb : 0 < b) : a • x + b • y ∈ ball z r
+Verdict: UNSOLVED
+Reason: Without a + b = 1 the combination can leave the ball. E is an abstract normed space at a rigid universe, so producing elements x, y and radii satisfying the retained hypotheses while refuting membership requires case analysis on E that exceeds the item budget.

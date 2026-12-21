@@ -1,0 +1,7 @@
+Source: Mathlib/Topology/Algebra/Group/ContinuousDiv.lean:114
+Declaration: tendsto_div_nhds_one_iff_eq
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem tendsto_div_nhds_one_iff_eq {α : Type*} {l : Filter α} [l.NeBot] [T2Space G] {f g : α → G} {a b : G} (hf : Tendsto f l (𝓝 a)) (hg : Tendsto g l (𝓝 b)) : Tendsto (fun x ↦ f x / g x) l (𝓝 1) ↔ a = b
+Direction: mpr (a = b → Tendsto (fun x ↦ f x / g x) l (𝓝 1))
+Independent proof: substitute a = b, apply Filter.Tendsto.div' to hf and hg, then simplify a / a to 1 by div_self.
+Dependency audit: the proof does not reference tendsto_div_nhds_one_iff_eq, its alias eq_of_tendsto_div_nhds_one, or tendsto_div_nhds_one_iff. It uses only Filter.Tendsto.div' and the group identity a / a = 1. The hypotheses l.NeBot and T2Space G are not used in this direction. #print axioms reports only propext, Classical.choice and Quot.sound.

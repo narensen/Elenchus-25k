@@ -1,0 +1,16 @@
+{
+  "0852c4f5ef639d30bdd8f5d0": {
+    "path": "FormalConjectures/Wikipedia/RamanujanTau.lean",
+    "line": 83,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RamanujanTau.lean#L83",
+    "name": "ramanujan_petersson",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0852c4f5ef639d30bdd8f5d0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RamanujanTau.lean",
+    "source_sha256": "20e5673d29f6783ab27520a94a7d9b41c6eff2af0395f7f0b7a16d944d4fad38",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0817/0852c4f5ef639d30bdd8f5d0.json"
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "ba9e5ab3f8b2f5d15814c876-0", "verdict": "UNSOLVED", "reason": "Counterexample over ℝ (x = -3, y = -3, z = 1, c = 2) needs a CStarAlgebra instance on ULift ℝ at universe u_2; such an instance is not available and building it exceeded budget."}

@@ -1,0 +1,17 @@
+id: 766f8c38cc6684fb4b7b4221-0
+mutation: premise deletion, drop ["hf", "f.hom = g.hom"]
+source: Mathlib/Order/Category/HeytAlg.lean, line 114
+declaration: HeytAlg.hom_ext
+signature: lemma hom_ext {X Y : HeytAlg} {f g : X ⟶ Y} (hf : f.hom = g.hom) : f = g
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+universes: {u_1} (HeytAlg.{u_1})
+target: ∀ {X Y : HeytAlg} {f g : X ⟶ Y}, f = g
+Hom: structure Hom (X Y : HeytAlg) where hom' : HeytingHom X Y (hom is the ConcreteCategory projection)
+counterexample: X = Y = HeytAlg.of (ULift.{u_1} (Prop × Prop)), with the Heyting algebra
+  structure transferred from Prop × Prop along Equiv.ulift. f = ofHom (HeytingHom.id _),
+  g = ofHom swapHom where swapHom is the Heyting hom of the order iso
+  ULift.orderIso.trans (OrderIso.prodComm.trans ULift.orderIso.symm). At P = ULift.up (⊥, ⊤),
+  f P = P and g P = ULift.up (⊤, ⊥), so f ≠ g because (⊥ : Prop) ≠ ⊤.
+  The joint theorem supplies f, g with f ≠ g and ¬ (f.hom = g.hom).
+verdict: BROKEN (the deleted extensionality hypothesis is essential; HeytAlg is not thin)

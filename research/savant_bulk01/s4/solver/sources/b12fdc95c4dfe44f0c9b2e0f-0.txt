@@ -1,0 +1,21 @@
+id: b12fdc95c4dfe44f0c9b2e0f-0
+source_id: b12fdc95c4dfe44f0c9b2e0f
+declaration: _private.Mathlib.Tactic.Inclusion.Extension.IntervalDyadicReal.Log.0.Inclusion.IntervalDyadicReal.artanh_one_div_bounds
+source: Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Log.lean:99
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hp : 2 ≤ p
+target: ∀ (p N prec m n : ℕ),
+  2 ^ m ≤ p ^ 2 →
+    1 / ↑p / (1 - (1 / ↑p) ^ 2) ≤ (1 / 2) ^ n →
+      prec ≤ m * N + n →
+        ↑(Inclusion.IntervalDyadicReal.smallArtanh 1 p N).1 / ↑(Inclusion.IntervalDyadicReal.smallArtanh 1 p N).2 ≤
+            Real.artanh (1 / ↑p) ∧
+          Real.artanh (1 / ↑p) ≤
+            ↑(Inclusion.IntervalDyadicReal.smallArtanh 1 p N).1 / ↑(Inclusion.IntervalDyadicReal.smallArtanh 1 p N).2 +
+              ↑↑(Inclusion.IntervalDyadicReal.Dyadic.step ↑prec)
+explicit_target: standalone version with (1 : R) annotations and fully qualified names
+verdict: BROKEN
+witness: p=1, N=1, prec=0, m=0, n=0
+checks: premises 2^0<=1, 1/1/(1-1)=0<=1, 0<=0 hold; smallArtanh 1 1 1 = 1 by spec; artanh 1 = 0; so lower bound 1<=0 fails; deleted 2<=1 fails
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

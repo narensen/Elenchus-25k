@@ -1,0 +1,8 @@
+Source: Mathlib/GroupTheory/GroupAction/SubMulAction/Combination.lean:280 (manifest source revision; installed revision line 280)
+Declaration: Set.powersetCard.isPreprimitive_alternatingGroup
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem isPreprimitive_alternatingGroup [Fintype α] {n : ℕ} (hn₀ : n ≠ 0) (hn : n < Nat.card α) (hα : Nat.card α ≠ 2 * n) : IsPreprimitive (alternatingGroup α) (powersetCard α n)
+Mutation: drop hn : n < Nat.card α
+Proof: case split on n < Nat.card α. Strict branch: source theorem with hn. Remaining branch Nat.card α ≤ n: Nat.card (powersetCard α n) = (Nat.card α).choose n by Set.powersetCard.card, which is 0 for Nat.card α < n (Nat.choose_eq_zero_iff) and 1 for n = Nat.card α (Nat.choose_self). Hence Fintype.card ≤ 1, so Subsingleton via Fintype.card_le_one_iff_subsingleton, and MulAction.IsPreprimitive.of_subsingleton applies because alternatingGroup α is nonempty.
+Definitions inspected: MulAction.IsPreprimitive (extends IsPretransitive, isTrivialBlock_of_isBlock), IsTrivialBlock (B.Subsingleton ∨ B = univ), MulAction.IsPretransitive (vacuous on empty types), IsPreprimitive.of_subsingleton, Set.powersetCard, Set.powersetCard.card, Nat.choose_eq_zero_iff, Nat.choose_self.
+Result: PROVEN. The deleted hypothesis is not needed for the truth of the statement.

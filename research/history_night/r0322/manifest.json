@@ -1,0 +1,146 @@
+{
+  "da568714227b5f084baf6918": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L84",
+    "name": "simple_prop_two_thirds",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/FinalMult.lean#L350"
+    ],
+    "id": "da568714227b5f084baf6918",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/da568714227b5f084baf6918.json"
+  },
+  "059b0e1935fc8ccc69c46769": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L93",
+    "name": "distinct_prop_five_sixths",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/FinalMult.lean#L358"
+    ],
+    "id": "059b0e1935fc8ccc69c46769",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/059b0e1935fc8ccc69c46769.json"
+  },
+  "a95ec0668442994545912ed2": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L102",
+    "name": "simple_prop_montgomeryTaylor",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmD/Mult.lean#L435"
+    ],
+    "id": "a95ec0668442994545912ed2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/a95ec0668442994545912ed2.json"
+  },
+  "2b5bac4d8e7a434a2e488d5c": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L112",
+    "name": "distinct_prop_montgomeryTaylor",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmD/Mult.lean#L449"
+    ],
+    "id": "2b5bac4d8e7a434a2e488d5c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/2b5bac4d8e7a434a2e488d5c.json"
+  },
+  "8da0ad674d1154785a7425aa": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 128,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L128",
+    "name": "simple_prop_lt",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-25-000005"
+    ],
+    "id": "8da0ad674d1154785a7425aa",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/8da0ad674d1154785a7425aa.json"
+  },
+  "87a75e942867b4d28b2b5a91": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 167,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L167",
+    "name": "simple_prop_two_thirds",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmE/Mult.lean#L324"
+    ],
+    "id": "87a75e942867b4d28b2b5a91",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/87a75e942867b4d28b2b5a91.json"
+  },
+  "46ea3150ef330ea529a71d2e": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L176",
+    "name": "distinct_prop_five_sixths",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmE/Mult.lean#L333"
+    ],
+    "id": "46ea3150ef330ea529a71d2e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/46ea3150ef330ea529a71d2e.json"
+  },
+  "d03ed25fc30ffb247fda6a51": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 185,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L185",
+    "name": "simple_prop_montgomeryTaylor",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmDE/Mult.lean#L429"
+    ],
+    "id": "d03ed25fc30ffb247fda6a51",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/d03ed25fc30ffb247fda6a51.json"
+  },
+  "30d2a51f7910ff29bb680b44": {
+    "path": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "line": 196,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannZetaZeros.lean#L196",
+    "name": "distinct_prop_montgomeryTaylor",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anthropics/zeta-23-lean/blob/v1.0/Zeta23/ThmDE/Mult.lean#L437"
+    ],
+    "id": "30d2a51f7910ff29bb680b44",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/RiemannZetaZeros.lean",
+    "source_sha256": "f54f196e5561a824ff1d545f2f68f4190d0da62642bf4531002940fd9cae220c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0322/30d2a51f7910ff29bb680b44.json"
+  }
+}

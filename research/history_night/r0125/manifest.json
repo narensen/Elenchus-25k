@@ -1,0 +1,16 @@
+{
+  "36b511d25fabf84621e460e2": {
+    "path": "FormalConjectures/ErdosProblems/82.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/82.lean#L63",
+    "name": "erdos_82.variants.F_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "36b511d25fabf84621e460e2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/82.lean",
+    "source_sha256": "fbd31225193cf4b63599f7ef0f6b9ebde39deec9f5ea17553beab693c8261e18",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0125/36b511d25fabf84621e460e2.json"
+  }
+}

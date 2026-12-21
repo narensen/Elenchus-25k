@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/BigOperators/Expect.lean:420 (local_name expect_bijective)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma expect_bijective (e : ι → κ) (he : Bijective e) (f : ι → M) (g : κ → M)
+    (h : ∀ i, f i = g (e i)) : 𝔼 i, f i = 𝔼 i, g i
+Mutation: drop ['h', '∀ i, f i = g (e i)'].
+Why unresolved: the deleted relation ∀ i, f i = g (e i) ties the two functions being averaged; without it the expectations can differ arbitrarily (e.g. g = 0 and f = 1).
+Decision: UNSOLVED.

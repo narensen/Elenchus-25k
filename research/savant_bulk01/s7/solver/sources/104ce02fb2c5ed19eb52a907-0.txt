@@ -1,0 +1,9 @@
+ID: 104ce02fb2c5ed19eb52a907-0
+Declaration: TrivSqZeroExt.hasSum_snd_expSeries_of_smul_comm
+Source: Mathlib/Analysis/Normed/Algebra/TrivSqZeroExt.lean:93
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hx : MulOpposite.op x.fst • x.snd = x.fst • x.snd
+Inspected: snd_expSeries_of_smul_comm (line 84), snd_pow_of_smul_comm,
+  hasSum_expSeries_of_smul_comm (line 101).
+Disposition: UNSOLVED. Counterexample: R = M₂(ℚ), M = ℚ², x = (E₁₂, e₁); the
+  second component of the sum is (1, 1/2) but the claimed limit is (1, 0).

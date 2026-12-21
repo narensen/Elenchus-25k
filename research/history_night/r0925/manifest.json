@@ -1,0 +1,69 @@
+{
+  "33fe78b7ccd55f1fdc0584c2": {
+    "path": "FormalConjectures/ErdosProblems/1007.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1007.lean#L53",
+    "name": "erdos_1007",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1007.lean"
+    ],
+    "id": "33fe78b7ccd55f1fdc0584c2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1007.lean",
+    "source_sha256": "cfe916c20eca528ee58602bb29900527bbb54339d83be1e88f4e99be551e645e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0925/33fe78b7ccd55f1fdc0584c2.json"
+  },
+  "793bf79ea79587e4d2c4d67c": {
+    "path": "FormalConjectures/ErdosProblems/1007.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1007.lean#L63",
+    "name": "erdos_1007.variants.dimension_four_extremal",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Dishah3241/Erdos1007/blob/43f89415a6663848a1445effbda8b3abe77b052b/Erdos1007/Standalone/Mathlib/InlineErdos1007Proof.lean#L306",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-23-000003"
+    ],
+    "id": "793bf79ea79587e4d2c4d67c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1007.lean",
+    "source_sha256": "cfe916c20eca528ee58602bb29900527bbb54339d83be1e88f4e99be551e645e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0925/793bf79ea79587e4d2c4d67c.json"
+  },
+  "f7fdc8a30a9d1ab9d9a511b2": {
+    "path": "FormalConjectures/ErdosProblems/1007.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1007.lean#L78",
+    "name": "erdos_1007.variants.dimension_five",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Dishah3241/Erdos1007Dim5/blob/7118d68eabffe49e41a672d16eb8ddba2608f03d/Erdos1007Dim5/Standalone/Mathlib/InlineErdos1007Dim5Proof.lean#L145",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000003"
+    ],
+    "id": "f7fdc8a30a9d1ab9d9a511b2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1007.lean",
+    "source_sha256": "cfe916c20eca528ee58602bb29900527bbb54339d83be1e88f4e99be551e645e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0925/f7fdc8a30a9d1ab9d9a511b2.json"
+  },
+  "7734a6d2b31a284cc3322d26": {
+    "path": "FormalConjectures/ErdosProblems/1007.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1007.lean#L92",
+    "name": "erdos_1007.variants.dimension_five_extremal",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Dishah3241/Erdos1007Dim5/blob/7118d68eabffe49e41a672d16eb8ddba2608f03d/Erdos1007Dim5/Standalone/Mathlib/InlineErdos1007Dim5Proof.lean#L161",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-25-000003"
+    ],
+    "id": "7734a6d2b31a284cc3322d26",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1007.lean",
+    "source_sha256": "cfe916c20eca528ee58602bb29900527bbb54339d83be1e88f4e99be551e645e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0925/7734a6d2b31a284cc3322d26.json"
+  }
+}

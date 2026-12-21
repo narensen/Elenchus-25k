@@ -1,0 +1,18 @@
+{
+  "07a84d17719fe7a5d45d84b5": {
+    "path": "FormalConjectures/ErdosProblems/354.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/354.lean#L51",
+    "name": "erdos_354.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Andrewyzzz/erdos354/blob/c735d9389a79a2aa20fc04103d8890dd330b531e/formalization/Dyadic354/UpstreamBridge.lean#L34"
+    ],
+    "id": "07a84d17719fe7a5d45d84b5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/354.lean",
+    "source_sha256": "eb423507e00761d1f842b8ca228516bf8c004023f5fdcb0f32b7b72e799b469e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0950/07a84d17719fe7a5d45d84b5.json"
+  }
+}

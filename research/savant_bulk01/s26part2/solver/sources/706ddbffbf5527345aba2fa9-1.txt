@@ -1,0 +1,19 @@
+ID: 706ddbffbf5527345aba2fa9-1
+Source: Mathlib/GroupTheory/DivisibleHull.lean:254 (private theorem DivisibleHull.lift_aux, local_name lift_aux)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Signature:
+private theorem lift_aux (m n m' n' : M) (s t s' t' : ℕ+)
+    (h : mk m s = mk m' s') (h' : mk n t = mk n' t') :
+    (t.val • m ≤ s.val • n) = (t'.val • m' ≤ s'.val • n')
+Definitions inspected (same file):
+- DivisibleHull.mk, line 59
+- DivisibleHull.mk_eq_mk, line 79
+- DivisibleHull.mk_eq_mk_iff_smul_eq_smul, line 156 (requires HasUniqueDiv)
+- DivisibleHull.mk_le_mk, line 274
+- DivisibleHull.mk_lt_mk, line 307
+Deleted premise: h' : mk n t = mk n' t'
+Counterexample: M = ℤ, m = m' = 0, s = s' = 1, n = 1, n' = -1, t = t' = 1.
+  mk 0 1 = mk 0 1 holds; (1•0 ≤ 1•1) is True while (1•0 ≤ 1•(-1)) is False;
+  mk 1 1 ≠ mk (-1) 1 since mk (-1) 1 < mk 1 1.
+Disposition: BROKEN. Claim and joint witness are in solver/706ddbffbf5527345aba2fa9-1.json.

@@ -1,0 +1,9 @@
+Source: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean:256
+Declaration: CliffordAlgebra.forall_mul_self_eq_iff (mpr direction)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem forall_mul_self_eq_iff {A : Type*} [Ring A] [Algebra R A] (h2 : IsUnit (2 : A)) (f : M →ₗ[R] A) : (∀ x, f x * f x = algebraMap _ _ (Q x)) ↔ (LinearMap.mul R A).compl₂ f ∘ₗ f + (LinearMap.mul R A).flip.compl₂ f ∘ₗ f = Q.polarBilin.compr₂ (Algebra.linearMap R A)
+Direction: mpr (bilinear identity → square identity)
+Independent facts used: QuadraticMap.polar_self (polar Q x x = 2 • Q x), two_smul, DFunLike.ext_iff, IsUnit.mul_left_cancel, map_add
+Dependency audit: polar_self is proved from the polar and polarBilin definitions in Mathlib/LinearAlgebra/QuadraticForm/Basic.lean and does not reference forall_mul_self_eq_iff or its aliases. mul_left_cancel is unit cancellation in a monoid. The source equivalence is never invoked.
+Note: the raw target prints `IsUnit 2`; standalone elaboration defaults the numeral to Nat, so explicit_target ascribes it as `IsUnit (2 : A)` to preserve the installed binder.

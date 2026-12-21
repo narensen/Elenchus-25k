@@ -1,0 +1,7 @@
+source: Mathlib/Combinatorics/SetFamily/LYM.lean:94
+local_name: local_lubell_yamamoto_meshalkin_inequality_div
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+declaration: Finset.local_lubell_yamamoto_meshalkin_inequality_div
+drop: ['hr', 'r ≠ 0']

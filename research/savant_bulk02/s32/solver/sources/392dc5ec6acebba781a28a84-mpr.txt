@@ -1,0 +1,31 @@
+ID: 392dc5ec6acebba781a28a84-mpr
+Mutation: iff_direction, direction mpr
+Source path: Mathlib/Algebra/Homology/Factorizations/Basic.lean
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: CochainComplex.degreewiseEpiWithInjectiveKernel_iff_of_isZero
+Line: 59
+Local name: degreewiseEpiWithInjectiveKernel_iff_of_isZero
+Signature: lemma degreewiseEpiWithInjectiveKernel_iff_of_isZero {K L : CochainComplex C ℤ}
+    (f : K ⟶ L) (hL : IsZero L) :
+    degreewiseEpiWithInjectiveKernel f ↔ ∀ (n : ℤ), Injective (K.X n)
+Original type: ∀ {C : Type u_1} [inst : CategoryTheory.Category.{v_1, u_1} C] [inst_1 : CategoryTheory.Abelian C]
+  {K L : CochainComplex C ℤ} (f : K ⟶ L),
+  CategoryTheory.Limits.IsZero L →
+    (CochainComplex.degreewiseEpiWithInjectiveKernel f ↔ ∀ (n : ℤ), CategoryTheory.Injective (K.X n))
+Mutated target: ∀ {C : Type u_1} [inst : CategoryTheory.Category.{v_1, u_1} C] [inst_1 : CategoryTheory.Abelian C]
+  {K L : CochainComplex C ℤ} (f : K ⟶ L),
+  CategoryTheory.Limits.IsZero L →
+    (∀ (n : ℤ), CategoryTheory.Injective (K.X n)) → CochainComplex.degreewiseEpiWithInjectiveKernel f
+Proof: degreewiseEpiWithInjectiveKernel f requires per degree n, Epi (f.f n) and
+  Injective (kernel (f.f n)). hL gives IsZero (L.X n) via the evaluation functor, hence
+  Epi (f.f n) and f.f n = 0; then kernel.ι (f.f n) is an iso (kernel of zero morphism)
+  and Injective.of_iso transfers Injective (K.X n) to the kernel.
+Definitions inspected: CochainComplex.degreewiseEpiWithInjectiveKernel
+  (Mathlib/Algebra/Homology/Factorizations/Basic.lean line 52);
+  CategoryTheory.Abelian.epiWithInjectiveKernel
+  (Mathlib/CategoryTheory/Abelian/EpiWithInjectiveKernel.lean line 37);
+  kernelZeroIsoSource (Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean).
+Audit: no alias of the source iff used; the source's `epiWithInjectiveKernel_iff_of_isZero`
+  is not invoked.
+Toolchain: leanprover/lean4:v4.37.1

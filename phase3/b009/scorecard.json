@@ -1,0 +1,19 @@
+{
+  "assigned": 100,
+  "verified": 95,
+  "excluded": 5,
+  "rows": 760,
+  "by_type": {
+    "deletion/PROVEN": 2,
+    "iff_direction/PROVEN": 47,
+    "deletion/BROKEN": 46,
+    "deletion/held": 2,
+    "iff_direction/held": 3
+  },
+  "verdicts": {
+    "PROVEN": 49,
+    "BROKEN": 46
+  },
+  "elapsed_seconds": 4384,
+  "claims_per_hour": 78.01
+}

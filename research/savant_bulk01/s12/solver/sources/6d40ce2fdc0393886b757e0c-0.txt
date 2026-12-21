@@ -1,0 +1,11 @@
+ID: 6d40ce2fdc0393886b757e0c-0
+Declaration: Fin.prod_exists_lt_lt_of_le_of_le
+Source: Mathlib/Order/Fin/Prod.lean:30 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h₀₂ : k₀ ≤ k₂
+Verdict: BROKEN
+Witness: p=q=10, k₀=(3,0), k₂=(0,6).
+  - Sum inequality: 3+0+2 ≤ 0+6.
+  - No k₁ between: would force 3 ≤ k₁.1 ≤ 0.
+  - Deleted premise false: ¬ (3,0) ≤ (0,6) since 3 ≰ 0.
+No universe binders (p q : ℕ).
+Local check: compiled under flock /tmp/elen-lean-0.

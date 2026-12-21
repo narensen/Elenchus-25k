@@ -1,0 +1,46 @@
+{
+  "be414b6111a8a6d50e03e4b5": {
+    "path": "FormalConjectures/ErdosProblems/723.lean",
+    "line": 44,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/723.lean#L44",
+    "name": "erdos_723.variants.prime_power_is_projplane_order",
+    "category": "solved",
+    "proof_links": [],
+    "id": "be414b6111a8a6d50e03e4b5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/723.lean",
+    "source_sha256": "25cb7e113e0e76410fee87fb6351bc8dd943436f18152ac81e1e55c252e02a78",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0705/be414b6111a8a6d50e03e4b5.json"
+  },
+  "0bc02c39873b62f6f313508f": {
+    "path": "FormalConjectures/ErdosProblems/723.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/723.lean#L53",
+    "name": "erdos_723.variants.leq_11",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0bc02c39873b62f6f313508f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/723.lean",
+    "source_sha256": "25cb7e113e0e76410fee87fb6351bc8dd943436f18152ac81e1e55c252e02a78",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0705/0bc02c39873b62f6f313508f.json"
+  },
+  "d8f87fa456840c154ce44003": {
+    "path": "FormalConjectures/ErdosProblems/723.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/723.lean#L71",
+    "name": "erdos_723.variants.bruck_ryser",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000027&version=1"
+    ],
+    "id": "d8f87fa456840c154ce44003",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/723.lean",
+    "source_sha256": "25cb7e113e0e76410fee87fb6351bc8dd943436f18152ac81e1e55c252e02a78",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0705/d8f87fa456840c154ce44003.json"
+  }
+}

@@ -1,0 +1,13 @@
+ID: c9b817e43f2a8fb77adb525f-0
+Source: Mathlib/Data/ZMod/Units.lean:142, ZMod.intCast_val_inv_mul
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original signature: lemma intCast_val_inv_mul {n : ℕ} [NeZero n] {m : ℤ} (h : IsCoprime m n) :
+  ((m⁻¹ : ZMod n).val : ZMod n) * m = 1
+Dropped premise: h : IsCoprime m n
+Mutation target: ∀ {n : ℕ} [NeZero n] {m : ℤ}, ((m⁻¹ : ZMod n).val : ZMod n) * m = 1
+Verdict: BROKEN. Joint witness n = 4, m = 2 (NeZero 4 holds, identity fails, ¬ IsCoprime 2 4).
+Local check: unit_of_mul reasoning via IsUnit.of_mul_eq_one_right + ZMod.isUnit_iff_coprime;
+  #print axioms claim/joint = [propext, Classical.choice, Quot.sound].
+Locators: Mathlib/Algebra/Group/Units/Defs.lean (IsUnit.of_mul_eq_one_right),
+  Mathlib/Data/ZMod/Basic.lean (ZMod.isUnit_iff_coprime).
+Notes: for n = 4, (2⁻¹ : ZMod 4).val = 1 while 2·2 = 0; no y satisfies y·2 = 1 in ZMod 4.

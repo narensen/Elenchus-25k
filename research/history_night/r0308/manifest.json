@@ -1,0 +1,50 @@
+{
+  "35418910eabb2872e419f445": {
+    "path": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean#L103",
+    "name": "wilf_conjecture_embedding_dim_le_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000048"
+    ],
+    "id": "35418910eabb2872e419f445",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "source_sha256": "ef0a74408f1803f8d05e4fb5bc665a3e9d053a582df13dc89ac8d6a6e40d655a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0308/35418910eabb2872e419f445.json"
+  },
+  "78631b135bc1a1573a6d30b2": {
+    "path": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "line": 123,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean#L123",
+    "name": "wilf_numerical_semigroup_conjecture.variants.strict_asymptotic_density_gap",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000023&version=1"
+    ],
+    "id": "78631b135bc1a1573a6d30b2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "source_sha256": "ef0a74408f1803f8d05e4fb5bc665a3e9d053a582df13dc89ac8d6a6e40d655a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0308/78631b135bc1a1573a6d30b2.json"
+  },
+  "a9a3595fba89a9bd4a601270": {
+    "path": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "line": 142,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean#L142",
+    "name": "wilf_numerical_semigroup_conjecture.variants.finite_counterexamples_fixed_embedding_dim",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000023&version=1"
+    ],
+    "id": "a9a3595fba89a9bd4a601270",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean",
+    "source_sha256": "ef0a74408f1803f8d05e4fb5bc665a3e9d053a582df13dc89ac8d6a6e40d655a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0308/a9a3595fba89a9bd4a601270.json"
+  }
+}

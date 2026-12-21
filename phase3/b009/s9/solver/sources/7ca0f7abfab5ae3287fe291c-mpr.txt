@@ -1,0 +1,12 @@
+Source: Mathlib/Analysis/BoxIntegral/Basic.lean:178 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: BoxIntegral.hasIntegral_congr
+Installed statement:
+  theorem hasIntegral_congr (I : Box ι) (l : IntegrationParams) {f₁ f₂ : ℝⁿ → E}
+      {vol₁ vol₂ : ι →ᵇᵃ E →L[ℝ] F}
+      (hf : EqOn f₁ f₂ I.Icc) (hvol : EqOn vol₁ vol₂ (Set.Iic I)) (y : F) :
+      HasIntegral I l f₁ vol₁ y ↔ HasIntegral I l f₂ vol₂ y
+Task direction: mpr only (from HasIntegral f₂ vol₂ y to HasIntegral f₁ vol₁ y).
+Definitions inspected: HasIntegral (line 166) is tendsto (integralSum f vol) (l.toFilteriUnion I ⊤) (nhds y).
+Independent proof route: For every tagged prepartition π, BoxIntegral.integralSum_congr hf (hvol.mono ...) gives integralSum f₁ vol₁ π = integralSum f₂ vol₂ π; the box membership point uses π.le_of_mem' · · to place each J ∈ π.boxes in Set.Iic I. Filter.tendsto_congr then gives an equivalence between Tendsto statements for the two integral-sum functions, and .mpr transports the hypothesis h. Does not invoke BoxIntegral.hasIntegral_congr or aliases.
+Proof term dependencies: Filter.tendsto_congr, Filter.Tendsto.congr, BoxIntegral.integralSum_congr, TaggedPrepartition.le_of_mem'. Axioms: [propext, Classical.choice, Quot.sound].
+Standalone prompt: raw target elaborates with universe u v w; translation ends with exact raw target.

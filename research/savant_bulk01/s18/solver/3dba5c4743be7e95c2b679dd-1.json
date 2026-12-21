@@ -1,0 +1,1 @@
+{"id": "3dba5c4743be7e95c2b679dd-1", "verdict": "UNSOLVED", "reason": "Dropped hb : b in S. With S = {1} in Z, a = 1 is in the additive closure and b = -1 gives a*b = -1 outside it; the additive closure membership proof was not completed within budget."}

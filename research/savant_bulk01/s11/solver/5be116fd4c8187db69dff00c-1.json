@@ -1,0 +1,1 @@
+{"id": "5be116fd4c8187db69dff00c-1", "verdict": "UNSOLVED", "reason": "Dropping the primality of the list entries breaks the statement: p = 2 divides the product of L = [4], yet 2 is not in L. The target is universe-polymorphic in M, and lifting the witness to ULift M with the required Prime, units-subsingleton and divisibility instances was not completed within budget."}

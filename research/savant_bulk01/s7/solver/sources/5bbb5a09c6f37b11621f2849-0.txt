@@ -1,0 +1,6 @@
+ID: 5bbb5a09c6f37b11621f2849-0
+Declaration: MeasureTheory.VectorMeasure.restrict_le_restrict_subset
+Source: Mathlib/MeasureTheory/VectorMeasure/Order.lean:100 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hi₁ : MeasurableSet i
+Verdict: UNSOLVED
+Reason: Mutation drops hi₁ : MeasurableSet i. Since v.restrict of a non-measurable set is 0, a counterexample is any non-measurable i containing a measurable j = {x} with v = dirac x and w = 0; producing a non-measurable set and the vector-measure instances exceeded the per-item budget.

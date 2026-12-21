@@ -1,0 +1,16 @@
+ID: 366b68a69810dcdce2d454e0-0
+Source: Mathlib/Analysis/InnerProductSpace/Harmonic/HarmonicContOnCl.lean:62
+Declaration: InnerProductSpace.HarmonicContOnCl.mk_ball
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hd : HarmonicOnNhd f (ball x r)
+Related declarations: HarmonicContOnCl (structure with fields harmonicOnNhd and continuousOn,
+  HarmonicContOnCl.contDiffAt, not_differentiableAt_norm_zero
+  (Mathlib/Analysis/Calculus/FDeriv/Norm.lean:52)
+Notes: HarmonicContOnCl f s is a structure containing HarmonicOnNhd f s and
+ContinuousOn f (closure s); HarmonicOnNhd f s means HarmonicAt f x for every x in s, and
+HarmonicAt requires ContDiffAt ℝ 2 f x. Continuity on the closed ball therefore cannot supply
+the harmonicity field. Local refutation checked in Lean: E = F = EuclideanSpace ℝ (ULift (Fin 1)),
+f v = ‖v‖ • e₀ with e₀ = single 0 1, x = 0, r = 1. f is continuous on the closed ball, but at
+0 ∈ ball 0 1 harmonicity would give DifferentiableAt f 0, hence DifferentiableAt ‖·‖ 0 by
+composing with the coordinate projection, contradicting not_differentiableAt_norm_zero.

@@ -1,0 +1,15 @@
+id: 77b7174fde6da58bf3589f6e-1
+source_id: 77b7174fde6da58bf3589f6e
+declaration: CategoryTheory.Limits.imageSubobject_le_mk
+path: Mathlib/CategoryTheory/Subobject/Limits.lean
+line: 469
+local_name: imageSubobject_le_mk
+signature: theorem imageSubobject_le_mk {A B : C} {X : C} (g : X ⟶ B) [Mono g] (f : A ⟶ B) [HasImage f]
+    (h : A ⟶ X) (w : h ≫ g = f) : imageSubobject f ≤ Subobject.mk g
+revision (source): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['w', 'h ≫ g = f']
+target_fragment: {A B : C} {X : C} (g : X ⟶ B) [Mono g] (f : A ⟶ B) [HasImage f] (h : A ⟶ X) : imageSubobject f ≤ Subobject.mk g
+
+Disposition: UNSOLVED. Mathematical counterexample: in Type, X = PUnit, B = Bool, g = const true (mono), A = Bool, f = id Bool (HasImage, imageSubobject f = top), h : Bool -> PUnit. Then Subobject.mk g is the singleton subobject, so imageSubobject f <= Subobject.mk g fails; h >> g = f also fails. Not formalized at arbitrary universe within budget.

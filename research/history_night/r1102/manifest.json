@@ -1,0 +1,30 @@
+{
+  "888ef447eef4c41fce5b41c2": {
+    "path": "FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean#L61",
+    "name": "elliott_halberstam.variants.bombieri_vinogradov",
+    "category": "solved",
+    "proof_links": [],
+    "id": "888ef447eef4c41fce5b41c2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean",
+    "source_sha256": "43044da39279ecd93783f3703a1f8fe1a1a486b2ffcb6e90bbd5fd95af7885a8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1102/888ef447eef4c41fce5b41c2.json"
+  },
+  "d85ce0ff44cc69865a43b8d9": {
+    "path": "FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean#L72",
+    "name": "elliott_halberstam.variants.friedlander_granville",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d85ce0ff44cc69865a43b8d9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean",
+    "source_sha256": "43044da39279ecd93783f3703a1f8fe1a1a486b2ffcb6e90bbd5fd95af7885a8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1102/d85ce0ff44cc69865a43b8d9.json"
+  }
+}

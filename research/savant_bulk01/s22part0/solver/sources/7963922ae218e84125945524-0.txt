@@ -1,0 +1,14 @@
+Source: Mathlib/Tactic/Peel.lean:105 (declaration Mathlib.Tactic.Peel.frequently_imp)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem frequently_imp {α : Type*} {p q : α → Prop} {f : Filter α}
+    (hq : ∀ (x : α), p x → q x) (hp : ∃ᶠ (x : α) in f, p x) : ∃ᶠ (x : α) in f, q x
+Dropped hypothesis: hq, ∀ (x : α), p x → q x
+Target (mutation): ∀ {α : Type u_1} {p q : α → Prop} {f : Filter α}, (∃ᶠ (x : α) in f, p x) → ∃ᶠ (x : α) in f, q x
+Verdict: BROKEN. Counterexample: α = PUnit.{u+1}, f = ⊤, p = fun _ => True,
+q = fun _ => False. At the top filter frequently p ↔ ∃ x, p x, so p is frequent
+and q is not; the deleted implication also fails at the unique point.
+Relevant installed lemmas: Filter.frequently_true_iff_neBot, Filter.frequently_top,
+Filter.instNeBotTop (Mathlib/Order/Filter/Basic.lean).
+Local check: claim and joint compiled in a fresh Lean process; #print axioms reports
+only propext, Classical.choice, Quot.sound.

@@ -1,0 +1,62 @@
+{
+  "4ab662acb904b66cf6766966": {
+    "path": "FormalConjectures/ErdosProblems/1109.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1109.lean#L75",
+    "name": "erdos_1109.variants.erdos_sarkozy_lower",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059"
+    ],
+    "id": "4ab662acb904b66cf6766966",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1109.lean",
+    "source_sha256": "43c395220757a614c6c0eff9bf7e013f619fbd1de8074dffdddca1e1b3f82e12",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1086/4ab662acb904b66cf6766966.json"
+  },
+  "3bbeec1725146b1e9c4d1aec": {
+    "path": "FormalConjectures/ErdosProblems/1109.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1109.lean#L85",
+    "name": "erdos_1109.variants.erdos_sarkozy_upper",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059"
+    ],
+    "id": "3bbeec1725146b1e9c4d1aec",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1109.lean",
+    "source_sha256": "43c395220757a614c6c0eff9bf7e013f619fbd1de8074dffdddca1e1b3f82e12",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1086/3bbeec1725146b1e9c4d1aec.json"
+  },
+  "54fcce608621e1f94c6cc3cc": {
+    "path": "FormalConjectures/ErdosProblems/1109.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1109.lean#L97",
+    "name": "erdos_1109.variants.konyagin_lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "54fcce608621e1f94c6cc3cc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1109.lean",
+    "source_sha256": "43c395220757a614c6c0eff9bf7e013f619fbd1de8074dffdddca1e1b3f82e12",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1086/54fcce608621e1f94c6cc3cc.json"
+  },
+  "a48f2b105b9f45063fc62151": {
+    "path": "FormalConjectures/ErdosProblems/1109.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1109.lean#L106",
+    "name": "erdos_1109.variants.konyagin_upper",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a48f2b105b9f45063fc62151",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1109.lean",
+    "source_sha256": "43c395220757a614c6c0eff9bf7e013f619fbd1de8074dffdddca1e1b3f82e12",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1086/a48f2b105b9f45063fc62151.json"
+  }
+}

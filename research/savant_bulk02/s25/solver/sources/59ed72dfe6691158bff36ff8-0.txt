@@ -1,0 +1,15 @@
+ID: 59ed72dfe6691158bff36ff8-0
+Source: Mathlib/RingTheory/Polynomial/Pochhammer.lean:483 (descPochhammer_nonneg), source id 59ed72dfe6691158bff36ff8
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Toolchain: leanprover/lean4:v4.37.1
+Deletion: ['h', 'n - 1 <= s']
+Local lookup: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/RingTheory/Polynomial/Pochhammer.lean
+Notes: descPochhammer_eval_eq_prod_range (same file, CommRing R) gives
+(descPochhammer R n).eval r = prod over range n of (r - j). For S = ULift Q, n = 2, s = up(1/2)
+the product is (1/2)(1/2 - 1) = -1/4 < 0, and the deleted premise 2 - 1 <= 1/2 is false.
+Mathlib has no IsStrictOrderedRing instance for ULift, so the draft pulls one back from Q along
+the injection ULift.down with Function.Injective.isStrictOrderedRing
+(Mathlib/Algebra/Order/Ring/InjSurj.lean:39). Checked descPochhammer_nonneg and
+descPochhammer_pos definitions in the pinned file; the counterexample sits between the two
+integer roots 0 and 1.

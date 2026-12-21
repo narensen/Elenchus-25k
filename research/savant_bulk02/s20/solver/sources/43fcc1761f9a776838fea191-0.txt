@@ -1,0 +1,10 @@
+Source: Mathlib/Condensed/TopComparison.lean:36
+Declaration: factorsThrough_of_pullbackCondition
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem factorsThrough_of_pullbackCondition {Z B : C} {π : Z ⟶ B} [HasPullback π π] [PreservesLimit (cospan π π) G] {a : C(G.obj Z, X)} (ha : a ∘ (G.map (pullback.fst _ _)) = a ∘ (G.map (pullback.snd π π))) : Function.FactorsThrough a (G.map π)
+Mutation: delete the hypothesis ha
+Counterexample witness: C = ULiftHom.{v} (ULift.{u} Cex.O), where Cex.O is the full subcategory of Top on {PUnit, Bool, Bool × Bool}; G : C ⥤ TopCat.{w} is the trivial-topology functor; X = ULift.{w'} Bool with the trivial topology; π = ULift.up (constant map Bool → PUnit); a = ULift.up ∘ down. The retained premises hold (the pullback exists by transport along an equivalence, and G preserves it), while ¬FactorsThrough a (G.map π) and ¬ha both hold.
+Independent facts used: TopCat.adj₂ (forget ⊣ trivial) and right-adjoint preservation of limits, cospanCompIso, hasLimit_of_iso, Adjunction.hasLimit_of_comp_equivalence, preservation of limits by TopCat.uliftFunctor and by equivalences.
+Dependency audit: factorsThrough_of_pullbackCondition is used only inside the `joint` theorem to deduce ¬ha from the independently proved ¬FactorsThrough; neither `claim` nor the failure of factorization depends on it. No alias or restatement of the source theorem is used to prove the negation of the target.
+Cryptography: the final counterexample compiles in a fresh process and both `claim` and `joint` depend only on [propext, Classical.choice, Quot.sound].

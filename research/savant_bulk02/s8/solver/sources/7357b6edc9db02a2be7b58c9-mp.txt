@@ -1,0 +1,21 @@
+ID: 7357b6edc9db02a2be7b58c9-mp
+Source: Mathlib/SetTheory/Ordinal/Topology.lean:86 (declaration at manifest line 83)
+Declaration: Ordinal.mem_iff_iSup_of_isClosed
+Signature:
+  theorem mem_iff_iSup_of_isClosed (hs : IsClosed s) :
+      a ∈ s ↔ ∃ (ι : Type u) (_hι : Nonempty ι) (f : ι → Ordinal),
+        (∀ i, f i ∈ s) ∧ ⨆ i, f i = a
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: iff_direction, direction mp: (a ∈ s) → (∃ ι, ∃ _ : Nonempty ι, ∃ f, (∀ i, f i ∈ s) ∧ ⨆ i f i = a), with hs retained.
+
+Notes:
+- `IsClosed` here is topological closedness for `Set Ordinal.{u}` in the order topology
+  (the file opens `Order` and `Topology`); `hs.closure_eq` is used in the source proof.
+- Source proof: `rw [← mem_closure_iff_iSup, hs.closure_eq]`, so the mp direction is a
+  special case of `Ordinal.mem_closure_iff_iSup`.
+- Independent proof of the mp direction does not need `hs`: for `a ∈ s` take the singleton
+  index type `PUnit` (living in `Type u`) and the constant family `fun _ => a`. A constant
+  family over a nonempty index type has supremum its value, and all its values lie in `s`.
+- Universe constraint: the statement asks for `ι : Type u`; `PUnit.{u+1} : Type u`.
+- No use of the source equivalence, its aliases, or `mem_closure_iff_iSup` in the certificate.

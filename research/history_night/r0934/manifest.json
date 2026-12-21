@@ -1,0 +1,18 @@
+{
+  "ae6cf4f4a649612e2e3b35f8": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture200.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture200.lean#L69",
+    "name": "conjecture200",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/infinityscroll/formal-conjectures/blob/9dd290db402c49922fa42793e4a7cfb802daf5c1/FormalConjectures/WrittenOnTheWallII/GraphConjecture200Counterexample.lean#L24-L195"
+    ],
+    "id": "ae6cf4f4a649612e2e3b35f8",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture200.lean",
+    "source_sha256": "11af53fa94f79b4e16a94cadda83a5be697180c4f493e4acf12220708d4af876",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0934/ae6cf4f4a649612e2e3b35f8.json"
+  }
+}

@@ -1,0 +1,18 @@
+Source: Mathlib/Analysis/InnerProductSpace/Spectrum.lean, line 430 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero
+Statement inspected:
+theorem eq_zero_of_forall_hasEigenvalue_eq_zero (hT : IsCompactOperator T) (hT' : T.IsSymmetric) :
+    (∀ μ, HasEigenvalue (T : End 𝕜 E) μ → μ = 0) ↔ T = 0
+
+Mutation: iff_direction, direction mpr. The target keeps both hypotheses and asks for the backward implication T = 0 → ∀ μ, HasEigenvalue (↑T) μ → μ = 0.
+
+Source proof inspected (same declaration): the backward branch is packaged inside the `not_iff_not` rewrite through `spectralRadius` and `hasEigenvalue_iff_mem_spectrum`, so the submitted proof does not follow it. The submitted proof uses only the definition of `HasEigenvalue` and the fact that the underlying endomorphism of the zero continuous linear map is zero.
+
+Independent facts used:
+- Module.End.HasEigenvalue.exists_hasEigenvector (extracts v with HasEigenvector f μ v from HasEigenvalue f μ)
+- HasUnifEigenvector fields: v ∈ genEigenspace μ 1 and v ≠ 0, i.e. (↑T) v = μ • v and v ≠ 0
+- smul_eq_zero (over the field 𝕜: μ • v = 0 → μ = 0 ∨ v = 0)
+
+Dependency audit: exists_hasEigenvector is proven from Submodule.exists_mem_ne_zero_of_ne_bot applied to the definition of HasEigenvalue as nontrivial eigenspace; it does not reference eq_zero_of_forall_hasEigenvalue_eq_zero. The eigenvector equation is the definition of `mem_eigenspace_iff` (genEigenspace one). `smul_eq_zero` is the standard no-zero-smul-divisor statement for a module over a field. None of these depend on the source equivalence, its `hasEigenvalue_iff_mem_spectrum` variant, or the spectral radius machinery.
+
+Standalone elaboration: the raw target fails because `(↑T).IsSymmetric` and `Module.End.HasEigenvalue (↑T) μ` leave the expected type of the coercion unknown. explicit_target ascribes the coercion types, E →ₗ[𝕜] E and Module.End 𝕜 E, leaving the mathematical content unchanged.

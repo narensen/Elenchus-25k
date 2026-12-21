@@ -1,0 +1,46 @@
+{
+  "ec0f98e7dbf29fa6b9904554": {
+    "path": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "line": 115,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinTitsGroup.lean#L115",
+    "name": "artin_tits_group_torsion_free",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ec0f98e7dbf29fa6b9904554",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "source_sha256": "5bc826bfe5c3810a6dd0933c02bf13885d69c866a4915695344423e8812a0f27",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1153/ec0f98e7dbf29fa6b9904554.json"
+  },
+  "d71bab3cc88445fb029f6f34": {
+    "path": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "line": 122,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinTitsGroup.lean#L122",
+    "name": "spherical_torsion_free",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d71bab3cc88445fb029f6f34",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "source_sha256": "5bc826bfe5c3810a6dd0933c02bf13885d69c866a4915695344423e8812a0f27",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1153/d71bab3cc88445fb029f6f34.json"
+  },
+  "a8a71fed6985e9af3b925ed8": {
+    "path": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinTitsGroup.lean#L131",
+    "name": "right_angled_torsion_free",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000060"
+    ],
+    "id": "a8a71fed6985e9af3b925ed8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinTitsGroup.lean",
+    "source_sha256": "5bc826bfe5c3810a6dd0933c02bf13885d69c866a4915695344423e8812a0f27",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1153/a8a71fed6985e9af3b925ed8.json"
+  }
+}

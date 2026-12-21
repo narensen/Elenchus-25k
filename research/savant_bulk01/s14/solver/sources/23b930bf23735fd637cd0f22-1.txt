@@ -1,0 +1,12 @@
+Source: Mathlib/NumberTheory/ADEInequality.lean:179 (local_name lt_three)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem lt_three {p q r : ℕ+} (hpq : p ≤ q) (hqr : q ≤ r) (H : 1 < sumInv {p, q, r}) : p < 3
+Mutation: delete hqr.
+Decision: BROKEN. Witness p = q = 3, r = 1:
+  - p ≤ q holds;
+  - sumInv {3,3,1} = 1/3 + 1/3 + 1 = 5/3 > 1 (multiset keeps both 3s);
+  - ¬ 3 < 3;
+  - deleted premise fails: ¬ 3 ≤ 1.
+Lean check: claim and joint compile under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound.

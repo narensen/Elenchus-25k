@@ -1,0 +1,44 @@
+{
+  "f052786e151a88488e86f5b2": {
+    "path": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/EisenbudGreenHarris.lean#L108",
+    "name": "eisenbud_green_harris.variants.macaulay",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f052786e151a88488e86f5b2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "source_sha256": "793ecaf428bcf689d69b93348cb3daa6e3fb627cdaa366012ec98befe0ff434e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0883/f052786e151a88488e86f5b2.json"
+  },
+  "bdc5d16872bf8ce51519a258": {
+    "path": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/EisenbudGreenHarris.lean#L119",
+    "name": "eisenbud_green_harris.variants.clements_lindstrom",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bdc5d16872bf8ce51519a258",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "source_sha256": "793ecaf428bcf689d69b93348cb3daa6e3fb627cdaa366012ec98befe0ff434e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0883/bdc5d16872bf8ce51519a258.json"
+  },
+  "b475802b695425b47a493d0f": {
+    "path": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/EisenbudGreenHarris.lean#L134",
+    "name": "eisenbud_green_harris.variants.caviglia_deStefani",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b475802b695425b47a493d0f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/EisenbudGreenHarris.lean",
+    "source_sha256": "793ecaf428bcf689d69b93348cb3daa6e3fb627cdaa366012ec98befe0ff434e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0883/b475802b695425b47a493d0f.json"
+  }
+}

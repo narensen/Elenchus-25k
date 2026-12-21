@@ -1,0 +1,28 @@
+Source: Mathlib/Algebra/Homology/ShortComplex/Homology.lean:831
+  (CategoryTheory.ShortComplex.isIso_homologyMap_of_epi_of_isIso_of_mono')
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: drop hypothesis h1 : Epi φ.τ1.
+
+Mathematical status: the mutation is FALSE (BROKEN). Counterexample in ModuleCat k:
+  X = k, S1 = (0 : X -> X, 0 : X -> X), S2 = (id X, 0 : X -> X),
+  phi = homMk (0 : X -> X) (id X) (id X).
+  phi.tau2 and phi.tau3 are isomorphisms (identities), phi.tau1 = 0 is not epi.
+  S2 is exact (image id = kernel 0), while S1 is not exact at X
+  (image 0 = 0 but kernel 0 = X), so homology S1 = X and homology S2 = 0.
+  The homology map is the zero map X -> 0, which is not an isomorphism when X != 0.
+  The source lemma is applied in HomologySequenceLemmas and EpiMono.lean where
+  h1 : Epi phi.tau1 is genuinely available; nothing in Mathlib proves the
+  h1-free variant.
+
+Formalization status: the base statement
+  ¬ IsIso (ShortComplex.homologyMap phi)  for C = ModuleCat Q
+compiled locally (see ../attempts/7e0443b0eb02255ac9d0862a-0_base.lean):
+  S2.Exact via ShortComplex.exact_iff_epi,
+  ¬ S1.Exact via ShortComplex.exact_iff_mono and 1 != 0 on Q,
+  then QuasiIso.exact_iff.
+Blocking step for the record: the target is universe polymorphic
+(C : Type u, Category.{v, u} C), while ModuleCat Q is Type 1 with Category.{0, 1}.
+Embedding the counterexample into arbitrary (u, v) requires ULiftHom/ULift transport
+of HasZeroMorphisms, ShortComplex mapping, and homology preservation; that transport was
+not completed within the item budget. Next recovery action: build the two-object finite
+counterexample category at Type 0 and transport along ULiftHom.{v}.

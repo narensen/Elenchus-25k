@@ -1,0 +1,9 @@
+ID 75ddb76901b99008970c29c0-0
+Source IsLocalization.Away.span_range_mulNumerator_eq_top
+Path Mathlib/RingTheory/Localization/Away/Lemmas.lean:33 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hsone : Ideal.span s = top.
+Inspected span_range_mulNumerator_eq_top and the definition of mulNumerator in
+Mathlib/RingTheory/Localization/Away/Lemmas.lean.
+Counterexample: R = ULift Q, s = empty. The local data is vacuous, the numerator
+domain is empty so its range spans bot, while bot != top. Also Ideal.span empty != top.

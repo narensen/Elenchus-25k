@@ -1,0 +1,11 @@
+ID d49d83dc51c0c87a458729cd-1
+Source Subring.sub_mem
+Path Mathlib/Algebra/Ring/Subring/Defs.lean:321
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Toolchain leanprover/lean4:v4.37.1
+Dropped premise hy : y ∈ s
+Inspected Subring (carrier closed under add, sub, mul, one) and the bottom subring, the prime
+subring n |-> n * 1. In a product ring the bottom subring is the diagonal. Counterexample:
+R = ULift (Z x Z), s = bottom, x = 0, y = (1,0). x in s, x - y = (-1,0) not in s, y not in s.
+Verified: claim and joint compile, #print axioms only propext, Classical.choice, Quot.sound,
+and claim.type is defeq to the negation of the target with hy removed.

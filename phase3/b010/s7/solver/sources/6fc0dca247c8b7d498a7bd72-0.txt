@@ -1,0 +1,10 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/CategoryTheory/PathCategory/MorphismProperty.lean
+Checked declarations/lines:
+- MorphismProperty.paths, lines 96-99 (definition by path recursion)
+- nil_mem_paths line 102, cons_mem_paths line 104 (mutated source), cons_mem_paths_iff line 108
+Notes: paths W is defined by p.rec True (fun _ f P => P ∧ W f), so
+W.paths (p.cons f) is definitionally W.paths p ∧ W f. The target drops hp : W.paths p.
+Counterexample on the one-object category with endomorphism monoid (ℤ, *):
+W f := (f = 0), p := the one-arrow path 1, f := 0. Then W f holds, while
+W.paths p = True ∧ (1 = 0) fails, hence W.paths (p.cons f) fails too.

@@ -1,0 +1,1 @@
+{"id": "db864708d0bd102a7efb5bf9-3", "verdict": "UNSOLVED", "reason": "Without MeasurableSet s a symmetric-difference approximation by set-ring elements can fail for a nonmeasurable set. Producing a Lean nonmeasurable set and showing the approximation fails required more measure-theory infrastructure than the item budget."}

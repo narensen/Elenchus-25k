@@ -1,0 +1,18 @@
+Source: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean:301
+Declaration: Matrix.GeneralLinearGroup.isParabolic_iff_of_upperTriangular_of_det
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: lemma isParabolic_iff_of_upperTriangular_of_det [LinearOrder K] [IsStrictOrderedRing K]
+    {g : GL (Fin 2) K} (h_det : g.det = 1 ∨ g.det = -1) (hg10 : g 1 0 = 0) :
+    g.IsParabolic ↔ (∃ x ≠ 0, g = upperRightHom x) ∨ (∃ x ≠ (0 : K), g = -upperRightHom x)
+Direction: mp (g.IsParabolic → (∃ x ≠ 0, g = upperRightHom x) ∨ ∃ x ≠ 0, g = -upperRightHom x)
+Independent facts used: Matrix.GeneralLinearGroup.isParabolic_iff_of_upperTriangular
+(FinTwo.lean:295, delegating to Matrix.isParabolic_iff_of_upperTriangular FinTwo.lean:66),
+Matrix.GeneralLinearGroup.val_det_apply, Matrix.det_fin_two, sq_eq_one_iff, Units.ext_iff,
+Matrix.eta_fin_two, neg_one_lt_zero, sq_nonneg.
+Dependency audit: isParabolic_iff_of_upperTriangular is proved from the definition of
+IsParabolic as vanishing of the discriminant, the identity discr = (m 0 0 - m 1 1)^2, and the
+characterization of scalar matrices; it is stated before the source equivalence and does not
+invoke it. val_det_apply and det_fin_two are elementary determinant identities established
+earlier. sq_eq_one_iff, Units.ext_iff and eta_fin_two are basic algebra lemmas. None of these
+uses isParabolic_iff_of_upperTriangular_of_det or an alias.

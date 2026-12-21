@@ -1,0 +1,1 @@
+{"id": "2f23edd6bb55f7ab984046b3-0", "verdict": "UNSOLVED", "reason": "Commutation with a single c = 1 is vacuous while the conclusion Commute a (b / 1) = Commute a b can fail in a nonabelian group; a machine-checked witness in Equiv.Perm (Fin 3) was not completed within the item budget."}

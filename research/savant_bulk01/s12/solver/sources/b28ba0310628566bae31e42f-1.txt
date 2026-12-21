@@ -1,0 +1,6 @@
+ID: b28ba0310628566bae31e42f-1
+Declaration: MeasureTheory.QuasiMeasurePreserving.exists_preimage_eq_of_preimage_ae₀
+Source: Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean:197 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hs
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hs' was not completed and verified in this run. No unverified record is submitted.

@@ -1,0 +1,14 @@
+id: fe2e99f004e3d122e56c226c-0
+source id: fe2e99f004e3d122e56c226c
+Mathlib path: Mathlib/Data/Nat/Cast/Order/Field.lean line 52 declaration one_div_lt_one_div
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain leanprover/lean4:v4.37.1
+installed file: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Data/Nat/Cast/Order/Field.lean
+installed signature: theorem one_div_lt_one_div {n m : ℕ} (h : n < m) : 1 / ((m : α) + 1) < 1 / ((n : α) + 1)
+mutation: premise deletion  drop=['h', 'n < m']
+deleted premise: h : n < m
+counterexample: n = m; both sides are the identical term 1 / ((n:α)+1).
+witness: α = ULift ℚ at universe u_1 with local IsOrderedAddMonoid, ZeroLEOneClass and
+IsStrictOrderedRing transferred through ULift.down (Semifield and LinearOrder lift from ℚ).
+joint: same α,n = m = 0, retained instances, ¬(0 < 0) and ¬(1/(0+1) < 1/(0+1)).
+restoring the premise gives Nat.one_div_lt_one_div via one_div_lt_one_div_of_lt.

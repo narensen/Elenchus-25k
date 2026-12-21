@@ -1,0 +1,9 @@
+Mathlib/Algebra/Lie/AdjointAction/JordanChevalley.lean:52 (ad_mem_adjoin_of_isNilpotent), :34 (ad_mem_adjoin_of_isSemisimple)
+Mathlib/Algebra/Lie/AdjointAction/*.lean (LieAlgebra.ad, Module.End.IsSemisimple, IsNilpotent)
+source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain leanprover/lean4:v4.37.1
+Dimension-2 counterexample over Q checked by exact rational linear algebra (not formalized):
+s = diag(-2,-1) semisimple, n = [[0,-1],[0,0]] nilpotent, [n,s] != 0,
+ad n is not in the span of the powers of ad(n+s).
+No proof of the target was found.

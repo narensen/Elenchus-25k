@@ -1,0 +1,50 @@
+{
+  "ae2f0459cd893a26254c33c7": {
+    "path": "FormalConjectures/ErdosProblems/673.lean",
+    "line": 52,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/673.lean#L52",
+    "name": "erdos_673.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos673.lean#L914"
+    ],
+    "id": "ae2f0459cd893a26254c33c7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/673.lean",
+    "source_sha256": "4919d60cf37717c2168169e27a8fa9442bb0400673d37c06064db52ec6563496",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0751/ae2f0459cd893a26254c33c7.json"
+  },
+  "3d9c0349f2b564bd4573b458": {
+    "path": "FormalConjectures/ErdosProblems/673.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/673.lean#L63",
+    "name": "erdos_673.parts.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos673.lean#L914"
+    ],
+    "id": "3d9c0349f2b564bd4573b458",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/673.lean",
+    "source_sha256": "4919d60cf37717c2168169e27a8fa9442bb0400673d37c06064db52ec6563496",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0751/3d9c0349f2b564bd4573b458.json"
+  },
+  "1dc0f00a6ecbeda8a0f6648f": {
+    "path": "FormalConjectures/ErdosProblems/673.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/673.lean#L71",
+    "name": "erdos_673.variants.average",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos673.lean#L914"
+    ],
+    "id": "1dc0f00a6ecbeda8a0f6648f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/673.lean",
+    "source_sha256": "4919d60cf37717c2168169e27a8fa9442bb0400673d37c06064db52ec6563496",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0751/1dc0f00a6ecbeda8a0f6648f.json"
+  }
+}

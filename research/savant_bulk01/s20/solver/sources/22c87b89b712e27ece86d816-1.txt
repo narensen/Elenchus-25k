@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/CategoryTheory/Bicategory/Datatypes.lean:132 Mathlib.Tactic.Bicategory.StructuralOfExpr_bicategoricalComp
+dropped: ih_θ; θ'.hom = θ
+disposition: UNSOLVED. Bicategory-typed statement; constructing a concrete bicategory with a 2-iso θ' whose hom differs from θ while the composite identity still holds exceeded the per-item budget.

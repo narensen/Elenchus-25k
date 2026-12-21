@@ -1,0 +1,23 @@
+ID: 5e9810693e7cc3ed0e05580c-2
+Source: HomologicalComplex.mapBifunctorMapHomotopy.comm₁_aux
+File: Mathlib/Algebra/Homology/BifunctorHomotopy.lean, line 92 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: comm₁_aux
+Dropped hypothesis: hj : ComplexShape.π c₁ c₂ c (i₁', i₂) = j
+
+Relevant definitions inspected:
+- ComplexShape.next/prev (Mathlib/Algebra/Homology/ComplexShape.lean:150-170): next i is a chosen j with Rel i j, and i itself when no such j exists.
+- ComplexShape.next_π₁ and next_π₂ (Mathlib/Algebra/Homology/ComplexShapeSigns.lean:75,89):
+  next (π ⟨i₁,i₂⟩) = π ⟨i₁',i₂⟩ when c₁.Rel i₁ i₁', and next (π ⟨i₁,i₂⟩) = π ⟨i₁,i₂'⟩ when
+  c₂.Rel i₂ i₂'. Hence π ⟨i₁,i₂'⟩ = π ⟨i₁',i₂⟩.
+- HomologicalComplex₂.d₂ (Mathlib/Algebra/Homology/TotalComplex.lean:70): vertical differential of the
+  total complex; d₂_eq_zero' (line 126) shows it vanishes when π ⟨i₁,i₂'⟩ ≠ i₁₂.
+- HomologicalComplex.mapBifunctorMapHomotopy.hom₁ (BifunctorHomotopy.lean:36): a totalDesc whose
+  components end in ιMapBifunctorOrZero ... j'.
+
+Attempt notes:
+- Branch hj (reproducing the source proof) compiles in the standalone file.
+- In the branch ¬hj, π ⟨i₁,i₂'⟩ = π ⟨i₁',i₂⟩ ≠ j makes the left d₂ vanish. But if π ⟨i₁',i₂'⟩ = j = c.next j,
+  the right composite d₂ ≫ hom₁ contains the summand ι(i₁',i₂',j) composed with the K₂ differential, the
+  homotopy component and f₂, which is not forced to be zero. No proof of that case and no concrete
+  bicomplex counterexample were completed within the 5-minute budget, so the record is UNSOLVED.

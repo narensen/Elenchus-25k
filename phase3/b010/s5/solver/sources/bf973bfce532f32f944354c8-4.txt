@@ -1,0 +1,30 @@
+id: bf973bfce532f32f944354c8-4
+source_id: bf973bfce532f32f944354c8
+declaration: Num.castNum_eq_bitwise
+mathlib_path: Mathlib/Data/Num/Lemmas.lean
+source_line: 743 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed_line: 743 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: theorem castNum_eq_bitwise {f : Num → Num → Num} {g : Bool → Bool → Bool}
+    (p : PosNum → PosNum → Num) (gff : g false false = false) (f00 : f 0 0 = 0)
+    (f0n : ∀ n, f 0 (pos n) = cond (g false true) (pos n) 0)
+    (fn0 : ∀ n, f (pos n) 0 = cond (g true false) (pos n) 0)
+    (fnn : ∀ m n, f (pos m) (pos n) = p m n) (p11 : p 1 1 = cond (g true true) 1 0)
+    (p1b : ∀ b n, p 1 (PosNum.bit b n) = bit (g true b) (cond (g false true) (pos n) 0))
+    (pb1 : ∀ a m, p (PosNum.bit a m) 1 = bit (g a true) (cond (g true false) (pos m) 0))
+    (pbb : ∀ a b m n, p (PosNum.bit a m) (PosNum.bit b n) = bit (g a b) (p m n)) :
+    ∀ m n : Num, (f m n : ℕ) = Nat.bitwise g m n
+dropped_hypothesis: fnn : ∀ m n, f (pos m) (pos n) = p m n
+pinned_definitions:
+- PosNum.bit (Mathlib/Data/Num/Basic.lean:86) : def bit (b : Bool) : PosNum → PosNum
+- Num.bit (Mathlib/Data/Num/Basic.lean:247) : def bit (b : Bool) : Num → Num
+- Num.bit0 (Basic.lean:237), Num.bit1 (Basic.lean:242)
+- Nat.bitwise : core, Init.Data.Nat.Bitwise.Basic
+- Nat.bitwise_zero_left (Mathlib/Data/Nat/Bitwise.lean:58)
+- Nat.bitwise_zero_right (Mathlib/Data/Nat/Bitwise.lean:62)
+- Num.castNum_eq_bitwise (Lemmas.lean:743)
+solver_model: opencode-go/subq-savant-1.4-free
+notes: fnn is the only hypothesis linking f to p on positive-positive pairs.
+Counterexample: f = 42 on positive-positive pairs and 0 otherwise, g constantly
+false, p constantly 0. All retained hypotheses are definitional, while
+(f (pos 1) (pos 1) : ℕ) = 42 but Nat.bitwise g 1 1 = 0.

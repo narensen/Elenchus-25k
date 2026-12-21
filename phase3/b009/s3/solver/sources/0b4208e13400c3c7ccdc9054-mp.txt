@@ -1,0 +1,11 @@
+Source: Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean, pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest lists line 201; local pinned file has the declaration at line 204)
+Declaration: Matrix.separatingLeft_submatrix_iff
+Statement inspected:
+theorem separatingLeft_submatrix_iff (hr : Function.Bijective r) (hc : Function.Surjective c) :
+    (M.submatrix r c).SeparatingLeft ↔ M.SeparatingLeft
+
+Definitions inspected in same file: SeparatingRight (line 38), SeparatingLeft (line 42).
+
+Mutation: iff_direction, direction mp. Target asks for (M.submatrix r c).SeparatingLeft → M.SeparatingLeft under hr : Bijective r and hc : Surjective c.
+
+Submitted proof is direct from Matrix.separatingLeft_def and finite-sum manipulation: pull back v along r, lift each w' : l → R to w : n → R by summing over c-fibers, prove the dot-product identity by expanding dotProduct and mulVec, reindex with Equiv.ofBijective r hr and Equiv.sum_comp. It does not invoke separatingLeft_submatrix_iff, SeparatingLeft.of_submatrix, or any alias of the source equivalence. The c-surjectivity hypothesis is not used in this direction.

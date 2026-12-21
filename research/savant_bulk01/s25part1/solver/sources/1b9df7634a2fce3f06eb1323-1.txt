@@ -1,0 +1,7 @@
+source: Mathlib/Data/Nat/Choose/Factorization.lean:130
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Nat.factorization_choose
+signature: theorem factorization_choose {p n k b : ℕ} (hp : p.Prime) (hkn : k ≤ n) (hnb : log p n < b) :
+    (choose n k).factorization p = #{i ∈ Ico 1 b | p ^ i ≤ k % p ^ i + (n - k) % p ^ i}
+mutation: drop hkn (k ≤ n)
+notes: case k ≤ n reduces to the source theorem; case n < k uses Nat.choose_eq_zero_of_lt, Nat.factorization_zero, Finset.filter_eq_empty_iff, Nat.mod_lt and n - k = 0.

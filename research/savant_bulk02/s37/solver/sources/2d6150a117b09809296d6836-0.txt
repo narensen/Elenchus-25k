@@ -1,0 +1,9 @@
+ID 2d6150a117b09809296d6836-0
+Source: Mathlib/Data/Int/Fib/Basic.lean:160 (Int.fib_dvd)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original: theorem fib_dvd (m n : ℤ) (h : m ∣ n) : fib m ∣ fib n
+Dropped: h : m ∣ n
+Verdict: BROKEN. Counterexample m = 4, n = 5: Int.fib 4 = 3, Int.fib 5 = 5, and 3 does not
+divide 5; also 4 does not divide 5.
+Joint witness: not (Int.fib 4 ∣ Int.fib 5) and not (4 ∣ 5).
+Lean check: compiled; axioms propext, Classical.choice, Quot.sound (all permitted).

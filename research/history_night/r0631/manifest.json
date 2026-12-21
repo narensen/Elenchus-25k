@@ -1,0 +1,30 @@
+{
+  "0fb3c276f4471fba7d936a7d": {
+    "path": "FormalConjectures/ErdosProblems/17.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/17.lean#L55",
+    "name": "erdos_17.variants.upper_BES",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0fb3c276f4471fba7d936a7d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/17.lean",
+    "source_sha256": "5a0af67ebcaeda496b93d9267f5d824bea4b5e6eb654c4710c04025125193673",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0631/0fb3c276f4471fba7d936a7d.json"
+  },
+  "fb41003552077a6a95835747": {
+    "path": "FormalConjectures/ErdosProblems/17.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/17.lean#L67",
+    "name": "erdos_17.variants.upper_Elsholtz",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fb41003552077a6a95835747",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/17.lean",
+    "source_sha256": "5a0af67ebcaeda496b93d9267f5d824bea4b5e6eb654c4710c04025125193673",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0631/fb41003552077a6a95835747.json"
+  }
+}

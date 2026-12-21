@@ -1,0 +1,18 @@
+{
+  "7ee827fe131af815263300ad": {
+    "path": "FormalConjectures/OEIS/306424.lean",
+    "line": 196,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/306424.lean#L196",
+    "name": "forty_three_is_max",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/306424.wip.lean#L276"
+    ],
+    "id": "7ee827fe131af815263300ad",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/306424.lean",
+    "source_sha256": "354280cd767d69d6ec027d19bca6fee2a1c54a1771e4caebd1ad21b90996165e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1220/7ee827fe131af815263300ad.json"
+  }
+}

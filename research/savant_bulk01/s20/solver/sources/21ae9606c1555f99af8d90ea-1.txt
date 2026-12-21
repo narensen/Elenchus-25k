@@ -1,0 +1,3 @@
+source: Mathlib/CategoryTheory/Preadditive/Basic.lean:234 CategoryTheory.Preadditive.mono_of_isZero_kernel'
+dropped: h; IsZero c.pt
+disposition: UNSOLVED. Needs a preadditive category living exactly in Type u with a non-mono map whose kernel fork is a limit with nonzero kernel; ModuleCat lives one universe higher and transporting it exceeded budget.

@@ -1,0 +1,20 @@
+Source locator: Mathlib/GroupTheory/Divisible.lean, AddCommGroup section, theorem
+smul_top_eq_top_of_divisibleBy_int (deprecated alias of smul_top_eq_top_of_isDivisibleBy),
+installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest source revision
+3b556f815b813d7d43e156c4ffc2c07abb413ce0, line 289).
+
+Inspected definitions:
+- DivisibleBy (old constructive class, Mathlib/GroupTheory/Divisible.lean):
+  div : A -> alpha -> A, div_zero : div a 0 = 0,
+  div_cancel : n != 0 -> n • div a n = a.
+- AddSubgroup pointwise ℤ-smul (open scoped Pointwise). 0 • x = 0 in the lattice,
+  so 0 • top = bot; for a nonzero scalar the smul of top is top by surjectivity.
+
+Deletion checked: hn : n != 0. Counterexample: A = ULift ℚ at the ambient universe
+(nontrivial divisible additive commutative group), n = 0. Then 0 • top = bot, and
+1 ∈ top but 1 ∉ bot, so bot != top. The deleted premise fails (n = 0) while all
+retained premises hold.
+
+Local checks: standalone file compiles under pinned toolchain in ~/ElenchusPilot
+with flock /tmp/elen-lean-1. #print axioms claim and joint:
+[propext, Classical.choice, Quot.sound]. No sorry, no custom axioms.

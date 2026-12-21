@@ -1,0 +1,15 @@
+id: b5a84545ef7982981941f411-0
+source: Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean:75
+declaration: Equiv.Perm.supportFinset_congr
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators (installed file):
+- supportFinset def, line 38: Finset.filter (fun x => f x != x) univ (attribute [expose])
+- mem_supportFinset_iff, line 43: x ∈ f.supportFinset ↔ f x ≠ x
+- notMem_supportFinset_iff, line 48: x ∉ f.supportFinset ↔ f x = x
+- supportFinset_congr, line 75, proof: grind [notMem_supportFinset_iff]
+mutation: multiple (premise deletion), dropped h : f.supportFinset ⊆ g.supportFinset
+disposition: BROKEN. Witness α = ULift.{u_1} (Fin 2), g = 1, f = Equiv.swap (ULift.up 0) (ULift.up 1).
+  Retained h' is vacuous (support of 1 is empty); f ≠ g; dropped premise false (f moves both points, g none).
+local verification: flock /tmp/elen-lean-0 lake env lean on the record code; exit 0 (warnings only).

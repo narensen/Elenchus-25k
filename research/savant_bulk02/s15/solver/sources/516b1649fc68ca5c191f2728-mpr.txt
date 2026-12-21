@@ -1,0 +1,13 @@
+Source locators for 516b1649fc68ca5c191f2728-mpr
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+- Original inventory revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- File: Mathlib/RingTheory/Coprime/Lemmas.lean, around line 124
+- Declaration: exists_sum_eq_one_iff_pairwise_coprime [DecidableEq I] (h : t.Nonempty) :
+    (∃ μ : I → R, (∑ i ∈ t, μ i * ∏ j ∈ t \ {i}, s j) = 1) ↔ Pairwise (IsCoprime on fun i : t ↦ s i)
+- Mutation: iff_direction, direction mpr: Pairwise (IsCoprime on s on t) → ∃ μ, ∑ i ∈ t, μ i * ∏ j ∈ t \ {i}, s j = 1
+- Independent proof: induction on t using Finset.induction_on; no use of the source iff or its aliases.
+  Supporting Mathlib facts:
+  - Finset.pairwise_cons' (Mathlib/Data/Finset/Insert.lean:652)
+  - IsCoprime.prod_right (Mathlib/RingTheory/Coprime/Lemmas.lean:85)
+  - Finset.sum_insert, Finset.prod_insert, Finset.erase_insert_of_ne
+- Standalone target note: the raw target's `fun i => s ↑i` elaborates with i : I, so explicit_target pins i : t.

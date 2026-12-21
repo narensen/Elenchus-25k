@@ -1,0 +1,1 @@
+{"id": "ce57be3a2b065db97d2344df-1", "verdict": "UNSOLVED", "reason": "Without i.Coprime n the element exp(2πi i/n) need not be primitive: i = 0 gives 1, whose order is 1, not n. The primitive-root API and the case n = 2 were not assembled within the item budget."}

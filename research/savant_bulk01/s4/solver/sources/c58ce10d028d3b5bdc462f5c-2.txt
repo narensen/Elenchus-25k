@@ -1,0 +1,12 @@
+id: c58ce10d028d3b5bdc462f5c-2
+source_id: c58ce10d028d3b5bdc462f5c
+declaration: Real.artanh_lt_artanh
+source: Mathlib/Analysis/SpecialFunctions/Artanh.lean:125
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hxy : x < y
+target: ∀ {x y : ℝ}, -1 < x → y < 1 → Real.artanh x < Real.artanh y
+verdict: BROKEN
+witness: x = 0, y = -1/2
+checks: -1 < 0 and -1/2 < 1; artanh (-1/2) < artanh 0 = 0 so the claimed artanh 0 < artanh (-1/2) fails; deleted 0 < -1/2 fails
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

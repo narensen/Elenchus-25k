@@ -1,0 +1,9 @@
+id: b3648eef319205ea848e12fb-1
+source_id: b3648eef319205ea848e12fb
+declaration: continuous_of_continuous_uncurry
+source: Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean:426
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hB : Continuous (fun p : G × E ↦ B p.1 p.2)
+verdict: UNSOLVED
+reason: Without hB there is no continuity assumption on the uncurried map, and continuity of B into the uniform convergence topology is exactly a statement about joint continuity; a discontinuous bilinear-type map refutes it. Building a concrete counterexample requires a uniform convergence space with 7 universe parameters and a deliberately discontinuous linear map, which is a large construction; not feasible within the item budget.

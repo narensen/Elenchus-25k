@@ -1,0 +1,18 @@
+{
+  "727d3da235add79a2c17e775": {
+    "path": "FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L93",
+    "name": "conjecture_4_4",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000021&version=1"
+    ],
+    "id": "727d3da235add79a2c17e775",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean",
+    "source_sha256": "644fd4f7b16f4d67cd50c730ebd1e1cf26869126ebf049bc05a36c9bcadc1a4a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0437/727d3da235add79a2c17e775.json"
+  }
+}

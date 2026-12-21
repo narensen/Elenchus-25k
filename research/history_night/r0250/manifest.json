@@ -1,0 +1,46 @@
+{
+  "d4973cc11a8c4bbe5f60926c": {
+    "path": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L64",
+    "name": "total_coloring_conjecture.variants.maxDegree_le_five",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d4973cc11a8c4bbe5f60926c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "source_sha256": "5a7c74c63e7a59c557e00b13669ef40e78fc0506764e2254bacdda3b7909b437",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0250/d4973cc11a8c4bbe5f60926c.json"
+  },
+  "becfbcab916462a3413cd6a2": {
+    "path": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L77",
+    "name": "total_coloring_conjecture.variants.complete_graph",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052"
+    ],
+    "id": "becfbcab916462a3413cd6a2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "source_sha256": "5a7c74c63e7a59c557e00b13669ef40e78fc0506764e2254bacdda3b7909b437",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0250/becfbcab916462a3413cd6a2.json"
+  },
+  "bdf7d6b8cb8982156515501a": {
+    "path": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L92",
+    "name": "total_coloring_conjecture.variants.molloy_reed",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bdf7d6b8cb8982156515501a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TotalColoringConjecture.lean",
+    "source_sha256": "5a7c74c63e7a59c557e00b13669ef40e78fc0506764e2254bacdda3b7909b437",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0250/bdf7d6b8cb8982156515501a.json"
+  }
+}

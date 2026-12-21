@@ -1,0 +1,64 @@
+{
+  "97f6293a234aea70b5631ce1": {
+    "path": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RefactorableNumber.lean#L59",
+    "name": "refactorable_hasDensity_zero",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022"
+    ],
+    "id": "97f6293a234aea70b5631ce1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "source_sha256": "96344c4a96fef611e38fc529b05500983f7da0ca0a0205e1af9af73244bd608b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0666/97f6293a234aea70b5631ce1.json"
+  },
+  "8c664bbc7ded186e86ce8969": {
+    "path": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RefactorableNumber.lean#L66",
+    "name": "no_three_consecutive_refactorable",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022"
+    ],
+    "id": "8c664bbc7ded186e86ce8969",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "source_sha256": "96344c4a96fef611e38fc529b05500983f7da0ca0a0205e1af9af73244bd608b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0666/8c664bbc7ded186e86ce8969.json"
+  },
+  "96091ae521e2dfcb0c391da5": {
+    "path": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RefactorableNumber.lean#L74",
+    "name": "infinitely_many_consecutive_refactorable_pairs",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000017"
+    ],
+    "id": "96091ae521e2dfcb0c391da5",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "source_sha256": "96344c4a96fef611e38fc529b05500983f7da0ca0a0205e1af9af73244bd608b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0666/96091ae521e2dfcb0c391da5.json"
+  },
+  "43f6ac71c2601140983da112": {
+    "path": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "line": 83,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RefactorableNumber.lean#L83",
+    "name": "zelinsky_refactorable_progression_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "43f6ac71c2601140983da112",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RefactorableNumber.lean",
+    "source_sha256": "96344c4a96fef611e38fc529b05500983f7da0ca0a0205e1af9af73244bd608b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0666/43f6ac71c2601140983da112.json"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "2fb54189eaddc95abdcec6d4": {
+    "path": "FormalConjectures/Wikipedia/EulerSumOfPowers.lean",
+    "line": 44,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EulerSumOfPowers.lean#L44",
+    "name": "eulers_sum_of_powers_conjecture.false_for_k4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2fb54189eaddc95abdcec6d4",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EulerSumOfPowers.lean",
+    "source_sha256": "16b818cb980657bca388796e4a6f80aa47681f1c2c0dd81eb5bec127102c30fd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0487/2fb54189eaddc95abdcec6d4.json"
+  },
+  "6edf47a0bc5f96890ca7c6d6": {
+    "path": "FormalConjectures/Wikipedia/EulerSumOfPowers.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EulerSumOfPowers.lean#L54",
+    "name": "eulers_sum_of_powers_conjecture.false_for_k5",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6edf47a0bc5f96890ca7c6d6",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EulerSumOfPowers.lean",
+    "source_sha256": "16b818cb980657bca388796e4a6f80aa47681f1c2c0dd81eb5bec127102c30fd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0487/6edf47a0bc5f96890ca7c6d6.json"
+  }
+}

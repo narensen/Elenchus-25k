@@ -1,0 +1,15 @@
+ID: 4cd059bcbccd0a499d69f3ff-1
+Source: Mathlib/Probability/Moments/Basic.lean:432 (ProbabilityTheory.measure_ge_le_exp_mul_mgf)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h_int : Integrable (fun ω => exp (t * X ω)) μ.
+Inspected: mgf at line 124 is μ[fun ω => exp (t * X ω)]; proof of the original uses
+mul_meas_ge_le_integral_of_nonneg with h_int (Markov step); integral_undef in
+Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:203 gives integral 0 for non-integrable f.
+Verdict: BROKEN.
+Witness: Ω = ULift ℝ, X = fun ω => ω.down, t = 1, ε = 0, μ = Measure.map ULift.up μ₀ where
+μ₀ = (volume.withDensity (fun x => ofReal (exp (-x)))).restrict (Ioi 0), a probability measure
+(mass 1). exp X is non-integrable: ∫⁻ exp x dμ₀ = ∫⁻_{x>0} exp(-x)*exp(x) dx = volume (Ioi 0) = ∞.
+Thus mgf = 0 (integral_undef) while μ.real {0 ≤ X} = 1.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

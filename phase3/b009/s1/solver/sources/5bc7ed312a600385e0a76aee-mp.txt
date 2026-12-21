@@ -1,0 +1,7 @@
+Source: Mathlib/Algebra/GroupWithZero/Units/Lemmas.lean:97 (manifest source revision; installed revision line 100)
+Declaration: Commute.inv_mul_eq_inv_mul_iff
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: protected lemma inv_mul_eq_inv_mul_iff (hbd : Commute b d) (hb : b ≠ 0) (hd : d ≠ 0) : b⁻¹ * a = d⁻¹ * c ↔ d * a = b * c
+Direction: mp (b⁻¹ * a = d⁻¹ * c → d * a = b * c)
+Independent proof: derive d * b⁻¹ = b⁻¹ * d by left cancellation with hb using hbd; multiply the hypothesis by d to obtain d * (b⁻¹ * a) = c; reassociate using the commutation to get b⁻¹ * (d * a) = c; multiply on the left by b to conclude d * a = b * c.
+Dependency audit: uses only basic GroupWithZero multiplication/inverse cancellation, associativity and the equality hbd; no occurrence of Commute.inv_mul_eq_inv_mul_iff or aliases; #print axioms reports only propext, Classical.choice, Quot.sound.

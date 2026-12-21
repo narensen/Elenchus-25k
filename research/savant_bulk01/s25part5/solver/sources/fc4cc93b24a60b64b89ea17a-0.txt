@@ -1,0 +1,8 @@
+ID: fc4cc93b24a60b64b89ea17a-0
+Source: Mathlib/NumberTheory/LSeries/AbstractFuncEq.lean:395 (local name WeakFEPair.differentiableAt_Λ)
+Signature: theorem differentiableAt_Λ {s : ℂ} (hs : s ≠ 0 ∨ P.f₀ = 0) (hs' : s ≠ P.k ∨ P.g₀ = 0) : DifferentiableAt ℂ P.Λ s
+Definition used: WeakFEPair.Λ (s : ℂ) : E := P.Λ₀ s - (1 / s) • P.f₀ - (P.ε / (P.k - s)) • P.g₀  (AbstractFuncEq.lean, def Λ)
+Supporting instance: HurwitzZeta.hurwitzEvenFEPair (Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean:260) with f₀ = 1, g₀ = 1, k = 1/2.
+Our witness: an explicit step-function weak FE-pair (f = indicator of [1,∞), g x = x⁻¹ f(1/x), k = 1, ε = 1, f₀ = 1, g₀ = 0), lifted to ULift ℂ for an arbitrary universe.
+Pinned toolchain: leanprover/lean4:v4.37.1; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Locator checked in ~/ElenchusPilot/.lake/packages/mathlib on 2026-12-21.

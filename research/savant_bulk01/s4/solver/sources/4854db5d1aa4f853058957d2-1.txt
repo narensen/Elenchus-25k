@@ -1,0 +1,9 @@
+id: 4854db5d1aa4f853058957d2-1
+source_id: 4854db5d1aa4f853058957d2
+declaration: le_antisymm
+source: Mathlib/Algebra/Order/CauSeq/Basic.lean:682
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: gf : g ≤ f
+verdict: UNSOLVED
+reason: The mutation is false: constant Cauchy sequences 0 and 1 satisfy 0 <= 1 but are not equivalent since their difference is 1, not tending to 0. The refutation needs alpha = ULift Q at universe u_1 carrying Field, LinearOrder and IsStrictOrderedRing; the ordered-ring instance does not lift automatically from Q (ULift lacks the ordered monoid instances), and constructing it plus the CauSeq equivalence argument exceeded the item budget.

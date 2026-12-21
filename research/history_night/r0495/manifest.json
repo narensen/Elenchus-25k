@@ -1,0 +1,30 @@
+{
+  "5029760641e1949a6f084611": {
+    "path": "FormalConjectures/ErdosProblems/319.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/319.lean#L72",
+    "name": "erdos_319.variants.isTheta",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5029760641e1949a6f084611",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/319.lean",
+    "source_sha256": "40b507a606c7f422929b18b411a5903210ee5ac652e2a0649440aa052f64b947",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0495/5029760641e1949a6f084611.json"
+  },
+  "eb68b6b164d9f223436a5c2b": {
+    "path": "FormalConjectures/ErdosProblems/319.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/319.lean#L90",
+    "name": "erdos_319.variants.lb",
+    "category": "solved",
+    "proof_links": [],
+    "id": "eb68b6b164d9f223436a5c2b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/319.lean",
+    "source_sha256": "40b507a606c7f422929b18b411a5903210ee5ac652e2a0649440aa052f64b947",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0495/eb68b6b164d9f223436a5c2b.json"
+  }
+}

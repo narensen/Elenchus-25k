@@ -1,0 +1,13 @@
+ID: 039d446836ee56c7b30177c9-0
+Source: Mathlib/Data/List/Lookmap.lean, line 93 (revision 3b556f8), local name perm_lookmap
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (List.perm_lookmap)
+Scope: premise deletion of H : Pairwise (fun a b => ∀ c ∈ f a, ∀ d ∈ f b, a = b ∧ c = d) l₁. Verdict: BROKEN.
+Counterexample: α = ULift Bool, f x = some (!x.down), l₁ = [false, true], l₂ = [true, false].
+  l₁ ~ l₂ (decide).
+  lookmap f l₁ = [true, true] and lookmap f l₂ = [false, false] (first match is replaced, tail untouched,
+  see Batteries lookmap_cons_some / lookmap_cons), not permutations (decide; true multiplicity 2 vs 0).
+  Deleted premise fails on l₁: f false = some true, f true = some false, and false ≠ true.
+Retained assumptions: only the type α and the function f (l₁ ~ l₂ is the retained hypothesis p).
+Facts used: lookmap_cons_some / lookmap's first-match semantics, decidable Perm on concrete lists.
+Independent compile: yes, Lean 4.37.1 + Mathlib 58f6e1ab; #print axioms claim/joint only
+  propext, Classical.choice, Quot.sound.

@@ -1,0 +1,6 @@
+Source: Mathlib/LinearAlgebra/JordanChevalley.lean:87 Module.End.isNilpotent_isSemisimple_unique
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: delete the premise h : n₁ + s₁ = n₂ + s₂.
+Counterexample: K = V = ℚ, n₁ = s₁ = n₂ = 0, s₂ = 1 (in arbitrary universes via ULift).
+Supporting declarations: Module.End.isSemisimple_zero and Module.End.isSemisimple_id (Mathlib/LinearAlgebra/Semisimple.lean), IsNilpotent.zero (Mathlib/Algebra/GroupWithZero/Basic.lean).
+Local check: claim and joint compile under the pinned toolchain with only propext, Classical.choice, Quot.sound.

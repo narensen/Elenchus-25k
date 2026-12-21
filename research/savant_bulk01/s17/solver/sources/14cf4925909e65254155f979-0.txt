@@ -1,0 +1,17 @@
+ID: 14cf4925909e65254155f979-0
+Source: Mathlib/Algebra/Module/Submodule/Pointwise.lean (set_smul_eq_of_le)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: closed_under_smul : ∀ ⦃r : S⦄ ⦃n : M⦄, r ∈ s → n ∈ N → r • n ∈ p
+Retained hypothesis: le : p ≤ s • N
+
+Definitions inspected: Submodule.pointwiseSetSMul s N := sInf {p | ∀ r ∈ s, n ∈ N, r • n ∈ p};
+set_smul_le : (∀ r ∈ s, n ∈ N, r • n ∈ p) → s • N ≤ p; mem_set_smul_of_mem_mem.
+
+Verdict: BROKEN
+Witness: R = M = S = ℤ with multiplicative action, s = {2}, N = ⊤, p = ⊥.
+  - ⊥ ≤ s • N.
+  - 2 = 2 • 1 ∈ s • N and 2 ∉ ⊥, so s • N ≠ ⊥.
+  - The closure condition fails at r = 2, n = 1.
+Lean check: /tmp/opencode/s17/r41.lean compiled with core Lean 4.37.1 + Mathlib.

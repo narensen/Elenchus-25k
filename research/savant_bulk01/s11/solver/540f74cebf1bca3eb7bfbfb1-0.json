@@ -1,0 +1,1 @@
+{"id": "540f74cebf1bca3eb7bfbfb1-0", "verdict": "UNSOLVED", "reason": "Dropping IsUnitTrinomial allows reducible polynomials with no common complex root of p and its mirror, for example (X-2)(X-3), so the statement is false. The root and mirror computation in Lean was not completed within the item budget."}

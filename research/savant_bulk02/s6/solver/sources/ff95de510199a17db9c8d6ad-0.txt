@@ -1,0 +1,15 @@
+ID: ff95de510199a17db9c8d6ad-0
+Kind: premise deletion (drop h : x = y)
+Source: Mathlib/LinearAlgebra/TensorProduct/SymmetricMap.lean:87  protected theorem congrArg (h : x = y) : f x = f y
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+
+Locators used:
+- Mathlib/LinearAlgebra/TensorProduct/SymmetricMap.lean:39 structure SymmetricMap extends (ι → M) →ₘₗ[R] N
+- Mathlib/LinearAlgebra/TensorProduct/SymmetricMap.lean:87 protected theorem congrArg (h : x = y) : f x = f y
+- Mathlib/LinearAlgebra/TensorProduct/SymmetricMap.lean:317 def ofSubsingleton [Subsingleton ι] (i : ι) : (M [Σ^ι]→ₗ[R] N) ≃+ (M →ₗ[R] N)
+- Mathlib/Algebra/Module/ULift.lean:152 instance module [Semiring R] [AddCommMonoid M] [Module R M] : Module (ULift R) M
+- Mathlib/Algebra/Module/ULift.lean:159 instance module' [Semiring R] [AddCommMonoid M] [Module R M] : Module R (ULift M)
+- Mathlib/Algebra/Module/ULift.lean:171 def moduleEquiv [Semiring R] [AddCommMonoid M] [Module R M] : ULift.{w} M ≃ₗ[R] M
+
+Notes: The deleted premise h : x = y is the only relation between the two arguments. The counterexample keeps every typeclass binder, the symmetric map f, and x y, and uses a singleton index type so a symmetric map is exactly a linear map; an injective linear map separates distinct constant inputs. Universe polymorphism is preserved with ULift at each of u, v, w, u'.

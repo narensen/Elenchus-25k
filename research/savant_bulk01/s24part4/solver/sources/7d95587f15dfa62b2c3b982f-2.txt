@@ -1,0 +1,16 @@
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Source: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean:266
+Declaration: BoxIntegral.hasIntegral_GP_divergence_of_forall_hasDerivWithinAt
+Mutation: delete Hd (differentiability of f with derivative f' on Box.Icc I \ s).
+Counterexample: n = 0, I = [0,1] in Fin 1 -> R, E = ULift R, f y = fun _ => y 0,
+f' = 0, s = empty. Boundary sum = ULift.up 1, integrand = 0.
+Lemmas used (installed revision):
+- Mathlib/Analysis/BoxIntegral/Basic.lean:247 HasIntegral.unique
+- Mathlib/Analysis/BoxIntegral/Basic.lean:298 hasIntegral_const
+- Mathlib/Analysis/BoxIntegral/Basic.lean:303 integral_const
+- Mathlib/Analysis/BoxIntegral/Partition/Measure.lean:146 BoxAdditiveMap.volume_apply
+- Mathlib/Analysis/BoxIntegral/Box/Basic.lean:192 Box.Icc_def
+- Mathlib/Analysis/Calculus/FDeriv/Basic.lean:177 HasFDerivAt.unique
+- Mathlib/Analysis/Calculus/FDeriv/Basic.lean:362 HasFDerivWithinAt.hasFDerivAt
+- Mathlib/Analysis/Calculus/FDeriv/Linear.lean:64 ContinuousLinearMap.hasFDerivAt
+- Fin.insertNth_apply_same, Fin.sum_univ_one (Mathlib core API for Fin)

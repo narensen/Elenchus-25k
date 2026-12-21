@@ -1,0 +1,16 @@
+ID: 53b1ab8519c9e1169f59567f-0
+Source: Mathlib/LinearAlgebra/Dimension/Free.lean:131
+Local name: exists_linearMap_injective_of_linearIndependent_of_rank_le
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hv : LinearIndependent R v
+Retained hypothesis: cnd : Module.rank R M ≤ Cardinal.mk ι
+
+Verdict: BROKEN
+Witness: R = ℚ, M = ℚ, N = PUnit, ι = PUnit, v = fun _ => PUnit.unit.
+  - Module.rank ℚ ℚ = 1 ≤ 1 = Cardinal.mk PUnit.
+  - No injective linear map ℚ →ₗ[ℚ] PUnit exists: any such map is constant, and 0 ≠ 1 in ℚ.
+  - ¬ LinearIndependent ℚ v: the unique element of PUnit is 0, so v unit = 0.
+Lean check: /tmp/opencode/s17/r20.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target uses Type at universe 0 (as in other savant_bulk01 drafts).

@@ -1,0 +1,21 @@
+ID: ffd5deb9d26e2658085010f6-0
+Source: Mathlib/Computability/Language.lean:149 (Language.join_mem_kstar)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators (installed Mathlib):
+- Mathlib/Computability/Language.lean:130-150
+  theorem mem_kstar : x ∈ l∗ ↔ ∃ L : List (List α), x = L.flatten ∧ ∀ y ∈ L, y ∈ l
+  theorem join_mem_kstar {L : List (List α)} (h : ∀ y ∈ L, y ∈ l) : L.flatten ∈ l∗ :=
+    ⟨L, rfl, h⟩
+
+Findings:
+- Dropping h leaves `∀ L, L.flatten ∈ l∗`, which is false for the empty language.
+- Counterexample: α = ULift Bool (at universe u_1), l = 0, L = [[up true]].
+  If [up true] ∈ 0∗, mem_kstar gives a list M with [up true] = M.flatten and every member
+  of M in 0; M cannot be empty (its flattening is nonempty) and cannot have a head (head ∈ 0),
+  contradiction.
+- Joint records ¬ [[true]].flatten ∈ 0∗ and ¬ (∀ y ∈ [[true]], y ∈ 0) for α = Bool.
+- Verified with scripts/replay_mathlib.py (ok=true, axioms propext) and
+  scripts/prompt_replay.py (ok=true, raw target).

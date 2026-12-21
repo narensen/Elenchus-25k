@@ -1,0 +1,6 @@
+Shard s3 source locators, record 3c18dd8307e7afb97ae78b25-4 (premise deletion: m.Coprime n)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+- Mathlib/RingTheory/ZMod/UnitsCyclic.lean:290 theorem not_isCyclic_units_of_mul_coprime (source of the mutation; manifest cites line 287 from source revision 3b556f81)
+- Mathlib/RingTheory/ZMod/UnitsCyclic.lean:304 theorem isCyclic_units_iff_of_odd (used for the witness 9 = 3^2)
+- Mathlib/RingTheory/ZMod/UnitsCyclic.lean:204 theorem isCyclic_units_of_prime_pow (alternative witness route)
+Checked in ~/ElenchusPilot/.lake/packages/mathlib at the installed revision.

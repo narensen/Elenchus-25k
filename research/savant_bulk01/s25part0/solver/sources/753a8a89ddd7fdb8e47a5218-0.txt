@@ -1,0 +1,10 @@
+Source: Mathlib/Order/Hom/PowersetCard.lean (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 72: Set.powersetCard.permOfDisjoint (h : Disjoint s.val t.val) : Equiv.Perm (Fin (m + n))
+- line 83: Set.powersetCard.sign
+- line 92: Set.powersetCard.sign_eq_permOfDisjoint_sign (hkl : n + m = Fintype.card I)
+Investigated counterexample: I = Fin 3, n = 1, m = 1, s = {1}, t = {2}. The left sign comes from
+the sequence [1,0,2] (odd), the right one from the identity on Fin 2. Smaller witness: I = Fin 2,
+s = {1}, t = ∅, right permutation identity on Fin 1.
+Obstruction: a kernel proof must evaluate Finset.sort under its classical decidable order (stuck in
+kernel reduction); rewriting the composite is blocked by the subtype coercion between
+Set.powersetCard.disjUnion and Finset.disjUnion at implicit transparency. No certificate in budget.

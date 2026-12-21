@@ -1,0 +1,3 @@
+source: Mathlib/Topology/Compactness/Paracompact.lean:95 precise_refinement_set
+dropped: us; s ⊆ ⋃ i, u i
+disposition: UNSOLVED. The statement may survive the deletion (a precise locally finite refinement can be built with paracompactness of the closed subspace), but no complete proof or counterexample was finished within budget.

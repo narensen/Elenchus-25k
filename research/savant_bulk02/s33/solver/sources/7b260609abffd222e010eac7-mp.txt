@@ -1,0 +1,12 @@
+ID: 7b260609abffd222e010eac7-mp
+Source: Mathlib/Algebra/Star/Module.lean:265 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Name: isSelfAdjoint_algebraMap_iff (direction mp)
+Signature: lemma isSelfAdjoint_algebraMap_iff {r : R} (h : Function.Injective (algebraMap R A)) : IsSelfAdjoint (algebraMap R A r) ↔ IsSelfAdjoint r
+Mutation: iff_direction mp; target Function.Injective (algebraMap R A) → IsSelfAdjoint (algebraMap R A r) → IsSelfAdjoint r
+Context: [CommSemiring R] [StarRing R] [Semiring A] [StarMul A] [Algebra R A] [StarModule R A]
+Inspected: StarModule compatibility algebraMap_star_comm (Module.lean:260):
+algebraMap R A (star r) = star (algebraMap R A r). IsSelfAdjoint is star a = a.
+Independent proof: h : star (algebraMap r) = algebraMap r; algebraMap_star_comm turns the LHS into
+algebraMap (star r); injectivity of algebraMap gives star r = r. The source iff is not used; the
+converse IsSelfAdjoint.algebraMap is not used either.
+Local check: compiles standalone; #print axioms claim = [propext, Quot.sound].

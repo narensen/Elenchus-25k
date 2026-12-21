@@ -1,0 +1,28 @@
+ID: 4b52896310444e2b6aca32eb-1
+Source: Mathlib/MeasureTheory/Integral/IntervalIntegral/ContDiff.lean:88 (manifest line 85)
+Declaration: MeasureTheory.eNorm_sub_le_lintegral_deriv_of_contDiffOn_Icc
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem eNorm_sub_le_lintegral_deriv_of_contDiffOn_Icc (h : ContDiffOn ℝ 1 f (Icc a b))
+    (hab : a ≤ b) :
+    ‖f b - f a‖ₑ ≤ ∫⁻ x in Icc a b, ‖deriv f x‖ₑ
+
+Dropped premise: hab : a ≤ b
+
+Locators consulted:
+- Mathlib/MeasureTheory/Integral/IntervalIntegral/ContDiff.lean:88 (the theorem),
+  75 (integral_derivWithin_uIcc_of_contDiffOn_uIcc), 60-71 (the a ≤ b case split).
+- Set.Icc_eq_empty : a < b is needed for nonemptiness, so Icc 1 0 = ∅.
+
+Counterexample:
+E = ULift ℝ, f x = ULift.up x, a = 1, b = 0.
+- ContDiffOn ℝ 1 f (Icc 1 0) holds because Icc 1 0 = ∅.
+- ‖f 0 - f 1‖ₑ = ‖up (-1)‖ₑ = 1.
+- ∫⁻ x in Icc 1 0, ‖deriv f x‖ₑ = 0 because the interval is empty.
+So the conclusion 1 ≤ 0 fails, and also ¬ (1 ≤ 0) for the dropped premise.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

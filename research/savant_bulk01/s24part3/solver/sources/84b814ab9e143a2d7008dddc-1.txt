@@ -1,0 +1,14 @@
+ID: 84b814ab9e143a2d7008dddc-1
+Source: Mathlib/Algebra/Order/ToIntervalMod.lean:876 (_private.Mathlib.Algebra.Order.ToIntervalMod.0.toIxxMod_trans)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: h₂₃₄ (toIcoMod hp x₂ x₄ ≤ toIocMod hp x₂ x₃ ∧ ¬toIcoMod hp x₃ x₄ ≤ toIocMod hp x₃ x₂)
+Inspected definitions (Mathlib/Algebra/Order/ToIntervalMod.lean):
+  - toIcoMod hp a b = b - toIcoDiv hp a b • p, characterized by toIcoMod_eq_iff:
+      toIcoMod hp a b = c ↔ c ∈ Set.Ico a (a + p) ∧ ∃ z : ℤ, b = c + z • p
+  - toIocMod hp a b = b - toIocDiv hp a b • p, characterized by toIocMod_eq_iff:
+      toIocMod hp a b = c ↔ c ∈ Set.Ioc a (a + p) ∧ ∃ z : ℤ, b = c + z • p
+Counterexample: α = ℤ, p = 4, x₁ = 0, x₂ = 2, x₃ = 3, x₄ = 3.
+  h₁₂₃: toIcoMod 0 2 = 2 ≤ toIocMod 0 3 = 3 and ¬(toIcoMod 3 2 = 6 ≤ toIocMod 3 0 = 4).
+  conclusion: toIcoMod 0 3 = 3 ≤ toIocMod 0 3 = 3 but ¬(toIcoMod 3 3 = 3 ≤ toIocMod 3 0 = 4) fails.
+  deleted h₂₃₄: ¬(toIcoMod 3 3 = 3 ≤ toIocMod 3 2 = 6) fails.
+Witness universes: transported to ULift.{u_1} ℤ with the lifted ordered additive monoid and Archimedean instances.

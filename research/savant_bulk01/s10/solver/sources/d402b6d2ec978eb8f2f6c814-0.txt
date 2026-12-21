@@ -1,0 +1,8 @@
+ID: d402b6d2ec978eb8f2f6c814-0
+Source: Mathlib/RingTheory/MvPowerSeries/Evaluation.lean:261
+Decl: MvPowerSeries.continuous_eval₂
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hφ : Continuous φ (premise deletion)
+Target fragment: (ha : HasEval a) : Continuous (eval₂ φ a : MvPowerSeries σ R → S)
+Inspection: eval₂ is defined by extension along the dense embedding of polynomials (Evaluation.lean:203), and eval₂_C says eval₂ (C r) = φ r. Hence continuity of eval₂ would force continuity of every ring hom φ : R →+* S into a ring S that is complete, T2, topological, and linear-topologized. A discontinuous unital ring hom into such an S (for instance a wild automorphism of C built from a transcendence basis) requires choice-heavy algebra far beyond the budget, and no proof of the remaining statement is available either.
+Disposition: UNSOLVED, no certificate in budget.

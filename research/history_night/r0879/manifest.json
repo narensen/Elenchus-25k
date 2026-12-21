@@ -1,0 +1,150 @@
+{
+  "daa2db662fcf26a7809a52a3": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 145,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L145",
+    "name": "u_invariant_values.variants.kaplansky_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "daa2db662fcf26a7809a52a3",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/daa2db662fcf26a7809a52a3.json"
+  },
+  "b00a5f92b0aafa6f91a34d8a": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 152,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L152",
+    "name": "u_invariant_values.variants.not_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "b00a5f92b0aafa6f91a34d8a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/b00a5f92b0aafa6f91a34d8a.json"
+  },
+  "d3c31908f88c28fab90fadbd": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 158,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L158",
+    "name": "u_invariant_values.variants.not_five",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "d3c31908f88c28fab90fadbd",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/d3c31908f88c28fab90fadbd.json"
+  },
+  "06ef22b33c86d352feb69a58": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 164,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L164",
+    "name": "u_invariant_values.variants.not_seven",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "06ef22b33c86d352feb69a58",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/06ef22b33c86d352feb69a58.json"
+  },
+  "a4a45a4739a5f542078bfba7": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 175,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L175",
+    "name": "u_invariant_values.variants.two_pow",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/47cc44ab944b6fd29b98a256ed4f92c8316f86bf/Proofs/T_KaplanskyUInvariant_u_invariant_values_variants_two_pow.lean#L563"
+    ],
+    "id": "a4a45a4739a5f542078bfba7",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/a4a45a4739a5f542078bfba7.json"
+  },
+  "d82266959a434c5a868b6ad5": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 184,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L184",
+    "name": "u_invariant_values.variants.even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d82266959a434c5a868b6ad5",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/d82266959a434c5a868b6ad5.json"
+  },
+  "37db467260ded10b1ed2ce48": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L191",
+    "name": "u_invariant_values.variants.nine",
+    "category": "solved",
+    "proof_links": [],
+    "id": "37db467260ded10b1ed2ce48",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/37db467260ded10b1ed2ce48.json"
+  },
+  "9a48df9feb169844bdd3bf20": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 197,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L197",
+    "name": "u_invariant_values.variants.two_pow_add_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9a48df9feb169844bdd3bf20",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/9a48df9feb169844bdd3bf20.json"
+  },
+  "9fece6719dda4280a8401b6a": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 208,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L208",
+    "name": "u_invariant_values.variants.karpenko",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9fece6719dda4280a8401b6a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/9fece6719dda4280a8401b6a.json"
+  },
+  "9395033b6b185e8a1f01656b": {
+    "path": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "line": 219,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/KaplanskyUInvariant.lean#L219",
+    "name": "u_invariant_values.variants.eleven",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9395033b6b185e8a1f01656b",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/KaplanskyUInvariant.lean",
+    "source_sha256": "3f51b3db665565cb9c4baad2ea9e379c98bc9c5387bef0f4616213019d624a89",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0879/9395033b6b185e8a1f01656b.json"
+  }
+}

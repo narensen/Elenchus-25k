@@ -1,0 +1,1 @@
+{"id": "8f784d5b99691d5b4ac62d1d-1", "verdict": "UNSOLVED", "reason": "Dropping EqOn f g s: the ext_on counterexample with f = 0 and g = id requires universe-lifted continuous linear maps; no certificate within budget."}

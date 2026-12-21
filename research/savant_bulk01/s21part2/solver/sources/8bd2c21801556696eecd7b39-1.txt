@@ -1,0 +1,18 @@
+Source: Mathlib/Algebra/Squarefree/Basic.lean:185 (Squarefree.pow_dvd_of_squarefree_of_pow_succ_dvd_mul_right)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Mutation: drop hypothesis hp : Prime p.
+
+Local checks:
+- Squarefree is defined as no nonunit square divisor: Squarefree x := forall r, r*r | x -> IsUnit r (Mathlib/Algebra/Squarefree/Basic.lean).
+- Counterexample ring: Zsqrtd (-5) (Mathlib/NumberTheory/Zsqrtd/Basic.lean), a domain; IsDomain is only registered for d : N with Nonsquare d, so NoZeroDivisors for d = -5 was proved locally from norm_eq_zero_iff (d < 0) and norm_mul.
+- Norm facts used: Zsqrtd.norm_mul, Zsqrtd.norm_def (a^2 + 5 b^2), Zsqrtd.norm_eq_zero_iff, Zsqrtd.norm_eq_one_iff.
+- Non-UFD witness: 2 is not prime in Z[sqrt(-5)]; 6 = 2*3 = (1+sqrt(-5))*(1-sqrt(-5)).
+- Witness values: p = 2, k = 1, x = 2 - 2 sqrt(-5) (norm 24, squarefree), y = 1 + sqrt(-5) (2 does not divide it), x*y = 12 = 4*3.
+- Universe lift: ULift.{u_1} (Zsqrtd (-5)) with ULift.monoidWithZero / ULift.isCancelMulZero instances.
+- Axioms of claim: propext, Classical.choice, Quot.sound only.
+Revision note: the first sealed draft omitted the required `joint` theorem for a
+BROKEN record. Original sealed bytes preserved at
+solver/attempts/8bd2c21801556696eecd7b39-1.sealed-orig.json; the corrected record
+adds `joint : exists R ... Squarefree x /\ not (p^k | y) /\ not (Prime p)` with the
+same witness (R = Z[sqrt(-5)], x = 2-2sqrt(-5), y = 1+sqrt(-5), p = 2, k = 1).
+Re-sealed before batch closure; no reviewer had consumed the queue.

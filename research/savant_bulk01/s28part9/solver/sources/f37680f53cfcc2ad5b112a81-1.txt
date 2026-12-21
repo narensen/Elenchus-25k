@@ -1,0 +1,26 @@
+ID: f37680f53cfcc2ad5b112a81-1
+Source: rank_le_card_isVisible
+File: Mathlib/Analysis/Convex/Visible.lean, line 194 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: rank_le_card_isVisible
+Dropped hypothesis: hx : x ∉ convexHull ℝ s
+
+Relevant definitions inspected:
+- IsVisible (Visible.lean:50): IsVisible s x y := ∀ z ∈ s, ¬ Sbtw 𝕜 x z y. IsVisible.rfl: every
+  point sees itself through any set.
+- sbtw_lineMap_iff (Between.lean:551): Sbtw R x (lineMap x y r) y ↔ x ≠ y ∧ r ∈ Set.Ioo 0 1.
+- Convex.lean: convexHull ℝ s is convex, and `subset_convexHull`; exists_rat_lt/exists_rat_gt;
+  Irrational (x) := x ∉ Set.range ((↑) : ℚ → ℝ), irrational_sqrt_two.
+- Module.rank_top, Module.one_le_rank_iff and CommSemiring.rank_self : Module.rank R R = 1,
+  together with LinearEquiv.rank_eq for ULift.moduleEquiv.
+
+Counterexample used in the draft (in ULift so that all universe variables are honored):
+V = ULift ℝ, s = ULift ℚ, x = ULift (√2).
+- convexHull ℝ s = univ: every real t is a convex combination of rationals q1 < t < q2
+  (coefficients (q2 - t)/(q2 - q1) and (t - q1)/(q2 - q1)); IsClosed univ.
+- span ℝ (-x +ᵥ s) = ⊤ since s contains 0 and 1, so the translated set contains -x and 1 - x
+  whose difference is 1; rank = 1 by CommSemiring.rank_self through ULift.moduleEquiv.
+- the visible set is empty: for y ∈ s, y ≠ x (√2 irrational) and z = lineMap x y (1/2) lies
+  strictly between them inside convexHull ℝ s = univ, so y is not visible. Cardinal is 0.
+Hence 1 ≤ 0 fails, while x = √2 does lie in convexHull ℝ s = univ, so the deleted hypothesis
+is false for the same witness.

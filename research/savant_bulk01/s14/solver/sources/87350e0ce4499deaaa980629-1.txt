@@ -1,0 +1,7 @@
+Source: Mathlib/Order/WellFounded.lean:89 (local_name mono)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem mono (hr : WellFounded r) (h : ∀ a b, r' a b → r a b) : WellFounded r'
+Mutation: drop ['h', "∀ a b, r' a b → r a b"].
+Why unresolved: the deleted inclusion r' ≤ r is what transfers accessibility from r to r'; for an unrelated r' (e.g. the universal relation) well-foundedness can fail.
+Decision: UNSOLVED.

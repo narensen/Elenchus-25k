@@ -1,0 +1,16 @@
+{
+  "a5c51c85775004265b60202a": {
+    "path": "FormalConjectures/Wikipedia/Jacobson.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Jacobson.lean#L66",
+    "name": "jacobson_conjecture_of_right_noetherian",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a5c51c85775004265b60202a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Jacobson.lean",
+    "source_sha256": "c2bfff9e005944a4c73677991f255448394ca43b22190e199832edfd69b196f3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1285/a5c51c85775004265b60202a.json"
+  }
+}

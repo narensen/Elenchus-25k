@@ -1,0 +1,34 @@
+{
+  "f78fab00b9f804f3ef6acc60": {
+    "path": "FormalConjectures/Wikipedia/OhbaConjecture.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/OhbaConjecture.lean#L58",
+    "name": "ohba_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000042"
+    ],
+    "id": "f78fab00b9f804f3ef6acc60",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/OhbaConjecture.lean",
+    "source_sha256": "af8760c940ae14a808880882eb80a338c1750489a72bea3d0f5ac32be96686df",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0998/f78fab00b9f804f3ef6acc60.json"
+  },
+  "26a93224617c4c911acb0d8a": {
+    "path": "FormalConjectures/Wikipedia/OhbaConjecture.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/OhbaConjecture.lean#L74",
+    "name": "ohba_conjecture.variants.erdos_rubin_taylor",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000060"
+    ],
+    "id": "26a93224617c4c911acb0d8a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/OhbaConjecture.lean",
+    "source_sha256": "af8760c940ae14a808880882eb80a338c1750489a72bea3d0f5ac32be96686df",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0998/26a93224617c4c911acb0d8a.json"
+  }
+}

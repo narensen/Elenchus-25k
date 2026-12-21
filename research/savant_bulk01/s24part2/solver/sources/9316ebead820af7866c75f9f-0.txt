@@ -1,0 +1,7 @@
+ID 9316ebead820af7866c75f9f-0
+Source MeasurableSet.iInter_of_antitone_of_frequently
+Path Mathlib/MeasureTheory/MeasurableSpace/MeasurablyGenerated.lean:167
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hsm : Antitone s
+Verdict BROKEN
+Certificate Counterexample in R with the trivial measurable space, iota = N, s 0 = {0} and s i = univ for i >= 1. The family is frequently measurable, the intersection {0} is not measurable, and s is not antitone.

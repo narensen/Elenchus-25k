@@ -1,0 +1,14 @@
+Source: Mathlib/Combinatorics/Additive/AP/Three/Defs.lean:126
+Declaration: threeGPFree_image
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma threeGPFree_image (hf : IsMulFreimanIso 2 s t f) (hAs : A ⊆ s) :
+    ThreeGPFree (f '' A) ↔ ThreeGPFree A
+Direction: mpr (ThreeGPFree A → ThreeGPFree (f '' A))
+Independent facts used: ThreeGPFree definition (Defs.lean:76),
+IsMulFreimanIso.mul_eq_mul (Combinatorics/Additive/FreimanHom.lean:207),
+congrArg.
+Dependency audit: IsMulFreimanIso.mul_eq_mul follows from map_prod_eq_map_prod via
+Multiset.prod_pair/card_pair and is independent of threeGPFree_image and of the alias
+ThreeGPFree.image in AP/Three/Defs.lean. ThreeGPFree unfolds to the elementary progression
+condition; unpacking image membership and applying the reflection law proves the implication
+without any bijectivity/injectivity direction or the source equivalence.

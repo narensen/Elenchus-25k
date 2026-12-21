@@ -1,0 +1,50 @@
+{
+  "b5a2e57658d8d6d49032c52e": {
+    "path": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LeinsterGroup.lean#L85",
+    "name": "abelian_is_leinster_iff_cyclic_perfect",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054"
+    ],
+    "id": "b5a2e57658d8d6d49032c52e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "source_sha256": "4ddde7fba5782889cdb4286903c35b92d49bca44bf07913d909b1200439cc067",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0911/b5a2e57658d8d6d49032c52e.json"
+  },
+  "a6ba2cadcba62572e23d467a": {
+    "path": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LeinsterGroup.lean#L99",
+    "name": "exists_nonabelian_leinster_group",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054"
+    ],
+    "id": "a6ba2cadcba62572e23d467a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "source_sha256": "4ddde7fba5782889cdb4286903c35b92d49bca44bf07913d909b1200439cc067",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0911/a6ba2cadcba62572e23d467a.json"
+  },
+  "aa5514914f4358c53d47938a": {
+    "path": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "line": 117,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LeinsterGroup.lean#L117",
+    "name": "dihedral_is_leinster_iff_odd_perfect",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054"
+    ],
+    "id": "aa5514914f4358c53d47938a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LeinsterGroup.lean",
+    "source_sha256": "4ddde7fba5782889cdb4286903c35b92d49bca44bf07913d909b1200439cc067",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0911/aa5514914f4358c53d47938a.json"
+  }
+}

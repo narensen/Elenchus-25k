@@ -1,0 +1,50 @@
+{
+  "5df8091831f3635ba8689b75": {
+    "path": "FormalConjectures/GreensOpenProblems/57.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/57.lean#L110",
+    "name": "green_57.variants.z3_functional",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/f5afe85e1e02611f63c32ae041b33c67b7938cba/FormalConjectures/GreensOpenProblems/57.lean#L1071"
+    ],
+    "id": "5df8091831f3635ba8689b75",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/57.lean",
+    "source_sha256": "1a40e4489085fa80fa40480face256c32728eba3ff0a9ce50774a8c0fcbf13b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1278/5df8091831f3635ba8689b75.json"
+  },
+  "09beb55a1f7ae1256614fd2a": {
+    "path": "FormalConjectures/GreensOpenProblems/57.lean",
+    "line": 125,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/57.lean#L125",
+    "name": "green_57.variants.z3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/f5afe85e1e02611f63c32ae041b33c67b7938cba/FormalConjectures/GreensOpenProblems/57.lean#L1100"
+    ],
+    "id": "09beb55a1f7ae1256614fd2a",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/57.lean",
+    "source_sha256": "1a40e4489085fa80fa40480face256c32728eba3ff0a9ce50774a8c0fcbf13b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1278/09beb55a1f7ae1256614fd2a.json"
+  },
+  "1020372f37311b15b980a3dd": {
+    "path": "FormalConjectures/GreensOpenProblems/57.lean",
+    "line": 140,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/57.lean#L140",
+    "name": "green_57",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/f5afe85e1e02611f63c32ae041b33c67b7938cba/FormalConjectures/GreensOpenProblems/57.lean#L1120"
+    ],
+    "id": "1020372f37311b15b980a3dd",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/57.lean",
+    "source_sha256": "1a40e4489085fa80fa40480face256c32728eba3ff0a9ce50774a8c0fcbf13b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1278/1020372f37311b15b980a3dd.json"
+  }
+}

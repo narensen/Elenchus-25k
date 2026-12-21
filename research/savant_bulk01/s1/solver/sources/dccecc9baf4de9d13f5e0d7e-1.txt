@@ -1,0 +1,8 @@
+Source: Mathlib/RingTheory/Polynomial/Ideal.lean:105
+Declaration: Algebra.exists_aeval_invOf_eq_zero_of_idealMap_adjoin_sup_span_eq_top
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: I.map (algebraMap R (R[x])) ⊔ .span {⟨x, subset_adjoin rfl⟩} = ⊤
+
+Disposition: UNSOLVED. Not solved within the item budget: the aeval/invOf ideal statement needs commutative algebra and localization setup.

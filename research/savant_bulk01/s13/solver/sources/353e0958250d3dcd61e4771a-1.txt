@@ -1,0 +1,29 @@
+ID: 353e0958250d3dcd61e4771a-1
+Source: Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean:78 (manifest line 75)
+Declaration: UpperHalfPlane.denom_cocycle
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma denom_cocycle (g h : GL (Fin 2) ℝ) {z : ℂ} (hz : z.im ≠ 0) :
+    denom (g * h) z = denom g (num h z / denom h z) * denom h z
+
+Dropped premise: hz : z.im ≠ 0
+
+Locators consulted:
+- Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean:33 num, :36 denom,
+  :62 denom_ne_zero_of_im, :78 the theorem (field_simp with denom_ne_zero_of_im)
+- Matrix.GeneralLinearGroup.mkOfDetNeZero
+
+Counterexample:
+Take z = 0 and g = h = A where A is the swap matrix [[0,1],[1,0]] as an
+element of GL (Fin 2) ℝ.
+- z.im = 0, so the deleted premise fails.
+- denom A w = w and num A w = 1 for all w.
+- denom (A * A) 0 = denom 1 0 = 1 (since A * A = 1).
+- denom A (num A 0 / denom A 0) * denom A 0 = (1/0) * 0 = 0.
+Hence the two sides differ (1 ≠ 0).
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

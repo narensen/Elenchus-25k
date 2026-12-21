@@ -1,0 +1,9 @@
+id: 92ce156e9cb610e3987e7749-0
+source_id: 92ce156e9cb610e3987e7749
+declaration: mem_Ico_image
+source: Mathlib/Geometry/Convex/Segment.lean:207
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hf : IsAffineMap R f
+verdict: UNSOLVED
+reason: Without the base equality alpha.base = beta.base two morphisms of presheafed spaces can have equal copresheaf maps but different underlying maps, so alpha = beta fails. Building two such homs over a concrete category at universes v_1, u_1 (with PresheafedSpace, Hom, and the congruence on c) is feasible in principle but the category/presheaf infrastructure needed for a kernel-checked refutation is beyond the item budget.

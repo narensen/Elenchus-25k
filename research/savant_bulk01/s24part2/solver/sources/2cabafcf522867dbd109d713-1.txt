@@ -1,0 +1,7 @@
+ID 2cabafcf522867dbd109d713-1
+Source SimpleGraph.Walk.isSubwalk_antisymm
+Path Mathlib/Combinatorics/SimpleGraph/Walk/Subwalks.lean:176
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₂ : p₂.IsSubwalk p₁
+Verdict BROKEN
+Certificate Counterexample in the complete graph on Bool: p1 = nil and p2 = true -> false -> true. p1 is a subwalk of p2, but lengths 0 and 2 differ, and p2 is not a subwalk of p1.

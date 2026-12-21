@@ -1,0 +1,12 @@
+ID 2c51a9984800376b9dfe1b89-1
+Source ENNReal.HolderTriple.unique_of_ne_zero
+Path Mathlib/Basic/ENNReal/Holder.lean:117
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise hr : r ≠ 0.
+Inspected HolderTriple (class with the single field inv_add_inv_eq_inv : p⁻¹ + q⁻¹ = r⁻¹), its instances
+  (instZero : HolderTriple p 0 0, instInfty, symm), and the source proof, which rewrites both sides with
+  inv_sub_inv_eq_inv and uses inv_inj.
+Local counterexample: p = 0, q = 1, r = 0, q' = 2. Since 0⁻¹ = ⊤ and ⊤ + x = ⊤, both HolderTriple 0 1 0 and
+  HolderTriple 0 2 0 hold, but 1 ≠ 2. The dropped premise fails since r = 0.
+Universe note: none; the whole target lives in ENNReal (no universe parameters).
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained premises, q ≠ q', ¬ (r ≠ 0)).

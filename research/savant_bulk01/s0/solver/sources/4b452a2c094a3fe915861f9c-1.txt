@@ -1,0 +1,7 @@
+ID 4b452a2c094a3fe915861f9c-1
+Source Algebra.FinitePresentation.of_span_eq_top_target
+Path Mathlib/RingTheory/Finiteness/FinitePresentationLocal.lean:60
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : ∀ i ∈ s, Algebra.FinitePresentation R (Localization.Away i)
+Verdict UNSOLVED
+Reason Deleting h : ∀ i ∈ s, Algebra.FinitePresentation R (Localization.Away i) from of_span_eq_top_target. Without it S need not be finitely presented over R even if s spans. Exhibiting a non-finitely-presented algebra with a spanning set needs the FinitePresentation API and a concrete non-FP algebra, not completed in budget.

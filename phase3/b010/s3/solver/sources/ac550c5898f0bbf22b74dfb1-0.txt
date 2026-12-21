@@ -1,0 +1,6 @@
+Shard s3 source locators, record ac550c5898f0bbf22b74dfb1-0 (premise deletion: (1 : Perm α) ∉ l)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+- Mathlib/GroupTheory/Perm/Support/Disjoint.lean:120 theorem nodup_of_pairwise_disjoint (source of the mutation; manifest cites line 117 from source revision 3b556f81)
+- Mathlib/GroupTheory/Perm/Support/Disjoint.lean:62 theorem disjoint_one_left
+- Mathlib/GroupTheory/Perm/Support/Disjoint.lean:65 theorem disjoint_one_right
+Checked in ~/ElenchusPilot/.lake/packages/mathlib at the installed revision.

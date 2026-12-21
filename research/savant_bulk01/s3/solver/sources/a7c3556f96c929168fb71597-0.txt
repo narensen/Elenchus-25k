@@ -1,0 +1,10 @@
+id: a7c3556f96c929168fb71597-0
+declaration: TopCat.Presheaf.isSheaf_of_isTerminal_of_indiscrete
+source: Mathlib/Topology/Sheaves/PUnit.lean:26
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hind', 'X.str = ⊤']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping the indiscrete-topology hypotheses: a presheaf with terminal value at ⊥ that fails the sheaf condition on a non-indiscrete space was not formalized within budget.

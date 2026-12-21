@@ -1,0 +1,46 @@
+{
+  "4d73215e0c9403882d244565": {
+    "path": "FormalConjectures/ErdosProblems/100.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/100.lean#L62",
+    "name": "erdos_100.variants.kanold",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4d73215e0c9403882d244565",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/100.lean",
+    "source_sha256": "aef8b9e5900c5cc38b9ca70a2045fc593b9cd7b7c892f78acc194ea074bbeb35",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0399/4d73215e0c9403882d244565.json"
+  },
+  "1bd6e20704cd346ebf2800a5": {
+    "path": "FormalConjectures/ErdosProblems/100.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/100.lean#L71",
+    "name": "erdos_100.variants.guth_katz",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1bd6e20704cd346ebf2800a5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/100.lean",
+    "source_sha256": "aef8b9e5900c5cc38b9ca70a2045fc593b9cd7b7c892f78acc194ea074bbeb35",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0399/1bd6e20704cd346ebf2800a5.json"
+  },
+  "df444c79ee575e3425d5f25c": {
+    "path": "FormalConjectures/ErdosProblems/100.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/100.lean#L82",
+    "name": "erdos_100_piepmeyer",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/theaustinhatfield/formal-conjectures/blob/solve-erdos-100-piepmeyer/FormalConjectures/ErdosProblems/100.lean"
+    ],
+    "id": "df444c79ee575e3425d5f25c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/100.lean",
+    "source_sha256": "aef8b9e5900c5cc38b9ca70a2045fc593b9cd7b7c892f78acc194ea074bbeb35",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0399/df444c79ee575e3425d5f25c.json"
+  }
+}

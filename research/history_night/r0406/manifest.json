@@ -1,0 +1,60 @@
+{
+  "ec57b078a68d127ceb683de8": {
+    "path": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SteinerSystem.lean#L109",
+    "name": "steiner_system_5_6_12",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ec57b078a68d127ceb683de8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "source_sha256": "906ae5b9bd74634401154392f5e59175a483771079c5885f277c730d167d74b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0406/ec57b078a68d127ceb683de8.json"
+  },
+  "5f52715ebafd6bc891f3f1c5": {
+    "path": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "line": 252,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SteinerSystem.lean#L252",
+    "name": "steiner_system_5_8_24",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000080"
+    ],
+    "id": "5f52715ebafd6bc891f3f1c5",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "source_sha256": "906ae5b9bd74634401154392f5e59175a483771079c5885f277c730d167d74b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0406/5f52715ebafd6bc891f3f1c5.json"
+  },
+  "f437d2534d1d31047801190c": {
+    "path": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "line": 271,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SteinerSystem.lean#L271",
+    "name": "infinitely_many_steiner_t4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f437d2534d1d31047801190c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "source_sha256": "906ae5b9bd74634401154392f5e59175a483771079c5885f277c730d167d74b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0406/f437d2534d1d31047801190c.json"
+  },
+  "98603a3e16d54e03f5bb3706": {
+    "path": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "line": 292,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SteinerSystem.lean#L292",
+    "name": "infinitely_many_steiner_t5",
+    "category": "solved",
+    "proof_links": [],
+    "id": "98603a3e16d54e03f5bb3706",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SteinerSystem.lean",
+    "source_sha256": "906ae5b9bd74634401154392f5e59175a483771079c5885f277c730d167d74b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0406/98603a3e16d54e03f5bb3706.json"
+  }
+}

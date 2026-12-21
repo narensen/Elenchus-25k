@@ -1,0 +1,9 @@
+Source: Mathlib/Dynamics/Ergodic/Function.lean, lines 108-113 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Ergodic.eq_const_of_compMeasurePreserving_eq
+Statement inspected:
+theorem eq_const_of_compMeasurePreserving_eq (h : Ergodic f μ) {g : α →ₘ[μ] X}
+    (hg_eq : g.compMeasurePreserving f h.toMeasurePreserving = g) : ∃ c, g = .const α c
+
+Mutation: delete hypothesis hg_eq : g.compMeasurePreserving f h.toMeasurePreserving = g. Target keeps Ergodic f μ and concludes all g : α →ₘ[μ] X are constant a.e.
+
+Counterexample: alpha = ULift.{u_1} Bool, X = ULift.{u_2} ℝ, mu = Measure.count, f = lift o Bool.not. The map is a bijection so count is preserved; its only invariant subsets are empty and univ, so it is ergodic. g sends lifted true to lift 0 and lifted false to lift 1. Since count gives each point positive mass, g is not a.e. equal to any constant. The dropped premise is false for this g: g.compMeasurePreserving f ... swaps the two values, so it is not equal to g.

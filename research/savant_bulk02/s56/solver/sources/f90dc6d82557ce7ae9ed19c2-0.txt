@@ -1,0 +1,15 @@
+ID: f90dc6d82557ce7ae9ed19c2-0
+Source: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean, line 223 (revision 3b556f8), local name preservesKernel_zero'
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (CategoryTheory.Limits.preservesKernel_zero')
+Scope: premise deletion of hf : f = 0. Verdict: UNSOLVED.
+Analysis: the target is false in general. G preserving zero morphisms only gives a comparison
+  G (ker f) -> ker (G f); it need not be an isomorphism, e.g. - ⊗ ZMod 2 over Z sends
+  ker (2 : Z -> Z) = 0 to 0 while ker (0 : ZMod 2 -> ZMod 2) = ZMod 2.
+Universe obstacle: the statement quantifies over all C : Type u₁, Category.{v₁,u₁} C etc., so a
+  refutation must be universe-general. A full counterexample requires a hand-built two-object
+  category (one carrier object with endomorphism ring R, the other hom types trivial) and a
+  non-exact functor between R = Z and R = ZMod 2, including an explicit limit cone and a proof
+  that its image is not a limit. That construction did not fit the five-minute per-item budget.
+  Concrete module categories cannot be used directly because ModuleCat.{v,u} R : Type (max u (v+1))
+  is not Type u₁ for every v₁.
+No target proof was found either, so the record is UNSOLVED with this reason.

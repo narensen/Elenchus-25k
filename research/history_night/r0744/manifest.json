@@ -1,0 +1,19 @@
+{
+  "1604d6252dd042d137b44cad": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture109.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture109.lean#L51",
+    "name": "conjecture109",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/DomTheDeveloper/formal-conjectures/blob/cf59008ef1cd432bf9803275dcf5d62ab1f094a3/FormalConjectures/WrittenOnTheWallII/GraphConjecture109.lean",
+      "https://github.com/chelokot/wowii-109-counterexample/blob/543a66ee78565b553f4ba6dc7fd32b5610557913/lean/GraphConjecture109.lean#L29-L139"
+    ],
+    "id": "1604d6252dd042d137b44cad",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture109.lean",
+    "source_sha256": "6f5f98b948b71ea780f0affec313d5850bc5e70f7dc88cf7213a851993450a87",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0744/1604d6252dd042d137b44cad.json"
+  }
+}

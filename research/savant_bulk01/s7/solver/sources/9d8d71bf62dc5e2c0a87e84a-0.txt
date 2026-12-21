@@ -1,0 +1,11 @@
+ID: 9d8d71bf62dc5e2c0a87e84a-0
+Declaration: AlgebraicGeometry.StructureSheaf.const_congr
+Source: Mathlib/AlgebraicGeometry/StructureSheaf.lean:338 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hf : f₁ = f₂
+Inspected: StructureSheaf.const (line 268), const_apply (line 277), const_ext
+  (line 329), const_zero/const_algebraMap/const_one (lines 302-316),
+  LocalizedModule.mk_eq (Mathlib/Algebra/Module/LocalizedModule/Basic.lean:102),
+  Ideal.isPrime_bot (Mathlib/RingTheory/Ideal/Prime.lean:92).
+Counterexample: R = M = ULift ℚ, U = ⊤, g₁ = g₂ = 1, f₁ = 0, f₂ = 1;
+  evaluate at the prime ⊥; mk 0 ≠ mk 1 since c • 1 = c • 0 forces c = 0
+  while c ∉ ⊥.

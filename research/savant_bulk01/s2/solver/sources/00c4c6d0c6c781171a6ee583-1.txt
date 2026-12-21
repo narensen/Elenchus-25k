@@ -1,0 +1,19 @@
+Source notes for 00c4c6d0c6c781171a6ee583-1 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: Topology.pathConnected_subset_basis
+  Mathlib/Topology/Connected/LocallyPathConnected.lean:159
+  signature: {X : Type u_1} [TopologicalSpace X] {x : X} [LocallyPathConnectedSpace X] {U : Set X}
+    (h : IsOpen U) (hx : x ∈ U) :
+    (𝓝 x).HasBasis (fun s : Set X => s ∈ 𝓝 x ∧ IsPathConnected s ∧ s ⊆ U) id
+  proof: (path_connected_basis x).hasBasis_self_subset (IsOpen.mem_nhds h hx)
+
+Definitions inspected:
+- Filter.HasBasis (Mathlib/Order/Filter/Bases/Basic.lean:205)
+- HasBasis.mem_iff (same file:215): t ∈ l ↔ ∃ i, p i ∧ s i ⊆ t
+- Filter.empty_mem_iff_bot (Mathlib/Order/Filter/Basic.lean:403): ∅ ∈ f ↔ f = ⊥
+- instance nhds_neBot : (𝓝 x).NeBot
+
+Counterexample: X = ULift.{u_1} ℝ, x = ULift.up 0, U = ∅. U is open but x ∉ U. If the basis
+existed, apply mem_iff to univ ∈ 𝓝 x to get s ∈ 𝓝 x, s ⊆ ∅, so s = ∅ ∈ 𝓝 x, forcing 𝓝 x = ⊥,
+contradicting nhds_neBot. Verdict: BROKEN.

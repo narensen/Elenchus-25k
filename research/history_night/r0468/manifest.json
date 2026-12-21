@@ -1,0 +1,34 @@
+{
+  "dc8bafb6883e06c68cde2016": {
+    "path": "FormalConjectures/OEIS/397588.lean",
+    "line": 105,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/397588.lean#L105",
+    "name": "conjecture_parity",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A397588.lean#L211"
+    ],
+    "id": "dc8bafb6883e06c68cde2016",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/397588.lean",
+    "source_sha256": "cbde5aaa1707e9b2b4206f84026ec56498fe1fe6a6b22a635e2f31c8c07cc553",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0468/dc8bafb6883e06c68cde2016.json"
+  },
+  "1875d24f956e7123cba8cc71": {
+    "path": "FormalConjectures/OEIS/397588.lean",
+    "line": 118,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/397588.lean#L118",
+    "name": "three_dvd_a",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A397588.lean#L325"
+    ],
+    "id": "1875d24f956e7123cba8cc71",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/397588.lean",
+    "source_sha256": "cbde5aaa1707e9b2b4206f84026ec56498fe1fe6a6b22a635e2f31c8c07cc553",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0468/1875d24f956e7123cba8cc71.json"
+  }
+}

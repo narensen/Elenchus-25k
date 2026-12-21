@@ -1,0 +1,4 @@
+source: Mathlib/Analysis/SpecialFunctions/Integrability/Basic.lean:192 intervalIntegrable_one_div
+dropped: h : forall x in uIcc a b, f x != 0
+target: ContinuousOn f (uIcc a b) -> IntervalIntegrable (1/f) mu a b
+disposition: BROKEN. a=-1,b=1,f=id,mu=volume: reciprocal not interval integrable (intervalIntegrable_inv_iff; 0 in [-1,1], -1 != 1); f 0 = 0.

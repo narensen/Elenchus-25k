@@ -1,0 +1,6 @@
+ID: 67d16625f951ce1ff54b6318-2
+Declaration: CategoryTheory.Limits.WalkingMulticospan.functor_ext
+Source: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean:160 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: wl : ∀ i, F.map (Hom.fst i) ≫ eqToHom (right i) = eqToHom (left _) ≫ G.map (Hom.fst i)
+Verdict: UNSOLVED
+Reason: Mutation drops wl (naturality on fst). It is false in principle (F.map fst and G.map fst can differ independently of snd), but a counterexample requires a category C at universes (v_1, u_1) with parallel morphisms; constructing one at both universes was not completed within the per-item budget.

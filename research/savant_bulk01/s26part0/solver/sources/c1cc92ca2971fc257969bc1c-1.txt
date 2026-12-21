@@ -1,0 +1,6 @@
+Source: Mathlib/Basic/NNReal/Defs.lean:1003 (Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1)
+Declaration: Real.nnreal_induction_on'
+Signature: lemma nnreal_induction_on' {motive : ℝ → Prop} (zero : motive 0) (pos : ∀ x : ℝ≥0, 0 < x → motive ↑x) (neg : ∀ x : ℝ≥0, 0 < x → motive ↑x → motive (-↑x)) (r : ℝ) : motive r
+Dropped premise: neg : ∀ x : ℝ≥0, 0 < x → motive ↑x → motive (-↑x)
+Definitions inspected: Real.nnreal_trichotomy (r = 0 ∨ ∃ x : ℝ≥0, 0 < x ∧ (r = x ∨ r = -x)); Real.nnreal_induction_on; NNReal.coe_nonneg.
+Counterexample witness: motive r := 0 ≤ r; zero and pos hold, conclusion fails at r = -1, and neg fails at x = 1.

@@ -1,0 +1,10 @@
+id: cb32a44df7a0e13c681fa570-0
+declaration: isTotallyDisconnected_of_hausdorffMeasure_lt_top
+source: Mathlib/Topology/Connected/HausdorffMeasure.lean:113
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hd', 'd < 1']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping d < 1: a connected set of finite Hausdorff measure that is not totally disconnected was not formalized within budget.

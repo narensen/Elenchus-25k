@@ -1,0 +1,14 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/Order/Minimal.lean
+Source line: 438, declaration minimal_mem_image_monotone_iff
+Signature:
+theorem minimal_mem_image_monotone_iff (ha : a ∈ s)
+    (hf : ∀ ⦃x y⦄, x ∈ s → y ∈ s → (f x ≤ f y ↔ x ≤ y)) :
+    Minimal (· ∈ f '' s) (f a) ↔ Minimal (· ∈ s) a
+Direction: mpr (right-to-left), manifest target is Minimal (fun x => x ∈ s) a →
+Minimal (fun x => x ∈ f '' s) (f a).
+Proof provenance: direct use of Minimal.prop, Minimal.le_of_le, membership in Set.image,
+Set.mem_image_of_mem, and order-reflection hf. Does not reference
+minimal_mem_image_monotone_iff, minimal_mem_image_monotone, or any binder/alias of the
+original equivalence. Local file check with #print axioms claim reports only propext.

@@ -1,0 +1,34 @@
+{
+  "25ed644c09cb29ca960e09e8": {
+    "path": "FormalConjectures/ErdosProblems/1074.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1074.lean#L109",
+    "name": "erdos_1074.variants.EHSNumbers_infinite",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mzhorvath1/formal-conjectures/blob/3dec597bd1a73778760b761712a1fc5fb24bc5d7/FormalConjectures/ErdosProblems/1074.lean#L99"
+    ],
+    "id": "25ed644c09cb29ca960e09e8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1074.lean",
+    "source_sha256": "fcdb8a51833ccf214e12a7e6b3408657bb86f984c2087948c942f739044dabfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0422/25ed644c09cb29ca960e09e8.json"
+  },
+  "02d2d5e0e99e2cdba8faaf86": {
+    "path": "FormalConjectures/ErdosProblems/1074.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1074.lean#L116",
+    "name": "erdos_1074.variants.PillaiPrimes_infinite",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos1074_erdos_1074_variants_PillaiPrimes_infinite.lean#L178"
+    ],
+    "id": "02d2d5e0e99e2cdba8faaf86",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1074.lean",
+    "source_sha256": "fcdb8a51833ccf214e12a7e6b3408657bb86f984c2087948c942f739044dabfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0422/02d2d5e0e99e2cdba8faaf86.json"
+  }
+}

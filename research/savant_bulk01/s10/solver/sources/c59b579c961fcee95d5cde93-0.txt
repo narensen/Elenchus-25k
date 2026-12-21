@@ -1,0 +1,8 @@
+ID: c59b579c961fcee95d5cde93-0
+Source: Mathlib/Data/Prod/TProd.lean:91
+Decl: List.TProd.elim_of_mem
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hl : (i :: l).Nodup (premise deletion)
+Target fragment: (hj : j ∈ l) (v : TProd α (i :: l)) : v.elim (mem_cons_of_mem _ hj) = TProd.elim v.2 hj
+Verdict: BROKEN
+Record: solver/c59b579c961fcee95d5cde93-0.json (replay-gated locally before sealing)

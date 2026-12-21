@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/Positivity/Core.lean:256 Mathlib.Meta.Positivity.nz_of_isNat
+dropped: w; Nat.ble 1 n = true
+disposition: BROKEN. A=ULift N, e=0, n=0: IsNat 0 0 holds but e=0; Nat.ble 1 0 fails.

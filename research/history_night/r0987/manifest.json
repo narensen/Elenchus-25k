@@ -1,0 +1,132 @@
+{
+  "e400e35355681ffa078227ce": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 139,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L139",
+    "name": "blochConstant_lower_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000041&version=1"
+    ],
+    "id": "e400e35355681ffa078227ce",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/e400e35355681ffa078227ce.json"
+  },
+  "e110cdd9ed3e38a7d9210188": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L146",
+    "name": "blochConstant_lower_bound_wikstrom",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000041&version=1"
+    ],
+    "id": "e110cdd9ed3e38a7d9210188",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/e110cdd9ed3e38a7d9210188.json"
+  },
+  "de62025c53aff9b03e0a7af1": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 153,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L153",
+    "name": "blochConstant_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "de62025c53aff9b03e0a7af1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/de62025c53aff9b03e0a7af1.json"
+  },
+  "b718106767ecd89184dee5ec": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 162,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L162",
+    "name": "blochConstant_upper_bound_zhang",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b718106767ecd89184dee5ec",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/b718106767ecd89184dee5ec.json"
+  },
+  "c5d02f703c771d09697c58c3": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 171,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L171",
+    "name": "blochConstant_exact_value",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c5d02f703c771d09697c58c3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/c5d02f703c771d09697c58c3.json"
+  },
+  "35137ba8078f22445b91f8db": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 187,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L187",
+    "name": "univalentBlochConstant_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "35137ba8078f22445b91f8db",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/35137ba8078f22445b91f8db.json"
+  },
+  "ae625f67236987b3ca885e18": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 193,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L193",
+    "name": "univalentBlochConstant_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ae625f67236987b3ca885e18",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/ae625f67236987b3ca885e18.json"
+  },
+  "a45ae25c21473d72b4af2118": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 215,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L215",
+    "name": "landauConstant_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a45ae25c21473d72b4af2118",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/a45ae25c21473d72b4af2118.json"
+  },
+  "22ac288f88f6070f9ba98f37": {
+    "path": "FormalConjectures/Wikipedia/Bloch.lean",
+    "line": 221,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L221",
+    "name": "landauConstant_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "22ac288f88f6070f9ba98f37",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Bloch.lean",
+    "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0987/22ac288f88f6070f9ba98f37.json"
+  }
+}

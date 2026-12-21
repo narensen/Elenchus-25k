@@ -1,0 +1,5 @@
+ID: 29ce8aad9959efb2948c9724-0
+Source: Mathlib/Analysis/SpecialFunctions/MulExpNegMulSq.lean, line 138, Real.dist_mulExpNegMulSq_le_two_mul_sqrt (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1).
+Pinned definitions inspected: Real.mulExpNegMulSq (file line 51: eps x => x * exp (-(eps * x * x))), Real.sqrt_eq_zero_of_nonpos.
+Verdict: BROKEN. Counterexample eps = -1, x = 0, y = 1: left side is dist 0 (exp 1) = exp 1 > 0, right side is 2 * (sqrt (-1))^{-1} = 0. Dropped hypothesis 0 < eps is exactly what makes the constant finite and nonzero.
+Local check: compiled with flock /tmp/elen-lean-1 lake env lean (exit 0).

@@ -1,0 +1,14 @@
+ID: f964a74c3aa9dd0b72f5429e-1
+Source: Mathlib/Topology/Order.lean:137, theorem TopologicalSpace.nhds_mkOfNhds_filterBasis (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0, installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+Locators inspected:
+- Mathlib/Topology/Order.lean:100-160: definition of TopologicalSpace.mkOfNhds (IsOpen s := ∀ a ∈ s, s ∈ n a), nhds_mkOfNhds_of_hasBasis with hypotheses hpure (∀ a i, p a i → a ∈ s a i) and hopen (∀ a i, p a i → ∀ᶠ x in n a, s a i ∈ n x), nhds_mkOfNhds, and the source theorem nhds_mkOfNhds_filterBasis. Here p a i is i ∈ B a, s a i is i, so hpure is h₀ and hopen is exactly h₁: for n ∈ B x and x' ∈ n some basis set of x' lies inside n. h₁ is what makes each set of (B a).filter a genuine neighborhood: for U ∈ (B a).filter it produces an open set around a inside U.
+- Mathlib/Order/Filter/Bases/Basic.lean:60-100: FilterBasis structure (sets, nonempty, inter_sets), the Membership instance (s ∈ B means s ∈ B.sets), and FilterBasis.mem_filter_iff (U ∈ B.filter ↔ ∃ s ∈ B, s ⊆ U).
+
+Counterexample:
+- α = ULift.{u} (Fin 3); write 0,1,2 for the lifted points.
+- B 0 = the basis {univ}, B 1 = the basis {{0,1}}, B 2 = the basis {{1,2}}.
+- h₀ holds: 0 ∈ univ, 1 ∈ {0,1}, 2 ∈ {1,2}.
+- In the topology mkOfNhds, a nonempty open set s must be univ: if 1 ∈ s then s ∈ 𝓟{0,1} forces 0 ∈ s, and then s ∈ ⊤ forces s = univ; the cases 0 ∈ s and 2 ∈ s are analogous.
+- Hence {0,1} is not a neighborhood of 1 (any open t ∋ 1 with t ⊆ {0,1} would have to be univ), although {0,1} ∈ (B 1).filter. So nhds 1 ≠ (B 1).filter.
+- h₁ fails at x = 1, n = {0,1}: B 1 = {{0,1}}, and for x' = 0 we have B 0 = {univ}, and univ is not a subset of {0,1}.

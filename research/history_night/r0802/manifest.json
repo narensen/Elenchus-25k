@@ -1,0 +1,152 @@
+{
+  "b3dab6ef2c54cca385ef1030": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L74",
+    "name": "agoh_giuga.variants.equivalence",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000001"
+    ],
+    "id": "b3dab6ef2c54cca385ef1030",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/b3dab6ef2c54cca385ef1030.json"
+  },
+  "70e0c307710e28af8fb8e5dc": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L101",
+    "name": "isWeakGiuga_iff_prime_dvd",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/2663234a28260853790aa5752d8d4550ff0ab1ca/FormalConjectures/Wikipedia/AgohGiuga.lean#L97"
+    ],
+    "id": "70e0c307710e28af8fb8e5dc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/70e0c307710e28af8fb8e5dc.json"
+  },
+  "69ab822e74d15e0069cef51d": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 113,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L113",
+    "name": "isWeakGiuga_iff_sum_primeFactors",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000001"
+    ],
+    "id": "69ab822e74d15e0069cef51d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/69ab822e74d15e0069cef51d.json"
+  },
+  "bd947efacbbce088626c0d19": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 208,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L208",
+    "name": "isStrongGiuga_iff",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000001"
+    ],
+    "id": "bd947efacbbce088626c0d19",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/bd947efacbbce088626c0d19.json"
+  },
+  "4a787ba69bd240f8118dceb1": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 218,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L218",
+    "name": "agoh_giuga.variants.isStrongGiuga_implies_isCarmichael",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/394ec1c1ff92bdf2fa10f30d62ae9d0455d3ce20/Proofs/T_AgohGiuga_agoh_giuga_variants_isStrongGiuga_implies_isCarmichael.lean#L283"
+    ],
+    "id": "4a787ba69bd240f8118dceb1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/4a787ba69bd240f8118dceb1.json"
+  },
+  "709b8b07f2bcb17a9c9a9a8b": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 227,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L227",
+    "name": "agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga",
+    "category": "solved",
+    "proof_links": [],
+    "id": "709b8b07f2bcb17a9c9a9a8b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/709b8b07f2bcb17a9c9a9a8b.json"
+  },
+  "591526fa32000049ed9caf88": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 236,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L236",
+    "name": "agoh_giuga.variants._1000_le_digits_length_of_isStrongGiuga",
+    "category": "solved",
+    "proof_links": [],
+    "id": "591526fa32000049ed9caf88",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/591526fa32000049ed9caf88.json"
+  },
+  "cf8675930c76a0ab0767435a": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 245,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L245",
+    "name": "agoh_giuga.variants._1700_le_digits_length_of_isStrongGiuga",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cf8675930c76a0ab0767435a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/cf8675930c76a0ab0767435a.json"
+  },
+  "81519598ad429396d448267d": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 256,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L256",
+    "name": "agoh_giuga.variants._13000_le_digits_length_of_isStrongGiuga",
+    "category": "solved",
+    "proof_links": [],
+    "id": "81519598ad429396d448267d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/81519598ad429396d448267d.json"
+  },
+  "c8f4ddb829033f1724acc56a": {
+    "path": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "line": 268,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AgohGiuga.lean#L268",
+    "name": "agoh_giuga.variants.isStrongGiuga_growth",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c8f4ddb829033f1724acc56a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+    "source_sha256": "5093e1fb794bbbfb8c95f52b64205ec3747a877c3dda4dfbd652d6ad6a77e51d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0802/c8f4ddb829033f1724acc56a.json"
+  }
+}

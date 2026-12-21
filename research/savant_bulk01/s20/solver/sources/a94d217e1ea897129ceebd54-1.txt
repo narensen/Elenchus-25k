@@ -1,0 +1,3 @@
+source: Mathlib/Algebra/MvPolynomial/Division.lean:220 MvPolynomial.eq_divMonomial_single
+dropped: hr; ∀ n ∈ r.support, n i = 0
+disposition: UNSOLVED. MvPolynomial counterexample at two rigid universes; setting up the polynomial and Finsupp support argument exceeded budget.

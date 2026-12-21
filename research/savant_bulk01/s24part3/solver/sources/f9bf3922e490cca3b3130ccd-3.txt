@@ -1,0 +1,12 @@
+ID: f9bf3922e490cca3b3130ccd-3
+Source: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean:760 (Measure.tendsto_addHaar_inter_smul_one_of_density_one_aux)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: h't : mu t != 0
+Inspected definitions:
+  - MeasureTheory.Measure.IsAddHaarMeasure (MeasureTheory/Measure/Haar/Basic.lean): translation-invariant measure; no positivity on null sets
+  - MapLinearEquiv.isAddHaarMeasure (MeasureTheory/Measure/Haar/NormedSpace.lean:46): IsAddHaarMeasure (mu.map e) for a linear equivalence e
+  - Real.volume_closedBall (MeasureTheory/Measure/Lebesgue/...) : volume (closedBall a r) = ofReal (2 * r)
+  - Set.smul_empty / pointwise Set SMul (scoped Pointwise): s • empty = empty
+  - ENNReal.div_self: a != 0 -> a != top -> a / a = 1; division by zero returns 0
+Counterexample: E = ULift R with a pushed Haar measure; s = univ, x = 0, t = empty (measurable, mu t = 0 != top).
+Then the ratio is identically 0/0 = 0, which does not tend to 1.

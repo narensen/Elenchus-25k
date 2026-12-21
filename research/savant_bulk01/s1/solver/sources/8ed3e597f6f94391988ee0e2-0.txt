@@ -1,0 +1,8 @@
+Source: Mathlib/RingTheory/MvPowerSeries/Ideal.lean:48
+Declaration: MvPowerSeries.mem_map_C_of_forall_coeff_mem
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: I.FG
+
+Disposition: UNSOLVED. Not solved within the item budget: the statement looks provable without FG by summing coefficients, but reconstructing the polynomial sum API exceeded the budget.

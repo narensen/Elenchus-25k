@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Integral/Lebesgue/Sub.lean:28 (lintegral_sub')
+mutation: drop hg_fin : ∫⁻ a, g a ∂μ ≠ ∞
+finding: BROKEN. μ = sum of diracs at one point (infinite), f=⊤, g=1: LHS = ∫⁻ ⊤ = ⊤, RHS = ⊤ - ⊤ = 0; ∫⁻ g = ⊤.

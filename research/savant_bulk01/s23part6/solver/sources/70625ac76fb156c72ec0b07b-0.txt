@@ -1,0 +1,8 @@
+Source: Mathlib/Data/List/SignVariations.lean:79 List.signVariations_cons_cons_of_ne_zero
+Pinned revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Signature: lemma signVariations_cons_cons_of_ne_zero {a b : alpha} (as : List alpha) (ha : a != 0)
+  (hb : b != 0) : signVariations (a :: b :: as) = signVariations (b :: as) + (if sign a = sign b then 0 else 1)
+Dropped hypotheses: ha : a != 0
+Key definitions consulted: List.signVariations (Data/List/SignVariations.lean:48), signVariations_zero_cons (:66),
+  signVariations_cons_zero_cons (:78), SignType.sign (Basic/Sign/Defs.lean:267), sign_apply
+Counterexample: a = 0, b = 1, as = []; signVariations [0,1] = 0 but signVariations [1] + 1 = 1.

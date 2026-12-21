@@ -1,0 +1,21 @@
+ID: 4e13ba40b95619a8135fa911-0
+Source: Mathlib/RingTheory/KrullDimension/NonZeroDivisors.lean:61
+Local name: ringKrullDim_succ_le_of_surjective
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hf : Function.Surjective f
+Retained hypotheses: hr : r ∈ nonZeroDivisors R, hr' : f r = 0
+
+Definitions inspected: ringKrullDim; ringKrullDim_eq_of_ringEquiv;
+Polynomial.ringKrullDim_of_isNoetherianRing : ringKrullDim R[X] = ringKrullDim R + 1;
+ringKrullDim_eq_zero_of_field : ringKrullDim F = 0.
+
+Verdict: BROKEN
+Witness: R = S = ℚ[X], f = C ∘ eval 0 (p ↦ constant polynomial p(0)), r = X.
+  - X is a nonzerodivisor (domain, X ≠ 0).
+  - f X = 0.
+  - ringKrullDim ℚ[X] = 1, so 1 + 1 ≤ 1 is false.
+  - f is not surjective: X is not in the image (coefficient of X is always 0).
+Lean check: /tmp/opencode/s17/r13.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target uses Type at universe 0 (as in other savant_bulk01 drafts).

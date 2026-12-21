@@ -1,0 +1,8 @@
+ID 3def49265f668e033825cf9d-1
+Source not_fermat_42
+Path Mathlib/NumberTheory/FLT/Four.lean:256
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hb : b ≠ 0
+Verdict BROKEN
+Witness a = 1, b = 0, c = 1: a ≠ 0 holds, 1^4 + 0^4 = 1 = 1^2 violates the conclusion, and b = 0 violates hb. In general b = 0 gives a^4 = (a^2)^2.
+Verified Lean witness in solver/3def49265f668e033825cf9d-1.json (claim negates the mutated target; joint states the same witness with retained premise, failed conclusion and failed dropped premise).

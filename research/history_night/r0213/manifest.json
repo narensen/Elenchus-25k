@@ -1,0 +1,46 @@
+{
+  "0ecd67bcbb20ae32d13cd508": {
+    "path": "FormalConjectures/ErdosProblems/1166.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1166.lean#L104",
+    "name": "erdos_1166",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0ecd67bcbb20ae32d13cd508",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1166.lean",
+    "source_sha256": "2dd6fd8702c3afa44356f32b8bbac190afeed57f20ca614f7e05fdd1955bc86a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0213/0ecd67bcbb20ae32d13cd508.json"
+  },
+  "cf52c027e16753ad820169dc": {
+    "path": "FormalConjectures/ErdosProblems/1166.lean",
+    "line": 122,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1166.lean#L122",
+    "name": "erdos_1166.variants.erdos_taylor",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000040"
+    ],
+    "id": "cf52c027e16753ad820169dc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1166.lean",
+    "source_sha256": "2dd6fd8702c3afa44356f32b8bbac190afeed57f20ca614f7e05fdd1955bc86a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0213/cf52c027e16753ad820169dc.json"
+  },
+  "c4c80c6cb6de34c7428814dc": {
+    "path": "FormalConjectures/ErdosProblems/1166.lean",
+    "line": 141,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1166.lean#L141",
+    "name": "erdos_1166.variants.dembo_peres_rosen_zeitouni",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c4c80c6cb6de34c7428814dc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1166.lean",
+    "source_sha256": "2dd6fd8702c3afa44356f32b8bbac190afeed57f20ca614f7e05fdd1955bc86a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0213/c4c80c6cb6de34c7428814dc.json"
+  }
+}

@@ -1,0 +1,10 @@
+Source locator for 762f82267042ad633e368023-0
+- Manifest source_id: 762f82267042ad633e368023
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/Probability/Process/HittingTime.lean:
+    deprecated MeasureTheory.hittingBtwn definition (installed lines 118-128)
+    deprecated MeasureTheory.hittingBtwn_eq_hittingBtwn_of_exists (installed lines 281-284, source line 278)
+  - Mathlib/Dynamics/HittingTime.lean: Function.hittingBtwn and hittingBtwn_eq_sInf_of_mem
+- Counterexample uses two-element WithTop PUnit order, n=m2=bottom, m1=top, process hitting s only at top.

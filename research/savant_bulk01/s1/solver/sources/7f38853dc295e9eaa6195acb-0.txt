@@ -1,0 +1,8 @@
+Source: Mathlib/Data/Finsupp/MonomialOrder/DegLex.lean:89
+Declaration: Finsupp.DegLex.wellFounded
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: WellFounded (Function.swap r)
+
+Disposition: UNSOLVED. Not solved within the item budget: a Finsupp.DegLex well-foundedness counterexample needs the specific lexicographic API.

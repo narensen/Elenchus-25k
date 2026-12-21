@@ -1,0 +1,25 @@
+ID: b3e2d86ba14f3b6d545574f3-0
+Source: CategoryTheory.effectiveEpiFamilyStructOfEffectiveEpiDesc_aux
+File: Mathlib/CategoryTheory/EffectiveEpi/Coproduct.lean, line 58 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: CategoryTheory.effectiveEpiFamilyStructOfEffectiveEpiDesc_aux
+Dropped premise h: for all {Z : C} (a1 a2 : alpha) (g1 : Z -> X a1) (g2 : Z -> X a2),
+  g1 >> pi a1 = g2 >> pi a2 -> g1 >> e a1 = g2 >> e a2.
+
+Definitions inspected:
+- Sigma.desc and Sigma.iota (Mathlib/CategoryTheory/Limits/Shapes/Products.lean).
+- pullback.fst, pullback.lift, pullback.lift_fst (Mathlib/CategoryTheory/Limits/Shapes/Pullback/HasPullback.lean).
+- The source proof applies the Epi hypothesis twice with cancel_epi, and uses h for the last equality.
+
+Mathematical analysis: the h-less statement implies h. Given g1' : Z -> X a1 and g2' : Z -> X a2 with
+g1' >> pi a1 = g2' >> pi a2, apply the h-less statement to u = Sigma.iota X a1 >> g1' and
+v = Sigma.iota X a2 >> g2'. Then u >> Sigma.desc pi = g1' >> pi a1 = g2' >> pi a2 = v >> Sigma.desc pi,
+so the h-less conclusion gives g1' >> e a1 = g2' >> e a2, which is h.
+
+Counterexample where h fails: the one-object category whose endomorphism monoid is End(Bool), with
+alpha a subsingleton index, pi = const true, e = id. Then g1 = id and g2 = const true satisfy
+g1 >> pi = g2 >> pi but g1 >> e = id is not const true = g2 >> e.
+
+Status: UNSOLVED. Building the category at arbitrary object universe u_1 and morphism universe v_1
+together with the HasCoproduct/HasPullback instances needed by the statement exceeded the item
+budget; no completed Lean counterexample was produced.

@@ -1,0 +1,16 @@
+Source notes for 0ffc1d32b58349c38408d327-mp
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (pinned toolchain leanprover/lean4:v4.37.1)
+Source record revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Source file: Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean, line 61
+Source declaration: CategoryTheory.Functor.isLeftDerivedFunctor_iff_of_iso
+Mutation: iff_direction, direction mp (forward implication of the equivalence)
+Target: LF.IsLeftDerivedFunctor α W → LF'.IsLeftDerivedFunctor α' W under e : LF ≅ LF' and
+  comm : whiskerLeft L e.hom ≫ α' = α, with [L.IsLocalization W].
+Definitions inspected: CategoryTheory.Functor.IsLeftDerivedFunctor (class, field isRightKanExtension),
+  CategoryTheory.Functor.IsRightKanExtension (Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean).
+Component lemma used: CategoryTheory.Functor.isRightKanExtension_of_iso
+  (Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean:124), NOT the source iff.
+Independent verification: compiled standalone in ~/ElenchusPilot under the pinned toolchain;
+  exact target elaborates as a standalone proposition; #print axioms claim reports only
+  propext, Classical.choice, Quot.sound.
+Universe handling: target universes u_1 u_2 u_3 v_1 v_2 v_3 preserved verbatim; no specialization.

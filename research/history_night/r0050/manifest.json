@@ -1,0 +1,52 @@
+{
+  "2d2d1d652de9a4c6e6962d97": {
+    "path": "FormalConjectures/ErdosProblems/261.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/261.lean#L76",
+    "name": "erdos_261.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos261_erdos_261_parts_i.lean#L102",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-11-000016"
+    ],
+    "id": "2d2d1d652de9a4c6e6962d97",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/261.lean",
+    "source_sha256": "da2804baf6dfd5c85ff24b08fdf5650656fa68cd32e34a6f6882fd69ce3fe169",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0050/2d2d1d652de9a4c6e6962d97.json"
+  },
+  "b29ae84492d27fb2c539235b": {
+    "path": "FormalConjectures/ErdosProblems/261.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/261.lean#L85",
+    "name": "erdos_261.variants.le_10000",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/b53791ff6294b4b90e3653970367f127a52fd16e/erdos-261/Solution.lean#L85",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-11-000016"
+    ],
+    "id": "b29ae84492d27fb2c539235b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/261.lean",
+    "source_sha256": "da2804baf6dfd5c85ff24b08fdf5650656fa68cd32e34a6f6882fd69ce3fe169",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0050/b29ae84492d27fb2c539235b.json"
+  },
+  "a9679a8451766dc183753f43": {
+    "path": "FormalConjectures/ErdosProblems/261.lean",
+    "line": 115,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/261.lean#L115",
+    "name": "erdos_261.variants.two_representations",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/g8r-b8/erdos261-lean/blob/976bddf21eafc93ea86a7a1bfd92b847070a6f31/Erdos261.lean#L87"
+    ],
+    "id": "a9679a8451766dc183753f43",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/261.lean",
+    "source_sha256": "da2804baf6dfd5c85ff24b08fdf5650656fa68cd32e34a6f6882fd69ce3fe169",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0050/a9679a8451766dc183753f43.json"
+  }
+}

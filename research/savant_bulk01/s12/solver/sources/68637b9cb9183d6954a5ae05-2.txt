@@ -1,0 +1,6 @@
+ID: 68637b9cb9183d6954a5ae05-2
+Declaration: CategoryTheory.Presheaf.FamilyOfElementsOnObjects.IsCompatible.existsUnique_section
+Source: Mathlib/CategoryTheory/Sites/CoversTop/Basic.lean:126 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hF
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hF' was not completed and verified in this run. No unverified record is submitted.

@@ -1,0 +1,6 @@
+source: Mathlib/NumberTheory/LSeries/WienerIkehara.lean:562 (local_name exists_cutoff)
+declaration: _private.Mathlib.NumberTheory.LSeries.WienerIkehara.0.WienerIkehara.exists_cutoff
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hbc : b ≤ c
+notes: Counterexample a=5 b=6 c=1 d=2 makes both Icc b c and Ioo a d empty, forcing ψ=0, whose integral 0 is outside Icc (c-b) (d-a) = Icc (-5) (-3). Verified locally under flock /tmp/elen-lean-3.

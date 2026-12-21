@@ -1,0 +1,9 @@
+ID: b4ed1613cd3af76816528c6b-0
+Source: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Topology.lean, line 166 (revision 3b556f8), local name zeroLocus_anti_mono
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (ProjectiveSpectrum.zeroLocus_anti_mono)
+Scope: premise deletion of h (s ⊆ t). Verdict: BROKEN.
+Witness: A = MvPolynomial (Fin 1) ℤ with the standard grading, s = {1}, t = ∅, x = the homogeneous prime ideal ⊥ ∈ Proj.
+Checked: x ∈ zeroLocus ∅ trivially; x ∉ zeroLocus {1} because 1 ∉ ⊥ (prime ideals are proper); {1} ⊄ ∅.
+  Proj is nonempty because ⊥ is relevant: X 0 ∈ irrelevant and X 0 ≠ 0.
+Universe handling: the witness is at Type 0; the exact universe check of replay_mathlib is run locally for this record (see replay result in the shard).
+Repair: none needed; the source theorem is recovered by restoring h.

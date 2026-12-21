@@ -1,0 +1,295 @@
+{
+  "08954f53864151e0827651b0": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 645,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L645",
+    "name": "ame_2_exists",
+    "category": "solved",
+    "proof_links": [],
+    "id": "08954f53864151e0827651b0",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/08954f53864151e0827651b0.json"
+  },
+  "4634e204e27cb751a3e0763e": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 650,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L650",
+    "name": "ame_3_exists",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4634e204e27cb751a3e0763e",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/4634e204e27cb751a3e0763e.json"
+  },
+  "7eec9f26bcd17320b696e14f": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 715,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L715",
+    "name": "ame_2_2_exists",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7eec9f26bcd17320b696e14f",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/7eec9f26bcd17320b696e14f.json"
+  },
+  "d52d2e12c61867cc69f1ced0": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 720,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L720",
+    "name": "ame_3_2_exists",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d52d2e12c61867cc69f1ced0",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/d52d2e12c61867cc69f1ced0.json"
+  },
+  "8e96e06de08149fc4a7eb583": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 726,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L726",
+    "name": "ame_5_2_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/zblore/fc-ame-5-2/blob/f0720e63065eb40c58a40f7b7af3d21f94d06453/AME52/FormalTarget.lean#L25-L26"
+    ],
+    "id": "8e96e06de08149fc4a7eb583",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/8e96e06de08149fc4a7eb583.json"
+  },
+  "aaec9469a5a35ea725565167": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 733,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L733",
+    "name": "ame_6_2_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/zblore/fc-ame-6-2/blob/2a69b05aa65fec335b7e981deab2848865e9a688/AME62/FormalTarget.lean#L25-L26"
+    ],
+    "id": "aaec9469a5a35ea725565167",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/aaec9469a5a35ea725565167.json"
+  },
+  "4552a5b6bbbf5ccec5a9aade": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 740,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L740",
+    "name": "ame_4_2_not_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/zblore/fc-ame-4-2/blob/201550986844ea1e7fff36dc48681ca8b3c1600b/AME42/FormalTarget.lean#L26-L33"
+    ],
+    "id": "4552a5b6bbbf5ccec5a9aade",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/4552a5b6bbbf5ccec5a9aade.json"
+  },
+  "8df80bc27f142eaeb8f57892": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 746,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L746",
+    "name": "ame_7_2_not_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-02-000010"
+    ],
+    "id": "8df80bc27f142eaeb8f57892",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/8df80bc27f142eaeb8f57892.json"
+  },
+  "1fe1c0d59fb1e4788a15f00f": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 757,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L757",
+    "name": "ame_7_exists_iff",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-02-000010"
+    ],
+    "id": "1fe1c0d59fb1e4788a15f00f",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/1fe1c0d59fb1e4788a15f00f.json"
+  },
+  "145e3fa56f79cbe5ae2472f4": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 764,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L764",
+    "name": "ame_4_3_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AllenGrahamHart/FormalConjectures-Bench/blob/8fb9479e9cbfde68d6990ed008b24c883cbd2750/formalizations/openquantum35_ame43/OpenQuantum35AME43Formalization.lean#L333"
+    ],
+    "id": "145e3fa56f79cbe5ae2472f4",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/145e3fa56f79cbe5ae2472f4.json"
+  },
+  "3d1787b314db3dd86880bf4d": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 771,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L771",
+    "name": "ame_4_6_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/zblore/fc-ame-4-6/blob/d42273127096f5cbdc2c05f6d727f2dc75d5ea81/AME46/FormalTarget.lean#L23-L24"
+    ],
+    "id": "3d1787b314db3dd86880bf4d",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/3d1787b314db3dd86880bf4d.json"
+  },
+  "a87aa61abff754be392b2e5e": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 780,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L780",
+    "name": "ame_7_6_open",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a87aa61abff754be392b2e5e",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/a87aa61abff754be392b2e5e.json"
+  },
+  "49edf54ecead154379e06c1f": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 787,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L787",
+    "name": "ame_7_10_open",
+    "category": "solved",
+    "proof_links": [],
+    "id": "49edf54ecead154379e06c1f",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/49edf54ecead154379e06c1f.json"
+  },
+  "a906d4071fd2f53053d8a914": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 817,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L817",
+    "name": "ame_9_6_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/ame-9-6-lean/blob/500ee827dffbeed9bb2ed502adcd6690943a7463/lean/AME96/FormalTarget.lean#L13"
+    ],
+    "id": "a906d4071fd2f53053d8a914",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/a906d4071fd2f53053d8a914.json"
+  },
+  "8387079ac50fc12fe3a6b291": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 831,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L831",
+    "name": "ame_9_10_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/niketp03/atlas-fc-verified/blob/15e4b3a7584e218cec531aeaf71cce72a8a9ecb1/AtlasFCSolutions/Oqp35.lean#L1238"
+    ],
+    "id": "8387079ac50fc12fe3a6b291",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/8387079ac50fc12fe3a6b291.json"
+  },
+  "de1cf47129f3ea5e3462d56c": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 868,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L868",
+    "name": "ame_11_4_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/91bed229b434b68d66f5fd35cdcfee19a79985e8/FormalConjectures/OpenQuantumProblems/35.lean#L1861"
+    ],
+    "id": "de1cf47129f3ea5e3462d56c",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/de1cf47129f3ea5e3462d56c.json"
+  },
+  "96a23b9d53206554bebb14ce": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 879,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L879",
+    "name": "ame_11_5_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/47383bf7fbe86effc9ac184446e320f26ddbee3a/FormalConjectures/OpenQuantumProblems/35.lean#L2138"
+    ],
+    "id": "96a23b9d53206554bebb14ce",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/96a23b9d53206554bebb14ce.json"
+  },
+  "01efea80efd319f4cba41486": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 898,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L898",
+    "name": "ame_11_10_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/ame-11-10-lean/blob/6b7d009a43970587a3386b690221bec4339ce271/lean/AME11_10FC.lean#L15-L21"
+    ],
+    "id": "01efea80efd319f4cba41486",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/01efea80efd319f4cba41486.json"
+  },
+  "7a550ded997ea3eb09b4a9f5": {
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "line": 911,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/35.lean#L911",
+    "name": "ame_12_5_open",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/ame-11-10-lean/blob/6b7d009a43970587a3386b690221bec4339ce271/lean/QuinaryParent.lean#L21-L22",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-02-000014"
+    ],
+    "id": "7a550ded997ea3eb09b4a9f5",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "source_sha256": "9d6ac1921c3b8216c1e5c36fa4a1a8dd6a8d36a1c649d30ed8c6bd1f875378d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1475/7a550ded997ea3eb09b4a9f5.json"
+  }
+}

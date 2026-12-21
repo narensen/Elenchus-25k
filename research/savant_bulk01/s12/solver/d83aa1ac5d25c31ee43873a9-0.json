@@ -1,0 +1,1 @@
+{"id": "d83aa1ac5d25c31ee43873a9-0", "verdict": "UNSOLVED", "reason": "Counterexample A=[[1,1],[1,1]], B=1 needs rank(A)=1 in universe-lifted matrix types; rank computation and ULift instances not completed."}

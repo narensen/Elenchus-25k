@@ -1,0 +1,6 @@
+ID: 214ef506da13473cfed76ad1-1
+Declaration: _private.Mathlib.Analysis.Polynomial.Sturm.0.Polynomial.signVariations_sturmSeq_sub_eq_cauchyIndex_of_forall_ne_zero
+Source: Mathlib/Analysis/Polynomial/Sturm.lean:55 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'h' was not completed and verified in this run. No unverified record is submitted.

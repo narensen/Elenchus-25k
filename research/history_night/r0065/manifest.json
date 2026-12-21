@@ -1,0 +1,16 @@
+{
+  "cbc1200aa44cba4172377123": {
+    "path": "FormalConjectures/OpenQuantumProblems/18.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/18.lean#L81",
+    "name": "qubit_binegativity",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cbc1200aa44cba4172377123",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/18.lean",
+    "source_sha256": "b502017c8195aaf66ae89105a6b934f46b7d2c3baca563eeae2537ae4932fa36",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0065/cbc1200aa44cba4172377123.json"
+  }
+}

@@ -1,0 +1,26 @@
+ID: ceca7e1db019a066dc094822-0
+Declaration: CategoryTheory.MonoidalCategory.DayFunctor.unit_hom_ext
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/CategoryTheory/Monoidal/DayConvolution/DayFunctor.lean
+Manifest source line: 220
+Installed line: 222 (unit_hom_ext)
+Dropped premise: h : ν C V ≫ α.natTrans.app (𝟙_ C) = ν C V ≫ β.natTrans.app (𝟙_ C)
+Status: UNSOLVED (no certificate claimed)
+
+Locators / notes:
+- ν (DayFunctor.lean:207) : 𝟙_ V ⟶ (𝟙_ (C ⊛⥤ V)).functor.obj (𝟙_ C) is the unit
+  comparison, and νNatTrans (DayFunctor.lean:213) is its natural-transformation form.
+- unitDesc (DayFunctor.lean:237) : (𝟙_ V ⟶ F.functor.obj (𝟙_ C)) → (𝟙_ (C ⊛⥤ V) ⟶ F),
+  with ν_comp_unitDesc : ν C V ≫ (unitDesc φ).natTrans.app (𝟙_ C) = φ. By the left Kan
+  extension universal property this is a bijection Nat(unit, F) ≃ (𝟙_ V ⟶ F.obj 𝟙_ C),
+  so the dropped h is exactly the equality of the two images: with h the conclusion
+  α = β follows by injectivity, without h the target asserts that all α β are equal,
+  which fails whenever 𝟙_ V ⟶ F.obj 𝟙_ C has two distinct morphisms.
+- Attempted counterexample: C one-object with trivial hom monoid, V one-object with
+  End = Bool under AND (monoidal), F constant, α β the two components at the unique
+  object. Not completed: the statement carries nine PreservesColimitsOfShape hypotheses
+  at four independent universes that must be instantiated and proved for the toy
+  categories, which was not done and independently verified within the item budget.
+- The claim was NOT submitted as PROVEN: the target is believed false, and a solver
+  failure does not establish either truth value.

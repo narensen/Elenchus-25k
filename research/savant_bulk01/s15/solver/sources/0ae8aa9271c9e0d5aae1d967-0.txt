@@ -1,0 +1,8 @@
+id: 0ae8aa9271c9e0d5aae1d967-0
+source: Mathlib/Order/PiLex.lean:69 (lex_lt_of_lt)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hwf', 'WellFounded r']
+
+Disposition: BROKEN. Deleted hwf (WellFounded r); Pi.Lex asks for a first index where entries differ (Mathlib/Order/PiLex.lean:56-57). Witness iota=ULift Int, beta=ULift Nat, r=(·<·), x≡0, y i = 1 if i<0 else 0: x<y pointwise, but any Lex witness i would have i<0 and the agreement clause at j=i-1 gives 0=1. Also ¬ WellFounded (·<·) on Int. Checked Pi.lt_def and WellFounded.has_min (Mathlib/Order/WellFounded.lean:127).

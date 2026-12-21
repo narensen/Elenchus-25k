@@ -1,0 +1,3 @@
+source: Mathlib/LinearAlgebra/RootSystem/Reduced.lean:130 RootPairing.infinite_of_linearIndependent_coxeterWeight_four
+dropped: hc; P.coxeterWeight i j = 4
+disposition: UNSOLVED. Requires an explicit RootPairing with a finite index type at four rigid universes satisfying the crystallographic instances; construction exceeded budget.

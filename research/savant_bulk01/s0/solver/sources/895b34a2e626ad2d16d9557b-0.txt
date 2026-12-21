@@ -1,0 +1,9 @@
+ID 895b34a2e626ad2d16d9557b-0
+Source Set.piecewise_mem_Icc'
+Path Mathlib/Order/Interval/Set/Pi.lean:51
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₁ : f₁ ∈ Icc g₁ g₂.
+Inspected Set.piecewise, Set.Icc and the Pi preorder in pinned Mathlib.
+Local counterexample (universe-generic via ULift): one index point, α = ULift ℤ,
+s = univ, g₁ = 0, g₂ = 1, f₂ = 0, f₁ = 100. h₂ holds; piecewise = f₁ = 100 ∉ Icc 0 1;
+h₁ fails at the same witness.

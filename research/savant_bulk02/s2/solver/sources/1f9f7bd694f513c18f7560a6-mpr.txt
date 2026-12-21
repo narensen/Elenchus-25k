@@ -1,0 +1,30 @@
+ID: 1f9f7bd694f513c18f7560a6-mpr
+Source: Matrix.fromRows_isTotallyUnimodular_iff_rows (mpr direction)
+File: Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean, line 161
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Matrix.fromRows_isTotallyUnimodular_iff_rows
+
+Relevant definitions inspected (same file):
+- def Matrix.IsTotallyUnimodular (A : Matrix m n R) : Prop :=
+    ∀ k f g, f.Injective → g.Injective → (A.submatrix f g).det ∈ Set.range SignType.cast
+- def Matrix.fromRows (A₁ : Matrix m₁ n R) (A₂ : Matrix m₂ n R) : Matrix (m₁ ⊕ m₂) n R
+- lemma Matrix.IsTotallyUnimodular.fromRows_unitlike [DecidableEq n] (hA : A.IsTotallyUnimodular)
+    (hB : Nonempty n → ∀ i : m', ∃ j : n, ∃ s : SignType, B i = Pi.single j s.cast) :
+    (fromRows A B).IsTotallyUnimodular
+
+Source proof of the mpr direction: `fun hA => hA.fromRows_unitlike hB`, inside
+`⟨.submatrix Sum.inl id, fun hA => hA.fromRows_unitlike hB⟩`. The mp direction is projection onto
+the A-rows (`IsTotallyUnimodular.submatrix Sum.inl id`).
+
+The certificate uses fromRows_unitlike, which is a distinct lemma proved earlier in the file by
+induction on k with det_succ_row; it is not an alias of fromRows_isTotallyUnimodular_iff_rows and
+cannot depend on it. Its proof: all rows inl reduces to A; a row inr i = s • e_j gives
+det M = (-1)^(i+x) * s * det minor with only the column x with g x = j surviving, then the
+induction hypothesis applies to the smaller submatrix.
+
+The raw target is ambiguous when elaborated standalone: `∃ j s, B i = Pi.single j ↑s`
+infers `s : R` (there is no expected type pinning the ∃ binder to SignType), which does not match
+the installed statement's `∃ s : SignType`. Hence explicit_target with the binder annotation is
+required. Verified: `theorem claim : <explicit_target>` compiles and `#print axioms claim` reports
+only [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,36 @@
+{
+  "7ab5f68890b66ede4134910a": {
+    "path": "FormalConjectures/ErdosProblems/1105.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1105.lean#L53",
+    "name": "erdos_1105.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1105/Solution.lean#L72",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-13-000006"
+    ],
+    "id": "7ab5f68890b66ede4134910a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1105.lean",
+    "source_sha256": "d7cf52e23fa6cf6d9defce414d568e651f85fe6b3f96b8d318a3b881a35bad6b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1553/7ab5f68890b66ede4134910a.json"
+  },
+  "96f4c5c3ffc3046565ab9687": {
+    "path": "FormalConjectures/ErdosProblems/1105.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1105.lean#L73",
+    "name": "erdos_1105.parts.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1105/Solution.lean#L79",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-13-000006"
+    ],
+    "id": "96f4c5c3ffc3046565ab9687",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1105.lean",
+    "source_sha256": "d7cf52e23fa6cf6d9defce414d568e651f85fe6b3f96b8d318a3b881a35bad6b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1553/96f4c5c3ffc3046565ab9687.json"
+  }
+}

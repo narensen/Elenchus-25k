@@ -1,0 +1,16 @@
+{
+  "891d0bb0fa93cee198ec1012": {
+    "path": "FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean",
+    "line": 123,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L123",
+    "name": "silverman_eds_primitive_prime_divisors",
+    "category": "solved",
+    "proof_links": [],
+    "id": "891d0bb0fa93cee198ec1012",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean",
+    "source_sha256": "80b668192dd3f11c8ff5a119a4c405119acc20a4ba21d97f1b2cb2cedf83fdec",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1173/891d0bb0fa93cee198ec1012.json"
+  }
+}

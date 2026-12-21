@@ -1,0 +1,12 @@
+ID 1901b6aa9455155be0252591-0
+Source RingTheory.Sequence.map_first_exact_on_four_term_right_exact_of_isSMulRegular_last
+Path Mathlib/RingTheory/Regular/RegularSequence.lean:553 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h12 : Function.Exact f1 f2.
+Inspected map_first_exact_on_four_term_right_exact_of_isSMulRegular_last and
+map_first_exact_on_four_term_exact_of_isSMulRegular_last in
+Mathlib/RingTheory/Regular/RegularSequence.lean, Function.Exact.linearMap_ker_eq,
+Submodule.mapQ_zero, Submodule.Quotient.mk_eq_zero.
+Counterexample: rs = [], f1 = f2 = f3 = 0, M = ULift Q, M2 = ULift Q,
+M3 = M4 = ULift PUnit. Retained premises hold; the induced maps are zero maps
+on a nontrivial quotient, so exactness fails; Exact f1 f2 also fails.

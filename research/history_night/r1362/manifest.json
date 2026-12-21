@@ -1,0 +1,18 @@
+{
+  "425949e377895febfdcca6f4": {
+    "path": "FormalConjectures/OEIS/208425.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/208425.lean#L60",
+    "name": "conjecture_1",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000046&version=1"
+    ],
+    "id": "425949e377895febfdcca6f4",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/208425.lean",
+    "source_sha256": "403c22499c7901fb42c461dcdbbeb6fcbffe4f11b317e57eb343c7ba6d868ade",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1362/425949e377895febfdcca6f4.json"
+  }
+}

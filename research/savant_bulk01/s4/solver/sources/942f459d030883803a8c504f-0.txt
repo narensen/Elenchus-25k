@@ -1,0 +1,9 @@
+id: 942f459d030883803a8c504f-0
+source_id: 942f459d030883803a8c504f
+declaration: symm_trans_trans_mem_contDiffGroupoid_of_contMDiffOn
+source: Mathlib/Geometry/Manifold/ContMDiff/Atlas.lean:194
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hϕ : ϕ ∈ maximalAtlas I n M
+verdict: UNSOLVED
+reason: The mutation is false in general: dropping phi in maximalAtlas lets phi be an arbitrary open partial homeomorphism M -> H, so the transition phi.symm.trans (f.trans phi') need not be C^n even when f and phi' are. A concrete refutation needs a chart whose inverse is not C^n (e.g. a homeomorphism of R with a non-smooth inverse) and a proof that the resulting partial homeo is outside contDiffGroupoid; assembling this with the manifold API at four universes was not completed within the item budget.

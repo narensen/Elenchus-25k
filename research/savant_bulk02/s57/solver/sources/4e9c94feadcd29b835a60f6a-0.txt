@@ -1,0 +1,24 @@
+ID: 4e9c94feadcd29b835a60f6a-0
+Declaration: Equiv.removeNone_none (namespace Equiv)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Source path: Mathlib/Logic/Equiv/Option.lean
+Manifest source line: 126
+Installed line: 125
+Signature (installed): theorem removeNone_none {x : α} (h : e (some x) = none) : some (removeNone e x) = e none
+Hypotheses: h : e (some x) = none
+Mutation: single premise deletion (h)
+Target: ∀ {α : Type u_1} {β : Type u_2} (e : Option α ≃ Option β) {x : α}, some (e.removeNone x) = e none
+
+Relevant definitions inspected:
+- removeNoneAux (Option.lean:75): if h : (e (some x)).isSome then Option.get _ h else Option.get _ (isSome of e none).
+- removeNone (Option.lean:115): Equiv with toFun := removeNoneAux e, invFun := removeNoneAux e.symm.
+- removeNone_none (Option.lean:125): the source theorem.
+- removeNone_some (Option.lean:120): complementary case e (some x) = some x'.
+- removeNone_some_iff / some_removeNone_iff (Option.lean:131+): the equation some (removeNone e x) = e none is characterised by e.symm none = some x.
+
+Verdict: BROKEN.
+Counterexample: α = β = PUnit (at the ambient universes), e = Equiv.optionCongr Equiv.punitEquivPUnit,
+  x = ⟨⟩. Then e (some x) = some ⟨⟩ ≠ none, removeNone e x = ⟨⟩ and e none = none,
+  so some (removeNone e x) = some ⟨⟩ ≠ none = e none.
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

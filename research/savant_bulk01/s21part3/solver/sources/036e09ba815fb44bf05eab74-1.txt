@@ -1,0 +1,15 @@
+id: 036e09ba815fb44bf05eab74-1
+source: Mathlib/Topology/Category/TopCat/Limits/Pullbacks.lean:331
+local_name: snd_iso_of_left_embedding_range_subset
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked:
+- original signature: {X Y S : TopCat} {f : X ⟶ S} (hf : IsEmbedding f) (g : Y ⟶ S) (H : Set.range g ⊆ Set.range f) : IsIso (pullback.snd f g)
+- original proof builds a homeomorphism pullback f g ≃ₜ Y using pullback_snd_range and H
+- pullback.condition, IsIso.inv_hom_id (installed)
+witness: S = ULift Bool (discrete), X = Y = ULift PUnit, f = const true, g = const false
+- f is an embedding (subsingleton source, injective)
+- if pullback.snd f g were iso then g = (inv snd ≫ fst) ≫ f, hence false would lie in range f = {true}
+- deleted H fails: range g = {false} is not contained in {true}
+verdict: BROKEN

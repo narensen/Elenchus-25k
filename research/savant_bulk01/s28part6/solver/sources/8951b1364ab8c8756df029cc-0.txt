@@ -1,0 +1,10 @@
+ID: 8951b1364ab8c8756df029cc-0
+Source declaration: Finset.fold_congr'
+Path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Data/Finset/Fold.lean
+Line: 73
+Revision recorded in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Related declarations inspected: Finset.fold (line 39), Finset.fold_singleton, Std.Commutative, Std.Associative.
+Mutation: dropped hop : op = op'.
+Verdict: BROKEN - counterexample with op constantly 0 and op' constantly 1 on a singleton.

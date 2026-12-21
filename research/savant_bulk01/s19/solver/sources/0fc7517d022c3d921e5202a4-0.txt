@@ -1,0 +1,7 @@
+source: Mathlib/RingTheory/PrincipalIdealDomain.lean:486 (exists_associated_pow_of_mul_eq_pow')
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 5bda3d25f86a143ebafd98ccfd4ee456636dd38a9c05e53707b00f16b7cb8cd8 split: sft
+drop: ['hab', 'IsCoprime a b']
+verdict: BROKEN
+counterexample: R = ULift.{u} Int, a = b = c = 2, k = 2; 2*2 = 2^2 but no d has Associated (d^2) 2 in Int.
+key Mathlib facts: Int.prime_two, Prime.dvd_of_dvd_pow, Associated.dvd, IsBezout.of_isPrincipalIdealRing, Function.Surjective.isBezout, ULift.ringEquiv.

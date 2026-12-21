@@ -1,0 +1,27 @@
+ID: 2b0f3d679ccda7d81122ce95-0
+Source: Mathlib/Logic/Encodable/Lattice.lean:50 (Encodable.iUnion_decode₂_disjoint_on)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Signature inspected:
+  theorem iUnion_decode₂_disjoint_on {f : β → Set α} (hd : Pairwise (Disjoint on f)) :
+      Pairwise (Disjoint on fun i => ⋃ b ∈ decode₂ β i, f b)
+Supporting facts:
+  Encodable.decode₂_encode (a : α) : decode₂ α (encode a) = some a
+  def Pairwise (r : α → α → Prop) : Prop := ∀ ⦃i j⦄, i ≠ j → r i j
+
+Deletion: hd (Pairwise (Disjoint on f)).
+Target after deletion: ∀ {α : Type u_1} {β : Type u_2} [inst : Encodable β] {f : β → Set α},
+  Pairwise (Function.onFun Disjoint fun i => ⋃ b ∈ Encodable.decode₂ β i, f b)
+
+Verdict: BROKEN. Witness α = ULift Unit, β = ULift ℕ, f = fun _ => Set.univ:
+  - at i = encode (up 0) and j = encode (up 1), distinct by encode injectivity,
+    decode₂ β i = some (up 0) and decode₂ β j = some (up 1), so both unions
+    coincide with Set.univ and are not disjoint;
+  - deleted premise fails since f (up 0) = f (up 1) = Set.univ are not disjoint.
+Certificate compiled locally under flock /tmp/elen-lean-0 in ~/ElenchusPilot:
+  claim : ¬ (∀ {α : Type u1} {β : Type u2} [Encodable β] {f : β → Set α},
+    Pairwise (Function.onFun Disjoint fun i => ⋃ b ∈ Encodable.decode₂ β i, f b))
+  joint : ∃ (α : Type u1) (β : Type u2) (_ : Encodable β) (f : β → Set α),
+    ¬ Pairwise (Function.onFun Disjoint fun i => ⋃ b ∈ Encodable.decode₂ β i, f b) ∧
+    ¬ Pairwise (Function.onFun Disjoint f)

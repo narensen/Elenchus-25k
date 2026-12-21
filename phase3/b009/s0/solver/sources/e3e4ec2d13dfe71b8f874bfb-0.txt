@@ -1,0 +1,16 @@
+Source: Mathlib/Geometry/Euclidean/Incenter/Touchpoint.lean:554
+Declaration: Affine.Triangle.tangentsFrom_insphere_eq_pair_affineSpan_pair
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma tangentsFrom_insphere_eq_pair_affineSpan_pair [Fact (Module.finrank ℝ V = 2)]
+    {i₁ i₂ i₃ : Fin 3} (h₁₂ : i₁ ≠ i₂) (h₁₃ : i₁ ≠ i₃) (h₂₃ : i₂ ≠ i₃) :
+    t.insphere.tangentsFrom (t.points i₁) =
+      {line[ℝ, t.points i₁, t.points i₂], line[ℝ, t.points i₁, t.points i₃]}
+Deleted premise: h₁₂ : i₁ ≠ i₂
+Definition audit: line[k,p,q] = affineSpan k (insert p {q}); t.independent gives
+Simplex.mem_affineSpan_image_iff; tangentsFrom elements are tangentSet lines; the side-line lemma
+Triangle.affineSpan_pair_mem_tangentsFrom_insphere supplies line[p_i,p_j] in the tangent set.
+Witness: V = ULift.{u_1} (EuclideanSpace ℝ (Fin 2)), P = ULift.{u_2} (EuclideanSpace ℝ (Fin 2)),
+transported InnerProductSpace/NormedAddTorsor, standard triangle p0=0,p1=single 0 1,p2=single 1 1,
+i1=i2=0, i3=1. Retained 0≠1 true, deleted 0≠0 false. LHS contains line[p0,p2], while RHS is
+{line[p0,p0], line[p0,p1]}; p2 is in line[p0,p2] but not in either line by
+mem_affineSpan_image_iff against {0} and {0,1}. Thus deletion is BROKEN.

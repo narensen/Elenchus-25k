@@ -1,0 +1,24 @@
+ID: 1b69dc1c912cf4b481de040f-0
+Source: Mathlib.Combinatorics.Enumerative.DyckWord.count_D_lt_count_U_of_lt_firstReturn
+File: Mathlib/Combinatorics/Enumerative/DyckWord.lean, line 288
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: DyckWord.count_D_lt_count_U_of_lt_firstReturn
+Mutation: premise deletion, drop ["hi", "i < p.firstReturn"]
+Target: ∀ {p : DyckWord} {i : ℕ}, List.count DyckStep.D (List.take (i + 1) ↑p) < List.count DyckStep.U (List.take (i + 1) ↑p)
+
+Relevant definitions inspected:
+- DyckWord.lean:68: structure DyckWord with toList : List DyckStep, balancedness fields.
+- DyckWord.lean:77-78: [coe] attribute DyckWord.toList; instance Coe DyckWord (List DyckStep).
+- DyckWord.lean:86: instance Zero DyckWord := ⟨[], by simp, by simp⟩ (the empty word).
+- DyckWord.lean:258-262: def firstReturn := (range p.toList.length).findIdx fun i =>
+    (p.toList.take (i + 1)).count U = (p.toList.take (i + 1)).count D.
+- DyckWord.lean:263: firstReturn_zero : firstReturn 0 = 0 := rfl.
+- DyckWord.lean:281-283: count_take_firstReturn_add_one: at the first return the prefix counts are equal.
+- DyckWord.lean:288: count_D_lt_count_U_of_lt_firstReturn {i} (hi : i < p.firstReturn) :
+    (take (i+1)).count D < (take (i+1)).count U, proved from not_of_lt_findIdx and
+    count_D_le_count_U.
+
+Verdict: BROKEN.
+Witness: p = 0 (empty Dyck word), i = 0. List.take 1 ↑0 = []; counts 0 and 0, so 0 < 0 fails
+(closed by decide). firstReturn 0 = 0, so the deleted premise 0 < 0 fails too (by simp).
+Proof checked in ~/ElenchusPilot with flock /tmp/elen-lean-3.

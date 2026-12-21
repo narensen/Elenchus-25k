@@ -1,0 +1,17 @@
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Source: Mathlib/RingTheory/EuclideanDomain.lean:91
+Declaration: EuclideanDomain.isCoprime_of_dvd
+Mutation: delete H (every nonzero nonunit common divisor is excluded).
+Counterexample: α = Polynomial (ULift.{u} ℚ), x = X, y = X^2. Retained
+¬(x = 0 ∧ y = 0) holds; IsCoprime X X^2 is false by evaluating a Bézout
+identity at 0; H fails with z = X.
+Lemmas used (installed revision):
+- Mathlib/RingTheory/Coprime/Basic.lean:45 IsCoprime (∃ a b, a*x + b*y = 1)
+- Mathlib/Algebra/Polynomial/AlgebraMap.lean:257 aeval
+- Mathlib/Algebra/Polynomial/AlgebraMap.lean:291 aeval_X
+- Mathlib/Algebra/Polynomial/AlgebraMap.lean:302 aeval_X_pow
+- Mathlib/Algebra/Polynomial/AlgebraMap.lean:663 not_isUnit_X_sub_C
+- Mathlib/Algebra/Polynomial/Monic.lean X_ne_zero, monic_X
+- Mathlib/Algebra/Field/ULift.lean:56 ULift.field
+- EuclideanDomain instance for Polynomial over a field (Mathlib/Algebra/EuclideanDomain/Instances.lean)
+- Mathlib/Algebra/EuclideanDomain/Defs.lean nonunits

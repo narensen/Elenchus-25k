@@ -1,0 +1,11 @@
+ID: 13e82bb34a7ef8620ff6d79d-1
+Source: Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean:316 (Matrix.charpoly_eq_of_mul_eq_mul)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h : A * P = P * B.
+Inspected: eval_charpoly at line 148: M.charpoly.eval t = (scalar _ t - M).det.
+Verdict: BROKEN.
+Witness: R = ULift ℚ, n = ULift (Fin 1), A = 1, B = 0, P = 1.
+det P = 1 ≠ 0; charpoly 1 ≠ charpoly 0 (evaluated at 1: 0 vs 1); A * P = 1 ≠ 0 = P * B.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

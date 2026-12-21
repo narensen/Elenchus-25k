@@ -1,0 +1,48 @@
+{
+  "5008856c8dd95e60ee708a7c": {
+    "path": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MeynielConjecture.lean#L124",
+    "name": "meyniel_conjecture.variants.soft",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000031&version=1"
+    ],
+    "id": "5008856c8dd95e60ee708a7c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "source_sha256": "0c272030f28f36ae13216b9a587d6921d52430c7b5621b76660988a3dd67e965",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1028/5008856c8dd95e60ee708a7c.json"
+  },
+  "adb86e38c9e8506ae0353f17": {
+    "path": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "line": 140,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MeynielConjecture.lean#L140",
+    "name": "meyniel_conjecture.variants.scott_sudakov",
+    "category": "solved",
+    "proof_links": [],
+    "id": "adb86e38c9e8506ae0353f17",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "source_sha256": "0c272030f28f36ae13216b9a587d6921d52430c7b5621b76660988a3dd67e965",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1028/adb86e38c9e8506ae0353f17.json"
+  },
+  "65dff1a04a77876deaa24b0e": {
+    "path": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MeynielConjecture.lean#L157",
+    "name": "meyniel_conjecture.variants.tree",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000011&version=1"
+    ],
+    "id": "65dff1a04a77876deaa24b0e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MeynielConjecture.lean",
+    "source_sha256": "0c272030f28f36ae13216b9a587d6921d52430c7b5621b76660988a3dd67e965",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1028/65dff1a04a77876deaa24b0e.json"
+  }
+}

@@ -1,0 +1,5 @@
+ID: 9fd2478bfbc8852b020a3fe5-2
+Declaration: Complex.cos_ne_zero_of_arctan_bounds
+Source: Mathlib/Analysis/SpecialFunctions/Complex/Arctan.lean:55 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h₂ : z.re ≤ π / 2
+Verdict: BROKEN

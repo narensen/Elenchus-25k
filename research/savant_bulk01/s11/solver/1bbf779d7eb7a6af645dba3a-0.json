@@ -1,0 +1,1 @@
+{"id": "1bbf779d7eb7a6af645dba3a-0", "verdict": "UNSOLVED", "reason": "The proof needs ζ ∈ torsion K for the norm/integrality component preserved by the unit action. Without it the component is not known to be preserved by an arbitrary unit of the ring of integers, and the required NumberField/mixedEmbedding API work exceeded the item budget."}

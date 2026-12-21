@@ -1,0 +1,50 @@
+{
+  "bb8fcbf6cdf27fce3ef77400": {
+    "path": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L63",
+    "name": "asymptotic_erdos_szekeres",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000054"
+    ],
+    "id": "bb8fcbf6cdf27fce3ef77400",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "source_sha256": "c30de05c4a58f258a5cd82bf945861c3d274d484fd23e29b01082eea3b24e57b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0575/bb8fcbf6cdf27fce3ef77400.json"
+  },
+  "65e43df4242c4ccc39a58d00": {
+    "path": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L74",
+    "name": "asymptotic_bateman_grosswald",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000054"
+    ],
+    "id": "65e43df4242c4ccc39a58d00",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "source_sha256": "c30de05c4a58f258a5cd82bf945861c3d274d484fd23e29b01082eea3b24e57b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0575/65e43df4242c4ccc39a58d00.json"
+  },
+  "9d02b64a9017a979db885a43": {
+    "path": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L89",
+    "name": "error_term_improvement",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000032&version=1"
+    ],
+    "id": "9d02b64a9017a979db885a43",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean",
+    "source_sha256": "c30de05c4a58f258a5cd82bf945861c3d274d484fd23e29b01082eea3b24e57b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0575/9d02b64a9017a979db885a43.json"
+  }
+}

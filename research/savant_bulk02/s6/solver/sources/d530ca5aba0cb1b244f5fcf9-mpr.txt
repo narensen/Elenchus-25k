@@ -1,0 +1,14 @@
+ID: d530ca5aba0cb1b244f5fcf9-mpr
+Kind: iff_direction (mpr)
+Source: Mathlib/Order/Compare.lean:92  theorem compares_iff_of_compares_impl [LinearOrder α] [Preorder β] {a b : α} {a' b' : β}
+    (h : ∀ {o}, Compares o a b → Compares o a' b') (o) : Compares o a b ↔ Compares o a' b'
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+
+Locators used:
+- Mathlib/Data/Ordering/Basic.lean:27 def Compares [LT α] : Ordering → α → α → Prop
+- Mathlib/Order/Compare.lean:89 theorem Compares.inj [Preorder α] {o₁} : ∀ {o₂} {a b : α}, Compares o₁ a b → Compares o₂ a b → o₁ = o₂
+- Mathlib/Order/Compare.lean:92 the source equivalence
+- lt_trichotomy (Mathlib/Order/Defs/...): a < b ∨ a = b ∨ b < a in a linear order
+
+Notes: The mpr direction is proved from the forward-implication hypothesis h alone, by trichotomy on a b in the linear order α. For the ordering that actually compares a b, h produces a comparison of a' b'; since a preorder admits at most one comparing ordering (Compares.inj), the assumed comparison ho of a' b' must be that same ordering, and the goal follows. The source equivalence compares_iff_of_compares_impl is never invoked.

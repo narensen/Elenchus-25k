@@ -1,0 +1,12 @@
+Source: Mathlib/Tactic/Matrix/ListMatrix.lean:104
+Declaration: Mathlib.Tactic.Matrix.ListMatrix.getD_mul
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem getD_mul [Mul α] [Add α] [Zero α] {l m n i j : Nat} (A B : List (List α))
+    (hi : i < l) (hj : j < n) : ((mul l m n A B).getD i []).getD j 0 =
+      dotProduct m (A.getD i []) ((transpose n B).getD j [])
+Deleted premise: hi : i < l
+Definition audit: mul l m n A B = (A.rightpad l []).map fun row => (transpose n B).map (dotProduct m row).
+dotProduct recurses on its natural-length argument and uses headD 0 for missing entries. With only
+Mul, Add, Zero there is no axiom 0 * x = 0 or 0 + 0 = 0. Witness: α = ULift.{u_1,0} ℕ with
+Mul := constant (ULift.up 1), Add = +, Zero = 0, l=0,m=1,n=1,i=j=0,A=B=[]. Then j<n true, i<l false,
+LHS=0, RHS=dotProduct 1 [] [] = 0*0+0 = up 1 ≠ 0. Thus deletion is BROKEN.

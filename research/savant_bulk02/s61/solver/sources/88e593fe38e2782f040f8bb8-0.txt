@@ -1,0 +1,5 @@
+ID: 88e593fe38e2782f040f8bb8-0
+Source: Mathlib/RingTheory/Teichmuller.lean, line 75, Perfection.teichmullerFun_spec' (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1).
+Pinned definitions inspected: Perfection (Mathlib/RingTheory/Perfection.lean), teichmullerFun/teichmuller (Teichmuller.lean lines 40-140), IsAdicComplete (Mathlib/RingTheory/AdicCompletion/Basic.lean line 57), instance IsAdicComplete (bot : Ideal R) M (Basic.lean line 875), CharP.quotient' (Mathlib/Algebra/CharP/Quotient.lean line 48).
+Verdict: BROKEN. Counterexample p = 2, R = ULift.{u_1} (ZMod 2), I = bottom, x = 0, y = ULift.up 1. teichmuller_zero gives teichmullerFun 0 = 0 while y = 1. The dropped hypothesis is the convergence certificate for y; without it it fails for y = 1 since only z = 0 can lift the zero coefficient and 0 != 1 modulo bottom.
+Local check: compiled with flock /tmp/elen-lean-1 lake env lean (exit 0).

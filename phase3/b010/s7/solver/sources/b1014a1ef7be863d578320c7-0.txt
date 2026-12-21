@@ -1,0 +1,17 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/NumberTheory/NumberField/HeckeLFunction.lean
+Checked declarations/lines:
+- HeckeCharacter, line 40 (abbrev of IdeleClassGroup R K →ₜ* ℂ)
+- HeckeCharacter.restrict, line 51 (MulChar of the adic completion)
+- HeckeCharacter.IsUnramifiedAt, line 57
+- isUnramifiedAt_iff, line 64
+- restrict_apply_unit_eq_one line 69, restrict_apply_eq_one line 70 (mutated source)
+- restrict_apply_eq line 79 (uses the mutated lemma)
+Related: Mathlib/NumberTheory/NumberField/AdeleRing.lean (IdeleClassGroup, ofAdicCompletion);
+IsDedekindDomain.HeightOneSpectrum.adicCompletionIntegers.isUnit_iff_valued_eq_one.
+Notes: the deleted hypothesis h : χ.IsUnramifiedAt v is, via isUnramifiedAt_iff and the
+isUnit_iff_valued_eq_one identification of O_v^× with {x | Valued.v x = 1}, exactly
+triviality of χ.restrict v on the valuation-one group. A refutation therefore needs a
+ramified Hecke character. No concrete Hecke character, Dirichlet character or character of
+IdeleClassGroup is constructed anywhere in the pinned Mathlib, so none could be produced
+within the item budget. No completed certificate was produced.

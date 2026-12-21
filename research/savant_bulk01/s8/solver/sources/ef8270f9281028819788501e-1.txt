@@ -1,0 +1,9 @@
+id: ef8270f9281028819788501e-1
+source: Mathlib/LinearAlgebra/RootSystem/IsValuedIn.lean:337
+declaration: toLinearMap_apply_apply_mem_range_algebraMap
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hy', 'y ∈ P.corootSpan S']
+disposition: UNSOLVED. The dropped hy : g x ∈ (chartAt H' (g x₀)).source is a chart-source hypothesis. The remaining identity involves extChartAt at g x and mfderiv of a chart inverse; outside the source these are junk values, so the statement is not provable as is. No standalone proof or verified counterexample within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

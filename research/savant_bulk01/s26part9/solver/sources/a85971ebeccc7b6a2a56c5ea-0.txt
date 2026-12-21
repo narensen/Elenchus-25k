@@ -1,0 +1,13 @@
+id: a85971ebeccc7b6a2a56c5ea-0
+source_id: a85971ebeccc7b6a2a56c5ea
+declaration: convexJoin_subset
+source: Mathlib/Analysis/Convex/Join.lean:104
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hs : s ⊆ u
+related: convexJoin defined at Mathlib/Analysis/Convex/Join.lean:35;
+  segment defined at Mathlib/Analysis/Convex/Segment.lean:54;
+  segment_eq_Icc at Mathlib/Analysis/Convex/Segment.lean:535
+notes: Pinned proof is `iUnion₂_subset fun _x hx => iUnion₂_subset fun _y hy =>
+  hu.segment_subset (hs hx) (ht hy)`. Counterexample checked locally:
+  s = {1}, t = {0}, u = {0} in ℝ; the midpoint 1/2 is in the join but not in u.

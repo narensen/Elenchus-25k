@@ -1,0 +1,8 @@
+id: 305e4a752b5e6c256a73b2fd-3
+source: Mathlib/Topology/Order/LeftRightNhds.lean:443 (mem_nhdsLT)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hxy', 'x < y']
+
+Disposition: BROKEN. Without x < y the order-connected set need not extend below y: S={0} in Real, x=y=0 is order-connected and contains both points, but {0} is not in nhdsWithin 0 (Iio 0). Checked Mathlib/Topology/Order/LeftRightNhds.lean:443 and the dual lemma mem_nhdsGT_iff_exists_Ioo_subset (line ~105); ordConnected_singleton in Mathlib/Order/Interval/Set/OrdConnected.lean:199. Local instances for ULift Real: OrderTopology via induced_orderTopology (Mathlib/Topology/Order/Basic.lean:310), ClosedIicTopology via continuous_uliftDown (Mathlib/Topology/Constructions.lean:1402).

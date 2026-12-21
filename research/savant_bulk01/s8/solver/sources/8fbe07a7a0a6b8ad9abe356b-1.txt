@@ -1,0 +1,9 @@
+id: 8fbe07a7a0a6b8ad9abe356b-1
+source: Mathlib/Topology/Compactness/SigmaCompact.lean:81
+declaration: isSigmaCompact_biUnion
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hcomp', '∀ (i : ι), i ∈ s → IsSigmaCompact (S i)']
+disposition: UNSOLVED. isSigmaCompact_biUnion drops hcomp : ∀ i ∈ s, IsSigmaCompact (S i). A countable union of arbitrary sets need not be sigma-compact: one non-sigma-compact summand (for example an uncountable discrete space) suffices. Formalizing a non-sigma-compact space was out of budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

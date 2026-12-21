@@ -1,0 +1,110 @@
+{
+  "ac7e0fc19e6bfa805a38b10b": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 246,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L246",
+    "name": "exists_simple_disjoint_spectra_with_matching_gap",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000022&version=1"
+    ],
+    "id": "ac7e0fc19e6bfa805a38b10b",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/ac7e0fc19e6bfa805a38b10b.json"
+  },
+  "845bf2070228a5322dc019bc": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 267,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L267",
+    "name": "unitary_orbit_amplification.variants.three_spectral_values",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000006&version=1"
+    ],
+    "id": "845bf2070228a5322dc019bc",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/845bf2070228a5322dc019bc.json"
+  },
+  "7eabaad2bcf38beab3c3c55f": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 277,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L277",
+    "name": "unitary_orbit_amplification.variants.order_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7eabaad2bcf38beab3c3c55f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/7eabaad2bcf38beab3c3c55f.json"
+  },
+  "7299c04745d4a41e79f45b6b": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 285,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L285",
+    "name": "unitary_orbit_amplification.variants.two_spectral_values",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000020&version=1"
+    ],
+    "id": "7299c04745d4a41e79f45b6b",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/7299c04745d4a41e79f45b6b.json"
+  },
+  "6bcdd626d414825f57468f6c": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 295,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L295",
+    "name": "unitary_orbit_amplification.variants.selfAdjoint",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053"
+    ],
+    "id": "6bcdd626d414825f57468f6c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/6bcdd626d414825f57468f6c.json"
+  },
+  "ee4d3b7c5f7346f7762ea608": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 305,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L305",
+    "name": "unitary_orbit_amplification.variants.strict_decrease",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ee4d3b7c5f7346f7762ea608",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/ee4d3b7c5f7346f7762ea608.json"
+  },
+  "dceb9b6ced16cce4a5ad1f44": {
+    "path": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "line": 313,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/UnitaryOrbitAmplification.lean#L313",
+    "name": "unitary_orbit_amplification.variants.order_four_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000067"
+    ],
+    "id": "dceb9b6ced16cce4a5ad1f44",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/UnitaryOrbitAmplification.lean",
+    "source_sha256": "836468d08750229f2f095a7fa52d0e3b89a07a4b8fd47d6617e4f5416a166e0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1456/dceb9b6ced16cce4a5ad1f44.json"
+  }
+}

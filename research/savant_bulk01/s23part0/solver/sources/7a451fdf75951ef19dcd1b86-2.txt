@@ -1,0 +1,18 @@
+id: 7a451fdf75951ef19dcd1b86-2
+source_id: 7a451fdf75951ef19dcd1b86
+declaration: BoundedVariationOn.setIntegral_Ioo_rightLim_vectorMeasure_eq_sub
+path: Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean
+line: 274
+local_name: setIntegral_Ioo_rightLim_vectorMeasure_eq_sub
+signature: theorem setIntegral_Ioo_rightLim_vectorMeasure_eq_sub
+    (hf : BoundedVariationOn f univ) (hg : BoundedVariationOn g univ) (hab : a < b) :
+    ∫ᵛ x in Ioo a b, f.rightLim x ∂[B; hg.vectorMeasure] =
+      B (f.leftLim b) (g.leftLim b) - B (f.rightLim a) (g.rightLim a)
+      - ∫ᵛ x in Ioo a b, g.leftLim x ∂[B.flip; hf.vectorMeasure]
+revision (source): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hab', 'a < b']
+target_fragment: (hf : BoundedVariationOn f univ) (hg : BoundedVariationOn g univ) : ∫ᵛ x in Ioo a b, f.rightLim x ∂[B; hg.vectorMeasure] = B (f.leftLim b) (g.leftLim b) - B (f.rightLim a) (g.rightLim a) - ∫ᵛ x in Ioo a b, g.leftLim x ∂[B.flip; hf.vectorMeasure]
+
+Disposition: UNSOLVED. Mathematical counterexample at a = b: the integral over Ioo a a is zero, while the two boundary terms need not cancel. On R with f = 1_{(0,infty)} (bounded variation, leftLim 0 = 0, rightLim 0 = 1), g = 1, B = multiplication, the right side is 0 - 1 = -1. Formalization of the bounded-variation witness not completed within budget.

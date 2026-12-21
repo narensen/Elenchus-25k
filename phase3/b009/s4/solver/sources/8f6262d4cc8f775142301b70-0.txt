@@ -1,0 +1,4 @@
+Source: Mathlib/AlgebraicGeometry/PullbackCarrier.lean, line 407 (pinned source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AlgebraicGeometry.Scheme.exists_preimage_of_isPullback
+Checked in installed source: lemma takes (h : IsPullback fst snd f g) and (x : X) (y : Y) (hxy : f.base x = g.base y); proof constructs preimage via h.isoPullback.inv and Scheme.Pullback.exists_preimage_pullback. Line 433 `pullbackComparison_forget_surjective` confirms pullback condition supplies surjectivity on compatible pairs.
+Additional source check: Mathlib/AlgebraicGeometry/Scheme.lean line 563 defines `Scheme.empty` with carrier PEmpty; line 468 defines `Spec`; Limits.lean lines 65-87 give `Scheme.emptyTo` and unique maps from empty. Spec of ULift ℤ has Nonempty carrier because ℤ is nontrivial.

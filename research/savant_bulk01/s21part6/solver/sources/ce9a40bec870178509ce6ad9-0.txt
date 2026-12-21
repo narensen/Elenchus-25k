@@ -1,0 +1,20 @@
+ID: ce9a40bec870178509ce6ad9-0
+Shard: s21part6
+Source: Mathlib/CategoryTheory/Sites/Descent/DescentDataPrime.lean:125
+Declaration: CategoryTheory.Pseudofunctor.DescentData'.comp_pullHom''
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hom_comp : ∀ (i₁ i₂ i₃ : ι), pullHom' hom (sq₃ i₁ i₂ i₃).p (sq₃ i₁ i₂ i₃).p₁ (sq₃ i₁ i₂ i₃).p₂ ≫
+  pullHom' hom (sq₃ i₁ i₂ i₃).p (sq₃ i₁ i₂ i₃).p₂ (sq₃ i₁ i₂ i₃).p₃ =
+  pullHom' hom (sq₃ i₁ i₂ i₃).p (sq₃ i₁ i₂ i₃).p₁ (sq₃ i₁ i₂ i₃).p₃
+Related declarations inspected:
+- DescentDataPrime.pullHom', pullHom'_eq_pullHom, pullHom_pullHom' (same file).
+- DescentData'.pullHom'_hom_comp field of the structure DescentData' (same file).
+- LocallyDiscreteOpToCat.pullHom and the pseudofunctor coherence mapComp' (DescentData.lean).
+- ChosenPullback, ChosenPullback₃, exists_lift (Mathlib/CategoryTheory/Limits/Shapes/Pullback/ChosenPullback.lean).
+Analysis: hom_comp is the cocycle coherence for the three chosen pullbacks; the source proof ends
+with `simp [← Functor.map_comp_assoc, hom_comp]`, so it is used essentially. A counterexample
+requires a concrete pseudofunctor LocallyDiscrete Cᵒᵖ ⭢ Cat with nontrivial coherence isomorphisms,
+chosen pullbacks and a triple pullback. No completed certificate was produced within the item
+budget. Status: UNSOLVED.

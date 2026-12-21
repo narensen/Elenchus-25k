@@ -1,0 +1,122 @@
+{
+  "b54e20cfab0825a42e2d7cb7": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L121",
+    "name": "johnsonGraph_2k_k_chromaticNumber_known_cases",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b54e20cfab0825a42e2d7cb7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/b54e20cfab0825a42e2d7cb7.json"
+  },
+  "c02e097a54d6c2290782a02a": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L131",
+    "name": "johnsonGraph_18_9_chromaticNumber",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000008"
+    ],
+    "id": "c02e097a54d6c2290782a02a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/c02e097a54d6c2290782a02a.json"
+  },
+  "157361156807a1dc2d7ab600": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 147,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L147",
+    "name": "indepNum_johnson_le_johnsonBound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000013"
+    ],
+    "id": "157361156807a1dc2d7ab600",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/157361156807a1dc2d7ab600.json"
+  },
+  "d29069cd60c1a30e0f760973": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 152,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L152",
+    "name": "div_johnsonBound_le_chromaticNum_johnson",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d29069cd60c1a30e0f760973",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/d29069cd60c1a30e0f760973.json"
+  },
+  "12812cfade7b566939493771": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 163,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L163",
+    "name": "chromaticNumber_johnson_2k_k_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "12812cfade7b566939493771",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/12812cfade7b566939493771.json"
+  },
+  "5ace5b9756258d2a7d96aa61": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L170",
+    "name": "chromaticNumber_johnson_2k_k_lower_bound_odd",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5ace5b9756258d2a7d96aa61",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/5ace5b9756258d2a7d96aa61.json"
+  },
+  "c54053d046438c60381e97d9": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 179,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L179",
+    "name": "johnson_chromaticNumber_odd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000008"
+    ],
+    "id": "c54053d046438c60381e97d9",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/c54053d046438c60381e97d9.json"
+  },
+  "63691a8675d81d02c9919429": {
+    "path": "FormalConjectures/ErdosProblems/835.lean",
+    "line": 190,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L190",
+    "name": "johnson_chromaticNumber_composite",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000008"
+    ],
+    "id": "63691a8675d81d02c9919429",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/835.lean",
+    "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0080/63691a8675d81d02c9919429.json"
+  }
+}

@@ -1,0 +1,7 @@
+source: Mathlib/AlgebraicGeometry/Morphisms/Flat.lean:252
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: AlgebraicGeometry.mono_pushoutSection_of_iSup_eq
+signature: lemma mono_pushoutSection_of_iSup_eq {iota} [Finite iota] (VX : iota -> X.Opens) (hVU : iSup VX = UX) (hV : forall i, Mono (pushoutSection H hUST ... rfl)) (hT : (f.appLE US UT hUST).hom.Flat) : Mono (pushoutSection H hUST hUSX hUY)
+mutation: drop hV (forall i, Mono (pushoutSection H hUST (show VX i <= _ by aesop) rfl))
+notes: hV is used only to make the middle vertical map h_phi injective in the proof; iSup commutes with preimage for the bottom row.
+UNSOLVED: candidate counterexample over P^1 (Gamma = k, affine open A^1 with Gamma = k[t]); the tensor k[t] (x) k[t] -> k[t] is not injective. Formalizing P^1 and its section ring exceeded the item budget.

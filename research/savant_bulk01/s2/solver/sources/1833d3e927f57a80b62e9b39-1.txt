@@ -1,0 +1,13 @@
+Source notes for 1833d3e927f57a80b62e9b39-1 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: Valued.closure_coe_completion_v_mul_v_lt
+  Mathlib/Topology/Algebra/Valued/ValuedField.lean:379
+  signature: {r s : K} (hr : r ≠ 0) (hs : s ≠ 0) :
+    closure ((↑) '' {x : K | v x * v r < v s}) = {x : hat K | extensionValuation x * v r < v s}
+
+Analysis: identical structure to the ValuativeRel version. When s = 0 both comprehensions
+are empty because valuation values are nonnegative, so the equality still holds; s ≠ 0 is
+only needed to divide by v r in the nonzero case. The claim is stated with explicit type
+annotations {x : K} and {x : Completion K} to help instance inference for Valued.v; these
+annotations are definitionally erased in set comprehensions. Verdict: PROVEN.

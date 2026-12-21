@@ -1,0 +1,1 @@
+{"id": "94f9b4ec98251740bb9cf03d-1", "verdict": "UNSOLVED", "reason": "Without UniqueDiffWithinAt the within-derivative is not unique, and the chosen fderivWithin of the composition need not equal cos(f x) times the chosen fderivWithin of f, since the two choices are made independently. Constructing such a set and proving the mismatch in Lean was beyond the item budget."}

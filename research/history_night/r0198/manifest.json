@@ -1,0 +1,16 @@
+{
+  "d2d2bed73264aaaa57b4a832": {
+    "path": "FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L97",
+    "name": "eswarathasan_levine_three_elements_subset",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d2d2bed73264aaaa57b4a832",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean",
+    "source_sha256": "12111930d378467343fd45b695ac57b193be374339d7e8673d22e10d8ac265d5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0198/d2d2bed73264aaaa57b4a832.json"
+  }
+}

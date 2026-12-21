@@ -1,0 +1,19 @@
+ID: 0df6cb6d453f46df1a5d60bb-0
+Mutation: premise deletion, drop ["h", "MeasurableSet s"]
+Source path: Mathlib/MeasureTheory/Measure/Typeclasses/Probability.lean
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: MeasureTheory.prob_add_prob_compl
+Line: 92
+Local name: prob_add_prob_compl
+Signature: theorem prob_add_prob_compl [IsProbabilityMeasure μ] (h : MeasurableSet s) : μ s + μ sᶜ = 1
+Original type: ∀ {α : Type u_1} {m0 : MeasurableSpace α} {μ : MeasureTheory.Measure α} {s : Set α}
+  [MeasureTheory.IsProbabilityMeasure μ], MeasurableSet s → μ s + μ sᶜ = 1
+Mutated target: ∀ {α : Type u_1} {m0 : MeasurableSpace α} {μ : MeasureTheory.Measure α} {s : Set α}
+  [MeasureTheory.IsProbabilityMeasure μ], μ s + μ sᶜ = 1
+Verdict: BROKEN. Counterexample: alpha = ULift Bool with m0 = bottom (only measurable
+  sets are empty and univ), mu = Dirac (ULift.up true), s = {ULift.up true}.
+  By measure_eq_iInf, mu s = mu univ = 1 and mu s^c = mu univ = 1, since s and s^c are
+  both nonempty and univ is their only measurable superset. Sum 2 != 1.
+  Deleted hypothesis is false at the witness: {x} is not measurable (measurableSet_bot_iff).
+Toolchain: leanprover/lean4:v4.37.1

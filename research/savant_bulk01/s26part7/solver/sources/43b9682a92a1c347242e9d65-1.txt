@@ -1,0 +1,10 @@
+Source locators for 43b9682a92a1c347242e9d65-1
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (lean-toolchain v4.37.1)
+- Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:175 (manifest source line) theorem associatedPrimes.subset_union_of_exact
+- Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:70 Submodule.IsAssociatedPrime (structure)
+- Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:107 def associatedPrimes
+- Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:224 associatedPrimes.eq_empty_of_subsingleton
+- Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean:248 LinearMap.exact_iff : Exact f g ↔ ker g = range f
+- Mathlib/RingTheory/Ideal/Prime.lean:92 instance Ideal.isPrime_bot
+- Mathlib/RingTheory/Ideal/Operations.lean:967 theorem Ideal.radical_bot_of_isReduced
+- Mathlib/Algebra/Module/ULift.lean:159 instance ULift.module' (module structure on lifted types)

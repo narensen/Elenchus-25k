@@ -1,0 +1,22 @@
+ID: ccfd6325380a09f851482e61-0
+Source: Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:130
+Local name: legendreSym.quadratic_reciprocity_one_mod_four
+Source revision (catalog): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: hp : p % 4 = 1
+
+Definitions and lemmas inspected in the pinned checkout:
+- legendreSym (def via quadraticChar, NumberTheory/LegendreSymbol/Basic.lean:110)
+- legendreSym.eq_pow (Euler's criterion), legendreSym.eq_one_or_neg_one,
+  legendreSym.at_one
+- legendreSym.quadratic_reciprocity, quadratic_reciprocity',
+  quadratic_reciprocity_one_mod_four, quadratic_reciprocity_three_mod_four
+
+Deletion check:
+Witness p = 3, q = 7 (both prime, q ≠ 2). legendreSym 3 7 = 1 because
+7 ≡ 1 mod 3; legendreSym 7 3 = -1 because 3^3 = 27 ≡ 6 ≡ -1 mod 7. Hence
+the two sides differ. The dropped premise fails: 3 % 4 = 3 ≠ 1.
+Formal counterexample: theorem claim and theorem joint; the two symbol values
+are established from legendreSym.eq_pow and the ±1 dichotomy with decide on
+the ZMod casts; axiom check clean.

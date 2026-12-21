@@ -1,0 +1,14 @@
+Source: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean:227
+Declaration: Complex.mul_cpow_ofReal_nonneg (deprecated alias of Complex.ofReal_mul_cpow)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem mul_cpow_ofReal_nonneg {a b : ℝ} (ha : 0 ≤ a) (_hb : 0 ≤ b) (r : ℂ) :
+    ((a : ℂ) * (b : ℂ)) ^ r = (a : ℂ) ^ r * (b : ℂ) ^ r
+Deleted premise: _hb : 0 ≤ b (unused in the source proof)
+Target mutation: drop _hb, keep 0 ≤ a, quantify over all real b and complex r.
+Independent facts used: Complex.ofReal_mul_cpow {a : ℝ} (ha : 0 ≤ a) (b r : ℂ) :
+    (a * b) ^ r = a ^ r * b ^ r
+Dependency audit: Complex.ofReal_mul_cpow is proved from Complex.mul_cpow using
+Complex.arg_ofReal_of_nonneg and the branch bounds neg_pi_lt_arg/arg_le_pi. It does not use
+Complex.mul_cpow_ofReal_nonneg. Instantiating its complex second argument with (b : ℂ) gives
+the mutated target for arbitrary real b. The dropped premise is genuinely redundant, not inferred
+from proof use.

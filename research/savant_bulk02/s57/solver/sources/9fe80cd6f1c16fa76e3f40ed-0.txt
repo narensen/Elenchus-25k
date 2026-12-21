@@ -1,0 +1,26 @@
+ID: 9fe80cd6f1c16fa76e3f40ed-0
+Declaration: MeasureTheory.eLpNorm_dirac
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Source path: Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean
+Manifest source line: 25
+Signature (installed): lemma eLpNorm_dirac (f : α → ε) (i : α) (hp : p ≠ 0) :
+  eLpNorm f p (dirac i) = ‖f i‖ₑ
+Hypotheses: hp : p ≠ 0
+Mutation: single premise deletion (hp)
+Target: ∀ {α : Type u_1} {ε : Type u_2} [inst : MeasurableSpace α] [MeasurableSingletonClass α]
+  [inst_2 : TopologicalSpace ε] [inst_3 : ContinuousENorm ε] {p : ENNReal} (f : α → ε) (i : α),
+  MeasureTheory.eLpNorm f p (MeasureTheory.Measure.dirac i) = ‖f i‖ₑ
+
+Relevant definitions inspected:
+- eLpNorm (Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean:105): if AEStronglyMeasurable f μ
+  then if p = 0 then 0 else if p = ∞ then eLpNormEssSup f μ else eLpNorm' f p.toReal μ else ∞.
+- eLpNorm_exponent_zero (LpSeminorm/Basic.lean:95): eLpNorm f 0 μ = 0 (simp).
+- aestronglyMeasurable_dirac (Mathlib/MeasureTheory/Function/StronglyMeasurable/Lemmas.lean:33).
+- eLpNormEssSup_dirac (Defs.lean): eLpNormEssSup f (dirac a) = ‖f a‖ₑ.
+- eNorm_eq_zero (Mathlib/Analysis/Normed/Group/Basic.lean:782): ‖a‖ₑ = 0 ↔ a = 0.
+
+Verdict: BROKEN.
+Counterexample: p = 0, α = PUnit, ε = ULift ℝ, f = fun _ => ULift.up 1, i = ⟨⟩.
+  eLpNorm f 0 (dirac i) = 0 while ‖f i‖ₑ = ‖ULift.up 1‖ₑ ≠ 0.
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

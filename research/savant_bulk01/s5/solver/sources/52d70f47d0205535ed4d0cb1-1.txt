@@ -1,0 +1,12 @@
+ID: 52d70f47d0205535ed4d0cb1-1
+Source: Mathlib/Algebra/Polynomial/Reverse.lean (Polynomial.reflect_mul)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop Gg : g.natDegree ≤ G.
+Inspected: reflect (Reverse.lean:92) and revAt (Reverse.lean:54): revAt N i = if i ≤ N then N - i else i.
+Verdict: BROKEN.
+Witness: R = ULift ℕ, f = g = X, F = 1, G = 0.
+natDegree f = 1 ≤ 1; reflect 1 (X*X) = X²; reflect 1 X * reflect 0 X = X; comparing coeff 1 gives 0 = 1;
+¬ g.natDegree ≤ 0.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

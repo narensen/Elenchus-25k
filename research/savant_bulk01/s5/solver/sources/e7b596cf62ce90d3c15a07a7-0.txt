@@ -1,0 +1,9 @@
+ID: e7b596cf62ce90d3c15a07a7-0
+Source: Mathlib/Tactic/Order.lean (Mathlib.Tactic.Order.le_of_not_lt_le)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h1 : ¬(x < y).
+Verdict: BROKEN.
+Witness: α = ULift.{u} ℕ, x = ⟨0⟩, y = ⟨1⟩. x ≤ y holds; ¬ y ≤ x; ¬ ¬ x < y (0 < 1).
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext].

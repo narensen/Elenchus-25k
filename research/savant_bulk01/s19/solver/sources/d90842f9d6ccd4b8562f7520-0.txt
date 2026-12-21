@@ -1,0 +1,6 @@
+source: Mathlib/RingTheory/MvPowerSeries/Basic.lean:733 (MvPowerSeries.coeff_eq_zero_of_constantCoeff_nilpotent)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 7cba0877d8dece6371c64978067f16bf87180547fc074c35fc746bf8346b0e40 split: sft
+drop: ['hf', 'constantCoeff f ^ m = 0']
+verdict: BROKEN
+counterexample: f = 1, m = 0, d = 0, n = 1; 0 + degree 0 <= 1 but coeff 0 (1^1) = 1 != 0 and constantCoeff 1 ^ 0 = 1 != 0.

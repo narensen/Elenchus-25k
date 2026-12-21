@@ -1,0 +1,11 @@
+ID 5d126901ef633c9e86086202-1
+Source Mathlib.NumberTheory.Padics.Hensel.a_soln_is_unique (private)
+Path Mathlib/NumberTheory/Padics/Hensel.lean:103 (installed file, matches manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hz' : F.aeval z' = 0
+Retained hypotheses p prime (Fact), R commutative semiring, Algebra R ℤ_[p], F : Polynomial R, a : ℤ_[p], ha : F.aeval a = 0, z' : ℤ_[p], hnormz' : ‖z' - a‖ < ‖F.derivative.aeval a‖
+Verdict BROKEN
+Reason Counterexample p = 2, R = ULift ℤ_[2] (ℤ_[2]-algebra via ULift.ringEquiv), F = X, a = 0, z' = 2.
+  aeval 0 X = 0; derivative X = 1; ‖2 - 0‖ = ‖2‖ = 1/2 < 1 = ‖1‖; but 2 ≠ 0.
+  PadicInt.norm_p : ‖(p : ℤ_[p])‖ = (p : ℝ)⁻¹ (Mathlib/NumberTheory/Padics/PadicIntegers.lean:257).
+  Deleted premise fails: aeval 2 X = 2 ≠ 0.

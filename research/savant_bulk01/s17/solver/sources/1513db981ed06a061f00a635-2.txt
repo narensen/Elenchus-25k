@@ -1,0 +1,23 @@
+ID: 1513db981ed06a061f00a635-2
+Source: Mathlib/RingTheory/MvPowerSeries/Order.lean:362
+Local name: add_nsmul_le_weightedOrder_prod_sub_prod
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: h : ∀ i ∈ s, n ≤ (a i - b i).weightedOrder w
+Retained hypotheses: ha : ∀ i ∈ s, k ≤ (a i).weightedOrder w,
+                     hb : ∀ i ∈ s, k ≤ (b i).weightedOrder w
+
+Definitions inspected: weightedOrder w f (MvPowerSeries/Order.lean:141) is the least weighted
+degree of a nonzero coefficient; weightedOrder_one : weightedOrder w (1) = 0;
+weightedOrder_neg : weightedOrder w (-f) = weightedOrder w f.
+
+Verdict: BROKEN
+Witness: σ = PUnit, w = fun _ => 1, R = ℚ, ι = PUnit, s = Finset.univ, k = 0, n = 1,
+a = fun _ => X unit, b = fun _ => X unit + 1.
+  - Both families have weighted order ≥ 0.
+  - The product difference is X - (X + 1) = -1 with weighted order 0, so the claimed
+    1 + (1-1)•0 ≤ 0 fails.
+  - The deleted hypothesis fails: weightedOrder (X - (X+1)) = 0 < 1.
+Lean check: /tmp/opencode/s17/r12.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target uses Type at universe 0 (as in other savant_bulk01 drafts).

@@ -1,0 +1,21 @@
+ID: 327dfe348e27d04bdfa3aa80-0
+Source: Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/EpiMono.lean:74
+Declaration: SimplexCategoryGenRel.isSplitEpi_toSimplexCategory_map_of_P_σ
+Signature: lemma isSplitEpi_toSimplexCategory_map_of_P_σ {x y : SimplexCategoryGenRel}
+  {e : x ⟶ y} (he : P_σ e) : IsSplitEpi <| toSimplexCategory.map e
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: he : P_σ e
+Target (mutated): ∀ {x y : SimplexCategoryGenRel} {e : x ⟶ y},
+  CategoryTheory.IsSplitEpi (SimplexCategoryGenRel.toSimplexCategory.map e)
+
+Checked facts / locators:
+- SimplexCategoryGenRel.toSimplexCategory_map_δ : toSimplexCategory.map (δ i) = SimplexCategory.δ i.
+- SimplexCategory.le_of_epi {n m} (f : ⦋n⦌ ⟶ ⦋m⦌) [Epi f] : m ≤ n
+  (Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean:660), via epi_iff_surjective.
+- IsSplitEpi.epi : IsSplitEpi f → Epi f.
+- SimplexCategoryGenRel.isSplitEpi_toSimplexCategory_map_of_P_σ (the source lemma) is used
+  with its hypothesis in the joint witness for ¬P_σ.
+
+Counterexample: e = δ 0 : mk 0 ⟶ mk 1 (0 : Fin 2). toSimplexCategory.map e = δ 0 : ⦋0⦌ ⟶ ⦋1⦌.
+If it were split epi it would be epi, so le_of_epi would give 1 ≤ 0. Contradiction.
+Also ¬ P_σ (δ 0): if P_σ (δ 0), the source lemma gives IsSplitEpi (δ 0). Verdict: BROKEN.

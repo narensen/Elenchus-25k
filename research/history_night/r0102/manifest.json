@@ -1,0 +1,46 @@
+{
+  "a9b42ec7ec04cd1ced8ee0ab": {
+    "path": "FormalConjectures/Millennium/Poincare.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/Poincare.lean#L57",
+    "name": "poincare_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a9b42ec7ec04cd1ced8ee0ab",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/Poincare.lean",
+    "source_sha256": "fc237fcc2d9259dd1d966a52551ee9741a82023178e28a03726e3d28e388283c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0102/a9b42ec7ec04cd1ced8ee0ab.json"
+  },
+  "1ce9f4d4cd668f0574460017": {
+    "path": "FormalConjectures/Millennium/Poincare.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/Poincare.lean#L108",
+    "name": "poincare_conjecture.variants.smooth_known_cases",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1ce9f4d4cd668f0574460017",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/Poincare.lean",
+    "source_sha256": "fc237fcc2d9259dd1d966a52551ee9741a82023178e28a03726e3d28e388283c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0102/1ce9f4d4cd668f0574460017.json"
+  },
+  "2662d98cf73836cf5a1cd979": {
+    "path": "FormalConjectures/Millennium/Poincare.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/Poincare.lean#L119",
+    "name": "poincare_conjecture.variants.smooth_dimension_four",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Geometry/SmoothPoincare.lean#L71"
+    ],
+    "id": "2662d98cf73836cf5a1cd979",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/Poincare.lean",
+    "source_sha256": "fc237fcc2d9259dd1d966a52551ee9741a82023178e28a03726e3d28e388283c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0102/2662d98cf73836cf5a1cd979.json"
+  }
+}

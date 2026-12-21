@@ -1,0 +1,80 @@
+{
+  "1ea45b202b182197d4f92293": {
+    "path": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L88",
+    "name": "dixmier_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000008"
+    ],
+    "id": "1ea45b202b182197d4f92293",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "source_sha256": "b5e81d8fa4d08008582c18b41e588371b9247eb31e9ed86efaf6c6eeb20bf8f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1535/1ea45b202b182197d4f92293.json"
+  },
+  "84471c7d7934d70b4d242057": {
+    "path": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L114",
+    "name": "dixmier_conjecture.variants.dimension_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000008"
+    ],
+    "id": "84471c7d7934d70b4d242057",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "source_sha256": "b5e81d8fa4d08008582c18b41e588371b9247eb31e9ed86efaf6c6eeb20bf8f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1535/84471c7d7934d70b4d242057.json"
+  },
+  "b598972a04c2211256aa63e1": {
+    "path": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L124",
+    "name": "dixmier_conjecture.variants.dimension_ge_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000008"
+    ],
+    "id": "b598972a04c2211256aa63e1",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "source_sha256": "b5e81d8fa4d08008582c18b41e588371b9247eb31e9ed86efaf6c6eeb20bf8f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1535/b598972a04c2211256aa63e1.json"
+  },
+  "ce74a5ac84fb031489c7f6ce": {
+    "path": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L134",
+    "name": "dixmier_conjecture.variants.jacobian_implication",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000008"
+    ],
+    "id": "ce74a5ac84fb031489c7f6ce",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "source_sha256": "b5e81d8fa4d08008582c18b41e588371b9247eb31e9ed86efaf6c6eeb20bf8f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1535/ce74a5ac84fb031489c7f6ce.json"
+  },
+  "9de0509de0b6e43a2ec1f35f": {
+    "path": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "line": 147,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean#L147",
+    "name": "dixmier_conjecture.variants.poisson_implication",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9de0509de0b6e43a2ec1f35f",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean",
+    "source_sha256": "b5e81d8fa4d08008582c18b41e588371b9247eb31e9ed86efaf6c6eeb20bf8f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1535/9de0509de0b6e43a2ec1f35f.json"
+  }
+}

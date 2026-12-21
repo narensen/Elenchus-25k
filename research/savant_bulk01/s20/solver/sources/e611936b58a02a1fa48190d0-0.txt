@@ -1,0 +1,3 @@
+source: Mathlib/Order/Circular.lean:198 sbtw_of_btw_not_btw
+dropped: habc; btw a b c
+disposition: UNSOLVED. Counterexample needs a circular preorder at universe u_1 where btw a b c fails while btw c b a does too; the ULift transport of a 3-point circular order and the btw formula did not elaborate within budget.

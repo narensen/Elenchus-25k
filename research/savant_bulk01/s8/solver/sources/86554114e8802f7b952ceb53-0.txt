@@ -1,0 +1,9 @@
+id: 86554114e8802f7b952ceb53-0
+source: Mathlib/CategoryTheory/Sites/Closed.lean:92
+declaration: le_close_of_isClosed
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h', 'S ≤ T']
+disposition: UNSOLVED. le_close_of_isClosed drops h : S ≤ T. The closure of S is the smallest closed sieve containing S, so it lies below a closed T only when S does; an unrelated closed sieve T (for instance the closure of another sieve) violates it. No counterexample on a concrete site was formalized within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

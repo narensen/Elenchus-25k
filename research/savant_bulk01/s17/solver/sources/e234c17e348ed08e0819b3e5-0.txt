@@ -1,0 +1,10 @@
+ID: e234c17e348ed08e0819b3e5-0
+Source: Mathlib/Topology/Separation/CompletelyRegular.lean:154
+Local name: completelyRegularSpace_inf
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: ht₁ : @CompletelyRegularSpace X t₁
+Retained hypothesis: ht₂ : @CompletelyRegularSpace X t₂
+Intended target (from target_fragment): @CompletelyRegularSpace X (t₁ ⊓ t₂)
+Planned counterexample: X = Bool, t₂ = discrete, t₁ = Sierpiński {∅, {true}, Bool}.
+No Lean certificate within budget. Verdict: UNSOLVED.

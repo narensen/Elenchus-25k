@@ -1,0 +1,12 @@
+id: b5c663e3854d4e0e481da6f8-1
+source_id: b5c663e3854d4e0e481da6f8
+declaration: SimpleGraph.Walk.getVert_lt_length_takeUntil_ne
+source: Mathlib/Combinatorics/SimpleGraph/Walk/Decomp.lean:269
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hn : n < (p.takeUntil _ h).length
+target: ∀ {V : Type u} {G : SimpleGraph V} {v w u : V} [DecidableEq V] {n : ℕ} {p : G.Walk v w}, u ∈ p.support → p.getVert n ≠ u
+verdict: BROKEN
+witness: V = ULift Unit at universe u, G = bottom, p = Walk.nil, u = v = w = up (), n = 0
+checks: u in p.support; getVert 0 = u so the disequality fails; 0 < 0 fails
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

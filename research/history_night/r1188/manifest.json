@@ -1,0 +1,82 @@
+{
+  "bd4c4c37d7794c27be87a25f": {
+    "path": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "line": 141,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L141",
+    "name": "crossing_superlinear.variants.four_thirds",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000011"
+    ],
+    "id": "bd4c4c37d7794c27be87a25f",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "source_sha256": "144376e967720f09d4a14bd4e557a3dcdcba130524165202dad51d3c0cc9488c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1188/bd4c4c37d7794c27be87a25f.json"
+  },
+  "e88fcccb9720fbeaa20d531f": {
+    "path": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "line": 150,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L150",
+    "name": "crossing_superlinear.variants.fifteen_elevenths",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000011"
+    ],
+    "id": "e88fcccb9720fbeaa20d531f",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "source_sha256": "144376e967720f09d4a14bd4e557a3dcdcba130524165202dad51d3c0cc9488c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1188/e88fcccb9720fbeaa20d531f.json"
+  },
+  "ca49c10c209e95bd159418b9": {
+    "path": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "line": 159,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L159",
+    "name": "crossing_superlinear.variants.sixtyseven_fortyninths",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000011"
+    ],
+    "id": "ca49c10c209e95bd159418b9",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "source_sha256": "144376e967720f09d4a14bd4e557a3dcdcba130524165202dad51d3c0cc9488c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1188/ca49c10c209e95bd159418b9.json"
+  },
+  "82c267447a54d6a54311ef3d": {
+    "path": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "line": 169,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L169",
+    "name": "crossing_superlinear.variants.add_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000011"
+    ],
+    "id": "82c267447a54d6a54311ef3d",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "source_sha256": "144376e967720f09d4a14bd4e557a3dcdcba130524165202dad51d3c0cc9488c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1188/82c267447a54d6a54311ef3d.json"
+  },
+  "33d1a959baea6c7a6b760c0b": {
+    "path": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "line": 178,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean#L178",
+    "name": "crossing_superlinear.variants.four_eq_seven",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000011"
+    ],
+    "id": "33d1a959baea6c7a6b760c0b",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean",
+    "source_sha256": "144376e967720f09d4a14bd4e557a3dcdcba130524165202dad51d3c0cc9488c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1188/33d1a959baea6c7a6b760c0b.json"
+  }
+}

@@ -1,0 +1,11 @@
+source_id: 0ec37f66c94cc5db955aae20
+manifest path: Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean:81 (Quaternion.hasSum_expSeries_of_imaginary)
+pinned mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+inspected:
+  - the source theorem and the odd/even helper lemmas expSeries_odd_of_imaginary / expSeries_even_of_imaginary
+  - NormedSpace.expSeries and NormedSpace.expSeries_apply_eq
+  - hasSum_ite_eq / hasSum_single and HasSum.unique
+  - quaternion norm: ‖(0 : Quaternion Real)‖ = 0
+notation note: the raw printed target uses `expSeries` (namespace NormedSpace) and `(2 * n + 1)!` (namespace Nat); explicit_target uses fully qualified NormedSpace.expSeries and Nat.factorial so it elaborates standalone.
+counterexample: q = 0, c = 0, s = 0. Odd series is identically 0; exponential series sums to 1 but ↑0 + (0/‖0‖)•0 = 0; even series sums to 1 ≠ c.

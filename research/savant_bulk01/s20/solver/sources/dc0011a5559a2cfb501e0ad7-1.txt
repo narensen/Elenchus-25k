@@ -1,0 +1,3 @@
+source: Mathlib/RingTheory/ZariskisMainTheorem.lean:196 exists_isIntegral_leadingCoeff_pow_smul_sub_of_isIntegralElem_of_mul_mem_range
+dropped: hp; φ p * t ∈ φ.range
+disposition: UNSOLVED. No counterexample found quickly; adapting the Away-localization proof without the range hypothesis was not completed within budget.

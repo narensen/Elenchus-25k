@@ -1,0 +1,8 @@
+ID: 3b0384264597037cf900b5d5-0
+Source: Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean:80
+Decl: LinearMap.BilinForm.linearIndependent_of_iIsOrtho
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hv₁ : B.iIsOrtho v (premise deletion)
+Target fragment: {n : Type w} {B : BilinForm K V} {v : n → V} (hv₂ : ∀ i, B (v i) (v i) ≠ 0) : LinearIndependent K v
+Verdict: UNSOLVED
+Reason: A constant nonzero family indexed by two elements is not linearly independent, but certifying it needs a nondegenerate bilinear form and Module instances at the rigid universes u, v, w, which is beyond the item budget.

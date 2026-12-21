@@ -1,0 +1,9 @@
+Source: Mathlib/Algebra/Group/Commute/Units.lean:156 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Commute.div_eq_div_iff_of_isUnit
+Installed statement:
+  lemma div_eq_div_iff_of_isUnit (hbd : Commute b d) (hb : IsUnit b) (hd : IsUnit d) :
+      a / b = c / d ↔ a * d = c * b
+Task direction: mp only. Target is exactly the forward implication of the installed statement with raw target preserved.
+Independent proof route: transport the quotient equality along a calc chain using IsUnit.div_mul_cancel hb a, associativity, the equality premise, Commute.eq hbd to swap b*d to d*b, associativity, and IsUnit.div_mul_cancel hd c. Does not invoke Commute.div_eq_div_iff_of_isUnit or an alias.
+Checked #print claim dependencies: Trans.trans, Eq.mpr, congrArg, IsUnit.div_mul_cancel, mul_assoc, Commute.eq. #print axioms claim: [propext].
+Standalone prompt: universe u_1 header matches raw target; translation ends with exact raw target.

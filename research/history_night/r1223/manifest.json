@@ -1,0 +1,66 @@
+{
+  "169d3938150f34a49a0012f2": {
+    "path": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "line": 117,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L117",
+    "name": "conditional_artin_primitive_roots.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042"
+    ],
+    "id": "169d3938150f34a49a0012f2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "source_sha256": "03b803d3c7ed50d2940c7bb8c3ef8727cf091e2a6ef98eeee5334373eea5cb2b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1223/169d3938150f34a49a0012f2.json"
+  },
+  "6aafa8a203fafa6626fe68fa": {
+    "path": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L146",
+    "name": "conditional_artin_primitive_roots.parts.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042"
+    ],
+    "id": "6aafa8a203fafa6626fe68fa",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "source_sha256": "03b803d3c7ed50d2940c7bb8c3ef8727cf091e2a6ef98eeee5334373eea5cb2b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1223/6aafa8a203fafa6626fe68fa.json"
+  },
+  "fd9bc671be10f2574928ba7e": {
+    "path": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "line": 217,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L217",
+    "name": "conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042"
+    ],
+    "id": "fd9bc671be10f2574928ba7e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "source_sha256": "03b803d3c7ed50d2940c7bb8c3ef8727cf091e2a6ef98eeee5334373eea5cb2b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1223/fd9bc671be10f2574928ba7e.json"
+  },
+  "36259ce113a26dd5b09bbc03": {
+    "path": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "line": 251,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L251",
+    "name": "conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042"
+    ],
+    "id": "36259ce113a26dd5b09bbc03",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean",
+    "source_sha256": "03b803d3c7ed50d2940c7bb8c3ef8727cf091e2a6ef98eeee5334373eea5cb2b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1223/36259ce113a26dd5b09bbc03.json"
+  }
+}

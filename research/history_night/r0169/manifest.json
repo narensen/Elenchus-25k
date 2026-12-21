@@ -1,0 +1,16 @@
+{
+  "33047cec97d0de1df582b9ba": {
+    "path": "FormalConjectures/Wikipedia/ClassNumberProblem.lean",
+    "line": 49,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ClassNumberProblem.lean#L49",
+    "name": "class_number_problem.variants.imaginary",
+    "category": "solved",
+    "proof_links": [],
+    "id": "33047cec97d0de1df582b9ba",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ClassNumberProblem.lean",
+    "source_sha256": "2372ee44f5f7d5d1f54bf2fda33d670afb49ffb93b5c8ff3d2f02ebb95cb82d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0169/33047cec97d0de1df582b9ba.json"
+  }
+}

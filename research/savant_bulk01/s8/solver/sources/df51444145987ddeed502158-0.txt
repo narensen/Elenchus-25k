@@ -1,0 +1,21 @@
+id: df51444145987ddeed502158-0
+source: Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean:568
+declaration: Cardinal.SharplyLT.of_exists_cofinal
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- SharplyLT structure (field lt : κ₁ < κ₂): Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean:53
+- SharplyLT.tfae: line 540
+- of_exists_cofinal: line 568
+- SetCardinalLT: Mathlib/CategoryTheory/Presentable/CardinalDirectedPoset.lean:451 (namespace CategoryTheory.CardinalDirectedPoset)
+- IsCofinal: Mathlib/Order/Bounds/Defs.lean:69
+- HasCardinalLT: Mathlib/SetTheory/Cardinal/HasCardinalLT.lean:26
+- hasCardinalLT_aleph0_iff / hasCardinalLT_of_finite: HasCardinalLT.lean:80/84
+- Fact IsRegular aleph0: Mathlib/SetTheory/Cardinal/Regular.lean:87
+mutation: multiple (premise deletion), dropped h₀ : κ₁ < κ₂
+disposition: BROKEN. Witness κ₁ = κ₂ = ℵ₀ (both regular). Retained hypothesis holds via A = univ
+  (X finite, powerset of small subsets finite, cofinal). Conclusion SharplyLT ℵ₀ ℵ₀ fails since its
+  lt field would give ℵ₀ < ℵ₀. Dropped premise fails equally.
+explicit_target: required; raw target does not elaborate standalone (untyped ∃ A for IsCofinal A).
+local verification: flock /tmp/elen-lean-0 lake env lean on the record code; exit 0.

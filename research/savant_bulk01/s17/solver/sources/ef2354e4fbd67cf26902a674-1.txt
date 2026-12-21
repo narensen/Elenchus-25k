@@ -1,0 +1,14 @@
+ID: ef2354e4fbd67cf26902a674-1
+Source: Mathlib/Tactic/Nontriviality/Core.lean:25
+Local name: subsingleton_or_nontrivial_elim
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: h₂ : Nontrivial α → p
+Retained hypothesis: h₁ : Subsingleton α → p
+Verdict: BROKEN
+Witness: α = Bool, p = False.
+  - Subsingleton Bool → False holds vacuously (Bool is not a subsingleton).
+  - False fails.
+  - Nontrivial Bool → False fails because Bool is nontrivial.
+Lean check: /tmp/opencode/s17/r17.lean compiled with core Lean 4.37.1 + Mathlib.

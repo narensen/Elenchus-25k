@@ -1,0 +1,8 @@
+ID: 58e3fceb32a47671c388e4ed-0
+Source: Mathlib/MeasureTheory/MeasurableSpace/Prod.lean:56
+Decl: generateFrom_eq_prod
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hC : generateFrom C = ‹_› (premise deletion)
+Target fragment: {C : Set (Set α)} {D : Set (Set β)} (hD : generateFrom D = ‹_›) (h2C : IsCountablySpanning C) (h2D : IsCountablySpanning D) : generateFrom (image2 (· ×ˢ ·) C D) = Prod.instMeasurableSpace
+Verdict: UNSOLVED
+Reason: With C = {univ} the generated σ-algebra is {univ × t}; a product-measurable {x} × univ is missing whenever α has two points. Managing the measurable-space instance arguments of the statement exceeds the item budget.

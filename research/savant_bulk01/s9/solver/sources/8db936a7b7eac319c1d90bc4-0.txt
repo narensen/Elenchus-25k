@@ -1,0 +1,7 @@
+source: Mathlib/RingTheory/Polynomial/Content.lean:298
+local_name: aeval_primPart_eq_zero
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+declaration: Polynomial.aeval_primPart_eq_zero
+drop: ['hpzero', 'p ≠ 0']

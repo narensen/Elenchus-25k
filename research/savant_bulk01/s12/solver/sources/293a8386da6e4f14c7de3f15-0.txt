@@ -1,0 +1,6 @@
+ID: 293a8386da6e4f14c7de3f15-0
+Declaration: UniformSpace.hasBasis_ofFun
+Source: Mathlib/Topology/UniformSpace/OfFun.lean:48 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h₀
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'h₀' was not completed and verified in this run. No unverified record is submitted.

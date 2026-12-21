@@ -1,0 +1,30 @@
+{
+  "bf17ff8de29372c5836ea495": {
+    "path": "FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean#L50",
+    "name": "ringel_conjecture_large",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bf17ff8de29372c5836ea495",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean",
+    "source_sha256": "d6fb0701b026da05bcd527aae71ea50e1b9453634ee17860534489d988b81810",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0054/bf17ff8de29372c5836ea495.json"
+  },
+  "095cbd498f5898fc8ecd25d8": {
+    "path": "FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean#L71",
+    "name": "kotzig_conjecture_large",
+    "category": "solved",
+    "proof_links": [],
+    "id": "095cbd498f5898fc8ecd25d8",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean",
+    "source_sha256": "d6fb0701b026da05bcd527aae71ea50e1b9453634ee17860534489d988b81810",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0054/095cbd498f5898fc8ecd25d8.json"
+  }
+}

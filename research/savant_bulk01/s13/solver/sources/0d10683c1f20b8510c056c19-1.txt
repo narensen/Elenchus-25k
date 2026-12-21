@@ -1,0 +1,29 @@
+ID: 0d10683c1f20b8510c056c19-1
+Source: Mathlib/Order/Filter/ENNReal.lean:187 (manifest line 183)
+Declaration: ENNReal.liminf_mul_const_of_ne_zero_of_ne_top
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem liminf_mul_const_of_ne_zero_of_ne_top {u : α → ℝ≥0∞} {a : ℝ≥0∞}
+    (ha₀ : a ≠ 0) (ha_top : a ≠ ⊤) : f.liminf (fun x : α => u x * a) = a * f.liminf u
+
+Dropped premise: ha_top : a ≠ ⊤
+
+Locators consulted:
+- Mathlib/Order/Filter/ENNReal.lean:187 (the theorem); :167 limsup_const_mul_of_ne_top;
+  :180 liminf_const_mul_of_ne_zero_of_ne_top
+- Mathlib/Order/Filter/Basic.lean: Filter.liminf_const, Filter.Tendsto.liminf_eq
+- Mathlib/Data/ENNReal: ENNReal.mul_top, ENNReal.top_mul
+
+Counterexample:
+α = ULift ℕ, f = atTop, u n = 1/(n + 1) in ℝ≥0∞, a = ⊤.
+- a ≠ 0 holds.
+- u n ≠ 0 for every n, hence u n * ⊤ = ⊤ for every n, so
+  liminf (u * ⊤) = ⊤.
+- u tends to 0, so liminf u = 0 and ⊤ * liminf u = ⊤ * 0 = 0.
+Thus the two sides differ (⊤ ≠ 0), while the deleted premise a ≠ ⊤ fails.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

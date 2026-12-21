@@ -1,0 +1,13 @@
+ID 7dbc9bbb7f948df92d92357f-0
+Declaration Fin.accumulate_invAccumulate
+Source Mathlib/RingTheory/MvPolynomial/Symmetric/FundamentalTheorem.lean:105 (installed Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped premise hmn : m ≤ n
+Inspected: Fin.accumulate n m t j = ∑ i : Fin n with j.val ≤ i.val, t i; Fin.invAccumulate n m s i =
+  (if i < m then s i else 0) - (if i + 1 < m then s (i+1) else 0); the source proof uses hmn to make
+  Nat.decreasingInduction' cover all of Fin m and to apply accumulate_last at i = m - 1.
+Counterexample: n = 0, m = 1, s = fun _ => 1 (Antitone is vacuous on Fin 1). The dropped premise
+  m ≤ n fails (1 ≤ 0 is false). invAccumulate 0 1 s is the empty function on Fin 0, so
+  accumulate 0 1 (invAccumulate 0 1 s) is the constant zero function on Fin 1, which differs from s at 0.
+  More generally, for j ≥ n the accumulate entry is an empty sum 0, so equality at such j forces s j = 0.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained Antitone, ¬ equality, ¬ m ≤ n).

@@ -1,0 +1,13 @@
+ID 4641c7f43f9d74da3229b75e-0
+Source int_prod_range_pos
+Path Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean:90 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hn : Even n.
+Inspected int_prod_range_nonneg (same file :70) and
+Finset.prod_nonneg_of_card_nonpos_even (:61).
+Counterexample: n = 1, m = -1. Ico (0:ℤ) 1 = {0}, so -1 ∉ Ico 0 1, while
+∏ k ∈ range 1, (-1 - k) = -1 - 0 = -1, which is not positive. The dropped premise
+fails since 1 is odd. For even n the product is nonnegative because the factors pair
+up; for odd n the unpaired middle factor m - (n-1)/2 can be negative.
+Verified in Lean: claim (negation) and joint witness both compile
+(solver/work/4641.lean, no sorry).

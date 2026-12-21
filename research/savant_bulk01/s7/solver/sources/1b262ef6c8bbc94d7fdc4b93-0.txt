@@ -1,0 +1,6 @@
+ID: 1b262ef6c8bbc94d7fdc4b93-0
+Declaration: RingHom.IsStandardOpenImmersion.comp
+Source: Mathlib/RingTheory/RingHom/OpenImmersion.lean:121 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hf : f.IsStandardOpenImmersion
+Verdict: UNSOLVED
+Reason: Mutation drops hf : f.IsStandardOpenImmersion from comp. A counterexample takes a non-localization f composed with an identity-like open immersion; the IsStandardOpenImmersion API was not worked through within the per-item budget.

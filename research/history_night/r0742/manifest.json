@@ -1,0 +1,18 @@
+{
+  "14a43454c9da568d8b56103b": {
+    "path": "FormalConjectures/ErdosProblems/688.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/688.lean#L67",
+    "name": "erdos_688.variants.lglglg_over_lglg_is_big_o",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000041&version=1"
+    ],
+    "id": "14a43454c9da568d8b56103b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/688.lean",
+    "source_sha256": "a01b12e14f5c57271b3a7d8f67d0237aaafde32aab37551e2a5c87cbe1bb0fb3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0742/14a43454c9da568d8b56103b.json"
+  }
+}

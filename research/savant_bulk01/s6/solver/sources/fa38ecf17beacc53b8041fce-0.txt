@@ -1,0 +1,4 @@
+Source: Mathlib/Algebra/ContinuedFractions/ConvergentsEquiv.lean:112, squashSeq_nth_of_not_terminated (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/ContinuedFractions/ConvergentsEquiv.lean
+Definitions: GenContFract.squashSeq (line ~93), GenContFract.Pair (continued fractions Basic)
+Witness: K = ULift ℚ, n = 0, s = Seq.ofList [⟨0,1⟩,⟨0,1⟩], gp_n = ⟨1,1⟩, gp_succ_n = ⟨0,1⟩. s.get? 1 = some gp_succ_n; squashSeq s 0 get? 0 = some ⟨0,1⟩ ≠ some ⟨1,1⟩; s.get? 0 ≠ some gp_n.

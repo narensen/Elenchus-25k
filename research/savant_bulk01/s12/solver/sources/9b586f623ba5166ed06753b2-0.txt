@@ -1,0 +1,6 @@
+ID: 9b586f623ba5166ed06753b2-0
+Declaration: MeasureTheory.condExp_condExp_of_le
+Source: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean:343 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hm₁₂
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hm₁₂' was not completed and verified in this run. No unverified record is submitted.

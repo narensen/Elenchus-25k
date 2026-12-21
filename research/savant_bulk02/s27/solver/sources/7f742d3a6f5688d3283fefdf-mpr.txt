@@ -1,0 +1,22 @@
+ID: 7f742d3a6f5688d3283fefdf-mpr
+Source: Polynomial.contentIdeal_eq_top_iff_forall_gaussNorm_eq_one (direction mpr)
+File: Mathlib/RingTheory/DedekindDomain/GaussLemma.lean, line 56
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: Polynomial.contentIdeal_eq_top_iff_forall_gaussNorm_eq_one
+Mutation: iff_direction, direction mpr (forall gaussNorm = 1 -> contentIdeal = top)
+Target: ∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsDedekindDomain R] {b : NNReal} (hb : 1 < b) (p : Polynomial R),
+  ¬IsField R →
+    (∀ (v : IsDedekindDomain.HeightOneSpectrum R), Polynomial.gaussNorm (v.intAdicAbv hb) 1 p = 1) → p.contentIdeal = ⊤
+
+Relevant definitions inspected:
+- Polynomial.contentIdeal (Mathlib/RingTheory/Polynomial/ContentIdeal.lean): ideal spanned by the coefficients.
+- Polynomial.gaussNorm (Mathlib/RingTheory/Polynomial/GaussNorm.lean:59): sup' over the support of v (coeff i) * c^i, else 0.
+- Polynomial.gaussNorm_lt_one_iff_contentIdeal_le (GaussLemma.lean:41): gaussNorm < 1 <-> contentIdeal <= v.asIdeal.
+- Polynomial.gaussNorm_intAdicAbv_le_one (GaussLemma.lean:29).
+- IsDedekindDomain.HeightOneSpectrum.ideal_ne_top_iff_exists (Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean:531): I != top <-> exists P, I <= P.asIdeal, given not IsField R.
+
+Verdict: PROVEN.
+Proof: suppose contentIdeal != top. ideal_ne_top_iff_exists hR gives v with contentIdeal <= v.asIdeal. gaussNorm_lt_one_iff_contentIdeal_le gives gaussNorm < 1, contradicting the hypothesis gaussNorm = 1.
+Independence: the source equivalence contentIdeal_eq_top_iff_forall_gaussNorm_eq_one is not used; the auxiliary gaussNorm_lt_one_iff_contentIdeal_le occurs earlier in the file and cannot depend on the source. Its transitive dependencies were audited by the reviewer.
+Universe handling: R : Type u_1 as in the source; no universe specialization.
+Axioms: depends only on propext, Classical.choice, Quot.sound.

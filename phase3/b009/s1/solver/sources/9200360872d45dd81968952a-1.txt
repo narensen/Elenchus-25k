@@ -1,0 +1,7 @@
+Source: Mathlib/NumberTheory/RamificationInertia/Inertia.lean:183 (manifest source revision; installed revision line 186)
+Declaration: Ideal.absNorm_eq_pow_inertiaDeg'_of_liesOver
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma absNorm_eq_pow_inertiaDeg'_of_liesOver {S : Type*} [CommRing S] [IsDedekindDomain S] [Infinite S] [IsDedekindDomain R] [Infinite R] [Algebra S R] [Module.Finite S R] (P : Ideal R) (p : Ideal S) [P.LiesOver p] (hp : p.IsPrime) (hp_ne_bot : p ≠ ⊥) : absNorm P = absNorm p ^ p.inertiaDeg' P
+Mutation: drop hp_ne_bot : p ≠ ⊥
+Definitions inspected: Ideal.absNorm, Ideal.absNorm_apply, Submodule.cardQuot_bot, Ideal.inertiaDeg', Ideal.inertiaDeg, Ideal.inertiaDeg'_bot, Ideal.inertiaDeg_bot_eq_finrank, Ideal.inertiaDeg_pos, Ideal.eq_bot_of_liesOver_bot, Ideal.mem_of_liesOver, Algebra.IsIntegral.of_finite, faithfulSMul_iff_algebraMap_injective
+Result: PROVEN. p ≠ ⊥ branch uses the original theorem. p = ⊥ branch: integrality and eq_bot_of_liesOver_bot give P = ⊥; lying over gives algebraMap S R injective and FaithfulSMul S R; absNorm of the bottom ideals vanish by absNorm_apply and cardQuot_bot for infinite rings; old inertiaDeg' equals Module.finrank S R via inertiaDeg'_bot and new inertiaDeg equals the same finrank via inertiaDeg_bot_eq_finrank; inertiaDeg_pos at the prime bottom ideal gives a positive exponent; zero_pow closes the equality.

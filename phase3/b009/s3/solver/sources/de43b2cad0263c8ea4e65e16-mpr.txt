@@ -1,0 +1,10 @@
+Source: Mathlib/Algebra/Polynomial/Splits.lean, line 478 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Polynomial.splits_mul_iff_right
+Statement inspected:
+lemma splits_mul_iff_right (hf₀ : f ≠ 0) (hg : f.Splits) : (f * g).Splits ↔ g.Splits
+
+Definition inspected: Polynomial.Splits f := f ∈ Submonoid.closure ({C a | a : R} ∪ {X + C a | a : R}) (line 34). Earlier protected theorem Splits.mul (line 62) is proved by mul_mem from this submonoid closure definition, before the source equivalence.
+
+Mutation: iff_direction, direction mpr. Target asks for f.Splits → g.Splits → (f * g).Splits under the retained f ≠ 0 and IsDomain hypotheses.
+
+Submitted proof uses only mul_mem applied to the definition of Splits as submonoid membership. It does not invoke splits_mul_iff_right, splits_mul', splits_mul, or any alias of the source equivalence.

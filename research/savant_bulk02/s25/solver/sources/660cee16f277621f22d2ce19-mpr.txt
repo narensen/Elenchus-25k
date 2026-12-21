@@ -1,0 +1,11 @@
+ID: 660cee16f277621f22d2ce19-mpr
+Source: Mathlib/Algebra/Regular/Basic.lean:88 (mul_isLeftRegular_iff), source id 660cee16f277621f22d2ce19
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: iff_direction, direction mpr
+Local lookup: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/Regular/Basic.lean
+Notes: IsLeftRegular is defined in Mathlib/Algebra/Regular/Defs.lean:31 as (c * .).Injective.
+The source statement is IsLeftRegular (a*b) <-> IsLeftRegular b under ha : IsLeftRegular a; the mpr
+direction is IsLeftRegular b -> IsLeftRegular (a*b). Independent proof uses only mul_assoc and the
+two injectivity hypotheses (no source iff, no IsLeftRegular.mul), satisfying the direction rule.

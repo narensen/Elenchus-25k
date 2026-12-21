@@ -1,0 +1,32 @@
+{
+  "de256c6baf56a162459bd1f4": {
+    "path": "FormalConjectures/ErdosProblems/969.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/969.lean#L64",
+    "name": "erdos_969.variants.prime_number_theorem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "de256c6baf56a162459bd1f4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/969.lean",
+    "source_sha256": "7368d8fce934efc0a6de9db6c3fc7a8e16d726c8fe46609e2f0eef2159605206",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0035/de256c6baf56a162459bd1f4.json"
+  },
+  "f49f8d25df263edeafc871e4": {
+    "path": "FormalConjectures/ErdosProblems/969.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/969.lean#L70",
+    "name": "erdos_969.variants.evelyn_linfoot",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000036"
+    ],
+    "id": "f49f8d25df263edeafc871e4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/969.lean",
+    "source_sha256": "7368d8fce934efc0a6de9db6c3fc7a8e16d726c8fe46609e2f0eef2159605206",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0035/f49f8d25df263edeafc871e4.json"
+  }
+}

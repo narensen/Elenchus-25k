@@ -1,0 +1,16 @@
+{
+  "6f2efe65e002a42aa5b538b6": {
+    "path": "FormalConjectures/Paper/NLSCritical.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/NLSCritical.lean#L73",
+    "name": "NLS_apriori",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6f2efe65e002a42aa5b538b6",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/NLSCritical.lean",
+    "source_sha256": "5da2e0114eb3cca6aafef69163e7d73d27a45af5a798117a1781cfcba0a44afe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0970/6f2efe65e002a42aa5b538b6.json"
+  }
+}

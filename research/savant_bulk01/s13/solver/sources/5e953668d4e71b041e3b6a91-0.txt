@@ -1,0 +1,27 @@
+ID: 5e953668d4e71b041e3b6a91-0
+Source: Mathlib/NumberTheory/ModularForms/Petersson.lean:36 (manifest line 33)
+Declaration: UpperHalfPlane.petersson_continuous
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma petersson_continuous (k : ℤ) {f f' : ℍ → ℂ} (hf : Continuous f) (hf' : Continuous f') :
+    Continuous (petersson k f f')
+
+Dropped premise: hf : Continuous f
+
+Locators consulted:
+- Mathlib/NumberTheory/ModularForms/Petersson.lean:32: petersson k f f' τ = conj (f τ) * f' τ * τ.im ^ k
+- Mathlib/NumberTheory/ModularForms/Petersson.lean:36 (the theorem, by fun_prop)
+- UpperHalfPlane.im_pos : 0 < z.im
+
+Counterexample:
+k = 0, f = indicator {I} 1, f' = 1.
+- f' is continuous.
+- petersson 0 f f' is 1 at I (conj 1 * 1 * im(I)^0 = 1) and 0 at every
+  τ ≠ I, so it is discontinuous at I.
+- f itself is discontinuous at I for the same reason.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

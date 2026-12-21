@@ -1,0 +1,9 @@
+id: eebc8a2774484a6ffa540a20-1
+source_id: eebc8a2774484a6ffa540a20
+declaration: exists_maximalIdeal_pow_eq_of_principal
+source: Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean:38
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hI : I ≠ ⊥
+verdict: UNSOLVED
+reason: Dropping I ≠ ⊥ allows the zero ideal. The theorem produces a power of a maximal ideal equal to I from principality; for I = ⊥ the conclusion forces some maximal ideal to be nilpotent, which fails in e.g. a field-like principal ideal domain. Formalizing the counterexample (a CommRing at universe u_1 with a principal ideal where no maximal power equals bottom) requires the ideal/quotient API and was not completed within the item budget.

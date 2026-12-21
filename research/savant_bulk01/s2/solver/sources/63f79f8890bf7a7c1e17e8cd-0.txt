@@ -1,0 +1,17 @@
+Source notes for 63f79f8890bf7a7c1e17e8cd-0 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: private lemma Finset.aux
+  Mathlib/Combinatorics/SetFamily/Shatter.lean:113
+  signature: (h : ∀ t ∈ 𝒜, a ∉ t) (ht : 𝒜.Shatters t) : a ∉ t
+  proof: ht.exists_superset gives u ∈ 𝒜 with t ⊆ u; then a ∈ t would give a ∈ u.
+
+Definitions inspected:
+- Finset.Shatters (Shatter.lean:43): 𝒜.Shatters s := ∀ ⦃t⦄, t ⊆ s → ∃ u ∈ 𝒜, s ∩ u = t
+- Finset.shatters_of_forall_subset (Shatter.lean:59): (∀ t, t ⊆ s → t ∈ 𝒜) → 𝒜.Shatters s
+- Finset.Shatters.exists_superset (Shatter.lean:56): 𝒜.Shatters s → ∃ t ∈ 𝒜, s ⊆ t
+
+Counterexample: t = {a}, 𝒜 = t.powerset. Then every subset of t is in 𝒜, so 𝒜 shatters t
+(shatters_of_forall_subset), a ∈ t, and t ∈ 𝒜 witnesses that the dropped hypothesis
+∀ t ∈ 𝒜, a ∉ t fails. Instantiated at ULift.{u_1} Bool to preserve the universe.
+Verdict: BROKEN.

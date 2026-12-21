@@ -1,0 +1,34 @@
+{
+  "a13f698a305c317e734be4f3": {
+    "path": "FormalConjectures/Wikipedia/KomlosConjecture.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/KomlosConjecture.lean#L65",
+    "name": "komlos_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/416b6597cb193b6745748fdfef0d64342c71dae9/FormalConjectures/Wikipedia/KomlosConjecture.lean#L64"
+    ],
+    "id": "a13f698a305c317e734be4f3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/KomlosConjecture.lean",
+    "source_sha256": "5e065934ba39e80451b1ad916c49e1b14dbe465549e4f08a3ef07c4a0c6de3af",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0976/a13f698a305c317e734be4f3.json"
+  },
+  "d3a390b00e5b168e41049449": {
+    "path": "FormalConjectures/Wikipedia/KomlosConjecture.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/KomlosConjecture.lean#L89",
+    "name": "komlos_conjecture.variants.banaszczyk",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/416b6597cb193b6745748fdfef0d64342c71dae9/FormalConjectures/Wikipedia/KomlosConjecture.lean#L86"
+    ],
+    "id": "d3a390b00e5b168e41049449",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/KomlosConjecture.lean",
+    "source_sha256": "5e065934ba39e80451b1ad916c49e1b14dbe465549e4f08a3ef07c4a0c6de3af",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0976/d3a390b00e5b168e41049449.json"
+  }
+}

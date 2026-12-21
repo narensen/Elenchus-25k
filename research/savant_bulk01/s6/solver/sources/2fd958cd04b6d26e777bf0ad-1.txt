@@ -1,0 +1,4 @@
+Source: Mathlib/Algebra/Homology/HomologySequenceLemmas.lean:201, CategoryTheory.ShortComplex.ShortExact.exactAt_X₂ (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/Homology/HomologySequenceLemmas.lean
+Used: HomologicalComplex.exactAt_iff_isZero_homology (ShortComplex/HomologicalComplex.lean:710), singleObjHomologySelfIso (SingleHomology.lean:65), Splitting.shortExact (ShortComplex/Exact.lean), AsSmall.abelian / ShrinkHoms.abelian (Abelian/Transfer.lean), FGModuleRepr (Algebra/Category/FGModuleCat/EssentiallySmall.lean)
+Witness: C = ShrinkHoms (AsSmall (FGModuleRepr ℚ)) at universes u_1, v_1; S = X --id--> X --0--> 0, X = single complex on nonzero K at one index i; X₃=0 exact at i, X₂=X and X₁=X not exact at i (H_i(X) ≅ K ≠ 0).

@@ -1,0 +1,16 @@
+{
+  "b98d5d92b78a69852c4177a7": {
+    "path": "FormalConjectures/Wikipedia/ModularityConjecture.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ModularityConjecture.lean#L92",
+    "name": "modularity_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b98d5d92b78a69852c4177a7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ModularityConjecture.lean",
+    "source_sha256": "e700d4f0899a4c82e8983ec2424653c43ea03f224a8063bb72aaf2fa52bd0d39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0977/b98d5d92b78a69852c4177a7.json"
+  }
+}

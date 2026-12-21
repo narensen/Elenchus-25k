@@ -1,0 +1,30 @@
+{
+  "ecb34f3c5985ceceb3c4a77f": {
+    "path": "FormalConjectures/ErdosProblems/149.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/149.lean#L63",
+    "name": "erdos_149.variants.hjk22",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ecb34f3c5985ceceb3c4a77f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/149.lean",
+    "source_sha256": "6f8393354fd7b2afb38b11f7e83ace1555038abb584cce67c21399407722249b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1405/ecb34f3c5985ceceb3c4a77f.json"
+  },
+  "f974ef7fbeb422b688f29492": {
+    "path": "FormalConjectures/ErdosProblems/149.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/149.lean#L73",
+    "name": "erdos_149.variants.max_degree_le_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f974ef7fbeb422b688f29492",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/149.lean",
+    "source_sha256": "6f8393354fd7b2afb38b11f7e83ace1555038abb584cce67c21399407722249b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1405/f974ef7fbeb422b688f29492.json"
+  }
+}

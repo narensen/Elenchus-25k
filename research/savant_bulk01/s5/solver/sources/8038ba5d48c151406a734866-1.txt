@@ -1,0 +1,8 @@
+ID: 8038ba5d48c151406a734866-1
+Source: Mathlib/MeasureTheory/Constructions/Pi.lean:262 (MeasureTheory.Measure.pi_eq_generateFrom)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h2C : ∀ i, IsPiSystem (C i)
+Verdict: UNSOLVED
+Reason: The dropped hypothesis (each C i is a pi-system) is what makes a generating family determine a measure via Dynkin's theorem. Refuting it needs an explicit pair of finite measures agreeing on a non-pi-system C but differing elsewhere, with FiniteSpanningSetsIn witnesses for the base measures; that construction was not completed within the item budget.

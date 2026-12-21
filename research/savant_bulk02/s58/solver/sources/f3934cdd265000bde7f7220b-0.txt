@@ -1,0 +1,16 @@
+ID: f3934cdd265000bde7f7220b-0
+Source: Mathlib/Tactic/Linarith/Preprocessing.lean line 205 (pinned Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Mathlib.Tactic.Linarith.without_one_mul
+Signature: theorem without_one_mul {M : Type*} [MulOneClass M] {a b : M} (h : 1 * a = b) : a = b
+Deleted hypothesis: h : 1 * a = b
+
+Diagnosis: in a MulOneClass, one_mul gives 1 * a = a, so the deleted hypothesis is
+exactly a = b. Without it a and b are unrelated and the mutation claims every
+pair of elements of every MulOneClass is equal, which fails in any nontrivial
+monoid. Witness: M = ULift ℕ with multiplication, a = 0, b = 1. Then a ≠ b and
+1 * a = 0 ≠ 1 = b.
+
+Checks: file /tmp/opencode/s58/t3.lean compiled under
+`flock /tmp/elen-lean-2 lake env lean` in ~/ElenchusPilot (Lean 4.37.1, Mathlib
+58f6e1ab). theorem claim : ¬ target; theorem joint : ∃ M MulOneClass M a b,
+a ≠ b ∧ 1 * a ≠ b.

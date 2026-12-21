@@ -1,0 +1,14 @@
+Source locators for 7a5d4984d799e17cddd2c205-1
+==============================================
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1
+- Mathlib/Tactic/Hessenberg/Charpoly.lean:409  theorem hessP_eq_charpoly {H : Array R} (hsize : H.size = n*n) (hH : (ofArray H hsize).IsUpperHessenberg) (k : Nat) (hk : k <= n) : hessP n H k = ((ofArray H hsize).leadingBlock hk).charpoly  (mutated declaration; the manifest declaration is the private name _private.Mathlib.Tactic.Hessenberg.Charpoly.0.Mathlib.Tactic.Hessenberg.hessP_eq_charpoly)
+- Mathlib/Tactic/Hessenberg/Charpoly.lean:123  noncomputable def hessP
+- Mathlib/Tactic/Hessenberg/Charpoly.lean:139  hessP_succ, :136 hessP_zero
+- Mathlib/Tactic/Hessenberg/Charpoly.lean:255  def Matrix.leadingBlock M h := M.submatrix (Fin.castLE h) (Fin.castLE h)  (source definition; not resolvable from the installed olean environment, hence the submatrix form in explicit_target)
+- Mathlib/Tactic/Hessenberg/Charpoly.lean:395  charpoly_isUpperHessenberg (Laplace expansion)
+- Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean:39  Matrix.IsUpperHessenberg
+- Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean:145  Matrix.charpoly := (charmatrix M).det
+- Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean  Matrix.det_fin_three
+Counterexample: R = ULift u Q, n = 3, H = row-major [0,0,1, 0,0,0, 1,0,0], k = 3.
+hessP 3 H 3 = X^3 while the leading 3x3 block charpoly is X^3 - X; the (2,0) entry is non-zero,
+so IsUpperHessenberg fails.

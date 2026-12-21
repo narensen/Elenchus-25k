@@ -1,0 +1,30 @@
+Source locators for 51177ad24fe5005685e0ccd9-mp
+=================================================
+Pinned project: ~/ElenchusPilot, toolchain leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source revision in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Primary declaration (iff_direction, mp):
+- Mathlib/Analysis/Calculus/ContDiff/Deriv.lean:33
+  contDiffOn_succ_iff_derivWithin (hs : UniqueDiffOn 𝕜 s) :
+    ContDiffOn 𝕜 (n + 1) f s ↔
+      DifferentiableOn 𝕜 f s ∧ (n = ω → AnalyticOn 𝕜 f s) ∧ ContDiffOn 𝕜 n (derivWithin f s) s
+
+Proof dependency provenance (all UPSTREAM of the source, none derived from it):
+- Mathlib/Analysis/Calculus/ContDiff/Defs.lean:849
+  contDiffOn_succ_iff_fderivWithin (hs : UniqueDiffOn 𝕜 s) :
+    ContDiffOn 𝕜 (n + 1) f s ↔
+      DifferentiableOn 𝕜 f s ∧ (n = ω → AnalyticOn 𝕜 f s) ∧
+      ContDiffOn 𝕜 n (fderivWithin 𝕜 f s) s
+  Used only in its forward direction. Defs.lean is imported by Deriv.lean, so this
+  cannot depend on the source equivalence.
+- Mathlib/Analysis/Calculus/ContDiff/Basic.lean:322
+  ContinuousLinearEquiv.comp_contDiffOn_iff (e : F ≃L[𝕜] G) :
+    ContDiffOn 𝕜 n (e ∘ f) s ↔ ContDiffOn 𝕜 n f s
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:254
+  fderivWithin_derivWithin : (fderivWithin 𝕜 f s x : 𝕜 → F) 1 = derivWithin f s x
+- ContinuousLinearMap.toSpanSingletonCLE : F ≃L[𝕜] (𝕜 →L[𝕜] F).
+
+The proof does not invoke contDiffOn_succ_iff_derivWithin, ContDiffOn.derivWithin,
+contDiffOn_one_iff_derivWithin, contDiffOn_infty_iff_derivWithin, or any
+restatement of the source equivalence.

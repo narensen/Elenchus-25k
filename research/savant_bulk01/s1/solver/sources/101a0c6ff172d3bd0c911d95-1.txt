@@ -1,0 +1,8 @@
+Source: Mathlib/RingTheory/HopfAlgebra/Convolution.lean:242
+Declaration: HopfAlgebra.id_convMul_eq_one_of_adjoin_eq_top
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: ∀ x ∈ X, μ (lTensor A 𝑺 (δ x)) = η[R] (ε x)
+
+Disposition: UNSOLVED. Not solved within the item budget: the convolution algebra identity needs substantial bialgebra setup.

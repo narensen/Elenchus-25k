@@ -1,0 +1,13 @@
+ID: c122e54d23f61dbbf652c814-1
+source: Mathlib/LinearAlgebra/Basis/Exact.lean:55 (top_le_span_of_aux)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+dropped: ['hslzero', '∀ i, s (v (.inl i)) = 0']
+
+Inspected definitions (installed revision):
+- Mathlib/LinearAlgebra/Basis/Exact.lean:55 top_le_span_of_aux, and the surrounding
+  LinearIndependent.linearIndependent_of_exact_of_retraction (:42), Submodule.top_le_span_of_exact_of_retraction
+- Mathlib/Algebra/Exact/Basic.lean: Function.Exact.inl_snd / inr_fst (Prod section)
+Reason: hslzero is used to kill the inl part of s (∑ over v) so that linear independence of s ∘ v ∘ inr
+forces the inr coefficients to vanish. Without it the inr coefficients can cancel the inl ones.
+Concrete counterexample over ℤ verified in solver/attempts/c122e54d23f61dbbf652c814-1.lean.

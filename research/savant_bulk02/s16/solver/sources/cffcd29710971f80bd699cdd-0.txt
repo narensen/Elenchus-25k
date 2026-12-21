@@ -1,0 +1,23 @@
+ID: cffcd29710971f80bd699cdd-0
+Declaration: Fin.Ico_add_one_eq_Icc (Mathlib.Order.Interval.Finset.Fin)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Order/Interval/Finset/Fin.lean
+Manifest source line: 952
+Installed line: 955
+Signature (installed): lemma Ico_add_one_eq_Icc {n : ℕ} {a b : Fin n} (hb : b + 1 < n) :
+  haveI := a.neZero
+  Ico a (b + 1) = Icc a b
+Dropped premise: hb : b + 1 < n (displayed in the elaborated source as ↑b + 1 < n)
+Target: ∀ {n : ℕ} {a b : Fin n}, Finset.Ico a (b + 1) = Finset.Icc a b
+Explicit target: ∀ {n : ℕ} {a b : Fin n}, haveI := a.neZero; Finset.Ico a (b + 1) = Finset.Icc a b
+
+Locators / notes:
+- #print shows the elaborated type uses the Fin addition `b + 1` with the OfNat instance
+  `@Fin.instOfNat n (@Fin.neZero n a) 1`, i.e. the `NeZero n` instance comes from the local
+  `haveI := a.neZero` in the source conclusion, and hb is the Nat inequality `↑b + 1 < n`.
+- Without hb the statement no longer elaborates with a bare numeral (NeZero n is unavailable);
+  the explicit target restores the local instance with `haveI := a.neZero`, exactly mirroring
+  the source conclusion and not restoring hb.
+- Counterexample: n = 1, a = b = 0. In Fin 1, b + 1 = 0, Ico 0 0 = ∅, Icc 0 0 = {0}.
+  The removed premise fails: ↑0 + 1 < 1 is false. Joint statement records the same witness.

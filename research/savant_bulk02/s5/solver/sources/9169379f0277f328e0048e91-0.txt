@@ -1,0 +1,34 @@
+ID: 9169379f0277f328e0048e91-0
+Source: isMIntegralCurve_const
+File: Mathlib/Geometry/Manifold/IntegralCurve/Transform.lean, line 153 (installed);
+      manifest records source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 at line 150.
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4,
+toolchain leanprover/lean4:v4.37.1)
+Local name: isMIntegralCurve_const
+
+Relevant definitions inspected in the installed snapshot:
+- IsMIntegralCurve (Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean:81): for all t,
+  `HasMFDerivAt γ t ((1 : ℝ →L[ℝ] ℝ).smulRight (v (γ t)))`.
+- hasMFDerivAt_const (Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean:177):
+  the constant map has derivative 0.
+- hasMFDerivAt_unique (Mathlib/Geometry/Manifold/MFDeriv/Basic.lean:583):
+  two manifold derivatives of the same map at the same point are equal.
+- ContinuousLinearMap.smulRight_one_eq_toSpanSingleton and
+  ContinuousLinearMap.toSpanSingleton_apply: evaluate the derivative at 1.
+- ModelWithCorners.ofTargetUniv (Mathlib/Geometry/Manifold/IsManifold/Basic.lean:192),
+  Homeomorph.chartedSpace (Mathlib/Geometry/Manifold/ChartedSpace.lean:613),
+  ChartedSpace.chartedSpaceSelf (:346), Homeomorph.ulift
+  (Mathlib/Topology/Homeomorph/Lemmas.lean:278).
+
+Verdict: BROKEN (premise deletion of `h : v x = 0`).
+Counterexample at arbitrary universes u_1 u_2 u_3: E = ULift.{u_1} ℝ, H = ULift.{u_2} ℝ,
+M = ULift.{u_3} ℝ; I is built from a homeomorphism H ≃ E (ofTargetUniv), the ChartedSpace
+structure on M is transported from the self charted space of H, v is the constant field
+ULift.up 1, and x = ULift.up 0. Then v x ≠ 0. If the constant curve at x were an integral
+curve, uniqueness of the derivative at 0 would force (1).smulRight (v x) = 0, hence v x = 0,
+a contradiction. So the conclusion fails while all retained premises hold and the deleted
+premise v x = 0 fails.
+
+Local check: claim is the negation of the kept-premise target; joint exhibits the same
+witness data with `v x ≠ 0 ∧ ¬ IsMIntegralCurve (fun _ => x) v`.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

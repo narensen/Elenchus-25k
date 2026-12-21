@@ -1,0 +1,11 @@
+ID f2c8ada5bbcea32773079720-1
+Source CategoryTheory.ObjectProperty.prop_of_isColimit
+Path Mathlib/CategoryTheory/ObjectProperty/ColimitsOfShape.lean:226 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hF : ∀ j, P (F.obj j).
+Inspected IsClosedUnderColimitsOfShape.colimitsOfShape_le and the instance
+[Nonempty J] : IsClosedUnderColimitsOfShape (⊥ : ObjectProperty C) J.
+Local counterexample (universe-generic): C and J are universe-lifted one-object
+categories with subsingleton endomorphism types, P = ⊥, F the constant diagram at
+the unique object, c the identity cocone (a colimit since all homs are subsingletons).
+The closure instance holds vacuously for nonempty J, but P c.pt is false.

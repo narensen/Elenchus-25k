@@ -1,0 +1,18 @@
+{
+  "3626b42352007817be0dfdc4": {
+    "path": "FormalConjectures/Mathoverflow/1973.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/1973.lean#L48",
+    "name": "mathoverflow_1973",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/HopfProblem/blob/9ac8a456b526527837d7082ff775213ca8bc9809/Solution.lean"
+    ],
+    "id": "3626b42352007817be0dfdc4",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/1973.lean",
+    "source_sha256": "f9fccb4c14b627ce1f682930644ff283c3568237e0dfd8856e79d9625838929c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0698/3626b42352007817be0dfdc4.json"
+  }
+}

@@ -1,0 +1,34 @@
+ID: 5a761690bca06f62bd3f6db8-0
+Mutation: premise deletion, drop ["hp", "x < p.val ∧ p.val < y"]
+Source declaration: Icc_isInteriorPoint_interior
+Source locator: Mathlib/Geometry/Manifold/Instances/Real.lean:526 (checked out in ~/ElenchusPilot/.lake/packages/mathlib)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Domain: Geometry
+Verdict: BROKEN (counterexample at the left endpoint, joint certificate included)
+
+Relevant definitions and lemmas inspected at the installed revision:
+- ModelWithCorners.IsInteriorPoint: Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.lean:100
+  (x is interior iff extChartAt I x x ∈ interior (range I)).
+- ModelWithCorners.IsBoundaryPoint: same file line 105.
+- ModelWithCorners.isBoundaryPoint_iff_not_isInteriorPoint: same file line 152.
+- interior_range_modelWithCornersEuclideanHalfSpace: Mathlib/Geometry/Manifold/Instances/Real.lean
+  (interior of the half-space model is the points with positive first coordinate).
+- Icc_isBoundaryPoint_bot: Mathlib/Geometry/Manifold/Instances/Real.lean:507.
+- Icc_isBoundaryPoint_top: Mathlib/Geometry/Manifold/Instances/Real.lean:513.
+- Icc_chartedSpaceChartAt_of_le_top / IccLeftChart_extend_interior_pos: used in the source proof.
+- boundary_Icc: Mathlib/Geometry/Manifold/Instances/Real.lean (~535), boundary = {bottom, top}.
+- ChartedSpace (EuclideanHalfSpace 1) (Icc x y) requires Fact (x < y), which is retained.
+
+Counterexample:
+- x = 0, y = 1, p = bottom : Set.Icc (0:ℝ) 1 (so p.val = 0), Fact (0 < 1) holds.
+- Icc_isBoundaryPoint_bot gives IsBoundaryPoint p, hence not IsInteriorPoint p.
+- The deleted hp is false because 0 < 0 fails.
+- The joint theorem states this existentially: exists x y (Fact (x<y)) p, not IsInteriorPoint p and not hp.
+
+Local verification:
+- `flock /tmp/elen-lean-2 lake env lean /tmp/opencode/s14/id4.lean` compiled with zero errors
+  (only linter warnings about the named hxy binder).
+- Replay and standalone prompt checks run on a one-row temp shard copy; see replay.jsonl and
+  prompts_checked.jsonl in /tmp/opencode/s14/pshard4.

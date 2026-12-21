@@ -1,0 +1,16 @@
+id: 703f0dcd92e95f0dca579a7c-1
+source: Mathlib/CategoryTheory/Limits/Indization/Products.lean:32
+declaration: CategoryTheory.Limits.isIndObject_pi
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- IsIndObject structure: Mathlib/CategoryTheory/Limits/Indization/IndObject.lean:135 (Nonempty presentation)
+- IndObjectPresentation: same file (filtered index category, colimit of yoneda along F)
+- isIndObject_yoneda: IndObject.lean:146
+- isIndObject_pi: Products.lean:32
+mutation: multiple (premise deletion), dropped hf : ∀ a, IsIndObject (f a)
+disposition: UNSOLVED. Retained h only presents products of representables; the original proof needs
+  each factor's presentation. Candidate counterexample C = PUnit, alpha = PUnit, f = constant empty
+  presheaf (a filtered index category is nonempty, so a colimit of singletons cannot be empty), but no
+  complete Lean counterexample or proof within budget.

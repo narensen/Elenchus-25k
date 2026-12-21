@@ -1,0 +1,29 @@
+ID: df9b20c581134d476ea4c233-mp
+Declaration: Matrix.nnNorm_lt_iff (Mathlib.Analysis.Matrix.Normed)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Analysis/Matrix/Normed.lean
+Manifest source line: 115
+Installed line: 118
+Signature (installed): theorem nnNorm_lt_iff {r : ℝ≥0} (hr : 0 < r) {A : Matrix m n α} :
+  ‖A‖₊ < r ↔ ∀ i j, ‖A i j‖₊ < r
+Mutation: iff_direction, direction mp
+Target: ∀ {m : Type u_3} {n : Type u_4} {α : Type u_5} [inst : Fintype m] [inst_1 : Fintype n]
+  [inst_2 : SeminormedAddCommGroup α] {r : NNReal},
+  0 < r → ∀ {A : Matrix m n α}, ‖A‖₊ < r → ∀ (i : m) (j : n), ‖A i j‖₊ < r
+Explicit target: ∀ {m : Type u_3} {n : Type u_4} {α : Type u_5} [inst : Fintype m] [inst_1 : Fintype n]
+  [inst_2 : SeminormedAddCommGroup α] {r : NNReal},
+  0 < r → ∀ {A : Matrix m n α},
+    letI : SeminormedAddCommGroup (Matrix m n α) := Matrix.seminormedAddCommGroup
+    ‖A‖₊ < r → ∀ (i : m) (j : n), ‖A i j‖₊ < r
+
+Locators / notes:
+- Read the installed declaration at Mathlib/Analysis/Matrix/Normed.lean:118. Its proof is
+  `simp_rw [nnNorm_def, pi_nnNorm_lt_iff hr]`, and the entrywise bound is
+  `Matrix.nnNorm_apply_le_nnNorm (A) : ‖A i j‖₊ ≤ ‖A‖₊` at line 129.
+- The matrix norm is not a global instance: the file uses
+  `attribute [local instance] Matrix.seminormedAddCommGroup` (elementwise sup norm). A bare
+  `‖A‖₊` therefore does not elaborate standalone (typeclass search does not unfold `Matrix`);
+  the explicit target exposes the same instance with `letI : SeminormedAddCommGroup ...`.
+- The mp direction needs neither hr nor the converse: ‖A i j‖₊ ≤ ‖A‖₊ < r.
+- Universes preserved: m : Type u_3, n : Type u_4, α : Type u_5 exactly as in the target.

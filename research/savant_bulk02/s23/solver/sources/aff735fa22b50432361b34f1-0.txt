@@ -1,0 +1,19 @@
+Source locators for aff735fa22b50432361b34f1-0 (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+- Mathlib/Logic/Equiv/Prod.lean:338
+  def Equiv.Perm.prodExtendRight (a : α₁) (e : Perm β₁) : Perm (α₁ × β₁) where
+    toFun ab := if ab.fst = a then (a, e ab.snd) else ab
+
+- Mathlib/Logic/Equiv/Prod.lean:345
+  @[simp] theorem prodExtendRight_apply_eq (b : β₁) : prodExtendRight a e (a, b) = (a, e b)
+
+- Mathlib/Logic/Equiv/Prod.lean:348
+  theorem prodExtendRight_apply_ne {a a' : α₁} (h : a' ≠ a) (b : β₁) :
+    prodExtendRight a e (a', b) = (a', b)
+  (source statement; the manifest deletes h : a' ≠ a)
+
+- Mathlib/Logic/Equiv/Prod.lean:352
+  theorem eq_of_prodExtendRight_ne ... (h : prodExtendRight a e (a', b) ≠ (a', b)) : a' = a
+
+- Mathlib/Logic/Equiv/Basic.lean:648
+  theorem Equiv.swap_apply_left (a b : α) : swap a b a = b

@@ -1,0 +1,11 @@
+id: 8469d8b7e7a2727f92c5edcc-0
+source_id: 8469d8b7e7a2727f92c5edcc
+declaration: LiouvilleWith.frequently_lt_rpow_neg
+path: Mathlib/NumberTheory/Transcendental/Liouville/LiouvilleWith.lean
+line: 97
+local_name: frequently_lt_rpow_neg
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/NumberTheory/Transcendental/Liouville/LiouvilleWith.lean:97 (frequently_lt_rpow_neg)
+notes: Pinned LiouvilleWith source checked: exists_pos and frequently_lt_rpow_neg prove the theorem assuming LiouvilleWith p x. Counterexample x=0 rational, p=2, q=1 makes inequality force m=0 while m/n!=0 is required; LiouvilleWith implies irrationality for p>1.

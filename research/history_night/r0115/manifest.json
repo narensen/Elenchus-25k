@@ -1,0 +1,18 @@
+{
+  "30d163f47521168000924c74": {
+    "path": "FormalConjectures/Paper/StrongSensitivityConjecture.lean",
+    "line": 111,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/StrongSensitivityConjecture.lean#L111",
+    "name": "strong_sensitivity_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Sensitivity/Separation.lean#L12"
+    ],
+    "id": "30d163f47521168000924c74",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/StrongSensitivityConjecture.lean",
+    "source_sha256": "8e7f1551b1f188f332dfed5d62745c1678fcabfb247fcbbfd01aef4c6b72711e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0115/30d163f47521168000924c74.json"
+  }
+}

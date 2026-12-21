@@ -1,0 +1,27 @@
+ID: 3f95e65d7c37710c8b73d2da-1
+Source: Mathlib.Topology.MetricSpace.one_le_thickenedIndicator_apply
+File: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean, line 204
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: one_le_thickenedIndicator_apply
+
+Statement (with both hypotheses):
+lemma one_le_thickenedIndicator_apply (X : Type _) [PseudoEMetricSpace X]
+    {δ : ℝ} (δ_pos : 0 < δ) {F : Set X} {x : X} (hxF : x ∈ F) :
+    1 ≤ thickenedIndicator δ_pos F x
+
+Relevant definitions and lemmas inspected (same file):
+- def thickenedIndicatorAux (δ : ℝ) (E : Set α) : α → ℝ≥0∞ :=
+    fun x => (1 : ℝ≥0∞) - infEDist x E / ENNReal.ofReal δ
+- def thickenedIndicator {δ : ℝ} (δ_pos : 0 < δ) (E : Set α) : α →ᵇ ℝ≥0 with
+    toFun := fun x => (thickenedIndicatorAux δ E x).toNNReal
+- theorem thickenedIndicator_le_one (δ_pos : 0 < δ) (E : Set α) (x : α) :
+    thickenedIndicator δ_pos E x ≤ 1
+- theorem thickenedIndicator_zero {δ : ℝ} (δ_pos : 0 < δ) (E : Set α) {x : α}
+    (x_out : x ∉ thickening δ E) : thickenedIndicator δ_pos E x = 0
+- lemma one_le_thickenedIndicator_apply' ... (hxF : x ∈ closure F) : 1 ≤ thickenedIndicator δ_pos F x
+  and the target lemma derives it from subset_closure hxF.
+
+Counterexample used in the draft (works at any universe via ULift):
+X = ULift ℝ, δ = 1, δ_pos : 0 < 1, F = ∅, x = ⟨0⟩.
+- deleted premise fails: ⟨0⟩ ∉ ∅.
+- conclusion fails: thickening 1 ∅ = ∅, so thickenedIndicator 1 ∅ ⟨0⟩ = 0, and 1 ≤ 0 is false.

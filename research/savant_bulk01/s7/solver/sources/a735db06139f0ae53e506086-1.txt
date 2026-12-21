@@ -1,0 +1,6 @@
+ID: a735db06139f0ae53e506086-1
+Declaration: InnerProductSpace.Core.topology_eq
+Source: Mathlib/Analysis/InnerProductSpace/Defs.lean:513 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h' : IsVonNBounded 𝕜 {v : F | re (cd.inner v v) < 1}
+Verdict: UNSOLVED
+Reason: Mutation drops h' : IsVonNBounded 𝕜 {v | re (inner v v) < 1} from topology_eq. Without boundedness the topology need not be the norm topology, but a concrete InnerProductSpace.Core counterexample with a different topology was not constructed within budget.

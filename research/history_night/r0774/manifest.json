@@ -1,0 +1,63 @@
+{
+  "961e2864e14a89932a9b0c87": {
+    "path": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "line": 40,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L40",
+    "name": "irrational_five",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a14b09f420e81b662b9b3e18d0b9b7ccefbdbeef/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L38",
+      "https://github.com/mo271/Zeta5/blob/2c80b320d06b4395605edbd413649d19094507af/Apery/Main.lean#L26"
+    ],
+    "id": "961e2864e14a89932a9b0c87",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "source_sha256": "352059cb0d2814258280382e5ca5f38d62dba6228eb7cf4d79554778d1319bfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0774/961e2864e14a89932a9b0c87.json"
+  },
+  "0d62145d436eae1d88910321": {
+    "path": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L81",
+    "name": "irrational_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0d62145d436eae1d88910321",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "source_sha256": "352059cb0d2814258280382e5ca5f38d62dba6228eb7cf4d79554778d1319bfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0774/0d62145d436eae1d88910321.json"
+  },
+  "4935b8117a74417701013607": {
+    "path": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L90",
+    "name": "infinite_irrational_at_odd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000056"
+    ],
+    "id": "4935b8117a74417701013607",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "source_sha256": "352059cb0d2814258280382e5ca5f38d62dba6228eb7cf4d79554778d1319bfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0774/4935b8117a74417701013607.json"
+  },
+  "ba2e462df55659a664926802": {
+    "path": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L101",
+    "name": "exists_irrational_of_five_seven_nine_eleven",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ba2e462df55659a664926802",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RiemannZetaValues.lean",
+    "source_sha256": "352059cb0d2814258280382e5ca5f38d62dba6228eb7cf4d79554778d1319bfb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0774/ba2e462df55659a664926802.json"
+  }
+}

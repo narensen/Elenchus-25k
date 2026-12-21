@@ -1,0 +1,14 @@
+ID: 4c5a94326f3b09f9319231d5-mpr
+Kind: iff_direction (mpr)
+Source: Mathlib/Topology/MetricSpace/Pseudo/Pi.lean:80  lemma dist_pi_le_iff {f g : ∀ b, X b} {r : ℝ} (hr : 0 ≤ r) :
+    dist f g ≤ r ↔ ∀ b, dist (f b) (g b) ≤ r
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+
+Locators used:
+- Mathlib/Topology/MetricSpace/Pseudo/Pi.lean:38 instance pseudoMetricSpacePi : PseudoMetricSpace (∀ b, X b)
+- Mathlib/Topology/MetricSpace/Pseudo/Pi.lean:59 lemma dist_pi_def (f g : ∀ b, X b) : dist f g = (sup univ fun b => nnDist (f b) (g b) : ℝ≥0)
+- Mathlib/Topology/MetricSpace/Pseudo/Pi.lean:63 lemma nnDist_pi_le_iff {f g : ∀ b, X b} {r : ℝ≥0} : nnDist f g ≤ r ↔ ∀ b, nnDist (f b) (g b) ≤ r
+- Mathlib/Topology/MetricSpace/Pseudo/Pi.lean:80 the source equivalence
+
+Notes: The mpr direction is proved from the defining formula of the product distance, dist_pi_def, which expresses it as a Finset sup of the coordinate nnDistances. The nonnegativity of r is used only to lift r to ℝ≥0. Finset.sup_le then turns the coordinate bounds into the bound on the sup. The source equivalence dist_pi_le_iff is never invoked; only the definitional formula and the sup universal property are used.

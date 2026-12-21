@@ -1,0 +1,9 @@
+ID 3559d9cdfe09d60463d82d5c-1
+Source trans_trichotomous_right
+Path Mathlib/Order/ (declaration in pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₂ : ¬r c b.
+Inspected Std.Trichotomous and IsTrans.
+Local counterexample (α pinned to Type because α : Sort u includes Prop at u = 0, where the
+statement is trivial): α = ℕ, r = (·<·), a = 0, b = 1, c = 0. r a b holds; r a c fails;
+¬r c b fails.

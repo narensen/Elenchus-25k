@@ -1,0 +1,12 @@
+ID: f4812fdc4c0bb6123bd651cb-1
+Source: Mathlib/Combinatorics/Additive/SubsetSum.lean:73
+Declaration: Finset.card_add_card_subsetSum_lt_card_subsetSum_insert_max
+Repository: leanprover-community/mathlib4 (https://github.com/leanprover-community/mathlib4)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Checked against: local pinned Mathlib copy in ~/ElenchusPilot/.lake/packages/mathlib
+Definitions inspected: Finset.subsetSum (same file, line 39: A.powerset.image fun B => B.sum id);
+  mem_subsetSum_iff; subsetSum_erase_zero; vadd_finset_subsetSum_subset_subsetSum_insert.
+Drop checked: hAa : ∀ x ∈ A, x < a (used in the proof only to separate insert 0 A from a +ᵥ A.subsetSum).
+Counterexample checked locally with Lean 4.37.1: A = {1}, a = 1 in M = ℕ;
+  {1}.subsetSum = {0,1}, (insert 1 {1}).subsetSum = {0,1}, so 1 + 2 < 2 is false.

@@ -1,0 +1,10 @@
+id: ed90b336170260aedc34b966-2
+declaration: MeasureTheory.locallyIntegrable_of_norm_le_rpow
+source: Mathlib/Analysis/SpecialFunctions/Pow/Integral.lean:139
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h_decay', '∀ᵐ x ∂μ, ‖f x‖ ≤ C * ‖x‖ ^ (-α)']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping the pointwise power bound: no singular-function counterexample for local integrability was completed within budget.

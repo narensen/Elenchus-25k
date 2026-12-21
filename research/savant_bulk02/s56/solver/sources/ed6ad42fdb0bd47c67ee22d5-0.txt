@@ -1,0 +1,12 @@
+ID: ed6ad42fdb0bd47c67ee22d5-0
+Source: Mathlib/Analysis/Normed/Affine/Convex.lean, line 49 (revision 3b556f8), local name exists_mem_interior_convexHull_affineBasis
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (same declaration, section NormedAddCommGroup)
+Scope: premise deletion of hs : s ∈ 𝓝 x. Verdict: BROKEN.
+Counterexample: E = ULift ℝ (to inhabit the universe binder u_1), s = ∅, x = 0.
+  Fin (finrank ℝ E + 1) is inhabited by ⟨0, Nat.succ_pos _⟩, so b ⟨0, _⟩ ∈ range b ⊆ convexHull ℝ (range b)
+  (subset_convexHull), and convexHull ℝ (range b) ⊆ ∅ would give b ⟨0, _⟩ ∈ ∅, contradiction.
+  The deleted premise fails too: ∅ ∉ 𝓝 x since x ∉ ∅ while mem_of_mem_nhds would give x ∈ ∅.
+Retained assumptions: the four typeclass binders only (no explicit hypotheses remain).
+Facts used: subset_convexHull, Set.mem_range_self, Set.mem_range_self nonemptiness via Fin index, mem_of_mem_nhds.
+Independent compile: yes, code file compiled with Lean 4.37.1 + Mathlib 58f6e1ab; #print axioms claim/joint only
+  propext, Classical.choice, Quot.sound.

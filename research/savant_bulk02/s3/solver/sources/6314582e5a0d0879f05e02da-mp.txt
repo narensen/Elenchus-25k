@@ -1,0 +1,26 @@
+ID: 6314582e5a0d0879f05e02da-mp
+Source: Orientation.map_eq_neg_iff_det_neg
+File: Mathlib/LinearAlgebra/Orientation.lean, line 394
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Orientation.map_eq_neg_iff_det_neg
+Mutation: iff_direction, direction mp (reverse-orientation implies negative determinant)
+
+Relevant definitions inspected:
+- Orientation (Mathlib/LinearAlgebra/Orientation.lean): a Module.Ray of alternating top maps, with ι indexing the arguments.
+- Orientation.map (Orientation.lean:~140) and map_eq_det_inv_smul (Orientation.lean:379).
+- Orientation.ne_iff_eq_neg (Orientation.lean:366): x₁ ≠ x₂ ↔ x₁ = -x₂ under [FiniteDimensional R M].
+- Orientation.map_eq_iff_det_pos (Orientation.lean:383): map ι f x = x ↔ 0 < LinearMap.det (f : M →ₗ[R] M).
+- Module.Ray.ne_neg_self (Mathlib/LinearAlgebra/Module/Ray.lean): x ≠ -x for a ray.
+- LinearEquiv.coe_det (Mathlib/LinearAlgebra/Determinant.lean:438): (LinearEquiv.det f : R) = LinearMap.det (f : M →ₗ[R] M).
+- Units.ne_zero: a unit coerced into a monoid with zero is nonzero.
+
+Independent proof strategy (no use of the source iff):
+- From map ι f x = -x and Module.Ray.ne_neg_self x deduce map ι f x ≠ x.
+- Contrapositive of map_eq_iff_det_pos gives ¬ 0 < det f, hence det f ≤ 0.
+- f is a linear equivalence, so LinearEquiv.det f is a unit and det f ≠ 0.
+- det f ≤ 0 and det f ≠ 0 give det f < 0.
+
+Dependency audit: map_eq_iff_det_pos and ne_iff_eq_neg appear earlier in the file than the
+source iff and do not reference it; the proof uses neither the source iff nor its aliases.
+Local check: claim compiles with universe parameters u_1 u_2 u_3 preserved; #print axioms
+reports only propext, Classical.choice, Quot.sound.

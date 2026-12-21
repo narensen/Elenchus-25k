@@ -1,0 +1,26 @@
+source: Mathlib/LinearAlgebra/Contraction.lean:226 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+declaration: dualTensorHom_finsupp_bijective
+mutation: delete hypothesis fin : Finite ι ∨ Module.Finite R M
+notes:
+- Inspected definitions in Mathlib/LinearAlgebra/Contraction.lean: dualTensorHom R M N is the
+  linear map Dual R M ⊗[R] N →ₗ (M →ₗ[R] N) sending f ⊗ₜ n to m ↦ f m • n
+  (dualTensorHom_apply), and dualTensorHom_finsupp identifies
+  dualTensorHom R M (ι →₀ N) with
+    finsuppLinearMap R ∘ Finsupp.mapRange.linearMap (dualTensorHom R M N) ∘ finsuppRight.
+- finsuppLinearMap lives in Mathlib/RingTheory/Finiteness/Finsupp.lean; its coordinate formula
+  is (finsuppLinearMap S φ) m i = φ i m, it is always injective, and it is bijective when
+  Finite ι (finsuppLinearMap_bijective_of_finite) or Module.Finite R M
+  (finsuppLinearMap_bijective_of_moduleFinite).
+- Counterexample in the exact universes: R = ULift.{u_2} ℚ, N = ULift.{u_4} ℚ,
+  ι = ULift.{u_1} ℕ, M = Shrink.{u_3, max u_1 u_4} (ι →₀ N). The retained hypothesis holds by
+  dualTensorHom_bijective_of_finite_projective_right (N is finite projective over the field R,
+  using Module.Finite.of_surjective through LinearMap.toSpanSingleton). The conclusion fails:
+  a preimage ψ of the linear equivalence e : M ≃ₗ ι →₀ N under finsuppLinearMap would satisfy
+  ψ i (e.symm (single i 1)) = 1 for every i, so ψ i ≠ 0 for all i, contradicting
+  Infinite.exists_notMem_finset ψ.support.
+- Joint witness at Type 0: R = ℚ, N = ℚ, ι = ℕ, M = ℕ →₀ ℚ, with the identity as the
+  non-attained target map. Here Finite ℕ fails and Module.Finite ℚ (ℕ →₀ ℚ) fails by
+  Module.not_finite_of_infinite_basis (Finsupp.basisSingleOne).
+- Supporting declarations: dualTensorHom_self_right, TensorProduct.rid,
+  Finsupp.mapRange_bijective, TensorProduct.finsuppRight, Finsupp.mem_support_iff,
+  Infinite.exists_notMem_finset, Module.not_finite_of_infinite_basis.

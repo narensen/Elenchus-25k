@@ -1,0 +1,44 @@
+{
+  "d47e6d92126b1020b913d44d": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean#L70",
+    "name": "adamczewski_faverjon",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d47e6d92126b1020b913d44d",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "source_sha256": "142513a1d23c5483fdfce0a3d907cf637543ffc4fee05895cd36ee690840aec0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0645/d47e6d92126b1020b913d44d.json"
+  },
+  "baf7bf1b91649f11d9534806": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean#L84",
+    "name": "problem_10_32.variants.strong",
+    "category": "solved",
+    "proof_links": [],
+    "id": "baf7bf1b91649f11d9534806",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "source_sha256": "142513a1d23c5483fdfce0a3d907cf637543ffc4fee05895cd36ee690840aec0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0645/baf7bf1b91649f11d9534806.json"
+  },
+  "023d073f4862594ed61d8f81": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean#L102",
+    "name": "problem_10_32",
+    "category": "solved",
+    "proof_links": [],
+    "id": "023d073f4862594ed61d8f81",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean",
+    "source_sha256": "142513a1d23c5483fdfce0a3d907cf637543ffc4fee05895cd36ee690840aec0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0645/023d073f4862594ed61d8f81.json"
+  }
+}

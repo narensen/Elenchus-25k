@@ -1,0 +1,29 @@
+ID: f96bb6cd8aa65d0d3f46f907-0
+Source: AlgebraicGeometry.PresheafedSpace.IsOpenImmersion.c_iso'
+File: Mathlib/Geometry/RingedSpace/OpenImmersion.lean, line 149
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: AlgebraicGeometry.PresheafedSpace.IsOpenImmersion.c_iso'
+Mutation: premise deletion, drop ["h", "V = (opensFunctor f).obj U"]
+Target: ∀ {C : Type u} [inst : CategoryTheory.Category.{v, u} C] {X Y : AlgebraicGeometry.PresheafedSpace C}
+  (f : X ⟶ Y) [H : AlgebraicGeometry.PresheafedSpace.IsOpenImmersion f]
+  {V : TopologicalSpace.Opens ↑↑Y} (U : TopologicalSpace.Opens ↑↑X),
+  CategoryTheory.IsIso (f.c.app (Opposite.op V))
+
+Verdict: UNSOLVED (no certificate within budget; no partial certificate claimed).
+
+Relevant definitions inspected:
+- Geometry/RingedSpace/PresheafedSpace.lean:44: structure PresheafedSpace C := carrier : TopCat, presheaf : carrier.Presheaf C.
+- PresheafedSpace.lean:58: def const (X : TopCat) (Z : C) : PresheafedSpace C.
+- PresheafedSpace.lean:28: structure Hom X Y := base : X ⟶ Y, c : Y.presheaf ⟶ base _* X.presheaf.
+- Geometry/RingedSpace/OpenImmersion.lean:78: class PresheafedSpace.IsOpenImmersion (f : X ⟶ Y) : Prop where
+    base_open : IsOpenEmbedding f.base
+    c_iso : ∀ U : Opens X, IsIso (f.c.app (op (base_open.functor.obj U)))
+- OpenImmersion.lean:104: abbrev opensFunctor := H.base_open.functor
+- OpenImmersion.lean:149: c_iso' {V : Opens Y} (U : Opens X) (h : V = (opensFunctor f).obj U) :
+    IsIso (f.c.app (op V)), proof: subst h; infer_instance.
+
+Semantic analysis (not formalized): the dropped premise is essential. Let X be the empty presheafed space and Y the one-point space, with a presheaf on Y whose restriction along ⊥ ≤ ⊤ is not an identity (values PUnit at ⊥ and Bool at ⊤). The unique f : X ⟶ Y is an open immersion: base_open is the empty open embedding (Topology.IsOpenEmbedding.of_isEmpty) and c_iso is vacuous because the only open of X is ⊥. But f.c.app (op ⊤) : Y.presheaf ⊤ ⟶ X.presheaf ⊥ can be chosen non-injective, e.g. const true, and is not an iso.
+
+Why no certificate: the target quantifies C : Type u with Category.{v, u} C, so the witness must be a family of categories living in exactly those universes (the same ULift bookkeeping used in this shard's lift_unique record 7f45f62a7f4a77e3da4c6233-0), and it must also contain a non-iso morphism. That requires a custom small category (e.g. C = ULift Bool with Hom X Y = ULift (X.down = true → Y.down = true), a preorder-thin category with a non-iso arrow false → true), a non-constant presheaf on the one-point space, the natural transformation c with c at ⊥ an iso and c at ⊤ the non-iso arrow, and the IsOpenEmbedding proof for the empty map. That was not completed within the 5 min/item budget; no Lean proof was obtained. The file was not retried after the budget was exhausted.
+
+Recovery plan: reuse the custom-category pattern from 7f45f62a7f4a77e3da4c6233-0 (already submitted in this shard); take C as the thin category above with P(U) = (U = ⊥) as a Bool-valued presheaf on the one-point space, X = empty space with trivial presheaf, and c_⊤ = the arrow false → true, which has no inverse.

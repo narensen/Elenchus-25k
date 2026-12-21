@@ -1,0 +1,4 @@
+Source: Mathlib/Algebra/CubicDiscriminant.lean:192, Cubic.leadingCoeff_of_c_ne_zero (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/CubicDiscriminant.lean
+Definitions: Cubic structure (line 47), Cubic.toPoly (line 74) = C a * X^3 + C b * X^2 + C c * X + C d
+Witness: R = ULift.{u_1} ℤ, P = ⟨0,0,0,ULift.up 1⟩. toPoly = 1, leadingCoeff = 1, P.c = 0; and P.c ≠ 0 fails.

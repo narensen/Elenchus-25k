@@ -1,0 +1,58 @@
+{
+  "2e3fd90f20c06ff8f46275df": {
+    "path": "FormalConjectures/ErdosProblems/633.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/633.lean#L65",
+    "name": "isCuttable_iff_isSquare_of_linearIndependent",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2e3fd90f20c06ff8f46275df",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/633.lean",
+    "source_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0719/2e3fd90f20c06ff8f46275df.json"
+  },
+  "70141df0f4217dbefc3ff908": {
+    "path": "FormalConjectures/ErdosProblems/633.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/633.lean#L88",
+    "name": "erdos_633",
+    "category": "solved",
+    "proof_links": [],
+    "id": "70141df0f4217dbefc3ff908",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/633.lean",
+    "source_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0719/70141df0f4217dbefc3ff908.json"
+  },
+  "0c128888a30ea9c0c0b36a8c": {
+    "path": "FormalConjectures/ErdosProblems/633.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/633.lean#L109",
+    "name": "IsSimiliCuttable.of_ne_zero_two_three_five",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0c128888a30ea9c0c0b36a8c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/633.lean",
+    "source_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0719/0c128888a30ea9c0c0b36a8c.json"
+  },
+  "59da066f81fd720fecbd1993": {
+    "path": "FormalConjectures/ErdosProblems/633.lean",
+    "line": 115,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/633.lean#L115",
+    "name": "exists_isSimiliCuttable_iff_ne_zero_two_three_five",
+    "category": "solved",
+    "proof_links": [],
+    "id": "59da066f81fd720fecbd1993",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/633.lean",
+    "source_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0719/59da066f81fd720fecbd1993.json"
+  }
+}

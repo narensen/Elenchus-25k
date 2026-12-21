@@ -1,0 +1,22 @@
+ID: 5dcbe5cff49df28e80a5b7c1-0
+Source: Mathlib/AlgebraicGeometry/Pullbacks.lean:800
+Declaration: AlgebraicGeometry.isPullback_SpecMap_of_isPushout
+Signature: lemma isPullback_SpecMap_of_isPushout {A B C P : CommRingCat} (f : A ⟶ B)
+  (g : A ⟶ C) (inl : B ⟶ P) (inr : C ⟶ P) (h : IsPushout f g inl inr) :
+  IsPullback (Spec.map inl) (Spec.map inr) (Spec.map f) (Spec.map g)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: h : IsPushout f g inl inr
+Target (mutated): ∀ {A B C P : CommRingCat} (f : A ⟶ B) (g : A ⟶ C) (inl : B ⟶ P)
+  (inr : C ⟶ P), IsPullback (Spec.map inl) (Spec.map inr) (Spec.map f) (Spec.map g)
+
+Checked facts / locators:
+- AlgebraicGeometry.Spec.map_injective : Function.Injective (Spec.map : (R ⟶ S) → _)
+  (Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean:543), with Spec.map_inj.
+- Spec.map_comp, Spec.map_id (Spec is a contravariant functor).
+- CommSq.w : f ≫ h = g ≫ i for a commutative square; IsPullback and IsPushout extend it.
+- CommRingCat.ofHom, ConcreteCategory.hom; Polynomial.evalRingHom : R → R[X] →+* R.
+
+Counterexample: A = ℤ[X], B = C = P = ℤ (lifted to the target universe), f = eval 0,
+g = eval 1, inl = inr = 𝟙. The square Spec ℤ → Spec ℤ[X] would have to commute, which
+via Spec.map_injective forces f = g; but f X = 0 and g X = 1. Hence not a pullback, and
+the pushout square fails too (it requires f ≫ inl = g ≫ inr). Verdict: BROKEN.

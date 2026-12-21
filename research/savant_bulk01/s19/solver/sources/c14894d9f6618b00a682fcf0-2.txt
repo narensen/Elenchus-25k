@@ -1,0 +1,6 @@
+source: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean:90 (ConformalAt.congr)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 8eb3314f0687123065e30cd152f13e4c1522b15c9a9e8dc6a259c5b1c3a88871 split: sft
+drop: ['hf', 'ConformalAt f x']
+verdict: BROKEN
+counterexample: X = Y = R (lifted), f = g = constant 0, x = 0, u = univ. ConformalAt 0 0 is false since the derivative 0 cannot equal c • isometry with c != 0 on a nontrivial space.

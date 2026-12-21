@@ -1,0 +1,12 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/Basic/Finite/Prod.lean
+Source line: 222, declaration Set.infinite_image2
+Signature:
+theorem infinite_image2 (hfs : ∀ b ∈ t, InjOn (fun a => f a b) s)
+    (hft : ∀ a ∈ s, InjOn (f a) t) :
+    (image2 f s t).Infinite ↔ s.Infinite ∧ t.Nonempty ∨ t.Infinite ∧ s.Nonempty
+Direction: mp (left-to-right).
+Proof provenance: uses Set.image_uncurry_prod from Mathlib/Data/Set/NAry.lean
+(line 84), Set.Infinite.of_image, and Set.infinite_prod in this file line 168.
+Does not invoke infinite_image2 or finite_image2 elsewhere.

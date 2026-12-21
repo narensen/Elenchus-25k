@@ -1,0 +1,34 @@
+{
+  "8bfddfc60fe01421e083ca24": {
+    "path": "FormalConjectures/ErdosProblems/154.lean",
+    "line": 56,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/154.lean#L56",
+    "name": "erdos_154",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/willblair0708/lean-proofs/blob/f297d710018270c66b296082766334974260bcbc/ErdosProblems/Erdos154/Sumset.lean#L555"
+    ],
+    "id": "8bfddfc60fe01421e083ca24",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/154.lean",
+    "source_sha256": "6633c50ae75bf6f60c9033f3eb5d4b8422f7cde203af378ef570ade777cf1232",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1263/8bfddfc60fe01421e083ca24.json"
+  },
+  "66322ab874a4b442e18e459a": {
+    "path": "FormalConjectures/ErdosProblems/154.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/154.lean#L79",
+    "name": "erdos_154.variants.lindstrom",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Woett/Lean-files/blob/main/ErdosProblem154.lean"
+    ],
+    "id": "66322ab874a4b442e18e459a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/154.lean",
+    "source_sha256": "6633c50ae75bf6f60c9033f3eb5d4b8422f7cde203af378ef570ade777cf1232",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1263/66322ab874a4b442e18e459a.json"
+  }
+}

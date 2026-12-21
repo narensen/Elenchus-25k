@@ -1,0 +1,18 @@
+{
+  "7afd8a100cf3abee1b051c7d": {
+    "path": "FormalConjectures/OEIS/227582.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/227582.lean#L121",
+    "name": "a_eq_floor_harmonic_expr",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/227582.wip.lean#L282"
+    ],
+    "id": "7afd8a100cf3abee1b051c7d",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/227582.lean",
+    "source_sha256": "6655b0509b4c993cfee4cefd27850d156f170b600ec6037df84f8bce75b9d512",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1469/7afd8a100cf3abee1b051c7d.json"
+  }
+}

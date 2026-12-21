@@ -1,0 +1,32 @@
+{
+  "28aa883e6dc143e765837153": {
+    "path": "FormalConjectures/Paper/VoronovskajaTypeFormula.lean",
+    "line": 447,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/VoronovskajaTypeFormula.lean#L447",
+    "name": "voronovskaja_theorem.bernstein_operators",
+    "category": "solved",
+    "proof_links": [],
+    "id": "28aa883e6dc143e765837153",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/VoronovskajaTypeFormula.lean",
+    "source_sha256": "0125f577f4a240f1e778e891216caa3c338886189fbfff8847d927db4a50e86e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0857/28aa883e6dc143e765837153.json"
+  },
+  "51e51acbae28f7a43a0ea40a": {
+    "path": "FormalConjectures/Paper/VoronovskajaTypeFormula.lean",
+    "line": 496,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/VoronovskajaTypeFormula.lean#L496",
+    "name": "voronovskaja_theorem.bezier_bernstein_operators",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/bezier-bernstein-voronovskaja-lean/blob/3f35c631d215b3841242275bf3ed2c59ea153a2d/Voronovskaja.lean"
+    ],
+    "id": "51e51acbae28f7a43a0ea40a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/VoronovskajaTypeFormula.lean",
+    "source_sha256": "0125f577f4a240f1e778e891216caa3c338886189fbfff8847d927db4a50e86e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0857/51e51acbae28f7a43a0ea40a.json"
+  }
+}

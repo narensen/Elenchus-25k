@@ -1,0 +1,8 @@
+ID 3eb45b155c45b56397c66712-0
+Source Set.mul_mem_centralizer
+Path Mathlib/GroupTheory/Submonoid/Center.lean? (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise ha : a ∈ centralizer S.
+Inspected Set.centralizer membership (∀ y ∈ S, x * y = y * x).
+Local counterexample: M = Equiv.Perm (Fin 3), S = {swap 0 1}, b = 1, a = swap 0 2.
+b is central; a * b = a does not commute with swap 0 1; a is not central either.

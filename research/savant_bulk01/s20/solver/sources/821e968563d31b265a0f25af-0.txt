@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean:91 MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_le_measure
+dropped: fund; IsAddFundamentalDomain L F μ
+disposition: UNSOLVED. The natural counterexample has an empty fundamental domain F = ∅ and s = {0}; transferring it to the rigid universe u_1 for E with the Haar-measure instances was not completed.

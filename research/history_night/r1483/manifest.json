@@ -1,0 +1,688 @@
+{
+  "646989844da4e94840dab382": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 376,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L376",
+    "name": "eqSystem4_no_solution_nnreal_ge4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "646989844da4e94840dab382",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/646989844da4e94840dab382.json"
+  },
+  "4980560088ab6782f3ebc9cc": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 426,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L426",
+    "name": "eqSystem_no_solution_nnreal_even_ge6_ge3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4980560088ab6782f3ebc9cc",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/4980560088ab6782f3ebc9cc.json"
+  },
+  "a271a956dda0d867e2c14d46": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 455,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L455",
+    "name": "eqSystem_no_solution_even_ge4_d_eq_n_explicit",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/af88acbf9da0f26e3e934743a819e986e02f6875/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L1006"
+    ],
+    "id": "a271a956dda0d867e2c14d46",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/a271a956dda0d867e2c14d46.json"
+  },
+  "7eb9570dfa8e60379bed2c3e": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 467,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L467",
+    "name": "eqSystem4_no_solution_d4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/af88acbf9da0f26e3e934743a819e986e02f6875/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L1021"
+    ],
+    "id": "7eb9570dfa8e60379bed2c3e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/7eb9570dfa8e60379bed2c3e.json"
+  },
+  "35dfe66dc57c4c81fcc95126": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 480,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L480",
+    "name": "eqSystem4_no_solution_ge4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/4854c7233c58a7dce45fdd58b1826abf2c9c1a0f/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L549"
+    ],
+    "id": "35dfe66dc57c4c81fcc95126",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/35dfe66dc57c4c81fcc95126.json"
+  },
+  "8277daa23ceb174408d4eb16": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 493,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L493",
+    "name": "eqSystem6_no_solution_d3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/algal/krenn-gu-6x3-certificate/blob/c04696e515e0c02be140353fb52ea60c62e827b1/KrennGuCertificate/Unrestricted.lean#L201-L222"
+    ],
+    "id": "8277daa23ceb174408d4eb16",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/8277daa23ceb174408d4eb16.json"
+  },
+  "39f8940f7ea6aeb711a4a64d": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 504,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L504",
+    "name": "eqSystem6_no_solution_d4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graph-n6-d4-lean/blob/7d30141a19714986d6f9e632314fd880c9a1e86e/lean/QuantumCR/FormalConjecturesWrapper.lean#L30-L37"
+    ],
+    "id": "39f8940f7ea6aeb711a4a64d",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/39f8940f7ea6aeb711a4a64d.json"
+  },
+  "240a036bdc9aa0ac3d8f0aef": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 517,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L517",
+    "name": "eqSystem6_no_solution_d5",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graph-sharp-bound-lean/blob/6c5340384479dbb36129b2e0084449be2458cce2/lean/QuantumCR/FormalConjecturesWrappers.lean#L55-L62"
+    ],
+    "id": "240a036bdc9aa0ac3d8f0aef",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/240a036bdc9aa0ac3d8f0aef.json"
+  },
+  "8a6c935adcad87ddbc3aeec5": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 529,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L529",
+    "name": "eqSystem6_no_solution_d6",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/af88acbf9da0f26e3e934743a819e986e02f6875/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L1074"
+    ],
+    "id": "8a6c935adcad87ddbc3aeec5",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/8a6c935adcad87ddbc3aeec5.json"
+  },
+  "aa9fa6b5a15b9f0547563510": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 540,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L540",
+    "name": "eqSystem6_no_solution_ge3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aa9fa6b5a15b9f0547563510",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/aa9fa6b5a15b9f0547563510.json"
+  },
+  "ccda40e90d9809a8f7fe78dd": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 551,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L551",
+    "name": "eqSystem_no_solution_ge6_ge3",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000065"
+    ],
+    "id": "ccda40e90d9809a8f7fe78dd",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/ccda40e90d9809a8f7fe78dd.json"
+  },
+  "d326ac598b68a72bcfbc53ee": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 562,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L562",
+    "name": "eqSystem8_no_solution_d3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d326ac598b68a72bcfbc53ee",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/d326ac598b68a72bcfbc53ee.json"
+  },
+  "1f974b9f504ab520c3ccff11": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 573,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L573",
+    "name": "eqSystem8_no_solution_d10",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/2cc6df2e95835d759caedb15e36b70025b2eae2c/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L853"
+    ],
+    "id": "1f974b9f504ab520c3ccff11",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/1f974b9f504ab520c3ccff11.json"
+  },
+  "ce2c195109a4dd12a76ea6f8": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 583,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L583",
+    "name": "eqSystem10_no_solution_d3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ce2c195109a4dd12a76ea6f8",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/ce2c195109a4dd12a76ea6f8.json"
+  },
+  "074e6c68b49604918b8cd9e7": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 592,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L592",
+    "name": "eqSystem10_no_solution_d4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "074e6c68b49604918b8cd9e7",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/074e6c68b49604918b8cd9e7.json"
+  },
+  "079c3b6a894f18fa240a2fc8": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 601,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L601",
+    "name": "eqSystem10_no_solution_d5",
+    "category": "solved",
+    "proof_links": [],
+    "id": "079c3b6a894f18fa240a2fc8",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/079c3b6a894f18fa240a2fc8.json"
+  },
+  "c6bfa1e37b68aa0ff9a0a1be": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 610,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L610",
+    "name": "eqSystem10_no_solution_d6",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c6bfa1e37b68aa0ff9a0a1be",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/c6bfa1e37b68aa0ff9a0a1be.json"
+  },
+  "b232cf462d4cabfb36b09b7a": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 619,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L619",
+    "name": "eqSystem10_no_solution_d7",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b232cf462d4cabfb36b09b7a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/b232cf462d4cabfb36b09b7a.json"
+  },
+  "6215f8a7034aaaf271d8ccf6": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 630,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L630",
+    "name": "eqSystem10_no_solution_d8",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graph-n10-d8-lean/blob/a9309005c7a27a2615f8e7eebef7a1db017809ab/lean/QuantumGraphTenEightFC.lean#L5466-L5473"
+    ],
+    "id": "6215f8a7034aaaf271d8ccf6",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/6215f8a7034aaaf271d8ccf6.json"
+  },
+  "b0e67dcdeaa37072b215bb31": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 642,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L642",
+    "name": "eqSystem10_no_solution_d9",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graph-sharp-bound-lean/blob/6c5340384479dbb36129b2e0084449be2458cce2/lean/QuantumCR/FormalConjecturesWrappers.lean#L73-L80"
+    ],
+    "id": "b0e67dcdeaa37072b215bb31",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/b0e67dcdeaa37072b215bb31.json"
+  },
+  "39f5846f3472664729819a05": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 653,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L653",
+    "name": "eqSystem10_no_solution_d10",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/af88acbf9da0f26e3e934743a819e986e02f6875/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L1167"
+    ],
+    "id": "39f5846f3472664729819a05",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/39f5846f3472664729819a05.json"
+  },
+  "9357e7b0826fa8746730be58": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 663,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L663",
+    "name": "eqSystem12_no_solution_d3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9357e7b0826fa8746730be58",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/9357e7b0826fa8746730be58.json"
+  },
+  "e6329d2ca9b0f0e88aef5f52": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 672,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L672",
+    "name": "eqSystem14_no_solution_d3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e6329d2ca9b0f0e88aef5f52",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/e6329d2ca9b0f0e88aef5f52.json"
+  },
+  "640bb2d6d17d9589039f01e2": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 681,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L681",
+    "name": "eqSystem16_no_solution_d3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "640bb2d6d17d9589039f01e2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/640bb2d6d17d9589039f01e2.json"
+  },
+  "789918e99252a5babd4fd975": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 698,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L698",
+    "name": "eqSystem4_no_solution_ge4_real",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/4854c7233c58a7dce45fdd58b1826abf2c9c1a0f/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L738"
+    ],
+    "id": "789918e99252a5babd4fd975",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/789918e99252a5babd4fd975.json"
+  },
+  "b325f95d4600c932e7a1529d": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 709,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L709",
+    "name": "eqSystem6_no_solution_d3_real",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b325f95d4600c932e7a1529d",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/b325f95d4600c932e7a1529d.json"
+  },
+  "15d9956db00fb23431d89fa5": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 720,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L720",
+    "name": "eqSystem6_no_solution_d5_real",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graph-sharp-bound-lean/blob/6c5340384479dbb36129b2e0084449be2458cce2/lean/QuantumCR/FormalConjecturesWrappers.lean#L64-L71"
+    ],
+    "id": "15d9956db00fb23431d89fa5",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/15d9956db00fb23431d89fa5.json"
+  },
+  "e6669a0430a4bf7f09b449f6": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 730,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L730",
+    "name": "eqSystem6_no_solution_ge3_real",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e6669a0430a4bf7f09b449f6",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/e6669a0430a4bf7f09b449f6.json"
+  },
+  "2ee7393b47af33115de5f931": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 741,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L741",
+    "name": "eqSystem8_no_solution_d3_real",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2ee7393b47af33115de5f931",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/2ee7393b47af33115de5f931.json"
+  },
+  "bdc57ad9aa701e0a36081ddc": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 753,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L753",
+    "name": "eqSystem10_no_solution_d3_real",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bdc57ad9aa701e0a36081ddc",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/bdc57ad9aa701e0a36081ddc.json"
+  },
+  "aa97a2618f369202bf7b9431": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 763,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L763",
+    "name": "eqSystem_no_solution_ge6_ge3_real",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aa97a2618f369202bf7b9431",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/aa97a2618f369202bf7b9431.json"
+  },
+  "13180a4d48130acd107a0259": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 780,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L780",
+    "name": "eqSystem4_no_solution_ge4_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/4854c7233c58a7dce45fdd58b1826abf2c9c1a0f/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L836"
+    ],
+    "id": "13180a4d48130acd107a0259",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/13180a4d48130acd107a0259.json"
+  },
+  "03851702f3707e91254d0b42": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 790,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L790",
+    "name": "eqSystem6_no_solution_d3_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L32-L39"
+    ],
+    "id": "03851702f3707e91254d0b42",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/03851702f3707e91254d0b42.json"
+  },
+  "b3d3ba1202308360818dda82": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 800,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L800",
+    "name": "eqSystem6_no_solution_d5_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L41-L48"
+    ],
+    "id": "b3d3ba1202308360818dda82",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/b3d3ba1202308360818dda82.json"
+  },
+  "df97bfec4d08e038a16350a2": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 810,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L810",
+    "name": "eqSystem6_no_solution_ge3_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L50-L58"
+    ],
+    "id": "df97bfec4d08e038a16350a2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/df97bfec4d08e038a16350a2.json"
+  },
+  "bca0ed45797825f5b47ca6db": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 821,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L821",
+    "name": "eqSystem8_no_solution_d3_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L60-L67"
+    ],
+    "id": "bca0ed45797825f5b47ca6db",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/bca0ed45797825f5b47ca6db.json"
+  },
+  "7fe124ebbb8f9c3b8264c5a2": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 832,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L832",
+    "name": "eqSystem10_no_solution_d3_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L69-L76"
+    ],
+    "id": "7fe124ebbb8f9c3b8264c5a2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/7fe124ebbb8f9c3b8264c5a2.json"
+  },
+  "ba5906c72b7c257391457552": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 842,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L842",
+    "name": "eqSystem_no_solution_ge6_ge3_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L78-L86"
+    ],
+    "id": "ba5906c72b7c257391457552",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/ba5906c72b7c257391457552.json"
+  },
+  "98bf19190b2a6823dcb8a226": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 859,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L859",
+    "name": "eqSystem4_no_solution_ge4_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/4854c7233c58a7dce45fdd58b1826abf2c9c1a0f/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L936"
+    ],
+    "id": "98bf19190b2a6823dcb8a226",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/98bf19190b2a6823dcb8a226.json"
+  },
+  "3109655061398b15a9daa4b9": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 871,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L871",
+    "name": "eqSystem6_no_solution_d3_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L88-L97"
+    ],
+    "id": "3109655061398b15a9daa4b9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/3109655061398b15a9daa4b9.json"
+  },
+  "37061cb8e1995e112d2dc35c": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 883,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L883",
+    "name": "eqSystem6_no_solution_d5_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L99-L108"
+    ],
+    "id": "37061cb8e1995e112d2dc35c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/37061cb8e1995e112d2dc35c.json"
+  },
+  "f897c71afa0d7c3c1bcf133a": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 895,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L895",
+    "name": "eqSystem6_no_solution_ge3_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L110-L120"
+    ],
+    "id": "f897c71afa0d7c3c1bcf133a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/f897c71afa0d7c3c1bcf133a.json"
+  },
+  "165a9bdb0c26079e9e9523e7": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 908,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L908",
+    "name": "eqSystem8_no_solution_d3_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L122-L131"
+    ],
+    "id": "165a9bdb0c26079e9e9523e7",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/165a9bdb0c26079e9e9523e7.json"
+  },
+  "92e8136097d3938150819c33": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 921,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L921",
+    "name": "eqSystem10_no_solution_d3_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L133-L142"
+    ],
+    "id": "92e8136097d3938150819c33",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/92e8136097d3938150819c33.json"
+  },
+  "cfc5ea554a7ec4af61efb513": {
+    "path": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "line": 933,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L933",
+    "name": "eqSystem_no_solution_ge6_ge3_trinary_int",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/monochromatic-quantum-graphs-lean/blob/d3ed1892ef181f5f5f5d61d9b5817f05b53a6675/lean/QuantumLean/FormalConjecturesWrappers.lean#L144-L154"
+    ],
+    "id": "cfc5ea554a7ec4af61efb513",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+    "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1483/cfc5ea554a7ec4af61efb513.json"
+  }
+}

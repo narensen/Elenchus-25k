@@ -1,0 +1,29 @@
+ID: 39b0ad97709344668a1f38a7-mp
+Source: SubMulAction.ofStabilizer.isMultiplyPretransitive_iff_of_conj
+File: Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean, line 326
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: SubMulAction.ofStabilizer.isMultiplyPretransitive_iff_of_conj
+Mutation: iff_direction, direction mp (transitivity of the stabilizer at a implies transitivity at b = g • a)
+
+Relevant definitions inspected:
+- MulAction.IsMultiplyPretransitive (MultipleTransitivity.lean:115): abbrev IsMultiplyPretransitive (n : ℕ) := IsPretransitive G (Fin n ↪ α).
+- MulAction.isMultiplyPretransitive_iff (:118): ∀ x y : Fin n ↪ α, ∃ g : G, g • x = y.
+- SubMulAction.ofStabilizer (SubMulAction/OfStabilizer.lean:55): the action of stabilizer G a on {a}ᶜ.
+- SubMulAction.mem_ofStabilizer_iff (OfStabilizer.lean:76): x ∈ ofStabilizer G a ↔ x ≠ a.
+- SubMulAction.ofStabilizer.conjMap (OfStabilizer.lean:112): a MulActionHom along MulAction.stabilizerEquivStabilizer hg.
+- MulAction.subgroup_smul_def (GroupTheory/GroupAction/Defs.lean:249): a • b = (a : G) • b.
+
+Independent proof strategy (no use of the source iff):
+- Let hg : b = g • a. For x y : Fin n ↪ ofStabilizer G b, define x' y' : Fin n ↪ ofStabilizer G a
+  by x' i := g⁻¹ • x i (and similarly for y'); membership in {a}ᶜ follows since
+  g • a = b and x i ≠ b. Injectivity follows from injectivity of (g⁻¹ • ·).
+- Apply the hypothesis h to x' y', obtaining s ∈ stabilizer G a with s • x' = y'.
+- Conjugate: k := (g * s * g⁻¹, proof that it stabilizes b). Then k • x = y because
+  k • x i = g • (s • (g⁻¹ • x i)) = g • (s • x' i) = g • y' i = y i.
+- This is a direct construction and uses only definitions, not conjMap or the source iff.
+
+Dependency audit: the proof uses MulAction.IsMultiplyPretransitive as an abbrev of IsPretransitive,
+SubMulAction.mem_ofStabilizer_iff, MulAction.mem_stabilizer_iff and smul lemmas; none of these
+depends on the source iff.
+Local check: claim compiles with universes u_1 u_2 preserved; #print axioms reports only
+propext, Classical.choice, Quot.sound.

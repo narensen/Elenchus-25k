@@ -1,0 +1,50 @@
+{
+  "ee73d1a1d0a737fb298ecfd9": {
+    "path": "FormalConjectures/Paper/GiugaSequences.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/GiugaSequences.lean#L58",
+    "name": "problem3_odd_factors",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000035"
+    ],
+    "id": "ee73d1a1d0a737fb298ecfd9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/GiugaSequences.lean",
+    "source_sha256": "d44bf2bd9b4dbfb6b462d8be06f49c171a5dfe237c75274d8095a49bd42e4f1a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1262/ee73d1a1d0a737fb298ecfd9.json"
+  },
+  "a5dee31a4f768d543040d6d9": {
+    "path": "FormalConjectures/Paper/GiugaSequences.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/GiugaSequences.lean#L76",
+    "name": "problem7",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000035"
+    ],
+    "id": "a5dee31a4f768d543040d6d9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/GiugaSequences.lean",
+    "source_sha256": "d44bf2bd9b4dbfb6b462d8be06f49c171a5dfe237c75274d8095a49bd42e4f1a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1262/a5dee31a4f768d543040d6d9.json"
+  },
+  "55805d5e47e3be35af1aa101": {
+    "path": "FormalConjectures/Paper/GiugaSequences.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/GiugaSequences.lean#L84",
+    "name": "problem8",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000035"
+    ],
+    "id": "55805d5e47e3be35af1aa101",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/GiugaSequences.lean",
+    "source_sha256": "d44bf2bd9b4dbfb6b462d8be06f49c171a5dfe237c75274d8095a49bd42e4f1a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1262/55805d5e47e3be35af1aa101.json"
+  }
+}

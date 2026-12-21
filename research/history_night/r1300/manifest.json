@@ -1,0 +1,18 @@
+{
+  "38de4c6ff2dba427add9edea": {
+    "path": "FormalConjectures/ErdosProblems/1196.lean",
+    "line": 41,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1196.lean#L41",
+    "name": "erdos_1196",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/math-inc/Erdos1196/blob/02fba13be7487cc51315f68d8fa7ef277633d3c8/PrimitiveSetsAboveX/FormalConjecturesErdos1196.lean"
+    ],
+    "id": "38de4c6ff2dba427add9edea",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1196.lean",
+    "source_sha256": "ba9755144e8f7895fb95551e1ff65346abb2a9c2fe7e1d859659ff00acb1c846",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1300/38de4c6ff2dba427add9edea.json"
+  }
+}

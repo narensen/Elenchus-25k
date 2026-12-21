@@ -1,0 +1,30 @@
+{
+  "6a6d8a85f0a045d8218b2643": {
+    "path": "FormalConjectures/GreensOpenProblems/17.lean",
+    "line": 145,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/17.lean#L145",
+    "name": "green_17.variants.bklm",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6a6d8a85f0a045d8218b2643",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/17.lean",
+    "source_sha256": "1826b93426906f0b5ba8ba4fa2cbefcdf226c24cfcb90dd2b641f7460bf9392a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0968/6a6d8a85f0a045d8218b2643.json"
+  },
+  "889cf700c0cc6b28f7b27baf": {
+    "path": "FormalConjectures/GreensOpenProblems/17.lean",
+    "line": 165,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/17.lean#L165",
+    "name": "green_17.variants.symmetric",
+    "category": "solved",
+    "proof_links": [],
+    "id": "889cf700c0cc6b28f7b27baf",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/17.lean",
+    "source_sha256": "1826b93426906f0b5ba8ba4fa2cbefcdf226c24cfcb90dd2b641f7460bf9392a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0968/889cf700c0cc6b28f7b27baf.json"
+  }
+}

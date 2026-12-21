@@ -1,0 +1,46 @@
+{
+  "6260007a76fc6183b3a9af9f": {
+    "path": "FormalConjectures/OEIS/103425.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/103425.lean#L71",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a103425-prime-free/blob/b04b155/lean/OeisA103425FC.lean#L13-L35"
+    ],
+    "id": "6260007a76fc6183b3a9af9f",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/103425.lean",
+    "source_sha256": "7a718897abad9a0687fa22796d117f8fa5a9eaa36a2d8979064958f0d05b6cab",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0907/6260007a76fc6183b3a9af9f.json"
+  },
+  "3f44a725d68558069a7a3000": {
+    "path": "FormalConjectures/OEIS/103425.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/103425.lean#L87",
+    "name": "conjecture.variants.nonconstant",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3f44a725d68558069a7a3000",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/103425.lean",
+    "source_sha256": "7a718897abad9a0687fa22796d117f8fa5a9eaa36a2d8979064958f0d05b6cab",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0907/3f44a725d68558069a7a3000.json"
+  },
+  "278b95bc1a7873560275f226": {
+    "path": "FormalConjectures/OEIS/103425.lean",
+    "line": 105,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/103425.lean#L105",
+    "name": "conjecture.variants.nonconstant_distinct_coeffs",
+    "category": "solved",
+    "proof_links": [],
+    "id": "278b95bc1a7873560275f226",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/103425.lean",
+    "source_sha256": "7a718897abad9a0687fa22796d117f8fa5a9eaa36a2d8979064958f0d05b6cab",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0907/278b95bc1a7873560275f226.json"
+  }
+}

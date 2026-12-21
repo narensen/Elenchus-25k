@@ -1,0 +1,26 @@
+# 5675dd840ade683a3fee391f-1
+source: Mathlib/Analysis/Convex/Approximation.lean:195  ConvexOn.univ_sSup_of_countable_affine_eq
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ["hφcv", "ConvexOn ℝ univ φ"]
+
+inspected:
+- ConvexOn.univ_sSup_affine_eq (same file, just above) expresses a convex lsc φ as the
+  pointwise sup of all continuous affine functions below it; its proof starts from
+  hφcv.sSup_affine_eq. The countable version then thins the family using
+  HereditarilyLindelofSpace.
+
+attempt (dropping convexity):
+- Mathematically false for E = ℝ, φ x = -x^2: φ is continuous hence lsc, but an affine
+  f = RCLike.re ∘ l + c with f ≤ φ would give x^2 + x * l 1 + c ≤ 0 for every x, which is
+  impossible because x^2 + a x + c is unbounded above. So the admissible family is empty
+  and sSup ∅ = 0 ≠ φ.
+- This Type-level counterexample is verified in
+  solver/attempts/5675dd840ade683a3fee391f-1_base.lean (no_affine_family, not_convex).
+- It cannot be turned into the exact universe-polymorphic claim: 𝕜 : Type u_1 is rigid and
+  Mathlib provides RCLike only for ℝ and ℂ at universe 0, so there is no witness 𝕜 at an
+  arbitrary u_1 (and at u_1 > 0 the hypothesis may be vacuous). ¬target is therefore not
+  provable uniformly in u_1.
+
+verdict: UNSOLVED

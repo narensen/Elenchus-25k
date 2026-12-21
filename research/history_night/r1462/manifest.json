@@ -1,0 +1,16 @@
+{
+  "9d66b374e175aafe64a33e6f": {
+    "path": "FormalConjectures/Wikipedia/Firoozbakht.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Firoozbakht.lean#L53",
+    "name": "firoozbakht_conjecture_consequence",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9d66b374e175aafe64a33e6f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Firoozbakht.lean",
+    "source_sha256": "6f8c9458b0434ed583b0c04fb2ad1de12f1df53adfeaa562e38bfac4017a1abe",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1462/9d66b374e175aafe64a33e6f.json"
+  }
+}

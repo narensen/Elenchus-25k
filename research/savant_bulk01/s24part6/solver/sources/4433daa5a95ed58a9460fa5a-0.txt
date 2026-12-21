@@ -1,0 +1,12 @@
+ID 4433daa5a95ed58a9460fa5a-0
+Source PadicInt.mahlerSeries_apply_nat
+Path Mathlib/NumberTheory/Padics/MahlerBasis.lean:296 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise ha : Tendsto a atTop (𝓝 0).
+Inspected PadicInt.mahlerSeries, PadicInt.mahlerTerm, PadicInt.norm_mahlerTerm,
+  PadicInt.hasSum_mahlerSeries, PadicInt.mahlerSeries_apply and the source proof.
+Local counterexample: p = 2, E = ℤ_[2], a = fun _ => 1, m = n = 0 (so m ≤ n). Every summand
+  mahlerTerm 1 i has norm 1, so the series is not summable in the complete space
+  C(ℤ_[2], ℤ_[2]); a non-summable tsum is 0, hence the left side is 0. The right side is
+  0.choose 0 • 1 = 1. The deleted hypothesis fails since the constant sequence 1 does not
+  tend to 0.

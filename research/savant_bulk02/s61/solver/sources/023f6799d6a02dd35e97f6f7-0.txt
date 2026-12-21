@@ -1,0 +1,4 @@
+ID: 023f6799d6a02dd35e97f6f7-0
+Source: Mathlib/Topology/Category/CompHausLike/Limits.lean, line 351, CompHausLike.finitaryExtensive (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1).
+Pinned definitions inspected: CompHausLike.HasExplicitFiniteCoproducts (Limits.lean line 136), HasExplicitPullback (line 196), HasExplicitPullbacksOfInclusions (line 317), FinitaryExtensive / HasPullbacksOfInclusions (Mathlib/CategoryTheory/Extensive.lean lines 56-100).
+Status: UNSOLVED. The statement without hP' is expected to be false (candidate P T := Nat.card T != 1 gives finite coproducts by cardinal arithmetic but the explicit pullback of coprod.inl along a map hitting both summands is a singleton, not in P). The full Lean construction of the counterexample was not completed within the 5 minute budget. No certificate claimed.

@@ -1,0 +1,17 @@
+ID: afd17da0be3bd6643884ab46-2
+Source declaration: MeasureTheory.condExp_restrict_ae_eq_restrict
+Source path: Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean:108
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hf_int : Integrable f μ
+Target (manifest lean.target, byte-identical in record): see manifest.jsonl
+Related declarations inspected in the pinned Mathlib checkout:
+- MeasureTheory.condExp_of_not_integrable, Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean:172
+- MeasureTheory.condExp_of_stronglyMeasurable, Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean:143
+- MeasureTheory.condExp_const, Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean:148
+- MeasureTheory.trim_eq_self, Mathlib/MeasureTheory/Measure/Trim.lean:43
+- Real.volume_Ioo, Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
+- MeasureTheory.integrable_const_iff, Mathlib/MeasureTheory/Function/Integrable/Basic.lean
+Counterexample used: α = ULift ℝ, μ = Measure.map ULift.up volume, s = ULift.up '' (0,1), f = constant (ULift.up 1), m = m0 = the ambient measurable space.
+Verdict: BROKEN. f is not Integrable for μ (infinite total mass), so μ[f|m] = 0, while μ.restrict s is finite (μ s = 1) and (μ.restrict s)[f|m] =ᵐ 1; the two sides differ on the positive-measure set s.
+Axes checked: #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

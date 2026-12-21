@@ -1,0 +1,5 @@
+source: Mathlib/Geometry/Manifold/PartitionOfUnity.lean:798 (exists_contDiff_support_eq_eq_one_iff)
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, lean 4.37.1
+mutation: drop hypothesis hs : IsOpen s
+finding: BROKEN. s={0}, t=empty in R (ULift for universe uE). Continuous f with support {0} impossible: f 0 != 0 but f = 0 on punctured nhds, contradicting continuity. Singleton not open.

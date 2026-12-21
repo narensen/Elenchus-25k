@@ -1,0 +1,11 @@
+id: 90405cb5dd01bf49e12fcac1-mp
+source_id: 90405cb5dd01bf49e12fcac1
+declaration: le_emultiplicity_iff_replicate_subperm_primeFactorsList
+path: Mathlib/NumberTheory/Padics/PadicVal/Defs.lean
+line: 73
+local_name: le_emultiplicity_iff_replicate_subperm_primeFactorsList
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/NumberTheory/Padics/PadicVal/Defs.lean:73 (le_emultiplicity_iff_replicate_subperm_primeFactorsList)
+notes: Pinned PadicVal/Defs.lean and Data/Nat/Factors.lean and RingTheory/Multiplicity.lean checked: target direction mp is pow_dvd_iff_le_emultiplicity followed by Nat.replicate_subperm_primeFactorsList_iff, without the packaged source equivalence or deprecated alias.

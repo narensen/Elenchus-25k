@@ -1,0 +1,18 @@
+{
+  "7a2b0979694d6ee1780cd7bd": {
+    "path": "FormalConjectures/ErdosProblems/20.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/20.lean#L65",
+    "name": "erdos_20.variants.erdos_rado_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/HowieHwong/lean-erdos-proofs/blob/b8b641ba2d00dc4d1fe205a078a4159372672459/Erdos/P20.lean#L202"
+    ],
+    "id": "7a2b0979694d6ee1780cd7bd",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/20.lean",
+    "source_sha256": "4ce1796f1c26ee6241eb999d76d44eca2eb061f87d251cfb801fba57988e5bac",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1499/7a2b0979694d6ee1780cd7bd.json"
+  }
+}

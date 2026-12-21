@@ -1,0 +1,1 @@
+Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean:140 SimpleGraph.IsPathGraph3Compl.fst_ne_snd (installed 58f6e1ab). Structure IsPathGraph3Compl at line 122 has field adj : G.Adj w1 w2; fst_ne_snd proves h2.adj.ne.

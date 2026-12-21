@@ -1,0 +1,1 @@
+{"id": "1baa0286a9c29d5e03d185af-1", "verdict": "UNSOLVED", "reason": "Dropped hg : forall a, g a 1 = 1. With s = empty, t = {i} and g constant 2 the two sides are 2 and 1; the Finset product elaboration was not completed within budget."}

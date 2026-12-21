@@ -1,0 +1,24 @@
+ID: 86c0912da85e6f28a6a6111f-0
+Source: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean:86
+Local name: BoxIntegral.BoxAdditiveMap.sum_partition_boxes
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+
+Signature (installed):
+theorem sum_partition_boxes (f : ι →ᵇᵃ[I₀] M) (hI : ↑I ≤ I₀) {π : Prepartition I}
+    (h : π.IsPartition) : ∑ J ∈ π.boxes, f J = f I
+
+Definitions inspected:
+- BoxIntegral.BoxAdditiveMap (Additive.lean:50): structure with toFun : Box ι → M and
+  sum_partition_boxes' : ∀ J, ↑J ≤ I → ∀ π : Prepartition J, π.IsPartition →
+    ∑ Ji ∈ π.boxes, toFun Ji = toFun J. The domain restriction enters only through the proof ↑J ≤ I.
+- BoxIntegral.Box (Box/Basic.lean): lower upper : ι → ℝ with lower < upper, coe to Set as a product
+  of Ioc intervals; order = set inclusion.
+- Prepartition.split and isPartitionSplit (Partition/Split.lean:157,181).
+
+Mutation: drop hI : ↑I ≤ I₀.
+Disposition: BROKEN. Witness ι = Fin 1, M = ℤ, I = unit box (0,1], I₀ = ↑J₀ with J₀ = (0,1/2],
+f = indicator of I (1 at I, 0 elsewhere), π = split I 0 (1/2).
+Checks: for J ≤ I₀ every partition box K satisfies K ≤ J ≤ I₀ so K ≠ I and f K = 0 = f J,
+hence f is box-additive on I₀. π is a partition of I with two proper boxes, so
+∑ J ∈ π.boxes, f J = 0 ≠ 1 = f I. Finally ↑I ≤ ↑J₀ is false since I ⊄ J₀ (upper coordinate 1 > 1/2).
+The standalone claim is fully universe-polymorphic using ULift.{u_1} (Fin 1) and ULift.{u_2} ℤ.

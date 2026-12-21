@@ -1,0 +1,9 @@
+id: c25aa0e076f090d4a4238cfa-0
+source: Mathlib/MeasureTheory/OuterMeasure/Induced.lean:278
+declaration: extend_mono
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₁', 'MeasurableSet s₁']
+disposition: UNSOLVED. extend_mono drops h₁ : MeasurableSet s₁. The extension of measures from a set depends on measurability of that set; without it the monotonicity statement is unproven. No proof or verified witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,18 @@
+{
+  "3d2a54ef068efa0ab86f826f": {
+    "path": "FormalConjectures/ErdosProblems/579.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/579.lean#L70",
+    "name": "erdos_579.variants.ehss_large_delta",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000040"
+    ],
+    "id": "3d2a54ef068efa0ab86f826f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/579.lean",
+    "source_sha256": "0b1b2d59858bae7aab9ea777af150aa3313c48896e47b2ead88e7848fb807262",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0212/3d2a54ef068efa0ab86f826f.json"
+  }
+}

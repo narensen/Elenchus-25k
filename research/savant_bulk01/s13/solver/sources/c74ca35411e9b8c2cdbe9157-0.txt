@@ -1,0 +1,32 @@
+ID: c74ca35411e9b8c2cdbe9157-0
+Source: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean:292 (manifest line 289)
+Declaration: hasDerivAt_ofReal_cpow_const
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem hasDerivAt_ofReal_cpow_const {x : ℝ} (hx : x ≠ 0) {r : ℂ} (hr : r ≠ 0) :
+    HasDerivAt (fun y : ℝ => (y : ℂ) ^ r) (r * x ^ (r - 1)) x
+
+Dropped premise: hx : x ≠ 0
+
+Locators consulted:
+- Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean:292 (the theorem);
+  :255 hasDerivAt_ofReal_cpow_const' (the x ≠ 0 variant for negative x)
+- Mathlib/LinearAlgebra/AffineSpace/Slope.lean:39 slope, :55 slope_def_module
+- Complex.ofReal_cpow, Complex.zero_cpow
+- HasDerivAt.tendsto_slope
+
+Counterexample:
+x = 0 and r = 1/2.
+- r ≠ 0.
+- The claimed derivative is r * 0^(r-1) = (1/2) * 0^(-1/2) = 0 because 0^z = 0 for z ≠ 0.
+- But the slope of y ↦ y^(1/2) at 0 is (up to positive factors)
+  (sqrt y / y) = 1/sqrt y, which exceeds 1 for 0 < y < 1.
+- So the slope cannot tend to 0: along the punctured neighbourhood of 0 within
+  Ioi 0 it is eventually > 1 while a limit 0 would make it eventually < 1.
+- The deleted premise fails since x = 0.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

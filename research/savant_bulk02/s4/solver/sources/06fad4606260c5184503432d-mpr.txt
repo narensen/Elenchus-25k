@@ -1,0 +1,26 @@
+ID: 06fad4606260c5184503432d-mpr
+Source: Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean:299
+  (local_name map_nonsingular)
+Declaration: WeierstrassCurve.Affine.map_nonsingular
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mpr: (W.map f).Nonsingular (f x) (f y) -> W.Nonsingular x y.
+
+Definitions inspected in the installed Mathlib:
+- WeierstrassCurve.Affine.Nonsingular (Affine/Basic.lean:218): W.Equation x y ∧
+  (W.polynomialX.evalEval x y ≠ 0 ∨ W.polynomialY.evalEval x y ≠ 0).
+- WeierstrassCurve.Affine.Equation.map (Basic.lean:284): W.Equation x y ->
+  (W.map f).Equation (f x) (f y).
+- WeierstrassCurve.Affine.map_polynomialX/Y (Basic.lean:293/296): polynomial of the mapped
+  curve equals Polynomial.map (Polynomial.mapRingHom f) of the original.
+- Polynomial.map_mapRingHom_evalEval: evalEval (f x) (f y) (p.map (mapRingHom f))
+  = f (evalEval x y p).
+- map_ne_zero_iff (f) hf: f a ≠ 0 ↔ a ≠ 0 for an injective zero-hom.
+Proof strategy: unfold Nonsingular, use Equation.map for the equation conjunct, and rewrite the
+derivative disjunction through map_polynomialX/Y, map_mapRingHom_evalEval and map_ne_zero_iff.
+The source iff map_nonsingular is not invoked, and the proof does not depend on it.
+Local compilation under flock /tmp/elen-lean-0 with Lean 4.37.1 passed; the replay-style isDefEq
+check for the mpr implication (premise right side, conclusion left side) reported target ok and
+#print axioms claim gave [propext, Classical.choice, Quot.sound].
+
+Standalone target elaboration: raw target elaborates unchanged.

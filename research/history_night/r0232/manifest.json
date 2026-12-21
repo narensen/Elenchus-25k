@@ -1,0 +1,32 @@
+{
+  "b5cc5a70aba343c5c9e86340": {
+    "path": "FormalConjectures/Mathoverflow/486451.lean",
+    "line": 31,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/486451.lean#L31",
+    "name": "exists_semiring_unique_left_maximal_not_unique_right_maximal",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b5cc5a70aba343c5c9e86340",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/486451.lean",
+    "source_sha256": "fbd518433a03c89c67a050e8d7fd2dc35089289412bb13a2568fe68abc1cc087",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0232/b5cc5a70aba343c5c9e86340.json"
+  },
+  "c625a89fc729cf2897b088e1": {
+    "path": "FormalConjectures/Mathoverflow/486451.lean",
+    "line": 45,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/486451.lean#L45",
+    "name": "exists_semiring_unique_left_right_maximal_ne",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/f7502b9ed3e32d193ab8fee53d2e28f7d67f2dc3/FormalConjectures/Mathoverflow/486451.lean#L333"
+    ],
+    "id": "c625a89fc729cf2897b088e1",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/486451.lean",
+    "source_sha256": "fbd518433a03c89c67a050e8d7fd2dc35089289412bb13a2568fe68abc1cc087",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0232/c625a89fc729cf2897b088e1.json"
+  }
+}

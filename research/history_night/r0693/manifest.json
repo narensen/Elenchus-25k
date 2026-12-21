@@ -1,0 +1,18 @@
+{
+  "5fd88a8ac8b84e1121b4cc42": {
+    "path": "FormalConjectures/OEIS/105751.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/105751.lean#L81",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a105751-two-adic/blob/a9692d90078c4dff1478acaaa70be2fba06a3ef9/lean/OeisA105751TwoAdicFC.lean#L980-L985"
+    ],
+    "id": "5fd88a8ac8b84e1121b4cc42",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/105751.lean",
+    "source_sha256": "4a6b0767ee8f18f4614659232e18ec035b56169b0c47cc78d3519a3de2f3c735",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0693/5fd88a8ac8b84e1121b4cc42.json"
+  }
+}

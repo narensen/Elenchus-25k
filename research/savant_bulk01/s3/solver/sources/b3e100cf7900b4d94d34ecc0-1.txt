@@ -1,0 +1,10 @@
+id: b3e100cf7900b4d94d34ecc0-1
+declaration: Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub
+source: Mathlib/RingTheory/Polynomial/Nilpotent.lean:215
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hab', 'IsNilpotent (a - b)']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping IsNilpotent (a - b): no counterexample for the unit of aeval was completed within budget.

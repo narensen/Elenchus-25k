@@ -1,0 +1,18 @@
+{
+  "811c279a9363a6b53f84fb70": {
+    "path": "FormalConjectures/Wikipedia/Irrational.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Irrational.lean#L108",
+    "name": "irrational_catalanConstant",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Catalan/Results/Conclusions.lean#L11"
+    ],
+    "id": "811c279a9363a6b53f84fb70",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Irrational.lean",
+    "source_sha256": "e0c55ea8c0a346586e221c0a930e3c9e218f86b44c0188cc2c428122adf20f3f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0521/811c279a9363a6b53f84fb70.json"
+  }
+}

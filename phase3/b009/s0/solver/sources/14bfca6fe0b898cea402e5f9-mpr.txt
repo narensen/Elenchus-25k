@@ -1,0 +1,16 @@
+Source: Mathlib/Probability/Process/FiniteDimensionalLaws.lean:79
+Declaration: ProbabilityTheory.identDistrib_iff_forall_finset_identDistrib
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma identDistrib_iff_forall_finset_identDistrib [IsFiniteMeasure P]
+    (hX : AEMeasurable (fun ω ↦ (X · ω)) P) (hY : AEMeasurable (fun ω ↦ (Y · ω)) P) :
+    IdentDistrib (fun ω ↦ (X · ω)) (fun ω ↦ (Y · ω)) P P ↔
+      ∀ I : Finset T, IdentDistrib (fun ω ↦ I.restrict (X · ω)) (fun ω ↦ I.restrict (Y · ω)) P P
+Direction: mpr (all finite restrictions identically distributed -> full processes identically distributed)
+Independent facts used: ProbabilityTheory.isProjectiveLimit_map (FiniteDimensionalLaws.lean:46),
+MeasureTheory.IsProjectiveLimit.unique (MeasureTheory/Constructions/Projective.lean:152).
+Dependency audit: isProjectiveLimit_map rewrites map-of-restriction via
+AEMeasurable.map_map_of_aemeasurable and the definition of Finset.restrict; it does not use
+identDistrib_iff_forall_finset_identDistrib or map_eq_iff_forall_finset_map_restrict_eq.
+IsProjectiveLimit.unique proves uniqueness on measurable cylinders for finite-measure projective
+families using isPiSystem_measurableCylinders; it is independent of the IdentDistrib equivalence.
+Both map_eq_iff_forall_finset_map_restrict_eq and the source iff were avoided.

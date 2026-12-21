@@ -1,0 +1,18 @@
+{
+  "23d9992f408a2bff2456fddb": {
+    "path": "FormalConjectures/OEIS/1223.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/1223.lean#L72",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/epoch-research/LeanOpenProblems-results/blob/f02efd9a8c5fc6a735d2a90c33e24f7278ce0ffc/runs/oeis-full-50usd-oai-jajpvieznaevpoyg/prime_gap_subsequences_occur_infinitely_often/Submission/Spec.lean#L134"
+    ],
+    "id": "23d9992f408a2bff2456fddb",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/1223.lean",
+    "source_sha256": "e2ddeab2c2cc0e05185bf9e034e3ad4f2ccb4d0a24d09aa5762f1c0adb3fe555",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0462/23d9992f408a2bff2456fddb.json"
+  }
+}

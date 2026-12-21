@@ -1,0 +1,32 @@
+ID: 183682df7d87ffd08b9ed1f7-0
+Source: Mathlib/AlgebraicGeometry/Morphisms/Preimmersion.lean:84 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AlgebraicGeometry.IsPreimmersion.mk_SpecMap
+Signature: lemma mk_SpecMap {R S : CommRingCat.{u}} {f : R ⟶ S}
+  (h₁ : IsEmbedding (PrimeSpectrum.comap f.hom)) (h₂ : f.hom.SurjectiveOnStalks) :
+  IsPreimmersion (Spec.map f)
+Dropped hypothesis: h₁, i.e. IsEmbedding (PrimeSpectrum.comap f.hom)
+Target: ∀ {R S : CommRingCat} {f : R ⟶ S},
+  (CommRingCat.Hom.hom f).SurjectiveOnStalks → IsPreimmersion (Spec.map f)
+
+Local definitions consulted:
+- Mathlib/AlgebraicGeometry/Morphisms/Preimmersion.lean:34: class IsPreimmersion extends SurjectiveOnStalks f with isEmbedding.
+- Mathlib/AlgebraicGeometry/Morphisms/Preimmersion.lean:40: isPreimmersion_iff:
+  IsPreimmersion = SurjectiveOnStalks ⊓ topologically IsEmbedding.
+- Mathlib/RingTheory/SurjectiveOnStalks.lean:37: RingHom.SurjectiveOnStalks f :=
+  ∀ (P : Ideal S) (_ : P.IsPrime), Function.Surjective (Localization.localRingHom _ P f rfl).
+- Mathlib/RingTheory/SurjectiveOnStalks.lean:70: surjective_localRingHom_iff.
+- Mathlib/RingTheory/Ideal/Prod.lean:194: Ideal.ideal_prod_prime classifies primes of R × S.
+- Mathlib/RingTheory/Spectrum/Prime/RingHom.lean: comap_asIdeal, comap_comp_apply, comapEquiv.
+
+Diagnosis: IsPreimmersion bundles two independent conditions, stalk-surjectivity and being a
+topological embedding. Stalk-surjectivity is local at each prime and does not force the map on
+spectra to be injective. Counterexample: R = ℚ, S = ℚ × ℚ, f the diagonal q ↦ (q,q).
+The primes of S are ⊥ × ⊤ and ⊤ × ⊥ (both components over the unique prime of ℚ). At either
+prime P the localization S_P is a field isomorphic to ℚ and the stalk map ℚ → S_P is the
+identity, hence surjective. But both primes have the same contraction (0), so
+PrimeSpectrum.comap f.hom is not injective, hence not an embedding, so IsPreimmersion fails.
+
+Universe handling: the claim is stated for CommRingCat.{u} using ULift.{u} ℚ and ULift.{u} (ℚ × ℚ),
+related to the base rings by ULift.ringEquiv; SurjectiveOnStalks is transported with
+RingHom.SurjectiveOnStalks.comp and RingEquiv.surjectiveOnStalks, and non-injectivity is shown
+with the two primes over (0) in the base ring. The joint witness is recorded at the base universe.

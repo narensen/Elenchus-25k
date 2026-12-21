@@ -1,0 +1,14 @@
+ID: fa8811139bf2e879a6c1e6f0-1
+Source: Mathlib/LinearAlgebra/Dimension/DivisionRing.lean:80 (rank_add_rank_split)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hgd : ker cd = ⊥.
+Inspected: original proof uses hgd at line 95 (rw [← ker_eq_bot, ker_codRestrict, ker_prod, hgd, bot_inf_eq]) to prove injectivity of L : V₁ →ₗ ker (coprod db eb).
+Verdict: BROKEN.
+Witness: K = ULift.{u} ℚ; V = V₂ = V₃ = ULift.{v} (Fin 0 → ℚ) (subsingleton modules);
+V₁ = ULift.{v} (Fin 1 → ℚ); db = eb = cd = ce = 0.
+hde: range 0 ⊔ range 0 = ⊥ = ⊤ in a subsingleton module. eq: both sides 0.
+eq₂: V₂, V₃ subsingleton. Conclusion: 0 + rank V₁ = 0 + 0, false since V₁ is not a
+subsingleton (rank_zero_iff). hgd false: ker cd = ker 0 = ⊤ ≠ ⊥.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/Polynomial/Expand.lean:237 (local_name expand_contract)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem expand_contract [CharP R p] [NoZeroDivisors R] {f : R[X]} (hf : Polynomial.derivative f = 0)
+    (hp : p ≠ 0) : expand R p (contract p f) = f
+Mutation: drop ['hf', 'Polynomial.derivative f = 0'].
+Why unresolved: the deleted vanishing of the derivative is what makes the polynomial constant, which is the content of the contraction statement; without it a nonconstant polynomial persists.
+Decision: UNSOLVED.

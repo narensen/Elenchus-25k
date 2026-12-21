@@ -1,0 +1,18 @@
+{
+  "4f0afadb936dff662c2d9dca": {
+    "path": "FormalConjectures/ErdosProblems/726.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/726.lean#L57",
+    "name": "erdos_726.variants.mertens_estimate",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/74888affffcf320d798f78a2fb45d13c86704d89/erdos-726/Solution.lean#L36"
+    ],
+    "id": "4f0afadb936dff662c2d9dca",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/726.lean",
+    "source_sha256": "4f4a11a3fd99507a153da92b998b6313f16d606ebd37d74e73dfac4ee738db90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0142/4f0afadb936dff662c2d9dca.json"
+  }
+}

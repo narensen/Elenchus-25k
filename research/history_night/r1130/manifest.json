@@ -1,0 +1,32 @@
+{
+  "1e2305e59de04fb67216f3ff": {
+    "path": "FormalConjectures/Kourovka/20_49.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/20_49.lean#L48",
+    "name": "kourovka_20_49.variants.solvable",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000017"
+    ],
+    "id": "1e2305e59de04fb67216f3ff",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/20_49.lean",
+    "source_sha256": "22cb7d37ca11c28f835e7b60a2bb07f55127c7f97d4007b7ea8980a6cccd3912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1130/1e2305e59de04fb67216f3ff.json"
+  },
+  "57de3eebb8ab99283ec9c668": {
+    "path": "FormalConjectures/Kourovka/20_49.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/20_49.lean#L58",
+    "name": "kourovka_20_49.variants.three_generated",
+    "category": "solved",
+    "proof_links": [],
+    "id": "57de3eebb8ab99283ec9c668",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/20_49.lean",
+    "source_sha256": "22cb7d37ca11c28f835e7b60a2bb07f55127c7f97d4007b7ea8980a6cccd3912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1130/57de3eebb8ab99283ec9c668.json"
+  }
+}

@@ -1,0 +1,23 @@
+Pinned Mathlib source audit for a6ad6810581fc936ef6a82fb-1
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Testing/Plausible/Functions.lean
+Line: 264
+Declaration: Plausible.InjectiveFunction.applyId_injective
+(manifest local_name applyId_injective)
+Signature:
+  theorem applyId_injective [DecidableEq α] {xs ys : List α}
+      (h₀ : List.Nodup xs) (h₁ : xs ~ ys) :
+      Injective.{u + 1, u + 1} (List.applyId (xs.zip ys))
+Definitions inspected:
+- Plausible.InjectiveFunction.List.applyId (line ~186) interprets an association list as a
+  partial update defaulting to the identity: applyId l x = (dlookup x l).getD x.
+- List.applyId_zip_eq at line 197: for Nodup xs and equal lengths,
+  applyId (xs.zip ys) x = y ↔ ys[i]? = some y when xs[i]? = some x.
+- List.applyId_eq_self at line 253: x ∉ xs → applyId (xs.zip ys) x = x.
+Deleted premise: h₁ : xs ~ ys (List.Perm xs ys). Retained premise: h₀ : List.Nodup xs.
+Witness: α = Bool, xs = [true], ys = [false]. xs is Nodup, xs is not a permutation of ys,
+and applyId sends both true and false to false (using the single pair (true,false) and the
+identity default), so it is not injective. For the universally quantified claim the same
+witness is lifted to Type u via ULift.{u, 0} Bool.
+No external uncertain fact; checked against pinned source and Lean kernel.

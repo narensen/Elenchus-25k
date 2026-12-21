@@ -1,0 +1,25 @@
+ID: 68849553a3bf8ddfbd0cf3a5-mp
+Source: pi_norm_lt_iff'
+File: Mathlib/Analysis/Normed/Group/Constructions.lean, line 367
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: pi_norm_lt_iff'
+Mutation: iff_direction, direction mp
+Target: ∀ {ι : Type u_1} {G : ι → Type u_5} [inst : Fintype ι]
+  [inst_1 : (i : ι) → SeminormedGroup (G i)] {x : (i : ι) → G i} {r : ℝ},
+  0 < r → ‖x‖ < r → ∀ (i : ι), ‖x i‖ < r
+
+Relevant definitions inspected:
+- Pi.norm_def', Mathlib/Analysis/Normed/Group/Constructions.lean:333
+  (‖f‖ = ↑(Finset.univ.sup fun b => ‖f b‖₊)).
+- pi_norm_le_iff_of_nonneg', Constructions.lean:345 (hr : 0 ≤ r) : ‖x‖ ≤ r ↔ ∀ i, ‖x i‖ ≤ r.
+- pi_norm_lt_iff', Constructions.lean:367: source of the mutation (hr : 0 < r) : ‖x‖ < r ↔ ∀ i, ‖x i‖ < r.
+- norm_le_pi_norm', Constructions.lean:378: ‖f i‖ ≤ ‖f‖.
+
+Verdict: PROVEN.
+Proof: intro ι G _ _ x r _ hx i; exact lt_of_le_of_lt (norm_le_pi_norm' x i) hx
+Dependency audit: uses only norm_le_pi_norm', which derives from pi_norm_le_iff_of_nonneg'
+  (defined earlier in the same file), not from pi_norm_lt_iff'. The non-strict product lemma does
+  not depend on the strict equivalence, so there is no circular dependency.
+Hypothesis note: hr : 0 < r is unused in the mp direction; it is needed for the converse on an
+  empty index set, where the product seminorm is 0.
+Axioms from #print axioms claim: propext, Classical.choice, Quot.sound.

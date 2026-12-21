@@ -1,0 +1,8 @@
+ID: 072f2c7ff3a22a25f26f0fc8-1
+Source: Mathlib/Analysis/Calculus/ParametricIntervalIntegral.lean:142 (intervalIntegral.hasFDerivAt_integral_of_contDiffOn)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hF : ContDiffOn ℝ 1 f.uncurry (u ×ˢ [[a, b]])
+Verdict: UNSOLVED
+Reason: Without ContDiffOn the derivative of the parameter integral need not equal the integral of the derivatives; a counterexample such as f x t = |x| makes the left derivative exist while the right side is 0 (or vice versa). Computing the interval integral and the fderiv of |x| at 0 was not completed within the item budget.

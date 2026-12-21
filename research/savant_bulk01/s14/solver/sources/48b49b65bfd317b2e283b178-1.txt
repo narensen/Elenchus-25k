@@ -1,0 +1,8 @@
+Source: Mathlib/CategoryTheory/Grothendieck.lean:92 (local_name ext)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem ext {X Y : Grothendieck F} (f g : Hom X Y) (w_base : f.base = g.base)
+    (w_fiber : eqToHom (by rw [w_base]) ≫ f.fiber = g.fiber) : f = g
+Mutation: drop ['w_fiber', 'eqToHom (by rw [w_base]) ≫ f.fiber = g.fiber'].
+Why unresolved: the deleted equality of the fiber components is the second half of a morphism in the Grothendieck construction; equality of base morphisms alone does not determine the fiber map.
+Decision: UNSOLVED.

@@ -1,0 +1,5 @@
+source: Mathlib/Algebra/GroupWithZero/NeZero.lean:38 (local_name domain_nontrivial)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: zero : f 0 = 0
+notes: Counterexample M0' = ULift (Fin 1) (trivial monoid), M0 = ULift N (nontrivial), f constant 1. Then f 1 = 1, but f 0 = 1 != 0 and M0' is not nontrivial. Verified under flock /tmp/elen-lean-3.

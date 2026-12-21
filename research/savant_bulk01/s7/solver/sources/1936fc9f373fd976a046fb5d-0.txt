@@ -1,0 +1,6 @@
+ID: 1936fc9f373fd976a046fb5d-0
+Declaration: RestrictedProduct.isUnit_of_eventually_isUnit
+Source: Mathlib/Topology/Algebra/RestrictedProduct/Units.lean:42 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hx : ∀ i, IsUnit (x i)
+Verdict: UNSOLVED
+Reason: Mutation drops hx : ∀ i, IsUnit (x i) from isUnit_of_eventually_isUnit. A counterexample is x = 0 at one coordinate and 1 eventually in a product, which is eventually a unit but not a unit; the RestrictedProduct unit API was not completed within budget.

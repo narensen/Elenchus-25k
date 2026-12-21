@@ -1,0 +1,62 @@
+{
+  "8496a3e86b0f720cb472519b": {
+    "path": "FormalConjectures/GreensOpenProblems/25.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/25.lean#L67",
+    "name": "green_25.upper",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000067&version=1"
+    ],
+    "id": "8496a3e86b0f720cb472519b",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/25.lean",
+    "source_sha256": "9e6c18b9b9521c422bd4a30962cdf1f45a8290ff9ed8bc72a96853282a45616d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1315/8496a3e86b0f720cb472519b.json"
+  },
+  "4fe25d3f52e7dbe293db80b3": {
+    "path": "FormalConjectures/GreensOpenProblems/25.lean",
+    "line": 96,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/25.lean#L96",
+    "name": "green_25.variants.lower_ess89",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4fe25d3f52e7dbe293db80b3",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/25.lean",
+    "source_sha256": "9e6c18b9b9521c422bd4a30962cdf1f45a8290ff9ed8bc72a96853282a45616d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1315/4fe25d3f52e7dbe293db80b3.json"
+  },
+  "cbe92dcca0cd7464069e16a0": {
+    "path": "FormalConjectures/GreensOpenProblems/25.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/25.lean#L110",
+    "name": "green_25.variants.upper_ess89",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cbe92dcca0cd7464069e16a0",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/25.lean",
+    "source_sha256": "9e6c18b9b9521c422bd4a30962cdf1f45a8290ff9ed8bc72a96853282a45616d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1315/cbe92dcca0cd7464069e16a0.json"
+  },
+  "7b8f349a9ed081c07cfb76ac": {
+    "path": "FormalConjectures/GreensOpenProblems/25.lean",
+    "line": 125,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/25.lean#L125",
+    "name": "green_25.variants.upper_pow_23_40",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/green-25-upper-bound/blob/3a54a688dfc4d7b9c8990bbaeb1a124c075454e4/lean/Green25UpperFC.lean#L3043-L3051"
+    ],
+    "id": "7b8f349a9ed081c07cfb76ac",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/25.lean",
+    "source_sha256": "9e6c18b9b9521c422bd4a30962cdf1f45a8290ff9ed8bc72a96853282a45616d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1315/7b8f349a9ed081c07cfb76ac.json"
+  }
+}

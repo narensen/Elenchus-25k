@@ -1,0 +1,8 @@
+ID: 1c97e5454ff8d4eda05183ec-1
+Source: Mathlib/Data/Nat/Count.lean:105 (local name Nat.count_injective)
+Signature: theorem count_injective {m n : ℕ} (hm : p m) (hn : p n) (heq : count p m = count p n) : m = n
+Definition used: Nat.count (n : ℕ) : ℕ, the cardinality of {x ∈ range n | p x} (Mathlib/Data/Nat/Count.lean:40, 55).
+Related: Nat.count_strict_mono (line 105 area) and Nat.count_monotone (line 73).
+Counterexample used: p k := (k = 5), m = 5, n = 4, so count p 5 = 0 = count p 4, p 5 holds, 5 ≠ 4.
+Pinned toolchain: leanprover/lean4:v4.37.1; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Locator checked in ~/ElenchusPilot/.lake/packages/mathlib on 2026-12-21.

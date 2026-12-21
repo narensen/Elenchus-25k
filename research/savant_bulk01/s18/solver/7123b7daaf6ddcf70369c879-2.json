@@ -1,0 +1,1 @@
+{"id": "7123b7daaf6ddcf70369c879-2", "verdict": "UNSOLVED", "reason": "Dropped h : MapsTo f K U. Without it the eventually-mapsTo statement can fail for K = {x} and U = empty (any neighborhood g of id maps x somewhere, but the target set is empty); the filter API proof was not completed within budget."}

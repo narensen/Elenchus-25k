@@ -1,0 +1,15 @@
+Source: Mathlib/Topology/Semicontinuity/Lindelof.lean:58 (exists_countable_upperSemicontinuous_isGLB)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- exists_countable_upperSemicontinuous_isGLB statement and proof (Lindelof.lean:58-87).
+- The proof uses h𝓕_cont only via U_open : IsOpen {x | f x < d} (Lindelof.lean:64-65) and eq_open_union_countable (Lindelof.lean:739).
+- Semicontinuity definitions: UpperSemicontinuous f := Semicontinuous (f · < ·) (Topology/Semicontinuity/Defs.lean:315-317, 103).
+- SecondCountableTopology.toHereditarilyLindelof (Topology/Compactness/Lindelof.lean:729).
+- Cardinal.not_countable_real (Analysis/Real/Cardinality.lean:208), Uncountable ℝ (line 204).
+Counterexample checked in Lean (flock /tmp/elen-lean-3, ~/ElenchusPilot):
+- X = E = ℝ, g y x = if x = y then 0 else 1, 𝓕 = range g, s = fun _ => 0.
+- IsGLB 𝓕 s holds (any lower bound b satisfies b x ≤ g x x = 0).
+- For countable 𝓕' ⊆ 𝓕 and x ∉ g ⁻¹' 𝓕' (exists since ℝ is uncountable), the function 1 at x and 0 elsewhere is a lower bound of 𝓕' above s, so IsGLB 𝓕' s fails.
+- g 0 is not upper semicontinuous: {x | g 0 x < 1/2} = {0} is not open.
+- #print axioms: claim and joint depend only on propext, Classical.choice, Quot.sound.

@@ -1,0 +1,7 @@
+ID 6d84cedc761a57baa5f17b7c-0
+Source Mathlib.Meta.Positivity.smul_ne_zero_of_pos_of_ne_zero
+Path Mathlib/Algebra/Order/Module/Field.lean:95
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise ha : 0 < a
+Verdict BROKEN
+Verified Lean witness in solver/6d84cedc761a57baa5f17b7c-0.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

@@ -1,0 +1,19 @@
+Source: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean, line 526 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: commute_iff_mul_nonneg
+Statement inspected:
+lemma commute_iff_mul_nonneg {a b : A} (ha : 0 ≤ a) (hb : 0 ≤ b) :
+    Commute a b ↔ 0 ≤ a * b
+
+Mutation: iff_direction, direction mp. The target keeps the nonnegativity hypotheses and asks for Commute a b → 0 ≤ a * b.
+
+Source proof inspected (same declaration):
+  ⟨Commute.mul_nonneg ha hb,
+  fun h => ha.isSelfAdjoint.commute_iff hb.isSelfAdjoint |>.mpr h.isSelfAdjoint⟩
+The submitted proof is the first branch only.
+
+Independent facts used:
+- Commute.mul_nonneg (same file, line 430), proved from nonneg_iff_isSelfAdjoint_and_quasispectrumRestricts, IsSelfAdjoint.commute_iff, CFC.exists_sqrt_of_isSelfAdjoint_of_quasispectrumRestricts, QuasispectrumRestricts.nnreal_of_nonneg and conjugate_nonneg_of_nonneg.
+
+Dependency audit: Commute.mul_nonneg is declared before commute_iff_mul_nonneg and its proof never references it; it works with the square root of b obtained from the functional calculus and the conjugation x * a * x. The second branch of the source uses IsSelfAdjoint.commute_iff, which is also independent of commute_iff_mul_nonneg. All facts used are about the StarOrderedRing order and the nonunital continuous functional calculus, so the directed proof is independent of the source equivalence.
+
+Standalone elaboration: the raw target elaborates without changes, so no explicit_target is needed.

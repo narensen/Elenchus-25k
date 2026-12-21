@@ -1,0 +1,23 @@
+ID: cbeb506b96f6bc5c09451dad-3
+Source: integral_bilinear_hasLineDerivAt_right_eq_neg_left_of_integrable
+File: Mathlib/Analysis/Calculus/LineDeriv/IntegrationByParts.lean, line 114
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Local name: integral_bilinear_hasLineDerivAt_right_eq_neg_left_of_integrable
+
+Relevant definitions inspected:
+- HasLineDerivAt (Mathlib/Analysis/Calculus/LineDeriv/Basic.lean:85): HasDerivAt (fun t => f (x + t v)) f' 0
+- HasLineDerivAt.unique (same file:163)
+- Measure.IsAddHaarMeasure (Mathlib/MeasureTheory/Group/Measure.lean:778)
+- Measure.isAddHaarMeasure_of_isCompact_nonempty_interior (same file)
+- integral_dirac (Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1155)
+
+Verdict: BROKEN. Counterexample over E = PUnit.{u_1+1} with the Dirac Haar measure at its
+unique point: F = G = W = ULift R, B a := a.down • L for a nonzero L : ULift R ->L ULift R,
+f = 0, f' = 1, g = 1, g' = 0, v = the point. Since tsupport f = empty, the retained
+hypothesis hg is vacuous; the three integrability hypotheses hold on the probability
+space; but the conclusion reads 0 = -L 1, which is false because L 1 = ULift.up 1 != 0.
+The deleted hypothesis fails too: tsupport g is univ and the line derivative of the
+constant f is 0, not 1.
+Replay-style check passed locally (claim type matches the kept-premise target after dropping
+hf, joint compiles, axioms propext/Classical.choice/Quot.sound only).

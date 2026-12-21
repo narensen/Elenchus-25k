@@ -1,0 +1,7 @@
+ID 2b2bed8bfbb12f4a43b369a6-0
+Source MeasureTheory.tilted_comm
+Path Mathlib/MeasureTheory/Measure/Tilted.lean:264
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hf : Integrable (fun x ↦ exp (f x)) μ
+Verdict UNSOLVED
+Reason Deleting hf : Integrable (fun x => exp (f x)) μ from tilted_comm. Without integrability the tilted measure may be undefined or the commutation of tilts fails; constructing it needs the tiltedMeasure API, which I did not complete in budget.

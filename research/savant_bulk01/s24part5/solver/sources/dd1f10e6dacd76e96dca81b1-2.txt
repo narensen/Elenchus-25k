@@ -1,0 +1,15 @@
+ID: dd1f10e6dacd76e96dca81b1-2
+Source: ContinuousMap.tendsto_concat
+File: Mathlib/Topology/ContinuousMap/Interval.lean, line 92
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+
+Attempt summary (UNSOLVED for this run):
+- Inspected ContinuousMap.concat (Interval.lean:69): if the endpoint values disagree it returns
+  the constant map at f ⊥ (a junk value), and concat_left/concat_right record the compatible case.
+- Mathematical counterexample to the weakened statement (hf dropped): let f = g = const 0,
+  G i = const 0, and F i = the inclusion Icc 0 1 -> R (non-constant, F ⊤ = 0). Then
+  f ⊤ = g ⊥, G -> g and (F i) ⊤ = (G i) ⊥, but concat (F i) (G i) is not eventually
+  concat f g: evaluating at ⊥ gives 0 vs ... (or a wrong limit).
+- Formalization at arbitrary universes u_1 requires an OrderTopology instance on ULift R;
+  Mathlib has none (grep in Mathlib/Topology/Order), and the hand-rolled induced order
+  topology (continuous_induced_rng machinery) did not close in time.

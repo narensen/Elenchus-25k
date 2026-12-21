@@ -1,0 +1,7 @@
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+- Mathlib/NumberTheory/SelbergSieve.lean:55-77  structure BoundingSieve (fields nu_pos_of_prime, nu_lt_one_of_prime only for p | prodPrimes)
+- Mathlib/NumberTheory/SelbergSieve.lean:146   BoundingSieve.nu_lt_one_of_dvd_prodPrimes
+- Mathlib/NumberTheory/SelbergSieve.lean:128   prod_primeFactors_nu
+- Mathlib/NumberTheory/ArithmeticFunction/Misc.lean:56  ArithmeticFunction.prodPrimeFactors (definition)
+- Mathlib/NumberTheory/ArithmeticFunction/Misc.lean:75  ArithmeticFunction.IsMultiplicative.prodPrimeFactors
+Mutation: drop hdP : d | s.prodPrimes. Counterexample uses d = 3 with prodPrimes = 2 and a multiplicative nu with nu 2 = 1/2, nu 3 = 2.

@@ -1,0 +1,9 @@
+Source: Mathlib/AlgebraicGeometry/OrderOfVanishing/DVR.lean:99 (manifest source revision; installed revision line 99)
+Declaration: AlgebraicGeometry.Scheme.ord_algebraMap_eq_of_eq_unit_mul_pow
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma ord_algebraMap_eq_of_eq_unit_mul_pow (a : X.presheaf.stalk x) (u : (X.presheaf.stalk x)ˣ) {ϖ : X.presheaf.stalk x} (hϖ : Irreducible ϖ) (n : ℕ) (ha : a = u * ϖ ^ n) : ord (algebraMap (X.presheaf.stalk x) X.functionField a) x = n
+Mutation: drop ha : a = u * ϖ ^ n
+Status: UNSOLVED, budget expiry.
+Intended counterexample: at a point with a DVR stalk, take a = ϖ (irreducible), u = 1 and n = 0. Then ord (algebraMap ϖ) = 1 by Scheme.ord_algebraMap_irreducible, but the conclusion requires 1 = 0. The retained hypothesis Irreducible ϖ holds and the dropped premise ϖ = 1 * ϖ ^ 0 fails since an irreducible element is not a unit.
+Obstruction: no Scheme with an IsDiscreteValuationRing stalk is available as an instance. I attempted X = Spec ℤ at the prime (2). Stalk DVR needs the localization ℤ_(2): IsLocalization.isDomain_of_local_atPrime, IsLocalization.AtPrime.isDiscreteValuationRing_of_dedekind_domain and IsDiscreteValuationRing.RingEquivClass.isDiscreteValuationRing across Spec.stalkIso succeeded only in an isolated snippet; in the full statement the Algebra (stalk) (functionField) instance, universe alignment of the stalk RingEquiv, and whnf heartbeat limits (set_option maxHeartbeats 1000000) blocked closure. No certificate is claimed.
+Definitions inspected: IsDiscreteValuationRing, IsLocalization.AtPrime.isDiscreteValuationRing_of_dedekind_domain, Spec.stalkIso, Scheme.ord, Scheme.ord_algebraMap_irreducible, IsDiscreteValuationRing.exists_irreducible.

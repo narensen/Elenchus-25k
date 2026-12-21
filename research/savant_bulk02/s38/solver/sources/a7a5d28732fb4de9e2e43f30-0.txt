@@ -1,0 +1,5 @@
+id: a7a5d28732fb4de9e2e43f30-0
+source: Mathlib/RingTheory/Bialgebra/Hom.lean line 213 (BialgHom.congr_arg)
+pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+local declaration: BialgHom.congr_arg
+related: BialgHom.id (Hom.lean:246), Coalgebra/CommSemiring toCoalgebra (Coalgebra/Basic.lean:208), ULift.algebra' (Algebra/Basic.lean:84), LinearEquiv.coalgebra (Coalgebra/Basic.lean:565).

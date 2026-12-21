@@ -1,0 +1,1 @@
+{"id": "a522c17b363f14894e4f0d43-0", "verdict": "UNSOLVED", "reason": "Not solved within the item budget: the empty-set counterexample (a = 0, s = empty) is clear, but IsOrderedCancelAddMonoid (ULift Q) is not an instance in the pinned Mathlib and the universe-polymorphic witness needs it."}

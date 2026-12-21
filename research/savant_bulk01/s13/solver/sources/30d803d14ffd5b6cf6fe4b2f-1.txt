@@ -1,0 +1,45 @@
+ID: 30d803d14ffd5b6cf6fe4b2f-1
+Source: Mathlib/Probability/CentralLimitTheorem.lean:212 (manifest line 209)
+Declaration: ProbabilityTheory.tendstoInDistribution_inv_sqrt_smul_sum
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem tendstoInDistribution_inv_sqrt_smul_sum
+    {S : Matrix ι ι ℝ} (hY : HasLaw Y (multivariateGaussian 0 S) P') (hmean : P[X 0] = 0)
+    (hcov : ∀ i j, cov[(X 0 · i), (X 0 · j); P] = S i j) (hX : MemLp (X 0) 2 P)
+    (hindep : iIndepFun X P) (hident : ∀ (i : ℕ), IdentDistrib (X i) (X 0) P P) :
+    TendstoInDistribution (fun (n : ℕ) ω ↦ (√n)⁻¹ • ∑ k ∈ Finset.range n, X k ω) atTop Y
+      (fun _ ↦ P) P'
+
+Dropped premise: hmean : P[X 0] = 0
+
+Locators consulted:
+- Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean:
+  structure TendstoInDistribution (fields forall_aemeasurable, aemeasurable_limit,
+  tendsto : Tendsto ... ProbabilityMeasure);
+  tendstoInDistribution_iff_forall_integral_rclike_tendsto
+- Mathlib/Probability/CentralLimitTheorem.lean: the theorem itself.
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean, Basic.lean: dirac_apply_of_mem,
+  dirac_apply', dirac.isProbabilityMeasure
+- Mathlib/Probability/HasLaw.lean: structure HasLaw (aemeasurable, map_eq)
+- Mathlib/Probability/Independence/Basic.lean: iIndepFun_iff_measure_inter_preimage_eq_mul
+- Mathlib/Probability/Moments/Covariance.lean: covariance_const_left
+- Mathlib/Analysis/SpecificLimits/Basic.lean: tendsto_inv_atTop_zero
+- Mathlib/Analysis/Real/Sqrt.lean:144: tendsto_sqrt_atTop
+
+Counterexample (mathematical):
+Take ι a one-point type, Ω one point with P = δ_(), Ω' one point with P' = δ_(),
+S = 0, Y ≡ 0, and X k ≡ c for a fixed nonzero vector c (a single basis vector).
+- HasLaw Y (multivariateGaussian 0 0) P' holds since multivariateGaussian 0 0 = δ_0.
+- The covariance of the constant coordinates is 0 = S i j, X 0 is MemLp 2, the
+  X k are independent (constant maps), and they are identically distributed.
+- The deleted premise fails: ∫ X 0 dP = c ≠ 0.
+- The sum is n • c, so the scaled random variable is (√n)⁻¹ • n • c = √n • c,
+  whose norm tends to infinity. Against the bounded continuous function
+  f x = (1 + ‖x‖)⁻¹ the laws give f(√n • c) → 0, whereas convergence in
+  distribution to Y would force f(√n • c) → f(0) = 1, a contradiction.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

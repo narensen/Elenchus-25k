@@ -1,0 +1,9 @@
+ID: a0533b2497ab2311b127af3a-0
+Source: Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean:560, IsTranscendenceBasis.of_isAlgebraic_adjoin_insert_sdiff (revision 3b556f81..., installed 58f6e1ab...).
+Dropped premise: hj : j ∈ insert i s.
+Target keeps H1 : IsTranscendenceBasis R (fun x : s => v x), H2 : IsAlgebraic (adjoin R (v '' (insert i s \ {j}))) (v j), conclusion IsTranscendenceBasis R (fun x : insert i s \ {j} => v x).
+Inspected definitions: IsTranscendenceBasis (RingTheory/AlgebraicIndependent/Defs.lean:171, AlgebraicIndependent R x := Injective (MvPolynomial.aeval x)),
+AlgebraicIndependent.ne_zero (Basic.lean:87), IsAlgebraic (RingTheory/Algebraic/Defs.lean:48), isAlgebraic_zero (RingTheory/Algebraic/Basic.lean:138),
+isTranscendenceBasis_iff_algebraicIndependent_isAlgebraic (TranscendenceBasis.lean:120), algebraicIndependent_empty_type (Basic.lean:490).
+Counterexample: iota = ULift (Fin 2), R = ULift Q, S = ULift Q, s = empty, i = up 0, j = up 1, v = 0.
+Support: local Algebra instances ULift.algebra' and ULift.algebra; Module.Finite.equiv with Module.Basis.singleton; Algebra.IsAlgebraic.of_finite; Algebra.IsAlgebraic.extendScalars.

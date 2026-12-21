@@ -1,0 +1,7 @@
+ID 3eca9b52f1a6674f7f692f29-0
+Source MeasureTheory.distribHaarChar_eq_div
+Path Mathlib/MeasureTheory/Measure/Haar/DistribChar.lean:88
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hs₀ : μ s ≠ 0
+Verdict UNSOLVED
+Reason Deleting hs₀ : μ s ≠ 0 from distribHaarChar_eq_div. With μ s = 0 the right side is μ (g • s) / 0, and the left side is a Haar modular character value. I did not complete the ENNReal division case analysis and the nonvanishing of the character within budget.

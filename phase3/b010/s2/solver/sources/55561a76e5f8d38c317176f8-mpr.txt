@@ -1,0 +1,20 @@
+Pinned Mathlib source audit for 55561a76e5f8d38c317176f8-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Topology/Sober.lean
+Line: 86
+Declaration: IsGenericPoint.mem_closed_set_iff (manifest local_name mem_closed_set_iff)
+Signature:
+  theorem mem_closed_set_iff (h : IsGenericPoint x S) (hZ : IsClosed Z) : x ∈ Z ↔ S ⊆ Z
+Section context: namespace IsGenericPoint, variable {α β : Type*} [TopologicalSpace α]
+  [TopologicalSpace β] {x y : α} {S U Z : Set α}
+Definition (Sober.lean line 36): IsGenericPoint x S := closure ({x} : Set α) = S.
+Direction investigated: mpr, from S ⊆ Z to x ∈ Z.
+Retained hypotheses: h : IsGenericPoint x S, hZ : IsClosed Z.
+Supporting installed lemmas: subset_closure ({x} ⊆ closure {x}), Set.mem_singleton,
+  IsGenericPoint.def (h : closure {x} = S), IsClosed.closure_subset_iff.
+Semantics: no hidden assumptions; the argument is purely topological.
+Independent proof: from h.def, x ∈ closure {x} = S, hence x ∈ Z by S ⊆ Z. The closedness of Z
+  is not needed in this direction; it is used in the mp direction. Does not use the source iff
+  or aliases.
+Axioms of the standalone certificate: propext, Classical.choice, Quot.sound.

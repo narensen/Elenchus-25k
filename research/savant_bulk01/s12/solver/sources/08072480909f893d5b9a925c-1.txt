@@ -1,0 +1,6 @@
+ID: 08072480909f893d5b9a925c-1
+Declaration: finite_of_span_finite_eq_top_finsupp
+Source: Mathlib/LinearAlgebra/Basis/Cardinality.lean:32 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hsspan
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hsspan' was not completed and verified in this run. No unverified record is submitted.

@@ -1,0 +1,31 @@
+ID: 7f45f62a7f4a77e3da4c6233-0
+Source: Mathlib.CategoryTheory.Quotient.lift_unique
+File: Mathlib/CategoryTheory/Quotient.lean, line 254
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: CategoryTheory.Quotient.lift_unique
+Mutation: premise deletion, drop ["hΦ", "functor r ⋙ Φ = F"]
+Target: ∀ {C : Type u_1} [inst : CategoryTheory.Category.{v_1, u_1} C] (r : HomRel C) {D : Type u_2}
+  [inst_1 : CategoryTheory.Category.{v_2, u_2} D] (F : CategoryTheory.Functor C D)
+  (H : ∀ (x y : C) (f₁ f₂ : x ⟶ y), r f₁ f₂ → F.map f₁ = F.map f₂)
+  (Φ : CategoryTheory.Functor (CategoryTheory.Quotient r) D), Φ = CategoryTheory.Quotient.lift r F H
+
+Relevant definitions inspected:
+- CategoryTheory/Quotient.lean:27: def HomRel (C) [Quiver C] := ∀ ⦃X Y : C⦄, (X ⟶ Y) → (X ⟶ Y) → Prop
+    (root namespace, before `namespace CategoryTheory`).
+- Quotient.lean:119: structure Quotient (r : HomRel C) where as : C.
+- Quotient.lean:129: def Quotient.Hom := Quot (HomRel.CompClosure r X.as Y.as).
+- Quotient.lean:192: def Quotient.functor (r) : C ⥤ Quotient r, obj a := ⟨a⟩, map f := Quot.mk _ f.
+- Quotient.lean:244: def Quotient.lift (F : C ⥤ D) (H : ...) : Quotient r ⥤ D, obj a := F.obj a.as.
+- Quotient.lean:251: lift_spec : functor r ⋙ lift r F H = F.
+- Quotient.lean:254: lift_unique (Φ) (hΦ : functor r ⋙ Φ = F) : Φ = lift r F H,
+    proof: subst_vars; Functor.hext; congr; Quot.inductionOn.
+- Quotient.lean:269: lift_unique' (F₁ F₂) (h : functor r ⋙ F₁ = functor r ⋙ F₂) : F₁ = F₂.
+
+Verdict: BROKEN.
+Witness: C = PUnit.{u_1+1} with thin category (Hom := PUnit, an instance in Type v_1);
+D = ULift.{u_2} Bool with thin category (Hom := PUnit, an instance in Type v_2);
+r := fun _ _ _ _ => False; F := constant at ULift.up true; G := constant at ULift.up false;
+Φ := Quotient.lift r G H'. Then Φ.obj ⟨PUnit.unit⟩ = ULift.up false ≠ ULift.up true =
+lift r F H .obj ⟨PUnit.unit⟩, and functor r ⋙ Φ = G ≠ F by lift_spec.
+Proof checked in ~/ElenchusPilot with flock /tmp/elen-lean-3; a replay-style forallTelescope/isDefEq
+check of the dropped binder hΦ was appended and passed during local checking.

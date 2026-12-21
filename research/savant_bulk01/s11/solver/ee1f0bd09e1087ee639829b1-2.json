@@ -1,0 +1,1 @@
+{"id": "ee1f0bd09e1087ee639829b1-2", "verdict": "UNSOLVED", "reason": "Dropping the normalization f = 1 on K leaves the Riesz measure estimate unproven: a counterexample needs a positive Riesz functional with rieszMeasure Λ K > 0 compared against a small non-integrable f. The Riesz-Markov-Kakutani positivity API was not assembled within the item budget."}

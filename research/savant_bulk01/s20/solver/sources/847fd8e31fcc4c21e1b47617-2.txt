@@ -1,0 +1,5 @@
+source: Mathlib/AlgebraicGeometry/Birational/Birational.lean:81 Scheme.PartialIso.ext
+dropped: H : f.iso = X.isoOfEq e ≪≫ g.iso ≪≫ Y.isoOfEq e
+target: f.source = g.source -> g.target = f.target -> f = g
+disposition: BROKEN. Counterexample X=Y=Spec(Q x Q) with swap automorphism; iso fields differ, detected on global sections (0,1) |-> (1,0).
+checked: standalone compile + #print axioms (propext, Classical.choice, Quot.sound).

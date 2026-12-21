@@ -1,0 +1,36 @@
+ID: 6b47c60641704007de746b97-4
+Source: Mathlib/MeasureTheory/Measure/AddContent.lean:661 (manifest line 658)
+Declaration: MeasureTheory.addContent_iUnion_eq_tsum_of_addContent_iUnion_eq_iSup
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem addContent_iUnion_eq_tsum_of_addContent_iUnion_eq_iSup
+    (hC : IsSetRing C) (m : AddContent ℝ≥0∞ C)
+    {s : ℕ → Set α} (hd : Pairwise (Disjoint on s)) (hs : ∀ i, s i ∈ C)
+    (hm_iSup : ∀ ⦃s : ℕ → Set α⦄, (∀ n, s n ∈ C) → Monotone s → m (⋃ n, s n) = ⨆ n, m (s n)) :
+    m (⋃ i, s i) = ∑' i, m (s i)
+
+Dropped premise: hm_iSup (continuity from below on monotone sequences in C)
+
+Locators consulted:
+- Mathlib/MeasureTheory/Measure/AddContent.lean: structure AddContent (finitely
+  additive, sUnion' over Finsets); IsSetRing.addContent_of_union; addContent_biUnion;
+  addContent_accumulate; theorem at line 661.
+- Mathlib/MeasureTheory/SetSemiring.lean:72: structure IsSetRing (empty_mem,
+  union_mem, sdiff_mem).
+
+Counterexample (mathematical):
+α = ULift ℕ, C = univ (a set ring), m(A) = 0 if A is finite and ⊤ otherwise.
+- m is finitely additive: with disjoint A, B, if both are finite the union is
+  finite and 0 = 0 + 0; if one is infinite the union is infinite and
+  ⊤ = ⊤ + x for x ∈ {0, ⊤}.
+- m is not countably additive on the disjoint sequence s i = {i}: the union is
+  univ, so m = ⊤, while every m({i}) = 0 and hence the tsum is 0.
+- Continuity from below fails for t n = ⋃ i ≤ n, s i: each t n is finite with
+  m(t n) = 0, t n is monotone, but ⋃ t n = univ has m = ⊤, whereas
+  ⨆ n, m(t n) = 0.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

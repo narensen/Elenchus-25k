@@ -1,0 +1,10 @@
+ID: bfea89acc656477a84fd0a90-1
+Source: Mathlib/Tactic/NormNum/NatLog.lean:35 (Mathlib.Meta.NormNum.nat_log_helper)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hh : Nat.blt n (b ^ (k + 1)) = true.
+Inspected: Nat.log_eq_of_pow_le_of_lt_pow (Data/Nat/Log.lean:217); Nat.log_pow (line 225).
+Verdict: BROKEN.
+Witness: b = 2, n = 4, k = 1. (2^1).ble 4 = true; Nat.log 2 4 = 2 ≠ 1; Nat.blt 4 (2^2) = false.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,6 @@
+ID: 2c6e2a35645fbfe5b45660dc-2
+Declaration: hofer
+Source: Mathlib/Analysis/Hofer.lean:31 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: nonneg
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'nonneg' was not completed and verified in this run. No unverified record is submitted.

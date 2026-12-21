@@ -1,0 +1,5 @@
+source: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean:140 (local_name rpow_one_add_lt_one_add_mul_self)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hs' : s ≠ 0
+notes: Counterexample s = 0, p = 1/2: (1+0)^(1/2) = 1 and 1 + (1/2)*0 = 1, so the strict inequality fails; s ≠ 0 also fails. Verified under flock /tmp/elen-lean-3.

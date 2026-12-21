@@ -1,0 +1,66 @@
+{
+  "6fd4279e0a3639e42a40eca9": {
+    "path": "FormalConjectures/Mathoverflow/210811.lean",
+    "line": 141,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/210811.lean#L141",
+    "name": "kriesell_conjecture.variants.katona_soltesz_varga",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "6fd4279e0a3639e42a40eca9",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/210811.lean",
+    "source_sha256": "b18799e53cfd61c4756dd5f70400d8ef1ee1d58f4744fb42b0dfebd4733f9b39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1537/6fd4279e0a3639e42a40eca9.json"
+  },
+  "1f456bfd7954473aca50b198": {
+    "path": "FormalConjectures/Mathoverflow/210811.lean",
+    "line": 154,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/210811.lean#L154",
+    "name": "kriesell_conjecture.variants.minDegree_lt_33_over_100",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000009&version=1"
+    ],
+    "id": "1f456bfd7954473aca50b198",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/210811.lean",
+    "source_sha256": "b18799e53cfd61c4756dd5f70400d8ef1ee1d58f4744fb42b0dfebd4733f9b39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1537/1f456bfd7954473aca50b198.json"
+  },
+  "64e4c47f2495f5298e642db3": {
+    "path": "FormalConjectures/Mathoverflow/210811.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/210811.lean#L166",
+    "name": "kriesell_conjecture.variants.regular_degree_le_four",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000009&version=1"
+    ],
+    "id": "64e4c47f2495f5298e642db3",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/210811.lean",
+    "source_sha256": "b18799e53cfd61c4756dd5f70400d8ef1ee1d58f4744fb42b0dfebd4733f9b39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1537/64e4c47f2495f5298e642db3.json"
+  },
+  "d4135cf20ffd2de809b2072b": {
+    "path": "FormalConjectures/Mathoverflow/210811.lean",
+    "line": 180,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/210811.lean#L180",
+    "name": "generalized_kriesell_conjecture_false",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "d4135cf20ffd2de809b2072b",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/210811.lean",
+    "source_sha256": "b18799e53cfd61c4756dd5f70400d8ef1ee1d58f4744fb42b0dfebd4733f9b39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1537/d4135cf20ffd2de809b2072b.json"
+  }
+}

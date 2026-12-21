@@ -1,0 +1,18 @@
+{
+  "47af01d04bd481a53fa0dfa4": {
+    "path": "FormalConjectures/Wikipedia/DirichletDivisorProblem.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DirichletDivisorProblem.lean#L88",
+    "name": "divisor_error_hardy",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072"
+    ],
+    "id": "47af01d04bd481a53fa0dfa4",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DirichletDivisorProblem.lean",
+    "source_sha256": "6b55cd1c83355a5198a503847b75ff25b5147dad4312737633098021196587f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1395/47af01d04bd481a53fa0dfa4.json"
+  }
+}

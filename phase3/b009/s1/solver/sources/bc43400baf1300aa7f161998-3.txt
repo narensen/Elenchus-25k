@@ -1,0 +1,7 @@
+Source: Mathlib/Data/Finset/Union.lean:166 (manifest source revision; installed revision line 169)
+Declaration: Finset.pairwiseDisjoint_disjUnion
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem pairwiseDisjoint_disjUnion {f g : α → Finset β} (hfg : ∀ a, Disjoint (f a) (g a)) (hfg' : Set.Pairwise s fun a₁ a₂ ↦ Disjoint (f a₁) (g a₂)) (hf : Set.PairwiseDisjoint s f) (hg : Set.PairwiseDisjoint s g) : Set.PairwiseDisjoint s (fun a ↦ (f a).disjUnion (g a) (hfg a))
+Mutation: drop hg : Set.PairwiseDisjoint s g
+Definitions inspected: Finset.disjUnion, Finset.empty_disjUnion, Finset.disjoint_left, Set.Pairwise, Set.PairwiseDisjoint
+Witness: α = ULift.{u_1,0} (Fin 2), β = ULift.{u_2,0} Unit, s = Finset.univ, f = constant ∅, g = constant {up ()}. Retained hfg, hfg', hf hold; disjUnion values at lifted 0 and 1 are both {up ()}, not disjoint; deleted hg is false because the constant singleton family is not pairwise disjoint on two points.

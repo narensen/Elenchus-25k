@@ -1,0 +1,20 @@
+ID: ded4403ee79040272a61a3c0-0
+Source: Mathlib/Topology/MetricSpace/Ultra/Basic.lean:170
+Declaration: IsUltrametricDist.isClopen_sphere
+Signature: lemma isClopen_sphere {r : ℝ} (hr : r ≠ 0) : IsClopen (sphere x r)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: hr : r ≠ 0
+Target (mutated): ∀ {X : Type u_1} [PseudoMetricSpace X] [IsUltrametricDist X] (x : X) {r : ℝ}, IsClopen (Metric.sphere x r)
+
+Checked facts / locators:
+- Mathlib/NumberTheory/Padics/PadicNumbers.lean:793: instance IsUltrametricDist ℚ_[p].
+- Padic.norm_p : ‖(p : ℚ_[p])‖ = (p : ℝ)⁻¹, hence ‖2‖ = 1/2 < 1 in ℚ_[2].
+- Metric.mem_sphere : y ∈ sphere x ε ↔ dist y x = ε; dist_zero_right, norm_pow.
+- Metric.isOpen_iff : IsOpen s ↔ ∀ x ∈ s, ∃ ε > 0, ball x ε ⊆ s.
+- exists_pow_lt_of_lt_one : 0 < x → y < 1 → ∃ n, y ^ n < x (Archimedean ℝ).
+- ULift has the inherited pseudometric (dist (up a) (up b) = dist a b by rfl) but no
+  IsUltrametricDist instance; supplied privately via IsUltrametricDist.dist_triangle_max.
+
+Math: sphere x 0 = {y | dist y x = 0}, the zero-distance class of x. It is closed but need
+not be open. In ℚ_[2] the point 0 is not isolated because 2^n → 0 with 2^n ≠ 0, so
+sphere 0 0 = {0} is not open, hence not clopen. Verdict: BROKEN.

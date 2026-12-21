@@ -1,0 +1,46 @@
+{
+  "ea775fd67bd07b546d701f13": {
+    "path": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean#L69",
+    "name": "dean_conjecture.variants.three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000072&version=1"
+    ],
+    "id": "ea775fd67bd07b546d701f13",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "source_sha256": "2bbf439a96d7e3e3223939e1f0c2cd2ade51b0049e5d35b00462c9f80c587e18",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0384/ea775fd67bd07b546d701f13.json"
+  },
+  "39a22c537da9ece2e7b56284": {
+    "path": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean#L79",
+    "name": "dean_conjecture.variants.four",
+    "category": "solved",
+    "proof_links": [],
+    "id": "39a22c537da9ece2e7b56284",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "source_sha256": "2bbf439a96d7e3e3223939e1f0c2cd2ade51b0049e5d35b00462c9f80c587e18",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0384/39a22c537da9ece2e7b56284.json"
+  },
+  "53e8a1b2defd050c0cff13e8": {
+    "path": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean#L89",
+    "name": "dean_conjecture.variants.six_le",
+    "category": "solved",
+    "proof_links": [],
+    "id": "53e8a1b2defd050c0cff13e8",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2605.02731/DeanCycles.lean",
+    "source_sha256": "2bbf439a96d7e3e3223939e1f0c2cd2ade51b0049e5d35b00462c9f80c587e18",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0384/53e8a1b2defd050c0cff13e8.json"
+  }
+}

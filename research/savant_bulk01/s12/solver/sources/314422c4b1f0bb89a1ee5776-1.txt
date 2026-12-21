@@ -1,0 +1,11 @@
+ID: 314422c4b1f0bb89a1ee5776-1
+Declaration: IndexedPartition.piecewise_inj
+Source: Mathlib/Order/Setoid/Partition.lean:472 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Dropped premise: h_disjoint : PairwiseDisjoint (univ : Set ι) fun i => (f i) '' (s i)
+Verdict: BROKEN
+Witness: ι = α = β = Bool, s i = {i}, f i ≡ true.
+  - Retained h_injOn holds: each fibre is a singleton.
+  - Conclusion fails: piecewise f is constant true, so false = true.
+  - Deleted premise fails: f false '' {false} = {true} = f true '' {true}.
+Universe note: the claim is refuted at arbitrary rigid u_1,u_2,u_3 using ULift of Bool in each universe; the joint witness uses Bool at level 0.
+Local check: lake env lean under flock /tmp/elen-lean-0, claim and joint compile; axioms propext, Classical.choice, Quot.sound only.

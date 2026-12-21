@@ -1,0 +1,27 @@
+ID: d5384c18ab5d0dd2c88ba3f3-0
+Source: CompHausLike.LocallyConstant.presheaf_ext
+File: Mathlib/Condensed/Discrete/LocallyConstant.lean, line 158
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: CompHausLike.LocallyConstant.presheaf_ext
+Mutation: premise deletion of h : ∀ (a : Fiber f), X.map (sigmaIncl f a).op x = X.map (sigmaIncl f a).op y
+Verdict: UNSOLVED (no Lean certificate produced)
+
+Relevant definitions inspected:
+- CompHausLike (Mathlib/Topology/Category/CompHausLike/Basic.lean:79), CompHausLike.of (:118).
+- HasExplicitFiniteCoproducts (Mathlib/Topology/Category/CompHausLike/Limits.lean:136),
+  finiteCoproduct (:65), finiteCoproduct.isColimit (:104).
+- LocallyConstant.sigmaIncl (Mathlib/Condensed/Discrete/LocallyConstant.lean:116), fiber (:108),
+  sigmaIso (:120), sigmaComparison_comp_sigmaIso (:124), presheaf_ext (:158).
+- CategoryTheory.uliftFunctor (Mathlib/CategoryTheory/Types/Basic.lean:289) and
+  CategoryTheory.uliftYoneda (Mathlib/CategoryTheory/Yoneda.lean:67).
+
+Mathematical analysis: the deletion is false. With P := fun _ => True, S a two-point object,
+Y the constant functor at PUnit, f the constant locally constant map and X the representable
+presheaf at S (viewed in Type (max u w) via the ULift embedding), the elements x := id and
+y := constant map are distinct in X(S) = Hom(S,S), while the dropped premise fails because
+sigmaIncl along the unique fiber is essentially the identity of S.
+
+Why no certificate: Mathlib has no PreservesFiniteProducts instance for uliftFunctor into
+Type (max u w), and constructing one plus the explicit HasProp/HasExplicitFiniteCoproducts
+instances and a concrete two-point object exceeded the per-item budget after the first attempt.
+No claim or joint theorem is asserted.

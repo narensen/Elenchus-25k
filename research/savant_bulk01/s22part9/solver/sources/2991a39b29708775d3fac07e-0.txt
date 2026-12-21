@@ -1,0 +1,33 @@
+ID: 2991a39b29708775d3fac07e-0
+Source: Mathlib/Algebra/Order/Ring/Pow.lean:58
+Local name: one_add_mul_le_pow_of_sq_nonneg
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+
+Signature (installed):
+lemma one_add_mul_le_pow_of_sq_nonneg (Hsq : 0 ≤ a ^ 2) (Hsq' : 0 ≤ (1 + a) ^ 2) (H : 0 ≤ 2 + a)
+    (n : ℕ) : 1 + n * a ≤ (1 + a) ^ n
+
+Definitions inspected:
+- IsOrderedRing (Algebra/Order/Ring/Defs.lean:69): Semiring + PartialOrder + IsOrderedAddMonoid +
+  ZeroLEOneClass + PosMulMono + MulPosMono. It does not imply a linear order.
+- Commute.pow_add_mul_le_add_pow_of_sq_nonneg (Pow.lean:31): the general Bernoulli lemma whose
+  n = 2 base case is exactly the nonnegativity of a square, and whose n + 3 step applies itself
+  recursively with the same hypotheses.
+- one_add_mul_le_pow (Pow.lean:74): the linear-order version from -2 ≤ a.
+- Polynomial.trailingCoeff / natTrailingDegree (Degree/TrailingDegree.lean), natTrailingDegree_mul,
+  coeff_mul_natTrailingDegree_add_natTrailingDegree, trailingCoeff_eq_coeff_zero.
+
+Mutation: drop Hsq : 0 ≤ a ^ 2.
+Disposition: BROKEN. Witness R = ℂ[X] with the order p ≤ q ↔ q - p ∈ S where
+S = {p : p = 0 ∨ (trailingCoeff p).im = 0 ∧ 0 < (trailingCoeff p).re}, and a = C I * X.
+Checks (all compiled):
+- S is a proper cone closed under addition and multiplication, giving PartialOrder and IsOrderedRing
+  instances on ℂ[X] (via IsOrderedRing.of_mul_nonneg).
+- 0 ≤ (1 + a)^2: trailingCoeff is 1 (constant term of 1 + 2a - X^2).
+- 0 ≤ 2 + a: trailingCoeff is 2.
+- ¬ (0 ≤ a^2): a^2 = -X^2 has trailingCoeff -1.
+- ¬ (∀ n, 1 + n * a ≤ (1 + a)^n): at n = 2 the difference is a^2.
+
+Universe note: the standalone claim is stated at universe 0 for R (Type), matching the corpus
+convention for drafts when the witness type lives at Type 0; the target field is byte-identical to
+the manifest target with u_1.

@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/ComputeAsymptotics/Multiseries/Majorized.lean:106 Tactic.ComputeAsymptotics.Majorized.mul
+dropped: h_pos; ∀ᶠ t in atTop, 0 < b t
+disposition: UNSOLVED. No counterexample found: for b < 0 the rpow cos-factors cancel in norm and the remaining cases look true. A sign-sensitive case analysis proving the mutation was not completed within budget after one attempt.

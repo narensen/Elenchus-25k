@@ -1,0 +1,36 @@
+ID: 2724caac564a091955065939-0
+Source: CategoryTheory.Bicategory.Lan.CommuteWith.of_lan_comp_iso (premise deletion of `w`)
+File: Mathlib/CategoryTheory/Bicategory/Kan/HasKan.lean, line 136
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: CategoryTheory.Bicategory.Lan.CommuteWith.of_lan_comp_iso
+
+Relevant definitions inspected (same file and Mathlib/CategoryTheory/Bicategory/Kan/IsKan.lean):
+- class Lan.CommuteWith (f : a ⟶ b) (g : a ⟶ c) [HasLeftKanExtension f g] {x : B} (h : c ⟶ x) : Prop where
+    commute : Nonempty <| IsKan <| (lanLeftExtension f g).whisker h
+- abbrev LeftExtension.IsKan (t : LeftExtension f g) := t.IsUniversal  (initiality in
+  StructuredArrow g (precomp _ f); it is a structure with desc/fac/hom_ext, so `Nonempty IsKan`
+  is a Prop but IsKan itself is data)
+- def LeftKanExtension.isKan ... / lanIsKan : IsKan (lanLeftExtension f g)
+- def StructuredArrow.isoMk {f f' : StructuredArrow S T} (g : f.right ≅ f'.right)
+    (w : f.hom ≫ T.map g.hom = f'.hom) : f ≅ f'
+- Source proof: `⟨⟨(lanIsKan f (g ≫ h)).ofIsoKan <| StructuredArrow.isoMk i⟩⟩`; the hypothesis `w`
+  is consumed exactly by StructuredArrow.isoMk as the triangle `f.hom ≫ T.map g.hom = f'.hom`.
+
+Deletion analysis. The target keeps i : f⁺(g ≫ h) ≅ f⁺ g ≫ h and asks for
+Nonempty (IsKan ((lanLeftExtension f g).whisker h)). Since `IsKan t` is initiality of the pair
+(extension, unit), an isomorphism of the underlying 1-morphisms alone does not transport it: one
+needs the unit compatibility `u₁ ≫ f ◁ i.hom = u₂`, which is precisely `w`. The comparison
+τ : e₁ ⟶ e₂ with u₁ ≫ f ◁ τ = u₂ exists by Kan-ness of e₁, and the goal is equivalent to τ being
+invertible; without w the inverse equation u₂ ≫ f ◁ i.inv = u₁ is unavailable, so hom_ext cannot
+close τ ≫ i.inv = id.
+
+Attempted counterexample (not formalized): in Cat take a = 1, b = Set, c = Set, x = Set,
+f = S = 2 : 1 → Set, g = 1 : 1 → Set, h = id : Set → Set. Then f⁺ g = X ↦ X^2,
+f⁺(g ≫ h) = X ↦ X^2 as well, so i = id exists, while ((f⁺g) ≫ h, unit) is not initial: for the
+extension (id : Set → Set, v : 1 → 2 with v(*) = 0) a natural τ : (X ↦ X^2) ⇒ id with
+τ_2(id_2) = 0 cannot exist (naturality at 2 with the swap permutation forces
+τ_2(swap y) = swap(τ_2 y), and evaluating on a 2-element X gives τ_X(a,b) = a, which fails
+naturality for the swap). The counterexample was not formalized within the item budget: it needs
+explicit HasLeftKanExtension instances for these functors in the Cat bicategory and a proof of
+non-initiality, which is a multi-hour formalization. Submitted UNSOLVED with this reason.

@@ -1,0 +1,8 @@
+id: e35107756ef748e4e089a1c7-0
+source: Mathlib/Order/BoundedOrder/Lattice.lean:71 (min_ne_bot)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['ha', 'a ≠ ⊥']
+
+Disposition: BROKEN. Deleted ha (a ≠ ⊥); witness α=ULift Bool, a=⊥, b=⊤: b ≠ ⊥ but min ⊥ ⊤ = ⊥ (min_bot_left, Mathlib/Order/BoundedOrder/Lattice.lean:63). Original min_ne_bot at line 71.

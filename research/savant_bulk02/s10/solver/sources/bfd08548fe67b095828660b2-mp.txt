@@ -1,0 +1,7 @@
+ID: bfd08548fe67b095828660b2-mp
+Source: Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean:194
+Declaration: CompactCoherentification.continuousOn_rng_of_isCompact
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Mutation: iff_direction mp
+Related: CompactCoherentification.continuous_mk_symm (same file), Continuous.comp_continuousOn
+Note: proved from continuity of mk.symm; source iff not used; hK unused in this direction.

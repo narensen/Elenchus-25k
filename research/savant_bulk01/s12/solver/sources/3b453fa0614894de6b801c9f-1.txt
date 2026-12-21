@@ -1,0 +1,6 @@
+ID: 3b453fa0614894de6b801c9f-1
+Declaration: CategoryTheory.GrothendieckTopology.sheafify_hom_ext
+Source: Mathlib/CategoryTheory/Sites/ConcreteSheafification.lean:539 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h
+Verdict: UNSOLVED
+Reason: Sheafification hom-ext; four universe levels (u,v,w,w'). Epi-of-sheafification argument not completed.

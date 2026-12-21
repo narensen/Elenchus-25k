@@ -1,0 +1,12 @@
+ID: c32a6fc578d06af4e1317236-0
+Source: Mathlib/RingTheory/Nilpotent.lean (IsNilpotent.mul_right/commute lemmas; manifest path recorded locally)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h_comm : Commute x y
+Retained hypothesis: h : IsNilpotent x
+Verdict: BROKEN
+Witness: R = M₂(ℚ), x = !![0,1;0,0] (x² = 0), y = !![0,0;1,0].
+  - IsNilpotent x.
+  - x*y = !![1,0;0,0] is a nonzero idempotent, so no power vanishes: ¬ IsNilpotent (x*y).
+  - x*y ≠ y*x, so ¬ Commute x y.
+Lean check: /tmp/opencode/s17/r26.lean compiled with core Lean 4.37.1 + Mathlib.

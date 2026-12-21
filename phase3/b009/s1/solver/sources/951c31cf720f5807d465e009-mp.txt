@@ -1,0 +1,7 @@
+Source: Mathlib/Basic/ENNReal/Real.lean:61
+Declaration: ENNReal.toReal_le_toReal
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem toReal_le_toReal (ha : a ≠ ∞) (hb : b ≠ ∞) : a.toReal ≤ b.toReal ↔ a ≤ b
+Direction: mp (a.toReal ≤ b.toReal → a ≤ b)
+Independent facts used: ENNReal.ofReal_toReal, ENNReal.ofReal_le_ofReal
+Dependency audit: ofReal_toReal rewrites finite ENNReal via Real.toNNReal_coe/coe_toNNReal; ofReal_le_ofReal is monotonicity through Real.toNNReal_le_toNNReal. Neither references toReal_le_toReal or its aliases.

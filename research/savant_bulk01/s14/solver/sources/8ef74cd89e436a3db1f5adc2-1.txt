@@ -1,0 +1,8 @@
+Source: Mathlib/Probability/Process/Filtration.lean:235 (local_name measurableSet_filtrationOfSet)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem measurableSet_filtrationOfSet {s : ι → Set Ω} (hsm : ∀ i, MeasurableSet[m] (s i)) (i : ι)
+    {j : ι} (hj : j ≤ i) : MeasurableSet[filtrationOfSet hsm i] (s j)
+Mutation: drop ['hj', 'j ≤ i'].
+Why unresolved: the deleted inequality j ≤ i is what places s j among the generators of the i-th σ-algebra, and for j > i the set s j need not be measurable there (the source σ-algebra m is only a lower bound).
+Decision: UNSOLVED.

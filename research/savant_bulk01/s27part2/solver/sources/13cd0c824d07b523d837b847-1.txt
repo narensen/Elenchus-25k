@@ -1,0 +1,12 @@
+source: Mathlib/LinearAlgebra/Center.lean:194 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+declaration: LinearMap.exists_mem_center_apply_eq_smul_of_forall_notLinearIndependent
+mutation: delete hypothesis h : ∀ v, ¬ LinearIndependent R ![v, f v]
+notes:
+- Source docstring: over a domain R, an endomorphism f of a free module V of rank ≠ 1
+  such that f v and v are collinear for all v consists of homotheties with central ratio.
+- Counterexample inspected: R = ULift.{u_1} ℤ, V = Shrink.{u_2} (R × R),
+  f = e.symm ∘ ((LinearMap.fst R R R).prod 0) ∘ e where e : V ≃ₗ[R] R × R.
+- Supporting Mathlib declarations used: Module.finrank_prod, Module.finrank_self,
+  Shrink.linearEquiv, Module.Free.shrink, Subring.smul_def, LinearEquiv.map_smul,
+  LinearIndependent.pair_iff.
+- h fails at v = e.symm (1,1): ![(1,1),(1,0)] is linearly independent over a domain.

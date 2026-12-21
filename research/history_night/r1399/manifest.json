@@ -1,0 +1,126 @@
+{
+  "f6aff1632581d535ff7dfddb": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 155,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L155",
+    "name": "erdos_338.variants.lowerDensity_pos",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000016"
+    ],
+    "id": "f6aff1632581d535ff7dfddb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/f6aff1632581d535ff7dfddb.json"
+  },
+  "6ab6b48adbe2ed6e65c13761": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L166",
+    "name": "erdos_338.variants.bateman",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "6ab6b48adbe2ed6e65c13761",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/6ab6b48adbe2ed6e65c13761.json"
+  },
+  "5ac81e2f1cb998de7d7c2f40": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L176",
+    "name": "erdos_338.variants.kelly",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "5ac81e2f1cb998de7d7c2f40",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/5ac81e2f1cb998de7d7c2f40.json"
+  },
+  "4c422f4c3262b8a1b958b411": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 185,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L185",
+    "name": "erdos_338.variants.kelly_lowerDensity",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "4c422f4c3262b8a1b958b411",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/4c422f4c3262b8a1b958b411.json"
+  },
+  "d5e9826b79765a8e0892b7da": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 321,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L321",
+    "name": "erdos_338.variants.kelly_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d5e9826b79765a8e0892b7da",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/d5e9826b79765a8e0892b7da.json"
+  },
+  "556758b79142c129b0f3eb38": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 332,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L332",
+    "name": "erdos_338.variants.squares",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "556758b79142c129b0f3eb38",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/556758b79142c129b0f3eb38.json"
+  },
+  "a459bb4ba8f5068d1ae7e7cb": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 344,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L344",
+    "name": "erdos_338.variants.triangular",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a459bb4ba8f5068d1ae7e7cb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/a459bb4ba8f5068d1ae7e7cb.json"
+  },
+  "0690fbe817d959c5b7347db8": {
+    "path": "FormalConjectures/ErdosProblems/338.lean",
+    "line": 359,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/338.lean#L359",
+    "name": "erdos_338.variants.hegyvari_hennecart_plagne",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000008"
+    ],
+    "id": "0690fbe817d959c5b7347db8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/338.lean",
+    "source_sha256": "da9e7d9418224c2d6e3c6c982298eb8f3e1235518b0d7b5da3c5ddd2b87593a4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1399/0690fbe817d959c5b7347db8.json"
+  }
+}

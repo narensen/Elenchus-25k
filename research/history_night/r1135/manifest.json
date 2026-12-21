@@ -1,0 +1,18 @@
+{
+  "af1342c20a4d2cfb067b1a96": {
+    "path": "FormalConjectures/OEIS/113255.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/113255.lean#L68",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a113249-family-square-terms-lean/blob/9b999db08344184285e8050c2722c845fd5f5309/lean/OeisA113249FamilyFC.lean#L126-L134"
+    ],
+    "id": "af1342c20a4d2cfb067b1a96",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/113255.lean",
+    "source_sha256": "6ab99a6dd30d25ef314a3e389ea307cf55a7added45166af9fd0b90538c9089d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1135/af1342c20a4d2cfb067b1a96.json"
+  }
+}

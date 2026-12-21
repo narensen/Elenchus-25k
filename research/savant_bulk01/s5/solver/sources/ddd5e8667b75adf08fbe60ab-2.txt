@@ -1,0 +1,10 @@
+ID: ddd5e8667b75adf08fbe60ab-2
+Source: Mathlib/RingTheory/Ideal/Basic.lean:83 (Ideal.add_pow_mem_of_pow_mem_of_le_of_commute)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hk : m + n ≤ k + 1.
+Verdict: BROKEN.
+Witness: α = ULift ℚ, I = ⊥, a = b = 0, m = n = 1, k = 0.
+a^m, b^n ∈ ⊥; Commute 0 0; (0+0)^0 = 1 ∉ ⊥; ¬ 1+1 ≤ 0+1.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

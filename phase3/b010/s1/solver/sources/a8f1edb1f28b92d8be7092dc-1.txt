@@ -1,0 +1,9 @@
+Source: Mathlib/Probability/Distributions/Uniform.lean:178 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: MeasureTheory.pdf.uniformPDF_eq_pdf
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma uniformPDF_eq_pdf {s : Set E} (hs : MeasurableSet s) (hu : pdf.IsUniform X s P μ) : (fun x ↦ uniformPDF s x μ) =ᵐ[μ] pdf X P μ
+Deletion: hu, the hypothesis that X is uniform on s under P with respect to μ
+Definitions inspected: MeasureTheory.pdf (Probability/Density.lean:124, pdf X ℙ μ := (map X ℙ).rnDeriv μ), MeasureTheory.pdf.uniformPDF (Uniform.lean, s.indicator ((μ s)⁻¹ • 1)), MeasureTheory.pdf.IsUniform (Uniform.lean:44, HasLaw X μ[|s] P), ProbabilityTheory.cond, MeasureTheory.Measure.rnDeriv_zero (MeasureTheory/Measure/Decomposition/Lebesgue.lean:295), MeasureTheory.ae_dirac_eq (MeasureTheory/Measure/Dirac/Basic.lean:58)
+Witness: E = Ω = ULift ℝ, μ = Measure.dirac (ULift.up 0), s = {ULift.up 0}, P = 0, X = fun _ => ULift.up 0
+Checks: uniformPDF {up 0} (up 0) (dirac (up 0)) = 1 because dirac charges the singleton with mass 1; map X 0 = 0 so pdf X 0 (dirac (up 0)) = rnDeriv 0 (dirac (up 0)) = 0 almost everywhere, hence 0 at the charged point. The two functions differ at a point charged by μ. The deleted premise fails because it would force map X 0 = cond (dirac (up 0)) {up 0} = dirac (up 0), but map X 0 = 0.
+Dependencies: the refutation uses rnDeriv_zero, ae_dirac_eq and the definition of cond; it does not use uniformPDF_eq_pdf or any IsUniform result. #print axioms claim and joint report only propext, Classical.choice, Quot.sound.

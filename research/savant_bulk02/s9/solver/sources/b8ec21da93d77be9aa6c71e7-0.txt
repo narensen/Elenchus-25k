@@ -1,0 +1,15 @@
+ID: b8ec21da93d77be9aa6c71e7-0
+Source: Mathlib/Topology/Sheaves/Alexandrov.lean:56
+Declaration: Alexandrov.principalOpen_le
+Signature: lemma principalOpen_le {x y : X} (h : x ≤ y) :
+    principalOpen y ≤ principalOpen x
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Mutation: deletion of hypothesis `h : x ≤ y`
+Locators consulted:
+- Mathlib/Topology/Sheaves/Alexandrov.lean:48 (def principalOpen := { y | x ≤ y })
+- Mathlib/Topology/Sheaves/Alexandrov.lean:56 (source)
+- Mathlib/Topology/Sheaves/Alexandrov.lean:61 (principalOpen_le_iff : principalOpen x ≤ U ↔ x ∈ U)
+- Mathlib/Topology/Order/UpperLowerSetTopology.lean (upper-set topology, IsUpperSet)
+Notes: Counterexample X = ULift.{v} ℕ with the upper-set topology, x = ULift.up 1,
+y = ULift.up 0. Then principalOpen y = univ and principalOpen x = {z | 1 ≤ z},
+so the inclusion fails, and ¬ x ≤ y fails the deleted premise too.

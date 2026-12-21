@@ -1,0 +1,15 @@
+ID: 2a19d611cb908d42bd1a0277-mp
+Kind: iff_direction (mp)
+Source: Mathlib/Data/WSeq/Productive.lean:52  theorem productive_congr {s t : WSeq α} (h : s ~ʷ t) : Productive s ↔ Productive t
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+
+Locators used:
+- Mathlib/Data/WSeq/Productive.lean:31 class Productive (s : WSeq α) : Prop with field get?_terminates : ∀ n, (get? s n).Terminates
+- Mathlib/Data/WSeq/Productive.lean:37 theorem productive_iff
+- Mathlib/Data/WSeq/Relation.lean:166 def Equiv : WSeq α → WSeq α → Prop (notation s ~ʷ t)
+- Mathlib/Data/WSeq/Relation.lean:302 theorem get?_congr {s t : WSeq α} (h : s ~ʷ t) (n) : get? s n ~ get? t n
+- Mathlib/Data/Seq/Computation.lean:304 class Terminates (s : Computation α) : Prop
+- Mathlib/Data/Seq/Computation.lean:841 theorem terminates_congr {c₁ c₂ : Computation α} (h : c₁ ~ c₂) : Terminates c₁ ↔ Terminates c₂
+
+Notes: Productive is a Prop-valued class; the mp direction only needs termination transfer for each get? index. get?_congr is proven in Relation.lean, before productive_congr exists, so no circular dependency on the source iff. No extra hypothesis beyond h and Productive s is used.

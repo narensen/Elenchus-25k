@@ -1,0 +1,16 @@
+{
+  "aea5f5351fbae88540c20ab2": {
+    "path": "FormalConjectures/Wikipedia/MarkovNumbers.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MarkovNumbers.lean#L75",
+    "name": "markov_unicity_conjecture.variants.le_ten_pow_500000",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aea5f5351fbae88540c20ab2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MarkovNumbers.lean",
+    "source_sha256": "9c3938b7f0e46ee31404e1f528d40de1b46ab870089cf3279812a8c09c188968",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0421/aea5f5351fbae88540c20ab2.json"
+  }
+}

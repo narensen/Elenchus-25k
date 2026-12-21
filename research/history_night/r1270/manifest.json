@@ -1,0 +1,32 @@
+{
+  "d4b2e88ffa86fbdac9c912a1": {
+    "path": "FormalConjectures/Wikipedia/LovaszConjecture.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LovaszConjecture.lean#L73",
+    "name": "lovasz_conjecture.variants.babai",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "d4b2e88ffa86fbdac9c912a1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LovaszConjecture.lean",
+    "source_sha256": "55e20fedd14b178d289e7c2e889bb0c7cba1c5db6c4e6328b02f05f19dfcd645",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1270/d4b2e88ffa86fbdac9c912a1.json"
+  },
+  "68ddedac700541ae8955791a": {
+    "path": "FormalConjectures/Wikipedia/LovaszConjecture.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LovaszConjecture.lean#L91",
+    "name": "lovasz_conjecture.variants.dense",
+    "category": "solved",
+    "proof_links": [],
+    "id": "68ddedac700541ae8955791a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LovaszConjecture.lean",
+    "source_sha256": "55e20fedd14b178d289e7c2e889bb0c7cba1c5db6c4e6328b02f05f19dfcd645",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1270/68ddedac700541ae8955791a.json"
+  }
+}

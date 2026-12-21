@@ -1,0 +1,13 @@
+id: c8a69a279cdaa781656b32b8-1
+source: Mathlib/CategoryTheory/ObjectProperty/Retract.lean:33 prop_of_retract
+manifest revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- Mathlib/CategoryTheory/ObjectProperty/Retract.lean:25 (class IsStableUnderRetracts)
+- Mathlib/CategoryTheory/ObjectProperty/Retract.lean:33 (prop_of_retract)
+- Mathlib/CategoryTheory/ObjectProperty/Retract.lean:39 (instance IsStableUnderRetracts (⊥))
+- Mathlib/CategoryTheory/Retract.lean:29 (structure Retract)
+- Mathlib/CategoryTheory/Retract.lean:78 (Retract.refl)
+notes: deleted premise hY : P Y (tier multiple). Counterexample: P = ⊥ on the one-object category
+on PUnit (Hom = ULift PUnit), X = Y = the unique object, h = Retract.refl.

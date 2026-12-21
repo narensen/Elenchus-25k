@@ -1,0 +1,26 @@
+Source: Mathlib/Probability/Moments/Variance.lean:401
+Declaration: ProbabilityTheory.meas_ge_le_evariance_div_sq
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1 (core Lean 4.37.1)
+Signature: theorem meas_ge_le_evariance_div_sq {X : Ω → ℝ} (hX : AEStronglyMeasurable X μ) {c : ℝ≥0}
+    (hc : c ≠ 0) : μ {ω | ↑c ≤ |X ω - μ[X]|} ≤ evariance X μ / c ^ 2
+Deleted premise: hX : AEStronglyMeasurable X μ
+
+Locally inspected definitions: ProbabilityTheory.evariance (Variance.lean:61) is defined as
+  ∫⁻ ω, ‖X ω - μ[X]‖ₑ ^ 2 ∂μ, i.e. the lintegral of the squared eNorm of the deviation from the
+  Bochner integral μ[X]; eLpNorm (LpSeminorm/Defs.lean) is defined to be ∞ for functions that are not
+  AEStronglyMeasurable; MeasureTheory.integral (Bochner/Basic.lean:157) is 0 for non-integrable f.
+The original proof uses hX only to rewrite eLpNorm via eLpNorm_eq_lintegral_rpow_eNorm_toReal for
+X - const. No external source needed.
+
+Counterexample (kernel-checked): Ω = ULift.{u} Bool with the trivial σ-algebra ⊥, μ = Dirac true,
+X = indicator of {true}, c = 1. The only measurable sets are ∅ and univ, so the outer measure of
+every nonempty set is 1, in particular μ {true} = μ {false} = 1. Any measurable simple function
+g : Ω → ℝ≥0∞ below X satisfies g true ≤ 1 and g false ≤ 0; its level set {g true ≤ g} is measurable
+and contains true, hence is univ, forcing g true = 0, so ∫⁻ ‖X‖² = 0. X is not AEStronglyMeasurable:
+a strongly measurable real function on (Ω, ⊥) is constant, and X is not a.e. equal to a constant
+because both {true} and {false} have outer measure 1. Hence X is not Integrable and ∫ X = 0. Thus
+the left side is μ {ω | 1 ≤ |X ω|} = μ {true} = 1 while evariance X μ / 1 = 0. The hypothesis cannot
+be dropped; the mathematical direction was clear but a nonmeasurable set is needed in the standard
+Lebesgue setting, which is why the trivial-σ-algebra witness was used.

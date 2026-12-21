@@ -1,0 +1,18 @@
+ID: 481a12cdd350052388ccfa8f-0
+Source: Mathlib/Analysis/Polynomial/Basic.lean:146
+Declaration: Polynomial.finite_abs_eval_le_of_degree_lt
+Signature: lemma finite_abs_eval_le_of_degree_lt {P Q : ℤ[X]} (h : Q.degree < P.degree) :
+  {x | |P.eval x| ≤ |Q.eval x|}.Finite
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: h : Q.degree < P.degree
+Target (mutated): ∀ {P Q : Polynomial ℤ}, {x | |P.eval x| ≤ |Q.eval x|}.Finite
+
+Checked facts / locators:
+- Set.infinite_univ : Set.univ.Infinite (Infinite ℤ instance).
+- Polynomial.eval_X : X.eval x = x.
+- The source proof uses isLittleO_cobounded_of_degree_lt, i.e. the degree condition is what
+  makes |Q(x)| eventually strictly smaller than |P(x)| at infinity.
+
+Counterexample: P = Q = X. Then |X.eval x| ≤ |X.eval x| holds for every x, so the set is
+Set.univ, which is infinite. Also ¬ Q.degree < P.degree since degree X is not below itself.
+Verdict: BROKEN.

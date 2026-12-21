@@ -1,0 +1,51 @@
+{
+  "fb813fb4e8b85c66d9ac4da7": {
+    "path": "FormalConjectures/Wikipedia/Sendov.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Sendov.lean#L60",
+    "name": "sendov_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/teorth/sendov/blob/1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d/Sendov/Conjecture.lean#L156-L167",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-13-000001"
+    ],
+    "id": "fb813fb4e8b85c66d9ac4da7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Sendov.lean",
+    "source_sha256": "c17738fdd4ba1f8d76ffd4100771ca7ae560e877bee60a32f06c8ef84eb8cc93",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0500/fb813fb4e8b85c66d9ac4da7.json"
+  },
+  "4cd2ee20f7a7c91d6ed87d84": {
+    "path": "FormalConjectures/Wikipedia/Sendov.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Sendov.lean#L75",
+    "name": "sendov_conjecture.variants.le_eight",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-13-000001"
+    ],
+    "id": "4cd2ee20f7a7c91d6ed87d84",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Sendov.lean",
+    "source_sha256": "c17738fdd4ba1f8d76ffd4100771ca7ae560e877bee60a32f06c8ef84eb8cc93",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0500/4cd2ee20f7a7c91d6ed87d84.json"
+  },
+  "bf03cd802ae5de78e13cd28d": {
+    "path": "FormalConjectures/Wikipedia/Sendov.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Sendov.lean#L88",
+    "name": "sendov_conjecture.variants.eventually_true",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-13-000001"
+    ],
+    "id": "bf03cd802ae5de78e13cd28d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Sendov.lean",
+    "source_sha256": "c17738fdd4ba1f8d76ffd4100771ca7ae560e877bee60a32f06c8ef84eb8cc93",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0500/bf03cd802ae5de78e13cd28d.json"
+  }
+}

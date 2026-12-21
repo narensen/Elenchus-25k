@@ -1,0 +1,50 @@
+{
+  "6c09340dd18317d913834b9a": {
+    "path": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L71",
+    "name": "hedetniemi_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000046"
+    ],
+    "id": "6c09340dd18317d913834b9a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "source_sha256": "ff8f9c05267eecb7d849f114e0191c7f2a76cf377c4552445e5cde71eb565cd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0701/6c09340dd18317d913834b9a.json"
+  },
+  "44919e5120530307db01191a": {
+    "path": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L101",
+    "name": "hedetniemi_conjecture.variants.el_zahar_sauer",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000055"
+    ],
+    "id": "44919e5120530307db01191a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "source_sha256": "ff8f9c05267eecb7d849f114e0191c7f2a76cf377c4552445e5cde71eb565cd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0701/44919e5120530307db01191a.json"
+  },
+  "69bc2a9eb2e4d2104f464c0d": {
+    "path": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "line": 118,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L118",
+    "name": "hedetniemi_conjecture.variants.shitov",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000046"
+    ],
+    "id": "69bc2a9eb2e4d2104f464c0d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HedetniemiConjecture.lean",
+    "source_sha256": "ff8f9c05267eecb7d849f114e0191c7f2a76cf377c4552445e5cde71eb565cd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0701/69bc2a9eb2e4d2104f464c0d.json"
+  }
+}

@@ -1,0 +1,16 @@
+ID a6af857d939a2e02d6aa204a-0
+Source HomologicalComplex.alternatingConst_iCycles_odd_comp
+Path Mathlib/Algebra/Homology/AlternatingConst.lean:112 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hnj : c.Rel j (c.next j).
+Inspected alternatingConst (AlternatingConst.lean:40-70), HomologicalComplex.iCycles,
+ComplexShape.next_eq_self and HomologicalComplex.isIso_iCycles
+(ShortComplex/HomologicalComplex.lean:579), plus ComplexShape (next is an arbitrary
+choice, returning i when no relation exists).
+Mathematical counterexample: take the empty complex shape on N (Rel is always False),
+A a nonzero object of a category with homology, φ = 0, ψ = 1_A, j = 1. Then hc is vacuous,
+c.next 1 = 1, d 1 1 = 0, so iCycles 1 is the kernel of 0 : A → A, an isomorphism, and
+iCycles 1 ≫ ψ = iCycles 1 ≠ 0. The dropped premise c.Rel 1 1 fails.
+Lean check: joint and claim compiled under the pinned toolchain in a fresh process using a
+small abelian category built from FGModuleRepr ℚ via AsSmall and ShrinkHoms; #print axioms
+gives only [propext, Classical.choice, Quot.sound].

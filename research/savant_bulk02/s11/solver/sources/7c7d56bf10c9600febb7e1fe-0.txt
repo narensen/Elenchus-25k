@@ -1,0 +1,21 @@
+ID: 7c7d56bf10c9600febb7e1fe-0
+Source: Mathlib/AlgebraicTopology/SingularHomology/Basic.lean:115 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AlgebraicTopology.singularChainComplexFunctor_exactAt_of_totallyDisconnectedSpace
+Signature:
+  lemma singularChainComplexFunctor_exactAt_of_totallyDisconnectedSpace
+      (hn : n ≠ 0) :
+      (((singularChainComplexFunctor C).obj R).obj X).ExactAt n
+Mutation: delete premise hn ("n ≠ 0").
+Inspected:
+- The source proof reduces to ChainComplex.alternatingConst_exactAt _ _ hn via
+  singularChainComplexFunctorIsoOfTotallyDisconnectedSpace.
+- Nearby: singularHomologyFunctorZeroOfTotallyDisconnectedSpace shows
+  ((singularHomologyFunctor C 0).obj R).obj X ≅ ∐ fun _ : X ↦ R (needs [CategoryWithHomology C]).
+- For X a point, C0 = C1 = R and d1 = 0, so ExactAt 0 iff R = 0.
+Universe analysis (why neither target nor negation is provable at the exact binders):
+- If R ≠ 0 and HasCoproducts at index universe w holds, then for every I : Type w the
+  coproduct injections I → Hom(R, c) are injective (separate them with the coprojections
+  to R), so I embeds in a type living in the Hom universe v; hence w ≤ v.
+- Therefore for w > v every object of such C is zero and the target holds vacuously.
+- At u=1, v=0, w=0 take C = ModuleCat.{0} ℤ, R = ℤ, X = PUnit: the target fails.
+No claim is submitted: a proof of either polarity would have to be uniform in u v w.

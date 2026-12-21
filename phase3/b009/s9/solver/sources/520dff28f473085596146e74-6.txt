@@ -1,0 +1,17 @@
+Source: Mathlib/Geometry/Euclidean/Basic.lean:148 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: EuclideanGeometry.eq_of_dist_eq_of_dist_eq_of_mem_of_finrank_eq_two
+Installed statement:
+  theorem eq_of_dist_eq_of_dist_eq_of_mem_of_finrank_eq_two {s : AffineSubspace ℝ P}
+      [FiniteDimensional ℝ ↥s.direction] (hd : finrank ℝ s.direction = 2) {c₁ c₂ p₁ p₂ p : P}
+      (hc₁s : c₁ ∈ s) ... {r₁ r₂ : ℝ} (hc : c₁ ≠ c₂) (hp : p₁ ≠ p₂) ... : p = p₁ ∨ p = p₂
+Mutation: deletion of hc : c₁ ≠ c₂.
+Counterexample in arbitrary universes u_1, u_2:
+- V = EuclideanSpace ℝ (ULift.{u_1,0} (Fin 2)) : Type u_1, an inner product space / normed add comm group.
+- P = EuclideanSpace ℝ (ULift.{u_2,0} (Fin 2)) : Type u_2, a metric space.
+- A cross-universe NormedAddTorsor V P is built from a linear isometry equivalence eV : V ≃ₗᵢ[ℝ] P given by LinearIsometryEquiv.piLpCongrLeft 2 ℝ ℝ idxVP where idxVP identifies ULift up to down; vadd v p = eV v + p, vsub p q = eV.symm (p - q). Norm compatibility follows from eV.symm.norm_map and dist_eq_norm on P.
+- s = (⊤ : AffineSubspace ℝ (V := V) P); direction_top identifies s.direction with ⊤ : Submodule ℝ V, so finrank = finrank ℝ V = Fintype.card (ULift (Fin 2)) = 2, and finite-dimensionality is inferred.
+- Let q(a,b) = WithLp.toLp 2 (fun i : Fin 2 => if i = 0 then a else b) on EuclideanSpace ℝ (Fin 2), and f : EuclideanSpace ℝ (Fin 2) ≃ₗᵢ[ℝ] P be piLpCongrLeft along Fin 2 ≃ ULift.{u_2,0} (Fin 2). Set c₁ = c₂ = f (q 0 0), p₁ = f (q 1 0), p₂ = f (q 0 1), p = f (q (-1) 0), r₁ = r₂ = 1.
+- All points lie in s = ⊤. p₁ ≠ p₂ because coordinate 0 would give 1 = 0. Distances to the common center c are all 1 by f.dist_map and dist (q a b) (q 0 0) = sqrt(a^2 + b^2) for (a,b) in {(1,0),(0,1),(-1,0)}. Conclusion p = p₁ ∨ p = p₂ fails because coordinate 0 would give -1 = 1 or -1 = 0. The deleted premise fails because c₁ = c₂.
+joint theorem packages ∃ V P instances s finite-dimensional hd c₁ c₂ p₁ p₂ p r₁ r₂, all memberships, p₁ ≠ p₂, the six distance equalities, ¬(p = p₁ ∨ p = p₂) and ¬(c₁ ≠ c₂) for this witness.
+Axioms for claim and joint: [propext, Classical.choice, Quot.sound].
+Standalone prompt: raw target elaborates with universe u_1 u_2; translation ends with exact raw target.

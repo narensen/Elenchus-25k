@@ -1,0 +1,12 @@
+ID: 8ad0b3c98b5acb67f18843ac-0
+Source: Mathlib/Combinatorics/Quiver/Push.lean:78
+Local name: Quiver.Push.lift_unique
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: Φ₀ : Φ.obj = τ
+Retained hypothesis: Φcomp : (of σ ⋙q Φ) = φ
+Analysis: when σ is not surjective, Φ.obj is only forced to equal τ on the image of σ; choosing
+Φ.obj = fun _ => true with W = Bool, σ = fun _ => true, τ = id gives Φcomp by rfl but Φ ≠ lift
+since lift.obj = τ and τ false = false ≠ true. Prefunctor universe unification blocked the Lean
+certificate. Verdict: UNSOLVED.

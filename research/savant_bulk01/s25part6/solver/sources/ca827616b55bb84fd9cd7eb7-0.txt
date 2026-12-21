@@ -1,0 +1,10 @@
+Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean:36 (ShortExact), :152 (isIso2_of_shortExact_of_isIso13')
+Mathlib/Algebra/Category/ModuleCat/Basic.lean:347 (Preadditive (ModuleCat R))
+Mathlib/Algebra/Category/ModuleCat/Abelian.lean:77 (Abelian (ModuleCat R))
+source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain leanprover/lean4:v4.37.1
+Universe-0 counterexample (not formalized for arbitrary u_1, v_1): C = ModuleCat Q,
+S2 = (Q --id--> Q --> 0) short exact, S1 = (Q --0--> Q x Q --> 0) not short exact,
+phi = (id, first projection, id), tau1/tau3 isomorphisms, tau2 not.
+No proof of the target was found.

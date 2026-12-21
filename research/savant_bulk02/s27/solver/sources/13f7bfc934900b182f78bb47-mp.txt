@@ -1,0 +1,20 @@
+ID: 13f7bfc934900b182f78bb47-mp
+Source: Commute.commute_map_iff (direction mp)
+File: Mathlib/Algebra/Group/Commute/Hom.lean, line 49
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: commute_map_iff
+Mutation: iff_direction, direction mp (Commute (f x) (f y) -> Commute x y)
+Target: ∀ {F : Type u_1} {M : Type u_2} {N : Type u_3} [inst : Mul M] [inst_1 : Mul N] [inst_2 : FunLike F M N]
+  [MulHomClass F M N] {f : F}, Function.Injective ⇑f → ∀ {x y : M}, Commute (f x) (f y) → Commute x y
+
+Relevant definitions inspected:
+- Commute (Mathlib/Algebra/Group/Commute/Defs.lean): Commute a b := a * b = b * a.
+- Commute.map (Hom.lean:33): Commute x y -> Commute (f x) (f y) for MulHomClass.
+- Commute.of_map (Hom.lean:44): the injective direction, proved independently here from map_mul and hf.
+- MulHomClass.map_mul (Mathlib/Algebra/Group/Hom/Defs.lean).
+
+Verdict: PROVEN.
+Proof: h : f x * f y = f y * f x. Rewriting with map_mul on both sides gives f (x*y) = f (y*x); hf yields x*y = y*x, which is Commute x y.
+Independence: the source iff commute_map_iff and its components Commute.of_map/SemiconjBy.of_map are not used; the proof uses only map_mul and injectivity.
+Universe handling: F : Type {u_1}, M : Type {u_2}, N : Type {u_3} exactly as the source.
+Axioms: depends only on propext, Classical.choice, Quot.sound.

@@ -1,0 +1,1 @@
+{"id": "38584b74e8aa786ece401cab-0", "verdict": "UNSOLVED", "reason": "A = Z/2, B = Q, R = Z makes the tensor zero although both factors are domains and algebraMap Z Q is injective. Formalizing the tensor vanishing and refuting Nontrivial exceeds the item budget."}

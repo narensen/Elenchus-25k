@@ -1,0 +1,30 @@
+{
+  "861511e57d6b11cfc25f0968": {
+    "path": "FormalConjectures/ErdosProblems/601.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/601.lean#L87",
+    "name": "erdos_hajnal_milner_1970",
+    "category": "solved",
+    "proof_links": [],
+    "id": "861511e57d6b11cfc25f0968",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/601.lean",
+    "source_sha256": "954a766a6773167982821c721563a3e356e21ce57662de270957564b8a92495b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0042/861511e57d6b11cfc25f0968.json"
+  },
+  "2f72125dca30f574db74567a": {
+    "path": "FormalConjectures/ErdosProblems/601.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/601.lean#L146",
+    "name": "at_omega",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2f72125dca30f574db74567a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/601.lean",
+    "source_sha256": "954a766a6773167982821c721563a3e356e21ce57662de270957564b8a92495b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0042/2f72125dca30f574db74567a.json"
+  }
+}

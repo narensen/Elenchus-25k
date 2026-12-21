@@ -1,0 +1,22 @@
+ID 3edbbe101baa5e6b1604fff6-1
+Source fg_adjoin_of_finite
+Path Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean:220 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise his : ∀ x ∈ s, IsIntegral R x.
+Inspected Algebra.finite_adjoin_simple_of_isIntegral, Module.Finite.iff_fg
+(RingTheory/Finiteness/Basic.lean:326), Submodule.FG (RingTheory/Finiteness/Defs.lean:49),
+LinearIndependent.finite_of_le_span_finite
+(LinearAlgebra/Dimension/StrongRankCondition.lean:198), Polynomial.basisMonomials
+(Algebra/Polynomial/Basis.lean:29), and the ULift algebra instances
+(Algebra/Algebra/Basic.lean:63 and :84, Module/ULift.lean).
+Intended counterexample: R = ℤ, A = ℤ[X], s = {X}. adjoin ℤ {X} = ⊤ and ℤ[X] is not
+finitely generated as a ℤ-module: a finite generating set S would give
+N = 1 + sup natDegree S, yet X^N = ∑ c_i g_i has coefficient 1 at N while every g_i has
+coefficient 0 there. Equivalently the monomials X^n are ℤ-linearly independent and
+contained in the span of any finite set, contradicting
+LinearIndependent.finite_of_le_span_finite.
+Attempted Lean (solver/work/3edb.lean): R = ULift.{u_1} ℚ, A = ULift.{u_2} ℚ[X].
+Proved the powers {X^n} are linearly independent over ULift ℚ and lie in the adjoin,
+but the universe-generic algebra instance (ULift.algebra versus the CommRing-derived
+instances expected by the target) and the final finite-span step did not close within
+budget, so the counterexample is not certified. No training claim is made.

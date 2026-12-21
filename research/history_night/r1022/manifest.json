@@ -1,0 +1,16 @@
+{
+  "a5377c8a00ac21fc937fe0de": {
+    "path": "FormalConjectures/Paper/BranchingVAS.lean",
+    "line": 142,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BranchingVAS.lean#L142",
+    "name": "reachability_decidable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a5377c8a00ac21fc937fe0de",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BranchingVAS.lean",
+    "source_sha256": "ae2be1f3a9635caa2b97465ad18868c43d6a88f6db5f0cdf9095202c4aa60a05",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1022/a5377c8a00ac21fc937fe0de.json"
+  }
+}

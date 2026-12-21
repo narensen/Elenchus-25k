@@ -1,0 +1,18 @@
+{
+  "04e848171edbeca01dcdcfad": {
+    "path": "FormalConjectures/Arxiv/2607.08366/MinModulus.lean",
+    "line": 96,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.08366/MinModulus.lean#L96",
+    "name": "exists_isValidMod_minModulus",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/jarfo/min-modulus/blob/e7c78dd63955092b5f8d8a5fa826476337c0f4be/MinModulus/UniqueSums.lean#L837-L838"
+    ],
+    "id": "04e848171edbeca01dcdcfad",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.08366/MinModulus.lean",
+    "source_sha256": "80069d4e0d4192248d7eb85f171495652a1234c7f0a76897c9cb06038c51d7b6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1267/04e848171edbeca01dcdcfad.json"
+  }
+}

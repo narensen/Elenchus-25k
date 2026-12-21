@@ -1,0 +1,8 @@
+ID: 9a9bcc2129173c9680f54168-3
+Source: Mathlib/Analysis/Complex/ValueDistribution/CharacteristicFunction.lean:263
+Decl: ValueDistribution.characteristic_mul_top_eventuallyLE
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h₂f₂ : ∀ z, meromorphicOrderAt f₂ z ≠ ⊤ (premise deletion)
+Target fragment: {f₁ f₂ : ℂ → ℂ} (h₁f₁ : Meromorphic f₁) (h₂f₁ : ∀ z, meromorphicOrderAt f₁ z ≠ ⊤) (h₁f₂ : Meromorphic f₂) : characteristic (f₁ * f₂) ⊤ ≤ᶠ[Filter.atTop] characteristic f₁ ⊤ + characteristic f₂ ⊤
+Verdict: UNSOLVED
+Reason: Dropping finiteness of the order at every point leaves a meromorphic product with unbounded characteristic; the required complex-analytic counterexample is not certifiable in budget.

@@ -1,0 +1,26 @@
+ID: ed98e2aae8794abe6f4a23cd-0
+Source: Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean:182
+Local name: MeasureTheory.Measure.rnDeriv_eq_zero_of_mutuallySingular
+Source revision (catalog): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot, verified with git rev-parse)
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : μ ⟂ₘ ν
+
+Definitions and lemmas inspected in the pinned checkout:
+- MeasureTheory.Measure.rnDeriv and HaveLebesgueDecomposition (RadonNikodym.lean)
+- Measure.rnDeriv_eq_zero (Measure/Decomposition/Lebesgue.lean:291):
+    μ.rnDeriv ν =ᵐ[ν] 0 ↔ μ ⟂ₘ ν   [given μ.HaveLebesgueDecomposition ν]
+- Measure.rnDeriv_self (Measure/Decomposition/Lebesgue.lean:320):
+    μ.rnDeriv μ =ᵐ[μ] fun _ => 1   [given SigmaFinite μ]
+- Measure.MutuallySingular.self_iff (Measure/MutuallySingular.lean:118):
+    μ ⟂ₘ μ ↔ μ = 0
+- Measure.AbsolutelyContinuous.rfl
+
+Deletion check (semantic, not inferred from proof use):
+Witness μ = ν = ν' = Dirac x. Retained premises hold (SigmaFinite, Lebesgue
+decomposition, ν ≪ ν'). The conclusion fails: rnDeriv δ_x δ_x =ᵐ 1 ≠ᵐ 0.
+The dropped premise also fails: δ_x ⟂ₘ δ_x would force δ_x = 0, but
+δ_x(univ) = 1. Hence the premise is necessary and the target is false.
+Formal counterexample: theorem claim and theorem joint in the record code;
+both compiled in a fresh process with only propext, Classical.choice,
+Quot.sound as axioms.

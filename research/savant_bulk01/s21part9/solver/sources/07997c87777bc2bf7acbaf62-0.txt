@@ -1,0 +1,8 @@
+source: Mathlib/Analysis/Convex/Birkhoff.lean:50 (exists_perm_eq_zero_implies_eq_zero, private)
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, lean 4.37.1
+mutation: drop hs : 0 < s
+finding: BROKEN. R = ULift ℚ, n = ULift (Fin 1), s = 0, M = 0, M' = refl permutation matrix.
+  hM holds (M = 0 • M'), but for every σ the entry σ.permMatrix i (σ i) = 1 while M i (σ i) = 0; and ¬ 0 < 0.
+  ULift order instances for ℚ had to be assembled (IsStrictOrderedRing and IsOrderedRing).
+  claim and joint compile, axioms [propext, Classical.choice, Quot.sound].

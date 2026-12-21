@@ -1,0 +1,8 @@
+ID: 1ae0a075baa959cdd7853959-1
+Source: Mathlib/CategoryTheory/Filtered/Final.lean:63
+Decl: CategoryTheory.isFiltered_structuredArrow_of_isFiltered_of_exists
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h₂ : ∀ {c : C} (s s' : d ⟶ F.obj c), ∃ (c' : C) (t : c ⟶ c'), s ≫ F.map t = s' ≫ F.map t
+Target fragment: [IsFilteredOrEmpty C] (d : D) (h₁ : ∃ c, Nonempty (d ⟶ F.obj c)) : IsFiltered (StructuredArrow d F)
+Inspection: Filtered/Basic.lean:88-118 defines IsFilteredOrEmpty with cocone_objs and cocone_maps, and IsFiltered adds Nonempty. Counterexample: C = PUnit (terminal), D = PUnit with Hom = ULift (List Bool) under append, F constant at the unique object, d = the unique object. Objects [true] and [false] of StructuredArrow have no common cocone since any cocone Z forces Z.hom = [true] and Z.hom = [false]. The dropped premise fails too: F.map t is the identity, so h₂ would force [true] = [false]. Claim and joint replayed OK at arbitrary universe levels u₁ v₁ u₂ v₂.
+Disposition: BROKEN, record 1ae0a075baa959cdd7853959-1.json.

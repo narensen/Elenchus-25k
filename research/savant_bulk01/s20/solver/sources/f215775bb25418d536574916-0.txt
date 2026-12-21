@@ -1,0 +1,4 @@
+source: Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Division.lean:72 map_divBound_le
+dropped: hdiv : forall x y, a = some x -> b = some y -> toReal x / toReal y <= z
+target: (forall x, a = some x -> b = none -> 0 <= z) -> WithBot.map toReal (divBound false a b prec) <= z
+disposition: BROKEN. a=some 1, b=some 0, prec=0, z=-1: divBound = some 0 by rfl (divAtPrec zero branch), map = 0 not <= -1; hdiv fails since 1/0 = 0.

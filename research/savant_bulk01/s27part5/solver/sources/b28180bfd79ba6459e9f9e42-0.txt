@@ -1,0 +1,16 @@
+ID: b28180bfd79ba6459e9f9e42-0
+Source declaration: OpenPartialHomeomorph.image_mem_nhds
+Source path: Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean:82
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hx : x ∈ e.source
+Target (manifest lean.target, byte-identical in record): see manifest.jsonl
+Note: the raw target does not elaborate standalone because of the coercion notation ↑e '' s / ↑e x; the record carries an explicit_target using (e : X → Y) instead.
+Related declarations inspected in the pinned Mathlib checkout:
+- OpenPartialHomeomorph.map_nhds_eq, Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean:81
+- OpenPartialHomeomorph.tendsto_symm / continuousAt_symm, same file
+- OpenPartialHomeomorph.image_source_eq_target, Mathlib/Topology/OpenPartialHomeomorph/Basic.lean:53
+- PartialEquiv map_source / map_target fields, Mathlib/Topology/PartialEquiv/Defs.lean
+Counterexample used: X = ULift ℝ, Y = ULift ℝ, e the open partial homeomorphism with source = target = ∅, underlying function constant 0, x = ULift.up 0, s = univ.
+Verdict: BROKEN. s ∈ nhds x, e '' s = {0}, and {0} is not a neighborhood of e x = 0 in ULift ℝ (a ball of radius ε contains ε/2 ∉ {0}); x ∉ e.source.
+Axes checked: #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

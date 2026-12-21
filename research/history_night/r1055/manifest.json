@@ -1,0 +1,30 @@
+{
+  "4175d97ff920dfa7bf21580f": {
+    "path": "FormalConjectures/Wikipedia/LogRankConjecture.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LogRankConjecture.lean#L148",
+    "name": "lovett_root_rank_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4175d97ff920dfa7bf21580f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LogRankConjecture.lean",
+    "source_sha256": "41e3eb5d10a65d36e68dd08b004f8fc1e9b9afa4a92dc5764dca91662ffe76bc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1055/4175d97ff920dfa7bf21580f.json"
+  },
+  "7310a31cc16aeb0e1d2e42c6": {
+    "path": "FormalConjectures/Wikipedia/LogRankConjecture.lean",
+    "line": 160,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LogRankConjecture.lean#L160",
+    "name": "sudakov_tomon_root_rank_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7310a31cc16aeb0e1d2e42c6",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LogRankConjecture.lean",
+    "source_sha256": "41e3eb5d10a65d36e68dd08b004f8fc1e9b9afa4a92dc5764dca91662ffe76bc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1055/7310a31cc16aeb0e1d2e42c6.json"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ca1ee01679f2fee138e2486f": {
+    "path": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SixStandardDeviations.lean#L62",
+    "name": "six_standard_deviations",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000042"
+    ],
+    "id": "ca1ee01679f2fee138e2486f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "source_sha256": "d0e62746b93006b9623c347025ae045db1d74eeb847047f6ec033d4984ba2e3e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1517/ca1ee01679f2fee138e2486f.json"
+  },
+  "7280824bda044038a9f853ce": {
+    "path": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SixStandardDeviations.lean#L84",
+    "name": "six_standard_deviations.variants.random_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Lemmy00/spencer-random-coloring-lean/blob/a691214a7263c1010fdd10560091e9f8cfce903a/SpencerRandomColoring/RandomBound.lean#L37"
+    ],
+    "id": "7280824bda044038a9f853ce",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "source_sha256": "d0e62746b93006b9623c347025ae045db1d74eeb847047f6ec033d4984ba2e3e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1517/7280824bda044038a9f853ce.json"
+  },
+  "ea56c18b668326e4ed92bbdc": {
+    "path": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SixStandardDeviations.lean#L102",
+    "name": "six_standard_deviations.variants.universal_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Lemmy00/spencer-universal-bound-lean/blob/e8d83c0a99f7c1be5a04aa155164bc477d2c6df3/Spencer/UniversalBound.lean#L15"
+    ],
+    "id": "ea56c18b668326e4ed92bbdc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SixStandardDeviations.lean",
+    "source_sha256": "d0e62746b93006b9623c347025ae045db1d74eeb847047f6ec033d4984ba2e3e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1517/ea56c18b668326e4ed92bbdc.json"
+  }
+}

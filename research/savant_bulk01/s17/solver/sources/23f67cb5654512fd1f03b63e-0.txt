@@ -1,0 +1,13 @@
+ID: 23f67cb5654512fd1f03b63e-0
+Source: Mathlib/Data/Finsupp/Indicator.lean:39
+Local name: Finsupp.indicator_of_notMem
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hi : i ∉ s
+Definitions inspected: Finsupp.indicator s f := onFinset s (fun i => if h : i ∈ s then f i h else 0);
+indicator_apply [DecidableEq ι] : indicator s f i = if hi : i ∈ s then f i hi else 0.
+Verdict: BROKEN
+Witness: ι = PUnit, α = ℤ, s = univ, i = unit, f = fun _ _ => 1.
+  - indicator univ f unit = 1 ≠ 0.
+  - i ∈ s.
+Lean check: /tmp/opencode/s17/r33.lean compiled with core Lean 4.37.1 + Mathlib.

@@ -1,0 +1,13 @@
+Source notes for 38a6c7082cf6723fbb096b46-2 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: unitInterval.div_mem
+  Mathlib/Topology/UnitInterval.lean:48
+  signature: {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y) (hxy : x ≤ y) : x / y ∈ I
+
+Definitions inspected:
+- unitInterval = Set.Icc 0 1 (Mathlib/Topology/UnitInterval.lean)
+- Set.mem_Icc: a ∈ Icc a b ↔ a ≤ b
+
+Counterexample: x = 3, y = 2. Both nonnegative, but 3/2 = 1.5 ∉ [0,1], and 3 ≤ 2 is
+false. Verdict: BROKEN.

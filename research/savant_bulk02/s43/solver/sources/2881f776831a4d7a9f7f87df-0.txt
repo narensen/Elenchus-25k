@@ -1,0 +1,22 @@
+ID: 2881f776831a4d7a9f7f87df-0
+Source: Mathlib/Analysis/Normed/Ring/WithAbs.lean:258 (WithAbs.algebraMap_right_injective)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators (installed Mathlib, ~/ElenchusPilot/.lake/packages/mathlib):
+- WithAbs.algebraMap_right_apply: Mathlib/Analysis/Normed/Ring/WithAbs.lean, section algebra
+  algebraMap R (WithAbs v) x = toAbs v (algebraMap R T x)  (rfl)
+- WithAbs.toAbs_injective: same file
+- AbsoluteValue.trivial: Mathlib/Algebra/Order/AbsoluteValue/Basic.lean:305
+- ZMod 1 is a subsingleton: Unique.instSubsingleton (ZMod 1) (Mathlib/Data/ZMod/Defs.lean)
+
+Findings:
+- The source proof is (toAbs_injective v).comp h, so the conclusion is equivalent to h.
+- Dropping h makes the claim false. Counterexample: R = Z (ULift at universe u_3),
+  T = ZMod 1 (ULift at u_4), S = N (ULift at u_2), v = zero absolute value
+  (valid because T is a subsingleton). Then 0 and 1 in R have the same image in T,
+  hence in WithAbs v; and the deleted premise h also fails at this witness.
+- The zero absolute value is defined in the submitted code as `zeroAbs`.
+- Verified with scripts/replay_mathlib.py (ok=true, axioms propext/Classical.choice/Quot.sound)
+  and scripts/prompt_replay.py (ok=true, raw target elaborates standalone).

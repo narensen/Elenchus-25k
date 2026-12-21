@@ -1,0 +1,10 @@
+Source locator for a235dde900ec87a02d61139d-4
+- Manifest source_id: a235dde900ec87a02d61139d-4
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/LinearAlgebra/Reflection.lean:
+    def preReflection (line 68), preReflection_apply, eq_of_mapsTo_reflection_of_mem (line 425),
+    reflection_reflection_iterate, infinite_range_reflection_reflection_iterate_iff
+  - Mathlib/Algebra/Module/Rat.lean: HasUniqueDiv.of_module_rat (line 134)
+- Counterexample: R=ULift Q, M=ULift (Q x Q), x=(1,0), y=(0,1), f=2*first, g=2*first+2*second, Phi={y,-y}; f(y)=0 != 2.

@@ -1,0 +1,8 @@
+Source: Mathlib/Analysis/Asymptotics/LinearGrowth.lean:442 (local_name linearGrowthSup_comp_nonneg)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma linearGrowthSup_comp_nonneg (h : Monotone u) (h' : u ≠ ⊥) (hv : Tendsto v atTop atTop) :
+    0 ≤ linearGrowthSup (u ∘ v)
+Mutation: drop ["h'", 'u ≠ ⊥'].
+Why unresolved: the deleted condition u ≠ ⊥ excludes the bottom sequence; with u = ⊥ the linear growth supremum is ⊥ and 0 ≤ ⊥ fails in EReal.
+Decision: UNSOLVED.

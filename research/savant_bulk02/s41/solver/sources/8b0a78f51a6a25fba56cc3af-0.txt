@@ -1,0 +1,23 @@
+ID: 8b0a78f51a6a25fba56cc3af-0
+Source: Mathlib/NumberTheory/AddCharacter/Trace.lean:82 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AddChar.mk_traceChar_apply_eq_one_add_smul
+Signature: theorem mk_traceChar_apply_eq_one_add_smul {𝓟 : Ideal R} (h : ζ - 1 ∈ 𝓟) (x : A) :
+  Ideal.Quotient.mk (𝓟 ^ 2) (traceChar A hζ x) =
+    1 + (Algebra.trace (ZMod n) A x).val • Ideal.Quotient.mk (𝓟 ^ 2) (ζ - 1)
+Dropped hypothesis: h : ζ - 1 ∈ 𝓟
+Target: ∀ {n : ℕ} [NeZero n] {A : Type u_1} [CommRing A] [Algebra (ZMod n) A] {R : Type u_2}
+  [CommRing R] {ζ : R} (hζ : IsPrimitiveRoot ζ n) {𝓟 : Ideal R} (x : A),
+  (Ideal.Quotient.mk (𝓟 ^ 2)) ((AddChar.traceChar A hζ) x) =
+    1 + ((Algebra.trace (ZMod n) A) x).val • (Ideal.Quotient.mk (𝓟 ^ 2)) (ζ - 1)
+Definitions inspected: AddChar.traceChar, AddChar.traceChar_apply
+  (traceChar A hζ x = ζ ^ (Algebra.trace (ZMod n) A x).val), Ideal.Quotient.mk,
+  RingEquiv.quotientBot (Mathlib/RingTheory/Ideal/Quotient/Operations.lean:843).
+Mathematical status: BROKEN. Concrete counterexample verified in Lean at Type 0
+(saved in solver/failures/8b0a78f51a6a25fba56cc3af-0.lean):
+  n = 3, A = ZMod 3, R = ZMod 7, ζ = 2 (primitive cube root), 𝓟 = ⊥, x = 2.
+  LHS = 2 ^ 2 = 4, RHS = 1 + 2 * (2 - 1) = 3 in ZMod 7, so 4 ≠ 3; ζ - 1 = 1 ∉ ⊥.
+Why UNSOLVED: the target quantifies A : Type u_1 and R : Type u_2. The counterexample
+lives at Type 0; preserving the exact universe polymorphism needs ULift (ZMod 3) /
+ULift (ZMod 7) together with transfer of the Algebra instance, the trace value and
+IsPrimitiveRoot, which did not converge within the per-ID budget. No Type-specialized
+claim was submitted, and no record was overwritten.

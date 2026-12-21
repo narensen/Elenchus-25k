@@ -1,0 +1,15 @@
+ID: 3f2ea50536b82e53fba421e1-0
+Source: Mathlib/Tactic/DeriveCountable.lean line 91
+Declaration: Mathlib.Deriving.Countable.cons_eq_imp
+Signature: theorem cons_eq_imp {p : Prop} {a b a' b' : ℕ}
+    (h : a = a' → b = b' → p) : Nat.pair a b = Nat.pair a' b' → p
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : a = a' → b = b' → p
+Verdict: BROKEN
+Witness: p = False, a = b = a' = b' = 0.
+Reason: Nat.pair 0 0 = Nat.pair 0 0 holds, but p = False does not; the deleted
+  hypothesis at the witness is 0 = 0 → 0 = 0 → False, also false.
+Local replay: scripts/replay_mathlib.py and scripts/prompt_replay.py on a one-row
+  scratch shard both returned ok=true with allowed axioms only.

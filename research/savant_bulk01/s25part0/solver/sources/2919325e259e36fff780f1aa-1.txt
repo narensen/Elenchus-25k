@@ -1,0 +1,8 @@
+Source: Mathlib/Geometry/Manifold/MFDeriv/Atlas.lean (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 237: mdifferentiableWithinAt_extend_symm (he : e ∈ maximalAtlas I 1 M) (h : z ∈ (e.extend I).target)
+- Mathlib/Geometry/Manifold/IsManifold/ExtChartAt.lean:81 extend_coe_symm; :91 extend_target
+- Mathlib/Analysis/SpecialFunctions/Log/Basic.lean:467 Real.expPartialHomeomorph (toFun = exp, invFun = log)
+- Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: continuousAt_log_iff (ContinuousAt log x ↔ x ≠ 0)
+Mutated statement drops h. Counterexample at the base universe: M = H = ℝ with the identity charted
+space, I = modelWithCornersSelf ℝ ℝ, e = Real.expPartialHomeomorph, z = 0. The extended inverse is
+the totalized logarithm, discontinuous at 0, so not MDiffAt; 0 ∉ e.target = Ioi 0.

@@ -1,0 +1,5 @@
+source: Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean:174 (local_name normal_subgroup_eq_bot_or_eq_top_of_card_ne_eight)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hα' : Nat.card α ≠ 8
+notes: Redundant premise. The public theorem alternatingGroup.normal_subgroup_eq_bot_or_eq_top (hα : 5 ≤ Nat.card α) proves N = ⊥ ∨ N = ⊤ with no exclusion of card 8; it splits on card = 6 and otherwise uses the card ≠ 6 theorem. Proof `exact alternatingGroup.normal_subgroup_eq_bot_or_eq_top hα`.

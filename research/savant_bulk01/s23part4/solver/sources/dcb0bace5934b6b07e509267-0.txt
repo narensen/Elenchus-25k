@@ -1,0 +1,11 @@
+id: dcb0bace5934b6b07e509267-0
+declaration: WithTop.mul_lt_top
+manifest source: Mathlib/Algebra/Order/Ring/WithTop.lean:94 @ revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed source: Mathlib/Algebra/Order/Ring/WithTop.lean:97 @ revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+installed path: /home/naren/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/Order/Ring/WithTop.lean
+signature: theorem mul_lt_top [LT α] {a b : WithTop α} (ha : a < ⊤) (hb : b < ⊤) : a * b < ⊤
+dropped premise: ha : a < ⊤
+definitions checked: WithTop MulZeroClass instance (same file, lines 31-43: ⊤ * b = if b = 0 then 0 else ⊤); WithTop.lt_top_iff_ne_top (Mathlib/Order/WithBot.lean, LT section: x < ⊤ ↔ x ≠ ⊤ for [LT α]); WithTop.top_mul, WithTop.mul_eq_top_iff
+toolchain: leanprover/lean4:v4.37.1
+lean check: flock /tmp/elen-lean-2 lake env lean (run in ~/ElenchusPilot)
+disposition: BROKEN. Counterexample α = ULift ℕ, a = ⊤, b = ↑(ULift.up 1): b < ⊤ holds, ⊤ * 1 = ⊤, ¬ ⊤ < ⊤, and ¬ a < ⊤. Local replay_mathlib and prompt_replay both pass.

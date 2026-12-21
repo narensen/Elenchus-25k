@@ -1,0 +1,28 @@
+ID: 626edb6eb2a25778f1f1b431-1
+Source: Mathlib/RingTheory/LocalRing/NonLocalRing.lean:43 (manifest line 40)
+Declaration: IsLocalRing.not_isLocalRing_def
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem not_isLocalRing_def {R : Type*} [Semiring R] {a b : R} (ha : ¬IsUnit a) (hb : ¬IsUnit b)
+    (hab : a + b = 1) : ¬IsLocalRing R
+
+Dropped premise: hb : ¬IsUnit b
+
+Locators consulted:
+- Mathlib/RingTheory/LocalRing/NonLocalRing.lean:43 (the theorem)
+- Mathlib/RingTheory/LocalRing/Basic.lean: isUnit_or_isUnit_of_add_one
+- Mathlib/RingTheory/LocalRing/Basic.lean: IsLocalRing definitions and field instances
+
+Counterexample:
+R = ULift ℝ (a field, hence a local ring), a = 0, b = 1.
+- ¬ IsUnit 0 holds in a nontrivial ring.
+- 0 + 1 = 1.
+- ¬ ¬ IsLocalRing R holds because R is a field, hence local.
+- The deleted premise fails: 1 is a unit.
+So the retained hypotheses hold and the conclusion ¬IsLocalRing R is false.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

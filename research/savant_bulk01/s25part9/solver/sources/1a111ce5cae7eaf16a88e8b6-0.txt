@@ -1,0 +1,7 @@
+id: 1a111ce5cae7eaf16a88e8b6-0
+source: Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean:208
+declaration: eq_of_sub_mem_orthogonal
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+mutation: dropped ['hK', 'Dense (K : Set E)']
+notes: source uses Dense K and Submodule.orthogonal in Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean; eq_zero_of_mem_orthogonal is the dense-case helper. The mutation is false in general (take K = bottom and x - y nonzero, since bottom-orthogonal is top), but a formal counterexample in universe u_1 requires RCLike data on a lifted type, which is not available; no standalone prompt was elaborated.

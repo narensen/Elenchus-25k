@@ -1,0 +1,44 @@
+{
+  "3f3ef35879fc3f0d06c2afa5": {
+    "path": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AlspachConjecture.lean#L62",
+    "name": "alspach_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3f3ef35879fc3f0d06c2afa5",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "source_sha256": "65b00c2b67319542c7ad0271978b6ab577d23b8efac76f3c451421596fee498d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0449/3f3ef35879fc3f0d06c2afa5.json"
+  },
+  "1c3d26554db853ff223e0f45": {
+    "path": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AlspachConjecture.lean#L80",
+    "name": "alspach_conjecture.variants.even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1c3d26554db853ff223e0f45",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "source_sha256": "65b00c2b67319542c7ad0271978b6ab577d23b8efac76f3c451421596fee498d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0449/1c3d26554db853ff223e0f45.json"
+  },
+  "e06a1bf77c3bbf6d8e8ced50": {
+    "path": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AlspachConjecture.lean#L94",
+    "name": "alspach_conjecture.variants.long_cycles",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e06a1bf77c3bbf6d8e8ced50",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AlspachConjecture.lean",
+    "source_sha256": "65b00c2b67319542c7ad0271978b6ab577d23b8efac76f3c451421596fee498d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0449/e06a1bf77c3bbf6d8e8ced50.json"
+  }
+}

@@ -1,0 +1,27 @@
+ID: 35aeef39c965d70fde381476-1
+Source: Mathlib.Analysis.Complex.le_re_herglotzRieszKernel
+File: Mathlib/Analysis/Complex/Poisson.lean, line 138
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: le_re_herglotzRieszKernel
+
+Statement (with both hypotheses):
+theorem le_re_herglotzRieszKernel {c z : ℂ} (hz : z ∈ sphere c R) (hw : w ∈ ball c R) :
+    (R - ‖w - c‖) / (R + ‖w - c‖) ≤ ((z - c + (w - c)) / ((z - c) - (w - c))).re
+
+Relevant definitions and lemmas inspected (same file):
+- private lemma le_re_herglotzRieszKernel_aux (θ φ r R : ℝ) (h₁ : 0 < r) (h₂ : r < R) :
+    (R - r) / (R + r) ≤ ((R * exp (θ * I) + r * exp (φ * I)) / (R * exp (θ * I) - r * exp (φ * I))).re
+  (line 120). Its proof uses `field_simp [sub_pos.mpr h₂]`, so it needs r < R.
+- The theorem's proof obtains 0 < R and R = ‖z - c‖ from `hz`, then calls the auxiliary
+  lemma with r = ‖w - c‖, using `mem_ball_iff_norm.1 hw` for the bound r < R.
+
+Key identity used in the analysis:
+For a = z - c, b = w - c with |a| = R and r = |b|,
+  Re ((a + b) / (a - b)) = (R^2 - r^2) / |a - b|^2
+and |a - b| ≤ R + r. Hence the inequality can only reverse when r > R.
+
+Counterexample used in the draft:
+R = 1, c = 0, z = 1, w = 2 in ℂ.
+- hz holds: ‖1 - 0‖ = 1 ∈ sphere 0 1.
+- deleted premise fails: ‖2 - 0‖ = 2 > 1, so 2 ∉ ball 0 1.
+- conclusion fails: (1 - 2)/(1 + 2) = -1/3 while Re ((1 + 2)/(1 - 2)) = -3, and -1/3 ≤ -3 is false.

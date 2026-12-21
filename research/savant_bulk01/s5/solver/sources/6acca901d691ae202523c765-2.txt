@@ -1,0 +1,16 @@
+ID: 6acca901d691ae202523c765-2
+Source: Mathlib/CategoryTheory/Square.lean:118 (CategoryTheory.Square.hom_ext)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h₃ : f.τ₃ = g.τ₃ from hom_ext.
+Inspected: Square structure (X₁..X₄, f₁₂, f₁₃, f₂₄, f₃₄, fac), Square.Hom structure
+(τ₁..τ₄ plus comm₁₂, comm₁₃, comm₂₄, comm₃₄), category instance on Square C.
+Original proof: Hom.ext h₁ h₂ h₃ h₄, i.e. all four components are needed.
+Verdict: BROKEN.
+Witness: category TwoCat : Type u = ULift (Fin 2), Hom _ _ := ULift.{v} Bool,
+composition &&, identity true; square with all objects ⟨0⟩ and all structure maps
+⟨false⟩; f := (τ₁,τ₂,τ₃,τ₄) = (true,true,true,true), g = (true,true,false,true).
+Retained hypotheses hold definitionally; f ≠ g and f.τ₃ ≠ g.τ₃.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Quot.sound] for
+claim and joint.

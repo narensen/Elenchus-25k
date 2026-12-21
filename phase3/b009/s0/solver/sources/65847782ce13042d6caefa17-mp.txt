@@ -1,0 +1,14 @@
+Source: Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean:340
+Declaration: MeasureTheory.memLp_iff_lintegral_rpow_eNorm_lt_top
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem memLp_iff_lintegral_rpow_eNorm_lt_top
+    (hp : p ≠ 0) (h'p : p ≠ ∞) (hf : AEStronglyMeasurable f μ) :
+    MemLp f p μ ↔ ∫⁻ x, ‖f x‖ₑ ^ p.toReal ∂μ < ∞
+Direction: mp (MemLp f p μ → ∫⁻ x, ‖f x‖ₑ ^ p.toReal ∂μ < ∞)
+Independent facts used: MeasureTheory.MemLp.eLpNorm_lt_top (Basic.lean:37),
+MeasureTheory.lintegral_rpow_eNorm_lt_top_of_eLpNorm_lt_top (Basic.lean:60).
+Dependency audit: MemLp.eLpNorm_lt_top uses memLp_iff_eLpNorm_of_ne_zero (Defs.lean:326),
+which is defined before the source theorem; lintegral_rpow_eNorm_lt_top_of_eLpNorm_lt_top
+lives in Basic.lean, which imports Defs.lean and proves the one-way eLpNorm-to-lintegral
+implication from eLpNorm_eq_eLpNorm' and lintegral_rpow_eNorm_eq_rpow_eLpNorm'. Neither uses
+memLp_iff_lintegral_rpow_eNorm_lt_top or its deprecated alias. The source equivalence is not invoked.

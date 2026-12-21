@@ -1,0 +1,29 @@
+ID: 3fe6bffd10fb81fb6b6c5f5d-mpr
+Source ID: 3fe6bffd10fb81fb6b6c5f5d
+Source: AList.lookupFinsupp_eq_iff_of_ne_zero
+File: Mathlib/Data/Finsupp/AList.lean (installed line 86; collection revision line 83)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: AList.lookupFinsupp_eq_iff_of_ne_zero ({α M : Type*} [Zero M])
+Mutation: iff_direction, direction mpr
+Target: ∀ {α : Type u_1} {M : Type u_2} [inst : Zero M] [inst_1 : DecidableEq α]
+  {l : AList fun _x => M} {a : α} {x : M},
+  x ≠ 0 → x ∈ AList.lookup a l → l.lookupFinsupp a = x
+
+Definitions inspected (installed revision):
+- AList.lookupFinsupp, Mathlib/Data/Finsupp/AList.lean:62
+  (toFun a = (l.lookup a).getD 0, with support the nonzero entries).
+- AList.lookupFinsupp_apply, AList.lean:75: l.lookupFinsupp a = (l.lookup a).getD 0.
+- AList.lookupFinsupp_eq_zero_iff, AList.lean:91:
+  l.lookupFinsupp a = 0 ↔ a ∉ l ∨ 0 ∈ l.lookup a.
+- AList.lookup and Option membership (Mathlib/Data/List/AList.lean).
+
+Verdict: PROVEN.
+Proof outline: intro α M _ _ l a x hx hmem; rw [AList.lookupFinsupp_apply];
+  rcases h : AList.lookup a l with _ | m
+  · rw [h] at hmem; simp at hmem
+  · rw [h] at hmem; simpa [eq_comm] using hmem
+Dependency audit: the proof unfolds lookupFinsupp through lookupFinsupp_apply and reasons on Option
+  membership. It does not use lookupFinsupp_eq_iff_of_ne_zero or lookupFinsupp_eq_zero_iff. The
+  retained hypothesis x ≠ 0 is not consumed in this direction; it is needed for the mp direction
+  (absent key gives lookupFinsupp a = 0).
+Axioms from #print axioms claim: propext, Classical.choice, Quot.sound.

@@ -1,0 +1,9 @@
+Source locator for 9d5a4c924ee1b38400aa4aa9-0
+- Manifest source_id: 9d5a4c924ee1b38400aa4aa9
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/Data/Finset/Sum.lean lines 68-108:
+    disjSum_mono, disjSum_ssubset_disjSum_of_ssubset_of_subset,
+    disjSum_ssubset_disjSum_of_subset_of_ssubset (line 92), disjSum_strictMono_left/right
+- Witness: s1={a}, s2=empty, t1=empty, t2={b} over ULift Unit in arbitrary universes.

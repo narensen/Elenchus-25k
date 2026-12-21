@@ -1,0 +1,50 @@
+{
+  "eb4b4d0af17b27160bc4c1c4": {
+    "path": "FormalConjectures/ErdosProblems/424.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/424.lean#L71",
+    "name": "erdos_424",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos424.lean#L6409"
+    ],
+    "id": "eb4b4d0af17b27160bc4c1c4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/424.lean",
+    "source_sha256": "6c9548a86634fb1f06792281b0840191bd02d75e9e350eb63b20501f7a20e241",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1156/eb4b4d0af17b27160bc4c1c4.json"
+  },
+  "f1b832474fd984a28cf8b5dc": {
+    "path": "FormalConjectures/ErdosProblems/424.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/424.lean#L82",
+    "name": "erdos_424.variants.exact_density",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1"
+    ],
+    "id": "f1b832474fd984a28cf8b5dc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/424.lean",
+    "source_sha256": "6c9548a86634fb1f06792281b0840191bd02d75e9e350eb63b20501f7a20e241",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1156/f1b832474fd984a28cf8b5dc.json"
+  },
+  "3e94c219d918700a9044af74": {
+    "path": "FormalConjectures/ErdosProblems/424.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/424.lean#L93",
+    "name": "erdos_424.variants.density_two_thirds",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1"
+    ],
+    "id": "3e94c219d918700a9044af74",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/424.lean",
+    "source_sha256": "6c9548a86634fb1f06792281b0840191bd02d75e9e350eb63b20501f7a20e241",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1156/3e94c219d918700a9044af74.json"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "b5df5eef5a6de445d9d492ab": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean#L65",
+    "name": "conjecture171",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000009"
+    ],
+    "id": "b5df5eef5a6de445d9d492ab",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean",
+    "source_sha256": "2864a73b043f12cc6d97e6334c6e3abe72d8ed169ce901939adae4d2004d3cef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0176/b5df5eef5a6de445d9d492ab.json"
+  },
+  "120f6fc28643e5a86e1ef33c": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean#L79",
+    "name": "conjecture171.variants.positive_even_distance",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000009"
+    ],
+    "id": "120f6fc28643e5a86e1ef33c",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean",
+    "source_sha256": "2864a73b043f12cc6d97e6334c6e3abe72d8ed169ce901939adae4d2004d3cef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0176/120f6fc28643e5a86e1ef33c.json"
+  }
+}

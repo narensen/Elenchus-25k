@@ -1,0 +1,12 @@
+ID e598e2e8ef25b3b7215eefa1-0
+Source Function.monotoneOn_of_rightInvOn_of_mapsTo
+Path Mathlib/Data/Set/Monotone.lean:222
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hφ : MonotoneOn φ t
+Inspected RightInvOn (Data/Set/Operations.lean:330, abbrev for LeftInvOn),
+the source proof using φψs.eq and le_total.
+Verdict BROKEN
+Witness α = ULift.{u_1} Nat, β = ULift.{u_2} Nat, s = t = {0,1}, φ and ψ both swapping
+0 and 1 (and sending other points to 1 resp. 0). Retained right-inverse and MapsTo
+conditions hold, ψ is not monotone on s, and φ is not monotone on t.
+Verified by Lean with allowed axioms only.

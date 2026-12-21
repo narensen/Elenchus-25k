@@ -1,0 +1,10 @@
+Source: Mathlib/RingTheory/Flat/LocallyFree.lean:25 (local_name bijective_of_surjective_of_rankAtStalk_eq)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma bijective_of_surjective_of_rankAtStalk_eq {φ : M →ₗ[R] N} (hs : Function.Surjective φ)
+    (h : ∀ (m : Ideal R) [m.IsMaximal],
+      rankAtStalk M ⟨m, inferInstance⟩ = rankAtStalk N ⟨m, inferInstance⟩) :
+    Function.Bijective φ
+Mutation: drop ['h', '∀ (m : Ideal R) [m.IsMaximal], rankAtStalk M ⟨m, inferInstance⟩ = rankAtStalk N ⟨m, inferInstance⟩'].
+Why unresolved: the deleted stalkwise rank equality is the hypothesis that makes the map an isomorphism at every stalk; surjectivity alone only gives an inequality of ranks.
+Decision: UNSOLVED.

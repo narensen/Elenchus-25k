@@ -1,0 +1,12 @@
+ID: 1edbde73160317bbb2fe43dd-2
+Declaration: MeasureTheory.ae_eq_of_integral_contDiff_smul_eq
+Source: Mathlib/Analysis/Distribution/AEEqOfIntegralContDiff.lean:196
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h : ∀ g, ContDiff ℝ ∞ g → HasCompactSupport g →
+  ∫ x, g x • f x ∂μ = ∫ x, g x • f' x ∂μ
+Inspected: Continuous.locallyIntegrable, MeasureTheory.ae_iff,
+  MeasureTheory.integral_dirac, ContDiffBump (one_of_mem_closedBall, contDiff,
+  hasCompactSupport).
+Counterexample: E = F = ℝ, μ = dirac 0, f = 0, f' = 1 (at arbitrary universes
+  via ULift); not equal a.e. since dirac 0 univ = 1. Deleted premise also fails:
+  a bump g with g 0 = 1 gives ∫ g • 1 = 1 ≠ 0 = ∫ g • 0.

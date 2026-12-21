@@ -1,0 +1,80 @@
+{
+  "da6597deb122bdf9b8f5e487": {
+    "path": "FormalConjectures/ErdosProblems/690.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/690.lean#L61",
+    "name": "erdos_690",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos690.lean#L2162"
+    ],
+    "id": "da6597deb122bdf9b8f5e487",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/690.lean",
+    "source_sha256": "98c8cae9d2500f8f223741cc83f81a1ed14ef6f49c3b047ea3d48ab4680326ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0514/da6597deb122bdf9b8f5e487.json"
+  },
+  "7c62ed86cbcaeb3af7be3514": {
+    "path": "FormalConjectures/ErdosProblems/690.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/690.lean#L71",
+    "name": "erdos_690.variants.hasDensity",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos690.lean#L2162"
+    ],
+    "id": "7c62ed86cbcaeb3af7be3514",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/690.lean",
+    "source_sha256": "98c8cae9d2500f8f223741cc83f81a1ed14ef6f49c3b047ea3d48ab4680326ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0514/7c62ed86cbcaeb3af7be3514.json"
+  },
+  "80876031c63d3bdcdb207c8b": {
+    "path": "FormalConjectures/ErdosProblems/690.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/690.lean#L79",
+    "name": "erdos_690.variants.cambie_unimodal",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos690.lean#L2162"
+    ],
+    "id": "80876031c63d3bdcdb207c8b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/690.lean",
+    "source_sha256": "98c8cae9d2500f8f223741cc83f81a1ed14ef6f49c3b047ea3d48ab4680326ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0514/80876031c63d3bdcdb207c8b.json"
+  },
+  "5fbcfa4cfaf822d7535bb5fa": {
+    "path": "FormalConjectures/ErdosProblems/690.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/690.lean#L88",
+    "name": "erdos_690.variants.cambie_not_unimodal",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos690.lean#L2162"
+    ],
+    "id": "5fbcfa4cfaf822d7535bb5fa",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/690.lean",
+    "source_sha256": "98c8cae9d2500f8f223741cc83f81a1ed14ef6f49c3b047ea3d48ab4680326ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0514/5fbcfa4cfaf822d7535bb5fa.json"
+  },
+  "977df2704e4e938da2af08fb": {
+    "path": "FormalConjectures/ErdosProblems/690.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/690.lean#L98",
+    "name": "erdos_690.variants.large_k",
+    "category": "solved",
+    "proof_links": [],
+    "id": "977df2704e4e938da2af08fb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/690.lean",
+    "source_sha256": "98c8cae9d2500f8f223741cc83f81a1ed14ef6f49c3b047ea3d48ab4680326ce",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0514/977df2704e4e938da2af08fb.json"
+  }
+}

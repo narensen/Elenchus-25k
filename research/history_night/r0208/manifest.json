@@ -1,0 +1,30 @@
+{
+  "6f75ddfa7559586fa9a8f9b4": {
+    "path": "FormalConjectures/ErdosProblems/176.lean",
+    "line": 45,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/176.lean#L45",
+    "name": "erdos_176_l_equals_2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6f75ddfa7559586fa9a8f9b4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/176.lean",
+    "source_sha256": "28db756abd72eb81464e7439f4e727866860f6be0976ee8f55323cbb03c814e6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0208/6f75ddfa7559586fa9a8f9b4.json"
+  },
+  "d96893d112b31653c34e0f84": {
+    "path": "FormalConjectures/ErdosProblems/176.lean",
+    "line": 52,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/176.lean#L52",
+    "name": "erdos_176_l_equals_sqrtk",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d96893d112b31653c34e0f84",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/176.lean",
+    "source_sha256": "28db756abd72eb81464e7439f4e727866860f6be0976ee8f55323cbb03c814e6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0208/d96893d112b31653c34e0f84.json"
+  }
+}

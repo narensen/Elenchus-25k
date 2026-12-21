@@ -1,0 +1,74 @@
+{
+  "ac87cf683bae95f4dbbaf5d8": {
+    "path": "FormalConjectures/OptimizationConstants/7a.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7a.lean#L104",
+    "name": "irrationalityExponent_of_algebraic",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ac87cf683bae95f4dbbaf5d8",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7a.lean",
+    "source_sha256": "e5a40a498e08efd389b5ec5637d3ee5bc7e722fbdbdb0d7d882384560107b316",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0489/ac87cf683bae95f4dbbaf5d8.json"
+  },
+  "e517e7ee4856d6a77aed48ba": {
+    "path": "FormalConjectures/OptimizationConstants/7a.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7a.lean#L120",
+    "name": "c7a_le_42",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e517e7ee4856d6a77aed48ba",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7a.lean",
+    "source_sha256": "e5a40a498e08efd389b5ec5637d3ee5bc7e722fbdbdb0d7d882384560107b316",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0489/e517e7ee4856d6a77aed48ba.json"
+  },
+  "d048220ac6f88916f58ebf56": {
+    "path": "FormalConjectures/OptimizationConstants/7a.lean",
+    "line": 126,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7a.lean#L126",
+    "name": "c7a_lt_14_797075",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d048220ac6f88916f58ebf56",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7a.lean",
+    "source_sha256": "e5a40a498e08efd389b5ec5637d3ee5bc7e722fbdbdb0d7d882384560107b316",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0489/d048220ac6f88916f58ebf56.json"
+  },
+  "dcde3b511acc7b3b633fd208": {
+    "path": "FormalConjectures/OptimizationConstants/7a.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7a.lean#L131",
+    "name": "c7a_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "dcde3b511acc7b3b633fd208",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7a.lean",
+    "source_sha256": "e5a40a498e08efd389b5ec5637d3ee5bc7e722fbdbdb0d7d882384560107b316",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0489/dcde3b511acc7b3b633fd208.json"
+  },
+  "add1c1dd7f5672551e52b89d": {
+    "path": "FormalConjectures/OptimizationConstants/7a.lean",
+    "line": 137,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7a.lean#L137",
+    "name": "c7a_eq_two",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/PiExponent.lean"
+    ],
+    "id": "add1c1dd7f5672551e52b89d",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7a.lean",
+    "source_sha256": "e5a40a498e08efd389b5ec5637d3ee5bc7e722fbdbdb0d7d882384560107b316",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0489/add1c1dd7f5672551e52b89d.json"
+  }
+}

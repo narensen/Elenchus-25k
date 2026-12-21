@@ -1,0 +1,7 @@
+Source locators for 1a7b1bfd7ea79b8830b395bf-1
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (lean-toolchain v4.37.1)
+- Mathlib/RingTheory/NonUnitalSubsemiring/Defs.lean:38 (manifest source line) theorem mul_neg_mem (in section neg_mul)
+- Mathlib/RingTheory/NonUnitalSubsemiring/Defs.lean theorem neg_mul_mem (dual helper, same section)
+- Mathlib/RingTheory/NonUnitalSubsemiring/Defs.lean class NonUnitalSubsemiringClass (MulMemClass interface)
+- Mathlib/Algebra/Ring/ULift.lean:42 instance ULift.hasDistribNeg (used to lift the counterexample to arbitrary universes)
+- Mathlib/Algebra/Group/Submonoid/Basic.lean Submonoid.mem_bot : x ∈ (⊥ : Submonoid M) ↔ x = 1

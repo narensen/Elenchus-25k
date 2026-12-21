@@ -1,0 +1,32 @@
+{
+  "4c04233c49ffaae52b278ef0": {
+    "path": "FormalConjectures/ErdosProblems/642.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/642.lean#L67",
+    "name": "erdos_642.variants.upper_bound_n_pow_three_halves",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000062"
+    ],
+    "id": "4c04233c49ffaae52b278ef0",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/642.lean",
+    "source_sha256": "6ec6d93e662b8c6e88a22f660566d93dd338e137f712cc5d728d02c153399180",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0834/4c04233c49ffaae52b278ef0.json"
+  },
+  "4b26738f7149527250aa72a8": {
+    "path": "FormalConjectures/ErdosProblems/642.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/642.lean#L78",
+    "name": "erdos_642.variants.upper_bound_n_log_pow_eight",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4b26738f7149527250aa72a8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/642.lean",
+    "source_sha256": "6ec6d93e662b8c6e88a22f660566d93dd338e137f712cc5d728d02c153399180",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0834/4b26738f7149527250aa72a8.json"
+  }
+}

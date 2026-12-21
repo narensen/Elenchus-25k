@@ -1,0 +1,16 @@
+{
+  "a3131018ef5d6327773aa0f4": {
+    "path": "FormalConjectures/Wikipedia/FrobergConjecture.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/FrobergConjecture.lean#L133",
+    "name": "anick_three_variables",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a3131018ef5d6327773aa0f4",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/FrobergConjecture.lean",
+    "source_sha256": "88e2594936b4e24d3e3613ed127d320df82b082e6b3be63148bbbf6722175365",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0095/a3131018ef5d6327773aa0f4.json"
+  }
+}

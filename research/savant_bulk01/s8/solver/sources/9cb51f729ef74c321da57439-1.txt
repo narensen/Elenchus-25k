@@ -1,0 +1,9 @@
+id: 9cb51f729ef74c321da57439-1
+source: Mathlib/CategoryTheory/Localization/Predicate.lean:538
+declaration: map_eq_of_isInvertedBy
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hF', 'W.IsInvertedBy F']
+disposition: UNSOLVED. map_eq_of_isInvertedBy drops hF : W.IsInvertedBy F. The equality of maps after localization uses exactly the hypothesis that F inverts W. Without it the maps need not agree. No proof or witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,19 @@
+Source: Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean:1140
+Declaration: measure_eq_measure_preimage_add_measure_tsum_Ico_zpow
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem measure_eq_measure_preimage_add_measure_tsum_Ico_zpow {α : Type*} {mα : MeasurableSpace α}
+    (μ : Measure α) {f : α → ℝ≥0∞} (hf : Measurable f) {s : Set α} (hs : MeasurableSet s)
+    {t : ℝ≥0∞} (ht : 1 < t) (ht' : t ≠ ∞) :
+    μ s = μ (s ∩ f ⁻¹' {0}) + μ (s ∩ f ⁻¹' {∞}) + ∑' n : ℤ, μ (s ∩ f ⁻¹' Ico (t ^ n) (t ^ (n + 1)))
+Dropped hypothesis: ht : 1 < t
+Installed declaration (same revision, verified in ~/ElenchusPilot):
+  measure_eq_measure_preimage_add_measure_tsum_Ico_zpow {α : Type u_5} {mα : MeasurableSpace α}
+    (μ : MeasureTheory.Measure α) {f : α → ENNReal} (hf : Measurable f) {s : Set α}
+    (hs : MeasurableSet s) {t : ENNReal} (ht : 1 < t) (ht' : t ≠ ⊤) : ...
+Counterexample (t = 1): α = ULift.{u} Bool, mα = ⊤, μ = Measure.dirac (ULift.up true),
+  f = fun _ => 1, s = Set.univ. Then t ≠ ∞ holds, while
+  μ s = 1 and μ (s ∩ f ⁻¹' {0}) + μ (s ∩ f ⁻¹' {∞}) + ∑' n : ℤ, μ (s ∩ f ⁻¹' Ico (1 ^ n) (1 ^ (n + 1))) = 0.
+Facts used: ENNReal.coe_zpow {r : NNReal} (hr : r ≠ 0) (n : ℤ) : ↑(r ^ n) = ↑r ^ n
+  (Mathlib/Data/ENNReal/... , pinned), together with one_zpow for NNReal, to show (1 : ENNReal) ^ n = 1;
+  Set.Ico_self (a : α) : Set.Ico a a = ∅; Measure.dirac_apply.
+Dependency audit: ENNReal.coe_zpow and Set.Ico_self do not reference the dropped-hypothesis theorem.

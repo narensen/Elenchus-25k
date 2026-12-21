@@ -1,0 +1,13 @@
+id: 786cfa7cdbd27358b840b4c6-1
+source_id: 786cfa7cdbd27358b840b4c6
+declaration: uniqueMul_of_twoUniqueMul
+source: Mathlib/Algebra/Group/UniqueProds/Basic.lean:265
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hA : A.Nonempty
+related: UniqueMul defined at Mathlib/Algebra/Group/UniqueProds/Basic.lean:67;
+  TwoUniqueProds class at Mathlib/Algebra/Group/UniqueProds/Basic.lean:250
+notes: Read the lemma and its proof in the pinned source. The proof uses hA in the
+  small-cardinality branch (UniqueMul.of_card_le_one hA hB ...) and rewrites it to
+  0 < A.card for the two-unique-pairs branch. Counterexample checked locally:
+  G = PUnit, A = empty, B = {unit}.

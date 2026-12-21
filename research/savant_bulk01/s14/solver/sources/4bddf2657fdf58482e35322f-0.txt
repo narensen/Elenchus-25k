@@ -1,0 +1,12 @@
+Source: Mathlib/CategoryTheory/EffectiveEpi/Comp.lean:108 (local_name effectiveEpiFamilyStructCompIso_aux)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem effectiveEpiFamilyStructCompIso_aux
+    {W : C} (e : (a : α) → X a ⟶ W)
+    (h : ∀ {Z : C} (a₁ a₂ : α) (g₁ : Z ⟶ X a₁) (g₂ : Z ⟶ X a₂),
+      g₁ ≫ π a₁ ≫ i = g₂ ≫ π a₂ ≫ i → g₁ ≫ e a₁ = g₂ ≫ e a₂)
+    {Z : C} (a₁ a₂ : α) (g₁ : Z ⟶ X a₁) (g₂ : Z ⟶ X a₂) (hg : g₁ ≫ π a₁ = g₂ ≫ π a₂) :
+    g₁ ≫ e a₁ = g₂ ≫ e a₂
+Mutation: drop ['h', '∀ {Z : C} (a₁ a₂ : α) (g₁ : Z ⟶ X a₁) (g₂ : Z ⟶ X a₂), g₁ ≫ π a₁ ≫ i = g₂ ≫ π a₂ ≫ i → g₁ ≫ e a₁ = g₂ ≫ e a₂'].
+Why unresolved: the deleted hypothesis is the universal property relating the cone e to the cocone π after the isomorphism i; only the special case hg : g₁ ≫ π a₁ = g₂ ≫ π a₂ is retained.
+Decision: UNSOLVED.

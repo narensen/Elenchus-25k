@@ -1,0 +1,50 @@
+{
+  "f086c7dc2c51fee27d600e8c": {
+    "path": "FormalConjectures/ErdosProblems/1161.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1161.lean#L76",
+    "name": "erdos_1161",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1161.lean#L50"
+    ],
+    "id": "f086c7dc2c51fee27d600e8c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1161.lean",
+    "source_sha256": "fe97d1d2eaa88f866d7a19bdd17af7d9112b6ea9b037b3f34aa374c126d038d4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0562/f086c7dc2c51fee27d600e8c.json"
+  },
+  "47322f46be702b216d3cb630": {
+    "path": "FormalConjectures/ErdosProblems/1161.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1161.lean#L87",
+    "name": "erdos_1161.variants.max_asymptotic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1161.lean#L50"
+    ],
+    "id": "47322f46be702b216d3cb630",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1161.lean",
+    "source_sha256": "fe97d1d2eaa88f866d7a19bdd17af7d9112b6ea9b037b3f34aa374c126d038d4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0562/47322f46be702b216d3cb630.json"
+  },
+  "b23a0de549e3d6bdb874e8f6": {
+    "path": "FormalConjectures/ErdosProblems/1161.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1161.lean#L99",
+    "name": "erdos_1161.variants.threshold",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1161.lean#L50"
+    ],
+    "id": "b23a0de549e3d6bdb874e8f6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1161.lean",
+    "source_sha256": "fe97d1d2eaa88f866d7a19bdd17af7d9112b6ea9b037b3f34aa374c126d038d4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0562/b23a0de549e3d6bdb874e8f6.json"
+  }
+}

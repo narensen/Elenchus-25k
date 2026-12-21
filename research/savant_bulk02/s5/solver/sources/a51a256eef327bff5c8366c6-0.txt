@@ -1,0 +1,30 @@
+ID: a51a256eef327bff5c8366c6-0
+Source: RatFunc.Luroth.generator_eq_zero
+File: Mathlib/FieldTheory/RatFunc/Luroth.lean, line 89 (installed);
+      manifest records the source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 at line 86.
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4,
+toolchain leanprover/lean4:v4.37.1)
+Local name: RatFunc.Luroth.generator_eq_zero
+
+Relevant definitions inspected in the installed snapshot:
+- RatFunc.Luroth.generator (Mathlib/FieldTheory/RatFunc/Luroth.lean:86), defined by
+  `if h : E = ⊥ then 0 else (φ E).coeff (generatorIndex h)`, noncomputable.
+- RatFunc.Luroth.generator_eq_zero (:89): `E = ⊥ -> generator E = 0`.
+- RatFunc.Luroth.generator_ne_zero (:126): `E ≠ ⊥ -> generator E ≠ 0`.
+- RatFunc.Luroth.generator_spec (:103): for `E ≠ ⊥`, `generator E` is not in the range of
+  `algebraMap K K⟮X⟯`.
+- RatFunc.transcendental_X (Mathlib/FieldTheory/RatFunc/AsPolynomial.lean:268):
+  `Transcendental K (X : K⟮X⟯)`.
+- IntermediateField.mem_bot: `x ∈ ⊥ ↔ x ∈ Set.range (algebraMap F E)`.
+
+Verdict: BROKEN (premise deletion of `h : E = ⊥`).
+Counterexample: an arbitrary field K (witnessed at `K = ULift.{u_1} ℚ`) and
+`E = ⊤ : IntermediateField K (RatFunc K)`. Since X is transcendental over K,
+`⊤ ≠ ⊥` (otherwise X would be in the range of algebraMap and hence algebraic over K, by
+`isAlgebraic_algebraMap`). Then `generator_ne_zero` gives `generator E ≠ 0`, while the
+deleted premise fails (`E ≠ ⊥`). The retained premises (only `[Field K]`) hold.
+
+Local check: claim is the negation of the kept-premise target; joint exhibits the same
+witness and has type
+`∃ (K : Type u_1) (_ : Field K) (E : IntermediateField K (RatFunc K)), E ≠ ⊥ ∧ generator E ≠ 0`.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

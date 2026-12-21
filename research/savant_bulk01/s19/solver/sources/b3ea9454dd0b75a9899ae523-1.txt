@@ -1,0 +1,7 @@
+source: Mathlib/Geometry/Manifold/Instances/Sphere.lean:127 (stereoInvFunAux_mem)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 40d2e29a649d8b78dbce994a47667b612dd3ee09d134fed435f6c07346326138 split: sft
+drop: ['hw', 'w ∈ (ℝ ∙ v)ᗮ']
+verdict: BROKEN
+counterexample: E = EuclideanSpace R (ULift (Fin 1)), v = w = single 0 1; stereoInvFunAux gives (1/5) • v, norm 1/5 != 1.
+key Mathlib facts: stereoInvFunAux_apply, norm_smul, real_inner_self_eq_norm_sq, Submodule.mem_orthogonal.

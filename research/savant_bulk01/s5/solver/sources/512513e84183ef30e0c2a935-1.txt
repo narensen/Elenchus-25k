@@ -1,0 +1,11 @@
+ID: 512513e84183ef30e0c2a935-1
+Source: Mathlib/RingTheory/Regular/LinearMap.lean:41 (IsSMulRegular.linearMap_subsingleton_of_mem_annihilator)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop mem_ann : r ∈ Module.annihilator R N.
+Verdict: BROKEN.
+Witness: R = M = N = ULift ℚ (each at its manifest universe), r = 1.
+IsSMulRegular M 1 holds; Hom(N,M) is not a subsingleton (0 ≠ nzMap, nzMap x = ⟨x.down⟩);
+1 ∉ annihilator R N since 1 • ⟨1⟩ = ⟨1⟩ ≠ 0.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

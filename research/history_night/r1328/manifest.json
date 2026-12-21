@@ -1,0 +1,32 @@
+{
+  "d28320caf7f04a0b9bdcd0e3": {
+    "path": "FormalConjectures/ErdosProblems/298.lean",
+    "line": 45,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/298.lean#L45",
+    "name": "erdos_298",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/b-mehta/unit-fractions/blob/master/src/final_results.lean"
+    ],
+    "id": "d28320caf7f04a0b9bdcd0e3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/298.lean",
+    "source_sha256": "c06d6c805f452c727732d3b129415807e1bdb1dedee163d535bc122bcd3ff086",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1328/d28320caf7f04a0b9bdcd0e3.json"
+  },
+  "a0e23baae4c8ae178800faeb": {
+    "path": "FormalConjectures/ErdosProblems/298.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/298.lean#L53",
+    "name": "erdos_298.variants.natural_density",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a0e23baae4c8ae178800faeb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/298.lean",
+    "source_sha256": "c06d6c805f452c727732d3b129415807e1bdb1dedee163d535bc122bcd3ff086",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1328/a0e23baae4c8ae178800faeb.json"
+  }
+}

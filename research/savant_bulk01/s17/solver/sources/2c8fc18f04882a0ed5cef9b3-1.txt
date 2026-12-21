@@ -1,0 +1,22 @@
+ID: 2c8fc18f04882a0ed5cef9b3-1
+Source: Mathlib/RingTheory/Polynomial/RationalRoot.lean:112
+Local name: isInteger_of_is_root_of_monic
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hr : aeval r p = 0
+Retained hypothesis: hp : Monic p
+Context: A CommRing IsDomain UFM, K Field, Algebra A K, IsFractionRing A K.
+
+Definitions inspected: IsLocalization.IsInteger R a := a ∈ (algebraMap R S).rangeS
+(Mathlib/RingTheory/Localization/Integer.lean:50); den_dvd_of_is_root in the same file proves the
+denominator divides the leading coefficient of a monic polynomial.
+
+Verdict: BROKEN
+Witness: A = ℤ, K = ℚ, p = X, r = 1/2.
+  - X is monic.
+  - ¬ IsInteger ℤ (1/2): if (z : ℚ) = 1/2 then 2*z = 1 in ℤ, impossible by parity.
+  - aeval (1/2) X = 1/2 ≠ 0.
+Lean check: /tmp/opencode/s17/r7.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: the explicit_target keeps the universes as Type (universe 0 instantiation, as in other
+savant_bulk01 drafts), so the Lean witness runs in the same file.

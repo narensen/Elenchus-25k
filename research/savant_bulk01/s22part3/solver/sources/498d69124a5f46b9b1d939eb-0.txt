@@ -1,0 +1,9 @@
+id: 498d69124a5f46b9b1d939eb-0
+source: Mathlib/Order/SuccPred/IntervalSucc.lean:65 (iUnion_Ioc_map_succ_eq_Ioi)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped hypothesis: hf : forall a, f bot <= f a
+definitions inspected: Set.Ioc, Set.Ioi, Order.succ (SuccOrder.succ), biUnion_Ici_Ioc_map_succ, iUnion_Ico_map_succ_eq_Ici
+transfer lemmas used: SuccOrder.ofOrderIso, IsSuccArchimedean.of_orderIso, ULift.orderIso
+verdict: BROKEN; counterexample alpha = ULift Nat, beta = ULift Int, f(up a) = up (if a = 0 then 10 else a)

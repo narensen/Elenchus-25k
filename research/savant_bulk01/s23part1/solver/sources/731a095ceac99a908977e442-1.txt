@@ -1,0 +1,11 @@
+Source: Mathlib/CategoryTheory/Localization/OfQuotient.lean:87
+Declaration: CategoryTheory.Functor.isLocalization_of_essSurj_of_full_of_exists_pathObjects
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision (checked here): 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Drop: hr (the PrepathObject right-homotopy condition)
+Verdict: BROKEN. Counterexample: L from the one-object category with endomorphism
+group ZMod 2 to the terminal one-object category, W = isomorphisms; L is full and
+ess surjective and inverts W, but L.IsLocalization W would force an equivalence
+between the two categories, contradicting 0 != 1 in ZMod 2.
+Checked in Lean with flock /tmp/elen-lean-3 lake env lean in ~/ElenchusPilot.

@@ -1,0 +1,20 @@
+ID: 1fe203b96ee4b98179d0b35b-0
+Source: Mathlib/Analysis/Analytic/ConvergenceRadius.lean:232
+Local name: FormalMultilinearSeries.norm_le_div_pow_of_pos_of_lt_radius
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+
+Signature (installed):
+theorem norm_le_div_pow_of_pos_of_lt_radius (p : FormalMultilinearSeries 𝕜 E F) {r : ℝ≥0}
+    (h0 : 0 < r) (h : (r : ℝ≥0∞) < p.radius) : ∃ C > 0, ∀ n, ‖p n‖ ≤ C / (r : ℝ) ^ n
+
+Definitions inspected:
+- FormalMultilinearSeries (Analysis/Analytic/Basic.lean): ∀ n, ContinuousMultilinearMap 𝕜 (fun _ : Fin n => E) F.
+- FormalMultilinearSeries.radius (ConvergenceRadius.lean:112) and radius_eq_top_of_eventually_eq_zero (line 150).
+- norm_mul_pow_le_of_lt_radius (line 225), the preceding lemma whose bound is divided by r^n.
+- ContinuousMultilinearMap.mkPiAlgebra: the product map, nonzero at n = 1 since it evaluates to 1 at (fun _ => 1).
+
+Mutation: drop h0 : 0 < r.
+Disposition: BROKEN. Witness 𝕜 = E = F = ℝ, p n = (if n = 1 then mkPiAlgebra ℝ (Fin n) ℝ else 0), r = 0.
+Checks: p is eventually zero, so p.radius = ∞ by radius_eq_top_of_eventually_eq_zero; ↑0 = 0 < ∞. If ∃ C > 0, ∀ n, ‖p n‖ ≤ C / (0 : ℝ)^n then at n = 1: ‖p 1‖ ≤ C / 0 = 0, but p 1 ≠ 0 (it maps (fun _ => 1) to 1). So the conclusion fails while the retained premise ↑r < p.radius holds and the dropped premise ¬(0 < r) holds.
+
+Universe note: the standalone claim is stated at universe 0 for 𝕜, E, F because ULift does not carry a NontriviallyNormedField instance in this Mathlib revision; the target field in the record is byte-identical to the manifest target with its u_1, u_3, u_4.

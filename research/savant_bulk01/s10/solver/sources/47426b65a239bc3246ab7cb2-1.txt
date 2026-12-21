@@ -1,0 +1,8 @@
+ID: 47426b65a239bc3246ab7cb2-1
+Source: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean:345
+Decl: tprod_one_sub_ordered
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hprod : Multipliable (1 - f ·) (premise deletion)
+Target fragment: {α : Type*} {f : ι → α} [CommRing α] [TopologicalSpace α] [T2Space α] [IsTopologicalAddGroup α] (hsum : Summable fun i ↦ f i * ∏ j ∈ Iio i, (1 - f j)) : ∏' i, (1 - f i) = 1 - ∑' i, f i * ∏ j ∈ Iio i, (1 - f j)
+Verdict: UNSOLVED
+Reason: An infinite-product identity over Z; a counterexample needs a non-multipliable family with a convergent sum in a T2 topological ring, and deciding Multipliable for constant families is delicate, so no witness is certifiable in budget.

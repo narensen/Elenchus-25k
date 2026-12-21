@@ -1,0 +1,20 @@
+# 5d67e57cdc16cc5120b7c1f1-1
+source: Mathlib/Data/Fin/Tuple/Take.lean:96  Fin.take_update_of_ge
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ["hi", "i ≥ m"]
+
+inspected:
+- Fin.take m h v is definitionally fun i => v (Fin.castLE h i) (Fin.take_apply is rfl).
+- Fin.take_update_of_lt: take m h (update v (castLE h i) x) = update (take m h v) i x.
+- Fin.take_update_of_ge uses hi : i >= m only to prove castLE h j <> i for j : Fin m.
+
+attempt (dropping hi):
+- u_1 = 0 case is TRUE: alpha i : Prop, so all its elements are equal by proof irrelevance.
+  Checked standalone: exact funext fun j => Subsingleton.elim _ _.
+- u_1 >= 1 case is FALSE: n = m = 1, alpha = fun _ => Bool, v = fun _ => false, i = 0, x = true.
+  take 1 h (update v i x) = update (take 1 h v) 0 true <> take 1 h v.
+- The target is universe-polymorphic in u_1, so neither it nor its negation has a proof.
+
+verdict: UNSOLVED

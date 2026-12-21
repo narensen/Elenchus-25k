@@ -1,0 +1,15 @@
+# Source locators for 95c06bf0fef0019904d7af4a-mpr
+
+- Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Source declaration: MeasureTheory.ae_comp_linearMap_mem_iff
+- File: Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean, line 117
+- Mutation: iff_direction, direction mpr (target-space ae statement implies source-space ae statement)
+
+Independent ingredients used in the proof (none is the source equivalence or a direction of it):
+- MeasureTheory.ae_map_iff, Mathlib/MeasureTheory/Measure/Map.lean, line 250
+- LinearMap.exists_map_addHaar_eq_smul_addHaar,
+  Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean, around line 104
+- MeasureTheory.Measure.ae_ennreal_smul_measure_iff,
+  Mathlib/MeasureTheory/Measure/Module.lean, line 177
+- FiniteDimensional.of_locallyCompactSpace, used to get continuity of L

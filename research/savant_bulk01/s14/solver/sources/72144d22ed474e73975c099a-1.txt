@@ -1,0 +1,17 @@
+Source: Mathlib/NumberTheory/ModularForms/EisensteinSeries/QExpansion.lean:77
+  (local_name summableLocallyUniformlyOn_iteratedDerivWithin_smul_cexp)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem summableLocallyUniformlyOn_iteratedDerivWithin_smul_cexp (k l : ℕ) {f : ℕ → ℂ} {p : ℝ}
+    (hp : 0 < p) (hf : f =O[atTop] (fun n ↦ ((n ^ l) : ℝ))) :
+    SummableLocallyUniformlyOn (fun n ↦ (f n) •
+      iteratedDerivWithin k (fun z ↦ cexp (2 * π * I * z / p) ^ n) ℍₒ) ℍₒ
+Mutation: delete hf.
+Decision: BROKEN. Witness k = 0, l = 0, p = 1, f n = (cc⁻¹)^n with cc = exp(-2π).
+  - hp : 0 < 1 holds;
+  - at z = I ∈ upperHalfPlaneSet the term is 1 for every n, so the series is not summable
+    (terms do not tend to 0), hence not locally uniformly summable;
+  - deleted premise fails: ‖f n‖ = exp(2π)^n is not O(n^0) = O(1).
+Lean check: claim and joint compile under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound. Uses SummableLocallyUniformlyOn.summable at a point,
+Summable.tendsto_atTop_zero, and tendsto_pow_atTop_atTop_of_one_lt.

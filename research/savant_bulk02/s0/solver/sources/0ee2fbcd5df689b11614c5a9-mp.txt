@@ -1,0 +1,26 @@
+ID: 0ee2fbcd5df689b11614c5a9-mp
+Source: MeasureTheory.memLp_two_iff_integrable_sq_norm
+File: Mathlib/MeasureTheory/Function/L2Space.lean, line 45
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: MeasureTheory.memLp_two_iff_integrable_sq_norm
+Mutation: iff_direction, direction mp
+Target: ∀ {α : Type u_1} {F : Type u_2} {m : MeasurableSpace α} {μ : Measure α} [inst : NormedAddCommGroup F] {f : α → F},
+  AEStronglyMeasurable f μ → MemLp f 2 μ → Integrable (fun x => ‖f x‖ ^ 2) μ
+Explicit target: same with MeasureTheory-qualified names (Measure, AEStronglyMeasurable, MemLp, Integrable),
+  since the raw target relies on `open MeasureTheory` for standalone elaboration.
+
+Relevant definitions inspected:
+- MemLp (Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean:310): inhmgELpNorm f p μ < ∞.
+- memLp_iff_eLpNorm_of_ne_zero (Defs.lean:318).
+- MemLp.norm_rpow (Mathlib/MeasureTheory/Function/LpSpace/Basic.lean:669):
+  hf : MemLp f p μ, p ≠ 0, p ≠ ∞ -> MemLp (fun x => ‖f x‖ ^ p.toReal) 1 μ.
+- memLp_one_iff_integrable (L1Space): MemLp f 1 μ ↔ Integrable f μ.
+- memLp_norm_rpow_iff (LpSpace/Basic.lean:650) is what the source uses; not used here.
+
+Verdict: PROVEN.
+Proof: intro α F m μ _ f hf h; refine memLp_one_iff_integrable.mp ?_;
+         simpa using h.norm_rpow two_ne_zero ENNReal.ofNat_ne_top
+Dependency audit: MemLp.norm_rpow and memLp_one_iff_integrable live in LpSpace/Basic and L1Space,
+  imported before L2Space.lean; neither uses memLp_two_iff_integrable_sq_norm, memLp_norm_rpow_iff or aliases.
+  No circular dependency. The measurability premise hf is retained but not needed for this direction.
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

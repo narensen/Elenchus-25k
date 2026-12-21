@@ -1,0 +1,12 @@
+id: 7d2163a9d4b7b1c908c04a48-0
+source_id: 7d2163a9d4b7b1c908c04a48
+declaration: FreeCommRing.isSupported_upwards
+source: Mathlib/RingTheory/FreeCommRing.lean:194
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hs : IsSupported x s
+target: ∀ {α : Type u} {x : FreeCommRing α} {s t : Set α}, s ⊆ t → x.IsSupported t
+verdict: BROKEN
+witness: alpha = ULift Unit at universe u (claim), Unit (joint), x = of (), s = t = empty
+checks: s subset t holds; IsSupported x empty fails by isSupported_of and not_mem_empty; deleted premise fails too
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

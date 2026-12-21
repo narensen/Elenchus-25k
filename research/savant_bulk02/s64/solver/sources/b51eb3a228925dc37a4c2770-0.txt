@@ -1,0 +1,8 @@
+ID: b51eb3a228925dc37a4c2770-0
+Source: Mathlib/Algebra/BigOperators/Group/List/Lemmas.lean (manifest line 162)
+Installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed locator: line 165, theorem dvd_prod [CommMonoid M] {a} {l : List M} (ha : a ∈ l) : a ∣ l.prod
+Proof of the original: append_of_mem ha, then rw [h, prod_append, prod_cons, mul_left_comm]; exact dvd_mul_right _ _.
+Definitions consulted: List.prod (empty product = 1), ULift.commMonoid (Mathlib/Algebra/Group/ULift.lean line 103),
+Dvd on a mul structure (witness 1 = up 2 * c reduces under ULift.down to 1 = 2 * c.down).
+Counterexample check: M = ULift.{u} Nat, a = up 2, l = [] gives a ∉ l and not (a ∣ l.prod) since 2 ∤ 1.

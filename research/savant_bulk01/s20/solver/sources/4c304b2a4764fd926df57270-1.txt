@@ -1,0 +1,3 @@
+source: Mathlib/RingTheory/RingHom/Flat.lean:151 RingHom.Flat.tensorProductMap
+dropped: hg; g.Flat
+disposition: UNSOLVED. Proving non-flatness of a tensor product of algebras needs substantial flatness API work over a concrete ring at multiple universes; not completed within budget.

@@ -1,0 +1,11 @@
+{
+  "epoch_ms": 1797851695830,
+  "window_s": 300,
+  "sessions_seen": 10,
+  "messages_started": 201,
+  "completed_of_started": 193,
+  "p95_completed_seconds": 42.348,
+  "available_GiB": 10.3,
+  "memory_pressure_avg10": 0.92,
+  "memory_hold": false
+}

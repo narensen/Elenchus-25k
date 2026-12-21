@@ -1,0 +1,17 @@
+id: e1833af5e855734ce2a34588-1
+source_id: e1833af5e855734ce2a34588
+declaration: GrpCat.SurjectiveOfEpiAuxs.h_apply_fromCoset_nin_range
+source: Mathlib/Algebra/Category/Grp/EpiMono.lean:241
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hb : b ∉ f.hom.range
+target: ∀ {A B : GrpCat} (f : A ⟶ B),
+  ∀ x ∈ (GrpCat.Hom.hom f).range,
+    ∀ (b : ↑B),
+      ((GrpCat.SurjectiveOfEpiAuxs.h f) x)
+          (GrpCat.SurjectiveOfEpiAuxs.XWithInfinity.fromCoset ⟨b • ↑(GrpCat.Hom.hom f).range, ⋯⟩) =
+        GrpCat.SurjectiveOfEpiAuxs.XWithInfinity.fromCoset ⟨(x * b) • ↑(GrpCat.Hom.hom f).range, ⋯⟩
+verdict: PROVEN
+proof: case split on b ∈ range; positive case by h_apply_fromCoset' and fromCoset_eq_of_mem_range for b and x*b (x ∈ range); negative case by the original h_apply_fromCoset_nin_range
+universe: GrpCat.{u} with universe u declared, matching the source parameter name
+local_lean: claim compiles; meta check confirms type is defeq to the source type with hb removed; axioms only propext, Classical.choice, Quot.sound

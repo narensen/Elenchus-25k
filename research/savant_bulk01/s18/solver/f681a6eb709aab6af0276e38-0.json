@@ -1,0 +1,1 @@
+{"id": "f681a6eb709aab6af0276e38-0", "verdict": "UNSOLVED", "reason": "Dropped hs : AmpleSet s. AmpleSet is presumably closed under union only when both parts are ample; with s = empty the union is t which is ample, so a counterexample needs a non-ample s, and the definitional work was not completed within budget."}

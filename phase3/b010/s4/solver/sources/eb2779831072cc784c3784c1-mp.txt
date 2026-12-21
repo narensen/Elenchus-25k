@@ -1,0 +1,20 @@
+Source: Mathlib/Algebra/Homology/ShortComplex/Exact.lean:873
+Declaration: CategoryTheory.ShortComplex.quasiIso_iff_of_zeros
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: lemma quasiIso_iff_of_zeros {S₁ S₂ : ShortComplex C} (φ : S₁ ⟶ S₂)
+    (hf₁ : S₁.f = 0) (hg₁ : S₁.g = 0) (hf₂ : S₂.f = 0) :
+    QuasiIso φ ↔
+      (ShortComplex.mk φ.τ₂ S₂.g (by rw [φ.comm₂₃, hg₁, zero_comp])).Exact ∧ Mono φ.τ₂
+Direction: mp (QuasiIso φ → Exact (mk φ.τ₂ S₂.g) ∧ Mono φ.τ₂)
+Independent facts used: ShortComplex.quasiIso_iff_isIso_liftCycles
+(QuasiIso.lean:170), ShortComplex.exact_of_f_is_kernel (Exact.lean:425),
+ShortComplex.cyclesIsKernel (LeftHomology.lean:973), ShortComplex.liftCycles_i
+(LeftHomology.lean:964), IsLimit.ofIsoLimit, Fork.ext, mono_comp.
+Dependency audit: quasiIso_iff_isIso_liftCycles is a distinct characterization of
+quasi-isomorphisms through LeftHomologyMapData.quasiIso_iff; it lives in QuasiIso.lean, which
+is imported before Exact.lean, and never mentions quasiIso_iff_of_zeros (stated later at
+Exact.lean:873). exact_of_f_is_kernel is proved at Exact.lean:425 from exact_iff_epi_toCycles
+and a split epimorphism, independently of the source. cyclesIsKernel and liftCycles_i are the
+standard cycles kernel and its factorization, declared in LeftHomology.lean. IsLimit.ofIsoLimit,
+Fork.ext and mono_comp are general categorical lemmas. The source equivalence is not invoked.

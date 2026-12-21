@@ -1,0 +1,112 @@
+{
+  "f251b1cd758747244f8a84d7": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L114",
+    "name": "conjecture_2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/237271.wip.lean#L102"
+    ],
+    "id": "f251b1cd758747244f8a84d7",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/f251b1cd758747244f8a84d7.json"
+  },
+  "020266ba94b70648faf8ba11": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L133",
+    "name": "conjecture_1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_OeisA237271_conjecture_1.lean#L211"
+    ],
+    "id": "020266ba94b70648faf8ba11",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/020266ba94b70648faf8ba11.json"
+  },
+  "bf1b3b4812abdd427da1dda9": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 143,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L143",
+    "name": "a_odd_prime_pow",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_OeisA237271_a_odd_prime_pow.lean#L165"
+    ],
+    "id": "bf1b3b4812abdd427da1dda9",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/bf1b3b4812abdd427da1dda9.json"
+  },
+  "87a9472172e4bae8354c557d": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L157",
+    "name": "conjecture_3",
+    "category": "solved",
+    "proof_links": [],
+    "id": "87a9472172e4bae8354c557d",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/87a9472172e4bae8354c557d.json"
+  },
+  "0d941c27fff0978cafbd3bf3": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 169,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L169",
+    "name": "conjecture_4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a237271-square-hexagonal-parity/blob/430c09114d4ad3a3a2654b9816c8bfdc3cdf38de/lean/OeisA237271ParityFC.lean#L19-L24"
+    ],
+    "id": "0d941c27fff0978cafbd3bf3",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/0d941c27fff0978cafbd3bf3.json"
+  },
+  "a6d02499a206ec7540dc3d0d": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 182,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L182",
+    "name": "conjecture_5",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a237271-square-hexagonal-parity/blob/430c09114d4ad3a3a2654b9816c8bfdc3cdf38de/lean/OeisA237271ParityFC.lean#L26-L32"
+    ],
+    "id": "a6d02499a206ec7540dc3d0d",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/a6d02499a206ec7540dc3d0d.json"
+  },
+  "341c760ef85325c8aba3949b": {
+    "path": "FormalConjectures/OEIS/237271.lean",
+    "line": 207,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/237271.lean#L207",
+    "name": "observation_carmichael",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_OeisA237271_observation_carmichael.lean#L260"
+    ],
+    "id": "341c760ef85325c8aba3949b",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/237271.lean",
+    "source_sha256": "28d0068b288446b419ce9bccc8879a47308f7231d3edc5f1f3a78cb2c8987c23",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1100/341c760ef85325c8aba3949b.json"
+  }
+}

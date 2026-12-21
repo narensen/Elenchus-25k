@@ -1,0 +1,9 @@
+id: cfb81f6bbf92c42ca9798009-0
+source_id: cfb81f6bbf92c42ca9798009
+declaration: dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_of_angle_eq_pi_div_two
+source: Mathlib/Geometry/Euclidean/BritishFlag.lean:102
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h : midpoint ℝ a c = midpoint ℝ b d
+verdict: UNSOLVED
+reason: The mutation is false: in M = R^2 with the nonnegative cone C and x = (1,0), taking c = -1 gives -x not in C although x in C. The target quantifies R : Type u_2 and M : Type u_4 with Semiring R, PartialOrder R, AddCommMonoid M and SMul R M; assembling a concrete ordered semiring module at two independent universes with the convex-cone structure is not feasible within the item budget.

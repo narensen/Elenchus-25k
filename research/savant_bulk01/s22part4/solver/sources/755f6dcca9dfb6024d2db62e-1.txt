@@ -1,0 +1,15 @@
+ID: 755f6dcca9dfb6024d2db62e-1
+Source: Mathlib/NumberTheory/Niven.lean:110
+Declaration: niven
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hcos : ∃ q : ℚ, cos θ = q
+Retained: hθ : ∃ r : ℚ, θ = r * π
+
+Relevant declarations inspected:
+- Niven.lean:110 niven (root namespace)
+- Niven.lean:127 niven_sin (the analogous statement for sine)
+- Real.isIntegral_two_mul_cos_rat_mul_pi (algebraic integrality of 2 cos(r pi))
+- Real.cos_pi_div_four, Real.sq_sqrt, irrational_sqrt_two
+
+Verdict: BROKEN. Witness θ = π/4 = (1/4)π. cos(π/4) = sqrt 2 / 2 whose square is 1/2, while -1, -1/2, 0, 1/2, 1 square to 1, 1/4, 0, 1/4, 1. The deleted premise also fails since sqrt 2 / 2 is irrational.

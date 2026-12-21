@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Group/AEStabilizer.lean:87 MeasureTheory.smul_ae_eq_self_of_mem_zpowers
+dropped: hs; (x • s : Set α) =ᵐ[μ] s
+disposition: UNSOLVED. Counterexample on ZMod 4 with counting measure needs an SMulInvariantMeasure instance and the action transported to two independent universes; not completed within budget.

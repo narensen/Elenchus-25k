@@ -1,0 +1,9 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean
+Checked declarations/lines:
+- Simplex.closedInterior, lines 475-478: closedInterior = setInterior (Set.Icc 0 1)
+- affineCombination_mem_closedInterior_iff, lines 482-485
+- affineCombination_mem_setInterior_face_iff_mem (I : Set k), lines 540-566
+- affineCombination_mem_closedInterior_face_iff_mem_Icc, lines 573-577
+- affineCombination_mem_closedInterior_face_iff_nonneg, lines 590-599 (mutated source equivalence)
+Notes: The forward direction is the specialization of affineCombination_mem_setInterior_face_iff_mem to I = Set.Icc 0 1, extracting the lower bound component 0 <= w i and the zero coordinates outside fs. The general lemma is not the mutated equivalence.

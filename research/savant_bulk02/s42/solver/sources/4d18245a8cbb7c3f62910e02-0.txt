@@ -1,0 +1,11 @@
+id: 4d18245a8cbb7c3f62910e02-0
+source: Mathlib/Algebra/Group/Pointwise/Set/BigOperators.lean:121
+declaration: Set.multiset_prod_mem_multiset_prod
+signature: theorem multiset_prod_mem_multiset_prod (t : Multiset ι) (f : ι → Set α) (g : ι → α)
+    (hg : ∀ i ∈ t, g i ∈ f i) : (t.map g).prod ∈ (t.map f).prod
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+target: ∀ {ι : Type u_1} {α : Type u_2} [inst : CommMonoid α] (t : Multiset ι) (f : ι → Set α) (g : ι → α),
+  (Multiset.map g t).prod ∈ (Multiset.map f t).prod
+dropped: ['hg', '∀ i ∈ t, g i ∈ f i']
+notes: Checked Mathlib/Algebra/Group/Pointwise/Set/BigOperators.lean: multiset_prod_mem_multiset_prod follows from list_prod_mem_list_prod by quotient induction. The Set monoid instances live in the Pointwise scope. Counterexample: t = {()}, f = fun _ => empty set, g = fun _ => 2 (in ULift Nat); the set product is empty, so the element is not a member, and the pointwise hypothesis fails at ().

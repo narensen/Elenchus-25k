@@ -1,0 +1,13 @@
+ID 11cf1037d999e062997f5f6b-1
+Declaration TwoSidedIdeal.add_mem
+Source Mathlib/RingTheory/TwoSidedIdeal/Basic.lean:137 (installed Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped premise hy : y ∈ I
+Inspected: TwoSidedIdeal is a wrapper around RingCon R with carrier {r | I.ringCon r 0}; the source
+  proves add_mem from I.ringCon.add hx hy; TwoSidedIdeal.mem_bot : x ∈ (⊥ : TwoSidedIdeal R) ↔ x = 0
+  (Lattice.lean:125); the AddSubgroupClass instance gives subtraction closure.
+Counterexample: R = ULift.{u_1} ℤ, I = ⊥, x = 0, y = ULift.up 1. Then x ∈ I holds, y ∉ I, and
+  x + y = ULift.up 1 ∉ I. Since I is an additive subgroup, x ∈ I and x + y ∈ I together would force
+  y = (x+y) - x ∈ I, so the conclusion is equivalent to the deleted premise once hx holds.
+Universe note: ULift.{u_1} ℤ lives in Type u_1, matching the quantified R.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained hx, ¬ x+y ∈ I, ¬ y ∈ I).

@@ -1,0 +1,12 @@
+ID: 6645b8fb823e50ebb322dbad-0
+Source: Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean:406 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Name: isIntegrallyClosed_of_isLocalization
+Signature: lemma isIntegrallyClosed_of_isLocalization [IsIntegrallyClosed R] [IsDomain R] (M : Submonoid R)
+    (hM : M ≤ R⁰) [IsLocalization M S] : IsIntegrallyClosed S
+Mutation: premise deletion of hM : M ≤ R⁰; target keeps IsIntegrallyClosed R, IsDomain R, M, IsLocalization M S
+Inspected: IsIntegrallyClosedIn/IsIntegrallyClosed (IntegrallyClosed.lean:68,77) = IsIntegralClosure R R (FractionRing R);
+IsIntegralClosure fields (IsIntegralClosure/Defs.lean:31); IsLocalization.subsingleton (Localization/Defs.lean:223);
+Unique (FractionRing R) for subsingleton R (FractionRing.lean:758); mem_nonZeroDivisors_of_ne_zero.
+Key point: in a domain R⁰ consists of the nonzero elements, so M ≤ R⁰ fails only when 0 ∈ M; then S is a
+subsingleton, and a subsingleton ring is integrally closed (both S and FractionRing S are trivial).
+Local check: compiles standalone; #print axioms claim = [propext, Classical.choice, Quot.sound].

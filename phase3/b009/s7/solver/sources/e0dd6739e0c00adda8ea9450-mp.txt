@@ -1,0 +1,9 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/RingTheory/Congruence/Hom.lean
+Checked declarations/lines:
+- RingCon.mapGen, Hom.lean lines 81-82 (ringConGen of Relation.Map c f f)
+- RingCon.mapGen_eq_map_of_surjective, lines 88-110
+- RingCon.mapGen_apply_apply_of_surjective, lines 112-119 (mutated iff source)
+- RingCon.ker and ker_rel, lines 54-64
+- Relation.map_apply
+Notes: MP direction: rewrite mapGen to Relation.Map using mapGen_eq_map_of_surjective, extract a,b with c a b and f a = f x, f b = f y, and chain congruence via ker f <= c. No use of the mutated iff theorem itself.

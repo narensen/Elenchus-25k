@@ -1,0 +1,9 @@
+id: 5b2ea3605d3d21930a39b0a4-1
+source_id: 5b2ea3605d3d21930a39b0a4
+declaration: quotient_mk_comp_C_isIntegral_of_jacobson'
+source: Mathlib/RingTheory/Jacobson/Ring.lean:499
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hP' : ∀ x : R, C x ∈ P → x = 0
+verdict: UNSOLVED
+reason: Dropping hP' removes the condition that P meets the image of C only at 0, which is what makes the quotient map composed with C integral/recognizable. A concrete counterexample would need a CommRing R, an ideal P and the polynomial quotient at universe u_1; constructing the ideal where a nonzero x maps into P and showing the conclusion fails is a substantial commutative algebra formalization not completed within the item budget.

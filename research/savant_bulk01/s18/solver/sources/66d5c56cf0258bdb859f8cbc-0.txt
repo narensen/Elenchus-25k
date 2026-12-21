@@ -1,0 +1,12 @@
+ID: 66d5c56cf0258bdb859f8cbc-0
+Source: Mathlib/Topology/Order/Lattice.lean:95 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: sup_nhds
+Signature: lemma sup_nhds [Max L] [ContinuousSup L] (hf : Tendsto f l (𝓝 x)) (hg : Tendsto g l (𝓝 y)) :
+    Tendsto (fun i => f i ⊔ g i) l (𝓝 (x ⊔ y))
+Dropped premise: hf : Tendsto f l (𝓝 x)
+Retained premise: hg : Tendsto g l (𝓝 y)
+Locator checked: read lines 30-100 of installed file; ContinuousSup is a class with field continuous_sup, and sup_nhds is hf.sup_nhds' hg.
+Counterexample: L = ULift R with usual topology, Max := first projection (continuous), alpha = PUnit, l = top, f = g = const 0, x = 1, y = 0.
+  hg holds. Conclusion would give const 0 -> nhds (1 sup 0 = 1), contradicting tendsto_nhds_unique with const 0 -> nhds 0. Dropped premise fails: const 0 does not tend to nhds 1.
+Standalone universe note: Max and ContinuousSup are quantified instance arguments, so the counterexample chooses them; ULift R supplies the same universe as the quantified L.

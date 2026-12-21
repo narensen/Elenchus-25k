@@ -1,0 +1,8 @@
+ID: fa2093aeebeae1d0767e648d-0
+Source: Mathlib/Analysis/Normed/Module/Alternating/... (manifest records local path)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hvij : v i = v j
+Retained hypothesis: hij : i ≠ j
+Analysis: alternation vanishes at a repeated vector; without v i = v j the signed sum is generally
+nonzero. No Lean certificate within budget. Verdict: UNSOLVED.

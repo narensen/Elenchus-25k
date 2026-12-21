@@ -1,0 +1,1 @@
+{"id": "e611936b58a02a1fa48190d0-0", "verdict": "UNSOLVED", "reason": "Counterexample needs a circular preorder at universe u_1 where btw a b c fails while btw c b a does too; the ULift transport of a 3-point circular order and the btw formula did not elaborate within budget."}

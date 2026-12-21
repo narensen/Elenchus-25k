@@ -1,0 +1,14 @@
+ID: 383306dab783f21e23d80890-mpr
+Source: Mathlib/Topology/Bornology/Hom.lean:168
+Declaration: LocallyBoundedMap.cancel_right
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Topology/Bornology/Hom.lean:168
+Signature: theorem cancel_right {g₁ g₂ : LocallyBoundedMap β γ} {f : LocallyBoundedMap α β}
+    (hf : Surjective f) : g₁.comp f = g₂.comp f ↔ g₁ = g₂
+Mutation: iff_direction, direction mpr
+Notes: In the source the reverse implication is proved by `congrArg (comp · _)`. The
+independent draft proves the same implication by rewriting with the assumed equality,
+without invoking cancel_right. The surjectivity hypothesis belongs to the forward
+implication, which recovers g₁ = g₂ from equality after precomposition.

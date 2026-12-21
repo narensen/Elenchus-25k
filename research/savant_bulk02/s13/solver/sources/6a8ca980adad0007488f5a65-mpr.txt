@@ -1,0 +1,12 @@
+id: 6a8ca980adad0007488f5a65-mpr
+source id: 6a8ca980adad0007488f5a65
+Mathlib path: Mathlib/RingTheory/MvPowerSeries/Inverse.lean line 249 declaration inv_eq_iff_mul_eq_one
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain leanprover/lean4:v4.37.1
+installed file: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/RingTheory/MvPowerSeries/Inverse.lean
+installed signature: protected theorem inv_eq_iff_mul_eq_one {φ ψ : MvPowerSeries σ k} (h : constantCoeff ψ ≠ 0) :     ψ⁻¹ = φ ↔ φ * ψ = 1
+mutation: iff_direction mpr drop=
+direction: mpr of ψ⁻¹ = φ ↔ φ * ψ = 1 (iff_direction)
+strategy: from h : constantCoeff ψ ≠ 0 get ψ⁻¹ * ψ = 1 (MvPowerSeries.inv_mul_cancel),
+then ψ⁻¹ = ψ⁻¹ * 1 = ψ⁻¹ * (φ * ψ) = (ψ⁻¹ * ψ) * φ = 1 * φ = φ using commutativity and
+associativity. Do not invoke inv_eq_iff_mul_eq_one or eq_inv_iff_mul_eq_one.

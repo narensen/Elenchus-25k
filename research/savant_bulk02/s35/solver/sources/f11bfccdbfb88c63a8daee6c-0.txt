@@ -1,0 +1,13 @@
+ID: f11bfccdbfb88c63a8daee6c-0
+Source: Mathlib/Topology/Algebra/Algebra/Equiv.lean:112 (theorem ContinuousAlgEquiv.ext)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: ContinuousAlgEquiv.ext
+Mutation: delete hypothesis h : ⇑f = ⇑g
+Local inspection: ContinuousAlgEquiv structure extends A ≃ₐ[R] B and A ≃ₜ B
+(Topology/Algebra/Algebra/Equiv.lean). The source proof is
+  toAlgEquiv_injective <| AlgEquiv.ext <| congr_fun h
+Counterexample: A = B = ULift (Q × Q), R = ULift Q; identity vs coordinate swap.
+Both are continuous (product topology) algebra equivalences, distinct at (1,0).
+Joint witness: f ≠ g and ⇑f ≠ ⇑g.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

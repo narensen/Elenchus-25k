@@ -1,0 +1,29 @@
+ID: b52ab4e532477266cba67af4-5
+Source: hasDerivAt_circleIntegral_of_dominated_loc_of_lip
+File: Mathlib/Analysis/Calculus/ParametricCircleIntegral.lean, line 117
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Local name: hasDerivAt_circleIntegral_of_dominated_loc_of_lip
+
+Relevant definitions inspected:
+- CircleIntegrable, circleIntegral, circleMap (Mathlib/Analysis/Complex/CauchyIntegral.lean and
+  Mathlib/Analysis/Calculus/ParametricCircleIntegral.lean)
+- HasDerivAt.unique (Mathlib/Analysis/Calculus/Deriv/Basic.lean)
+- RCLike class (Mathlib/Analysis/RCLike/Basic.lean:62) and its only instances: Real.instRCLike
+  (line 808) and the Complex instance (Mathlib/Analysis/Complex/Basic.lean:333), both in Type 0
+
+Attempt summary (UNSOLVED for this run):
+- The dropped hypothesis is h_diff : forall z in sphere c |R|, HasDerivAt (fun x => F x z) (F' z) x0.
+- Without it F' is unconstrained: take F = 0, F' z = (z - c)^-1, c = 0, R = 1, bound = 0,
+  x0 = 0, s = univ. All retained hypotheses hold (F is zero, bound is zero, F' is a.e. strongly
+  measurable on the circle), and CircleIntegrable F' holds, but the conclusion requires
+  HasDerivAt (fun _ => 0) (circleIntegral of 1/z over C(0,1)) 0; the circle integral equals
+  2*pi*I != 0, while the derivative of a constant is 0, a contradiction.
+- Formalizing this needs a field k with RCLike k at an arbitrary universe u_1 (the target
+  quantifies {k : Type u_1}). Mathlib provides RCLike only for R and C in Type 0. There is no
+  RCLike instance for ULift C or ULift R in the pinned revision, and no NormedField instance for
+  ULift C either; constructing the transported DenselyNormedField, NormedSpace, SMulCommClass
+  and RCLike structures for ULift C (needed by the claim's binders) was not completed within
+  the item budget.
+- No Lean certificate was produced. This is a draft-only queue; the row is UNSOLVED with this
+  documented obstruction.

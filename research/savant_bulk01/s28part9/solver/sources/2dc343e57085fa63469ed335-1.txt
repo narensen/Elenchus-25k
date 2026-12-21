@@ -1,0 +1,18 @@
+ID: 2dc343e57085fa63469ed335-1
+Source: Complex.continuousAt_cpow_of_re_pos
+File: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean, line 321 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: continuousAt_cpow_of_re_pos
+Dropped hypothesis: h₂ : 0 < p.2.re
+
+Relevant definitions inspected:
+- Complex.cpow / cpow_def: x ^ y = exp (y * log x), so 0 ^ y = exp (y * log 0) = exp 0 = 0 ^ y
+  reduces to 1 at y = 0; Complex.zero_cpow (x ≠ 0) : (0 : ℂ) ^ x = 0 and Complex.cpow_zero : x ^ (0 : ℂ) = 1.
+- Complex.continuousAt_cpow (Continuity.lean): continuity when the base is nonzero.
+- Complex.continuousAt_cpow_zero_of_re_pos: continuity at (0, z) when 0 < z.re, proved by squeezing
+  with norm_cpow_le. This is exactly the hypothesis deleted here.
+
+Counterexample used in the draft: p = (0, 0). The retained hypothesis 0 ≤ p.1.re ∨ p.1.im ≠ 0 holds
+(0 ≤ 0). Restricting to w ↦ (0, w): continuity at (0,0) would give Tendsto (fun w => 0 ^ w) (𝓝 0) (𝓝 1),
+while for w ≠ 0 the function equals 0, giving the same tendsto to 0 along 𝓝[≠] 0. Uniqueness of limits
+forces 1 = 0. The deleted hypothesis 0 < p.2.re fails at p = (0, 0).

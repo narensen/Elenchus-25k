@@ -1,0 +1,11 @@
+Source: Mathlib/Analysis/SpecialFunctions/ExpBounds.lean (local_name exp_bound_div_one_sub_of_interval')
+  line as recorded in the manifest; pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Signature:
+theorem exp_bound_div_one_sub_of_interval' {x : ℝ} (h1 : 0 < x) (h2 : x < 1) :
+    Real.exp x < 1 / (1 - x)
+Mutation: delete h1 (0 < x).
+Decision: BROKEN. Witness x = 0 (satisfies 0 < 1):
+  - Real.exp 0 = 1 and 1/(1-0) = 1, so the conclusion 1 < 1 fails;
+  - deleted premise fails: ¬ 0 < 0.
+Lean check: claim and joint compile under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound.

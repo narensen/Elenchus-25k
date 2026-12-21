@@ -1,0 +1,16 @@
+{
+  "ee69695209d52d3066062402": {
+    "path": "FormalConjectures/Paper/WeaklyFirstCountable.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/WeaklyFirstCountable.lean#L134",
+    "name": "CH.existsWeaklyFirstCountableCompactNotFirstCountable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ee69695209d52d3066062402",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/WeaklyFirstCountable.lean",
+    "source_sha256": "37fbfcf232387fb0def7d2b33a368d407383d7fc21c308a775981a45317e3e00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0538/ee69695209d52d3066062402.json"
+  }
+}

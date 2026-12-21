@@ -1,0 +1,51 @@
+{
+  "66504c1dd262cd15af7b233f": {
+    "path": "FormalConjectures/Paper/CasasAlvero.lean",
+    "line": 135,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/CasasAlvero.lean#L135",
+    "name": "casas_alvero.prime_power",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "66504c1dd262cd15af7b233f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/CasasAlvero.lean",
+    "source_sha256": "058a7ebd660349cf577d68aa38268f9d1ad253d8e6de728ae92c47cf5ebf42f1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0768/66504c1dd262cd15af7b233f.json"
+  },
+  "ccc9ab80744a5a408afa9f86": {
+    "path": "FormalConjectures/Paper/CasasAlvero.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/CasasAlvero.lean#L148",
+    "name": "casas_alvero.double_prime_power",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "ccc9ab80744a5a408afa9f86",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/CasasAlvero.lean",
+    "source_sha256": "058a7ebd660349cf577d68aa38268f9d1ad253d8e6de728ae92c47cf5ebf42f1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0768/ccc9ab80744a5a408afa9f86.json"
+  },
+  "8af3bed5d4bb4da3b08e5591": {
+    "path": "FormalConjectures/Paper/CasasAlvero.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/CasasAlvero.lean#L166",
+    "name": "casas_alvero.positive_char_counterexample",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mzhorvath1/formal-conjectures/blob/4f2343508f2c157f35abb7be4814bd550280ce81/FormalConjectures/Paper/CasasAlvero.lean#163",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000002"
+    ],
+    "id": "8af3bed5d4bb4da3b08e5591",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/CasasAlvero.lean",
+    "source_sha256": "058a7ebd660349cf577d68aa38268f9d1ad253d8e6de728ae92c47cf5ebf42f1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0768/8af3bed5d4bb4da3b08e5591.json"
+  }
+}

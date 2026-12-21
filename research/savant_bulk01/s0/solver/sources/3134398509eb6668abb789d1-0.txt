@@ -1,0 +1,7 @@
+ID 3134398509eb6668abb789d1-0
+Source Dioph.inject_dummies
+Path Mathlib/NumberTheory/Dioph.lean:285
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise inv : ∀ x, g (f x) = some x
+Verdict UNSOLVED
+Reason Deleting inv : ∀ x, g (f x) = some x from Dioph.inject_dummies. The conclusion has the same shape as the hypothesis but with q : Poly (α ⊕ γ) replacing p : Poly (α ⊕ β), and β ≠ γ prevents reusing p. I did not complete a Diophantine set S where the β-variable is essential but no γ-polynomial captures it.

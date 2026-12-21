@@ -1,0 +1,6 @@
+ID: 4709c9eafc51e1fe65368e8b-1
+Declaration: AbsolutelyMonotoneOn.iteratedDerivWithin_nonneg
+Source: Mathlib/Analysis/Calculus/AbsolutelyMonotone.lean:81 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hs
+Verdict: UNSOLVED
+Reason: iteratedDerivWithin nonnegativity; dropped UniqueDiffOn. The Taylor witness need not compare with iteratedDerivWithin without it; no verified proof or counterexample completed.

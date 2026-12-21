@@ -1,0 +1,26 @@
+ID: 2d6dfda104e0bce54c6bfe8d-0
+Source: ApplicativeTransformation.coe_inj
+File: Mathlib/Control/Traversable/Basic.lean, line 115
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: ApplicativeTransformation.coe_inj
+Mutation: premise deletion of h : (η : ∀ α, F α → G α) = η'
+
+Relevant definitions inspected:
+- ApplicativeTransformation (Basic.lean:81): structure with data field app : ∀ α : Type u, F α → G α
+  and Prop-valued fields preserves_pure' and preserves_seq'.
+- ApplicativeTransformation CoeFun instance (Basic.lean:96): ⟨fun η ↦ η.app _⟩.
+- ApplicativeTransformation.coe_mk (Basic.lean:105); ext (Basic.lean:~123) is proved from coe_inj,
+  so it was not used.
+- Const functor Applicative (defined locally in the certificate): for a monoid A, pure = 1 and
+  seq = multiplication, so transformations between constant functors are monoid homs.
+
+Verdict: BROKEN. Counterexample: F = CoeInjConstFun at Multiplicative (ULift.{v} ℕ) and
+G = CoeInjConstFun at Multiplicative (ULift.{w} ℕ), with the applicative structures induced by the
+multiplicative monoid structure of ℕ. CoeInjEta has components x ↦ ofAdd (up x.toAdd.down)
+(the identity hom) and CoeInjEta' has components x ↦ 1 (the trivial hom). Both satisfy
+preserves_pure' and preserves_seq'. They are distinct because at α = PUnit and
+x = ofAdd (up 1) the two values have ULift.down equal to 1 and 0 respectively.
+The deleted premise fails at the same witness, since the app families differ.
+The joint statement packages this witness: η ≠ η' and the negated dropped premise.
+Local check: claim is the negation of the mutated target; joint compiles; #print axioms reports
+only propext and Quot.sound.

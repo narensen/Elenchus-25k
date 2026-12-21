@@ -1,0 +1,19 @@
+{
+  "f70607f84daa53d4b8260296": {
+    "path": "FormalConjectures/Wikipedia/Catalan.lean",
+    "line": 37,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Catalan.lean#L37",
+    "name": "catalans_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cadamcat/catalan-lean4/blob/4bf1f742eb341decbdfc59ec56e1616f4d13e33b/Catalan/Final/Assembly.lean#L32",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-06-000009"
+    ],
+    "id": "f70607f84daa53d4b8260296",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Catalan.lean",
+    "source_sha256": "1af9f875b7c4d609cc0dc2321789d7dbf7c8f94ce0ddd3c9024463b779325da8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1545/f70607f84daa53d4b8260296.json"
+  }
+}

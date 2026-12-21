@@ -1,0 +1,8 @@
+ID: ac9daed3a412f0fb179a6341-1
+Source: Mathlib/LinearAlgebra/Determinant.lean:230 (LinearMap.det_cases)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h1 : P 1
+Verdict: UNSOLVED
+Reason: The mutation is false in general: LinearMap.det is defined as 1 when no Finset-indexed basis exists (the else branch in LinearAlgebra/Determinant.lean:180), so with P := fun a => a = 0, f = 0 and a module with no finite basis the hypothesis hb is vacuous and the conclusion is false. Formalizing this needs a universe-lifted module such as ULift (ℚ[X]) over ULift ℚ together with the transfer of ¬ Module.Finite and the computation of the junk det value; that construction was not completed within the item budget.

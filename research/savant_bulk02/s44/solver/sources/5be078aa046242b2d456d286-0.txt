@@ -1,0 +1,26 @@
+ID: 5be078aa046242b2d456d286-0
+Source: Mathlib/FieldTheory/IsPerfectClosure.lean:90 (local name pNilradical_prime)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Definitions inspected in the same file:
+  def pNilradical (R : Type*) [CommSemiring R] (p : ℕ) : Ideal R :=
+    if 1 < p then nilradical R else ⊥
+  theorem pNilradical_one : pNilradical R 1 = ⊥
+  theorem pNilradical_eq_nilradical (hp : 1 < p) : pNilradical R p = nilradical R
+  theorem pNilradical_prime {R} [CommSemiring R] {p} (hp : p.Prime) :
+    pNilradical R p = nilradical R := pNilradical_eq_nilradical hp.one_lt
+
+Deletion: hp (p.Prime).
+Target after deletion: ∀ {R : Type u_1} [inst : CommSemiring R] {p : ℕ},
+  pNilradical R p = nilradical R.
+
+Verdict: BROKEN. Witness R = ULift (ZMod 4), p = 1:
+  - pNilradical R 1 = ⊥ (pNilradical_one),
+  - up 2 ∈ nilradical R since (up 2)^2 = up (2^2) = up 0 = 0,
+  - up 2 ≠ 0 because 2 ≠ 0 in ZMod 4,
+  - deleted premise fails since 1 is not prime.
+Certificate compiled locally under flock /tmp/elen-lean-0 in ~/ElenchusPilot:
+  claim : ¬ (∀ {R : Type u} [CommSemiring R] {p : ℕ}, pNilradical R p = nilradical R)
+  joint : ∃ (R : Type u) (_ : CommSemiring R) (p : ℕ),
+    pNilradical R p ≠ nilradical R ∧ ¬ p.Prime

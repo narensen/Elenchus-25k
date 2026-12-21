@@ -1,0 +1,18 @@
+{
+  "ddd7ab051f37b54391d32951": {
+    "path": "FormalConjectures/ErdosProblems/172.lean",
+    "line": 39,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/172.lean#L39",
+    "name": "erdos_172",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
+    ],
+    "id": "ddd7ab051f37b54391d32951",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/172.lean",
+    "source_sha256": "4b6cc6e3831efd110aef1060c90ff80634a719234fdef5bac3fd9815796a62b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1314/ddd7ab051f37b54391d32951.json"
+  }
+}

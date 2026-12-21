@@ -1,0 +1,13 @@
+ID 88780c2c5a7be9233339dfca-0
+Source Multiset.count_map_eq_count
+Path Mathlib/Data/Multiset/Filter.lean:331 (pinned Mathlib)
+Source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hf : Set.InjOn f {x | x ∈ s}.
+Inspected count_map, count_filter, count_filter_of_pos, eq_replicate_card and the source proof.
+Local counterexample in ULift Bool at universes u_1 (alpha) and v (beta): f is the constant map to
+  up true, s = {up true, up false}, x = up false. Then count (f x) (map f s) = 2 but count x s = 1,
+  and f is not injective on s since up true and up false are distinct with equal image.
+Universe note: ULift.{u_1} Bool and ULift.{v} Bool inhabit the target universes.
+Verdict BROKEN (claim : not target; joint : exists witness with retained premises, false conclusion,
+  false dropped premise).

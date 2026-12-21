@@ -1,0 +1,82 @@
+{
+  "ac9c7865601627cfe2fae1fe": {
+    "path": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "line": 122,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean#L122",
+    "name": "poisson_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000002"
+    ],
+    "id": "ac9c7865601627cfe2fae1fe",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "source_sha256": "f31e33b59e325aa28248f65736741e6e4d2cbd47dab411a2448b3a3ad818eb1e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0286/ac9c7865601627cfe2fae1fe.json"
+  },
+  "cb13bfde7ac1e6d9dedbb017": {
+    "path": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "line": 152,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean#L152",
+    "name": "poisson_conjecture.variants.dimension_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000002"
+    ],
+    "id": "cb13bfde7ac1e6d9dedbb017",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "source_sha256": "f31e33b59e325aa28248f65736741e6e4d2cbd47dab411a2448b3a3ad818eb1e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0286/cb13bfde7ac1e6d9dedbb017.json"
+  },
+  "d915c7be95dd9ed7f9e2508d": {
+    "path": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean#L166",
+    "name": "poisson_conjecture.variants.dimension_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000002"
+    ],
+    "id": "d915c7be95dd9ed7f9e2508d",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "source_sha256": "f31e33b59e325aa28248f65736741e6e4d2cbd47dab411a2448b3a3ad818eb1e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0286/d915c7be95dd9ed7f9e2508d.json"
+  },
+  "c0c08f194027012332af1b87": {
+    "path": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "line": 175,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean#L175",
+    "name": "poisson_conjecture.variants.dimension_ge_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000002"
+    ],
+    "id": "c0c08f194027012332af1b87",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "source_sha256": "f31e33b59e325aa28248f65736741e6e4d2cbd47dab411a2448b3a3ad818eb1e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0286/c0c08f194027012332af1b87.json"
+  },
+  "c34585c6c4a479dd2e526729": {
+    "path": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "line": 185,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean#L185",
+    "name": "poisson_conjecture.variants.jacobian_implication",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000028"
+    ],
+    "id": "c34585c6c4a479dd2e526729",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean",
+    "source_sha256": "f31e33b59e325aa28248f65736741e6e4d2cbd47dab411a2448b3a3ad818eb1e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0286/c34585c6c4a479dd2e526729.json"
+  }
+}

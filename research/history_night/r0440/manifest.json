@@ -1,0 +1,50 @@
+{
+  "4574229a0447a70560187996": {
+    "path": "FormalConjectures/ErdosProblems/748.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/748.lean#L58",
+    "name": "erdos_748",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos748.lean#L1228"
+    ],
+    "id": "4574229a0447a70560187996",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/748.lean",
+    "source_sha256": "20495e1d5aa8ce86e061c3def5b5203f1e084e012208147d30783402b8a1f160",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0440/4574229a0447a70560187996.json"
+  },
+  "39540c8dcfaa177583c18a72": {
+    "path": "FormalConjectures/ErdosProblems/748.lean",
+    "line": 100,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/748.lean#L100",
+    "name": "erdos_748.variants.green_sapozhenko",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "39540c8dcfaa177583c18a72",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/748.lean",
+    "source_sha256": "20495e1d5aa8ce86e061c3def5b5203f1e084e012208147d30783402b8a1f160",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0440/39540c8dcfaa177583c18a72.json"
+  },
+  "4e0429cc75eb45826522ec10": {
+    "path": "FormalConjectures/ErdosProblems/748.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/748.lean#L109",
+    "name": "erdos_748.variants.asymptotic",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "4e0429cc75eb45826522ec10",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/748.lean",
+    "source_sha256": "20495e1d5aa8ce86e061c3def5b5203f1e084e012208147d30783402b8a1f160",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0440/4e0429cc75eb45826522ec10.json"
+  }
+}

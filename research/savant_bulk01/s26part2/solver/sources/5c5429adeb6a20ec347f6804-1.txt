@@ -1,0 +1,18 @@
+ID: 5c5429adeb6a20ec347f6804-1
+Source: Mathlib/GroupTheory/Perm/Support/NoncommProd.lean:26 (theorem disjoint_noncommProd_right)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Signature:
+theorem disjoint_noncommProd_right {ι : Type*} {k : ι → Perm α} {s : Finset ι}
+    (hs : Set.Pairwise s fun i j ↦ Commute (k i) (k j))
+    (hg : ∀ i ∈ s, g.Disjoint (k i)) :
+    Disjoint g (s.noncommProd k (hs))
+Definitions inspected:
+- Equiv.Perm.Disjoint, Mathlib/GroupTheory/Perm/Support/Disjoint.lean:35
+- Equiv.Perm.disjoint_refl_iff, Mathlib/GroupTheory/Perm/Support/Disjoint.lean:88
+- Finset.noncommProd_singleton, Mathlib/Data/Finset/NoncommProd.lean:315
+Deleted premise: hg : ∀ i ∈ s, g.Disjoint (k i)
+Counterexample: α = Bool, ι = Unit, s = {()}, k () = swap false true, g = swap false true.
+  The pairwise commutativity premise is vacuous on a singleton;
+  noncommProd = swap, and swap is not disjoint from itself.
+Disposition: BROKEN. Claim and joint witness are in solver/5c5429adeb6a20ec347f6804-1.json.

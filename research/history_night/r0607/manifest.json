@@ -1,0 +1,18 @@
+{
+  "7995dc682349f540c96c2327": {
+    "path": "FormalConjectures/ErdosProblems/1188.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1188.lean#L75",
+    "name": "erdos_1188",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-1188/Research/SparseAsymptotic.lean"
+    ],
+    "id": "7995dc682349f540c96c2327",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1188.lean",
+    "source_sha256": "4d1b9b6ac7cc4916b840c1671dfcdc29fb9ed63660612e47209f064b0f0bf07c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0607/7995dc682349f540c96c2327.json"
+  }
+}

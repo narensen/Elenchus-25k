@@ -1,0 +1,21 @@
+ID: 3d59a550090e573af26814ca-mp
+Declaration: Finset.eq_zero_iff_eq_zero_of_mem_box (Mathlib.Order.Interval.Finset.Box)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Order/Interval/Finset/Box.lean
+Manifest source line: 63
+Installed line: 66
+Signature (installed): lemma eq_zero_iff_eq_zero_of_mem_box {x : α} (hx : x ∈ box n) : x = 0 ↔ n = 0
+Mutation: iff_direction, direction mp
+Target: ∀ {α : Type u_1} [inst : Ring α] [inst_1 : PartialOrder α] [IsOrderedRing α] [inst_3 : LocallyFiniteOrder α] {n : ℕ}
+  [inst_4 : DecidableEq α] {x : α}, x ∈ Finset.box n → x = 0 → n = 0
+
+Locators / notes:
+- Read the installed declaration at Mathlib/Order/Interval/Finset/Box.lean:66 and the definition
+  of `box` above it: box 0 = {0} and box (n+1) = Icc (-n-1) (n+1) \ Icc (-n) n
+  (disjointed of the monotone family Icc (-n) n).
+- The key auxiliary is `Finset.zero_mem_box : (0 : α) ∈ box n ↔ n = 0`, proved by cases on n:
+  for n + 1 the origin lies in the removed interval Icc (-n) n.
+- The mp direction is obtained by substituting x = 0 in the membership hypothesis and applying
+  zero_mem_box.mp; the proof does not use the source equivalence.
+- No universes were specialized: α stays at Type u_1 exactly as in the target.

@@ -1,0 +1,34 @@
+{
+  "e2b9034f5a94d83413a1aae1": {
+    "path": "FormalConjectures/ErdosProblems/982.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/982.lean#L48",
+    "name": "erdos_982.variants.concyclic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/arex1337/formal-conjectures-proofs/blob/3b7d581c75fd00e482deabfb20675cf3ccfaf49f/Erdos982/GeneralCircle.lean"
+    ],
+    "id": "e2b9034f5a94d83413a1aae1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/982.lean",
+    "source_sha256": "f92908cbde73b411f132fa47fba22df12133257ce5d4f3421b000af701c8becc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0661/e2b9034f5a94d83413a1aae1.json"
+  },
+  "9797e8f0260a96eadeb7c7b1": {
+    "path": "FormalConjectures/ErdosProblems/982.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/982.lean#L64",
+    "name": "erdos_982.variants.near_circle",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000056&version=1"
+    ],
+    "id": "9797e8f0260a96eadeb7c7b1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/982.lean",
+    "source_sha256": "f92908cbde73b411f132fa47fba22df12133257ce5d4f3421b000af701c8becc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0661/9797e8f0260a96eadeb7c7b1.json"
+  }
+}

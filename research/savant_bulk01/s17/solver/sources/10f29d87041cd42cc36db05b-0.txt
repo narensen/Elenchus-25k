@@ -1,0 +1,22 @@
+ID: 10f29d87041cd42cc36db05b-0
+Source: Mathlib/SetTheory/Ordinal/FundamentalSequence.lean:58
+Local name: Ordinal.IsFundamentalSeq.iSup_eq
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hf : Ordinal.IsFundamentalSeq f
+Retained hypothesis: ha : 1 < a
+
+Definition inspected: Ordinal.IsFundamentalSeq (structure) has fields
+  le_ord_cof : a ≤ o.cof.ord
+  strictMono : StrictMono f
+  isCofinal_range : IsCofinal (range f)
+The original proof uses iSup_Iio_add_one with strictMono and iSup_add_one_eq
+(cofinality) to compute the supremum.
+
+Verdict: BROKEN
+Witness: a = 2, o = 2, f = constant ⟨0, _⟩ : Iio 2 → Iio 2.
+  - 1 < a holds.
+  - ⨆ i, (f i).val = 0 ≠ 2 = o.
+  - ¬ IsFundamentalSeq f, since strictMono fails (0 < 1 but f 0 = f 1).
+Lean check: /tmp/opencode/s17/r0.lean compiled with core Lean 4.37.1 + Mathlib.

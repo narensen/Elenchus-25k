@@ -1,0 +1,18 @@
+{
+  "876693672bff877e9b8f932d": {
+    "path": "FormalConjectures/Wikipedia/SquarePacking.lean",
+    "line": 174,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SquarePacking.lean#L174",
+    "name": "least_three_square_packing_in_circle",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/three-squares-in-a-circle-lean/blob/87bd2b6915933cf608a3cae6263c2500fe81f7ec/lean/ThreeSquares/Compressed/Main.lean#L216-L219"
+    ],
+    "id": "876693672bff877e9b8f932d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SquarePacking.lean",
+    "source_sha256": "88d0f91f407c9c60d7a398e7a51efe4a7c952e18aa6a8ff46b66da7bd1bbc747",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1203/876693672bff877e9b8f932d.json"
+  }
+}

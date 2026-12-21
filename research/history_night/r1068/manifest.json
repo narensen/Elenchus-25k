@@ -1,0 +1,34 @@
+{
+  "decb12a89d58d4abb3a4a6ca": {
+    "path": "FormalConjectures/ErdosProblems/887.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/887.lean#L57",
+    "name": "erdos_887.variants.rosenfeld_infinite",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050"
+    ],
+    "id": "decb12a89d58d4abb3a4a6ca",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/887.lean",
+    "source_sha256": "33cf9be78668d924a090987cd3b1bd34716ba895432fc203b035cff441d81a0d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1068/decb12a89d58d4abb3a4a6ca.json"
+  },
+  "7759df64fb38652e22f48844": {
+    "path": "FormalConjectures/ErdosProblems/887.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/887.lean#L77",
+    "name": "erdos_887.variants.rosenfeld_4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mnn31/erdos-lean/blob/5cb725981b3ad137103ef908eb6ecff9e7ed9bdf/ErdosLean/Erdos887.lean#L538"
+    ],
+    "id": "7759df64fb38652e22f48844",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/887.lean",
+    "source_sha256": "33cf9be78668d924a090987cd3b1bd34716ba895432fc203b035cff441d81a0d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1068/7759df64fb38652e22f48844.json"
+  }
+}

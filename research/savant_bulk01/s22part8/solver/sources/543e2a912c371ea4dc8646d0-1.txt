@@ -1,0 +1,10 @@
+ID: 543e2a912c371ea4dc8646d0-1
+Declaration: OpenPartialHomeomorph.subtypeRestr_symm_apply
+Source: Mathlib/Topology/OpenPartialHomeomorph/Constructions.lean:312 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: hy : y ∈ (e.subtypeRestr hU).target
+Original signature: theorem subtypeRestr_symm_apply {U : Opens X} (hU : Nonempty U) {y : Y} (hy : y ∈ (e.subtypeRestr hU).target) : (Subtype.val ∘ (e.subtypeRestr hU).symm) y = e.symm y
+Definitions consulted: OpenPartialHomeomorph.subtypeRestr_def (e.subtypeRestr hs = (s.openPartialHomeomorphSubtypeCoe hs).trans e); OpenPartialHomeomorph.trans_target; TopologicalSpace.Opens.openPartialHomeomorphSubtypeCoe_target; OpenPartialHomeomorph.subtypeRestr_target_subset; ULift.topologicalSpace; continuous_uliftDown/continuous_uliftUp.
+Disposition: BROKEN. Counterexample at X = Y = ULift.v R (universe lifts of the reals) with e the total open partial homeomorphism x -> up (down x), U = {x | down x in (-1,1)}, y = up 2. The left side always lies in U while e.symm y = up 2 is not in U; y is not in the target of e.subtypeRestr U.
+Local check: compiled with flock /tmp/elen-lean-0 lake env lean (ElenchusPilot, Mathlib v4.37.1); axioms of claim and joint are exactly propext, Classical.choice, Quot.sound.

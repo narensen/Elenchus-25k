@@ -1,0 +1,1 @@
+{"id": "cf5034ea7f7d182c5f5657a7-1", "verdict": "UNSOLVED", "reason": "Dropped h2 : lift 0 (id Y) gg f = lift 0 (id Y) gg g. The tensor lift condition is what lets one cancel the unit; without it f and g need not agree, but the monoidal categorical witness was not built within budget."}

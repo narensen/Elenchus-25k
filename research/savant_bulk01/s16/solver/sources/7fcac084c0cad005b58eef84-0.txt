@@ -1,0 +1,3 @@
+source: Mathlib/Data/List/MinMax.lean:66 (List.not_of_mem_foldl_argAux)
+mutation: drop hr₀ : Std.Irrefl r
+finding: BROKEN. α=ULift Unit, r=fun _ _ => True, l=[x], o=none: IsTrans holds, a=m=x ∈ l and in foldl = some x, but r x x holds.

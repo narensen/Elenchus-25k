@@ -1,0 +1,15 @@
+Source notes for 2de265b0da2b4004bd60837c-mp
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (pinned toolchain leanprover/lean4:v4.37.1)
+Source record revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Source file: Mathlib/Topology/Bornology/Constructions.lean, line 76
+Source declaration: Bornology.isBounded_prod_of_nonempty
+Mutation: iff_direction, direction mp
+Target: (s ×ˢ t).Nonempty → IsBounded (s ×ˢ t) → IsBounded s ∧ IsBounded t
+Definitions inspected: Bornology.IsBounded (sᶜ ∈ cobounded α), Prod.instBornology,
+  Bornology.cobounded_prod (Mathlib/Topology/Bornology/Constructions.lean:60).
+Component facts used: Filter.compl_mem_coprod, Set.fst_image_prod, Set.snd_image_prod.
+  The source equivalence isBounded_prod_of_nonempty is NOT used, nor is any alias of it.
+Independent verification: compiled standalone in ~/ElenchusPilot under the pinned toolchain;
+  exact target elaborates as a standalone proposition; #print axioms claim reports only
+  propext, Classical.choice, Quot.sound.
+Universe handling: u_1 and u_2 preserved verbatim; no specialization.

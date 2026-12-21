@@ -1,0 +1,1 @@
+{"id": "622ca5c171b2afddb8fbd25c-0", "verdict": "UNSOLVED", "reason": "With sz = [2] and l a one-element list the last chunk is truncated to length 1 while the formula predicts sz[0] = 2. The dependent proof term sz[i]'(by simpa using hi) inside the target made the Lean witness awkward and it was not completed within budget."}

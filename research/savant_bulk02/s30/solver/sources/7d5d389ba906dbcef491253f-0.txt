@@ -1,0 +1,27 @@
+ID: 7d5d389ba906dbcef491253f-0
+Source ID: 7d5d389ba906dbcef491253f
+Source: Finset.image_symmDiff
+File: Mathlib/Data/Finset/SymmDiff.lean (installed line 58; collection revision line 55)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: Finset.image_symmDiff (root namespace, [DecidableEq α] {s t : Finset α})
+Mutation: premise_deletion, drop ["hf", "Injective f"]
+Target: ∀ {α : Type u_1} {β : Type u_2} [inst : DecidableEq α] [inst_1 : DecidableEq β] {f : α → β}
+  (s t : Finset α),
+  Finset.image f (symmDiff s t) = symmDiff (Finset.image f s) (Finset.image f t)
+
+Definitions inspected (installed revision):
+- Finset.mem_symmDiff, Mathlib/Data/Finset/SymmDiff.lean:45.
+- Finset.symmDiff_def, SymmDiff.lean:48 (s ∆ t = s \ t ∪ t \ s).
+- Source proof, SymmDiff.lean:58-59: mod_cast Set.image_symmDiff hf s t.
+
+Verdict: BROKEN.
+Counterexample: α = ULift.{u_1} Bool, β = ULift.{u_2} Unit, f constant, s = {ULift.up true},
+  t = {ULift.up false}. The retained DecidableEq assumptions hold; f is not injective.
+  (s ∆ t).image f = {ULift.up ()} while (s.image f) ∆ (t.image f) = {()} ∆ {()} = ∅.
+Proof outline: theorem claim : ¬ target, instantiating the universal statement with these data;
+  theorem joint : ∃ (α β : Type) (_ : DecidableEq α) (_ : DecidableEq β) (f : α → β) (s t : Finset α),
+  ¬ Function.Injective f ∧ Finset.image f (symmDiff s t) ≠ symmDiff (Finset.image f s) (Finset.image f t),
+  with the same witness, closed by Finset.symmDiff_def and reduction.
+Dependency audit: not an iff-direction item; the counterexample uses only Finset.symmDiff_def and
+  elementary Finset computation, not the source theorem.
+Axioms from #print axioms claim / joint: propext, Classical.choice, Quot.sound.

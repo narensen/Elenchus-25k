@@ -1,0 +1,24 @@
+Source locator for 9c41c7769e8c774d265c39cc-2
+
+Origin: Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean line 102,
+  declaration CochainComplex.isKInjective_of_injective_aux
+  (lemma isKInjective_of_injective_aux in namespace CochainComplex)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local checkout: ~/ElenchusPilot/.lake/packages/mathlib
+
+Relevant supporting definitions (same pinned checkout):
+- Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean: Cochain, Cochain.single (line 834),
+  Cochain.δ (differential on the Hom complex), Cochain.δ_single (line 876), Cochain.ofHom, Cochain.ofHom_v
+- Mathlib/Algebra/Homology/HomotopyCategory/HomComplexInduction.lean:39 def EqUpTo
+- Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean:691 def ExactAt, ExactAt.of_isZero
+- Mathlib/Algebra/Homology/Single.lean: HomologicalComplex.single, isZero_single_obj_X, single_obj_X_self
+- Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean: Injective, Limits.IsZero.injective, zero_injective
+- Mathlib/CategoryTheory/Abelian/Transfer.lean: abelianOfEquivalence
+- Mathlib/CategoryTheory/Category/ULift.lean: ULiftHom, AsSmall, ShrinkHoms
+- Mathlib/Algebra/Category/FGModuleCat/EssentiallySmall.lean: FGModuleRepr, ofFinite, embed
+
+Mutation: premise hα : (δ (-1) 0 α).EqUpTo (Cochain.ofHom f) n deleted.
+Retained: hnm, hK, [Injective (L.X m)], plus all structural data.
+Local check: solver/work/9c41c7769e8c774d265c39cc-2.lean elaborates in the pinned
+environment; #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

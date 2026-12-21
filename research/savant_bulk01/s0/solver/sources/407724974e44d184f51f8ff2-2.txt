@@ -1,0 +1,10 @@
+ID 407724974e44d184f51f8ff2-2
+Source alternatingGroup.mem_kleinFour_of_order_two_pow
+Path Mathlib/GroupTheory/SpecificGroups/Alternating.lean (declaration in pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hg : orderOf g ∣ 2 ^ n.
+Inspected alternatingGroup = Perm.sign.ker and the IsThreeCycle API
+(Mathlib/GroupTheory/Perm/Cycle/Type.lean: cycleType, sign, orderOf, mem_alternatingGroup).
+Local counterexample (universe-generic): α = ULift (Fin 4), g = swap a0 a1 * swap a0 a2,
+a 3-cycle with cycleType {3} and orderOf 3. hα4 and hg0 hold; n = 1 makes orderOf g ∣ 2^n
+false; both disjuncts fail.

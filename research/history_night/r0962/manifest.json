@@ -1,0 +1,32 @@
+{
+  "c7eb0da99b4dfc5d8025fead": {
+    "path": "FormalConjectures/OEIS/217703.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/217703.lean#L89",
+    "name": "conjecture_2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c7eb0da99b4dfc5d8025fead",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/217703.lean",
+    "source_sha256": "19a5100a58d56302b7d7852ffa574acfb50fc45a1ce1261950b4e4d8f5ab3c38",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0962/c7eb0da99b4dfc5d8025fead.json"
+  },
+  "36251b31d2a39b46707b36b1": {
+    "path": "FormalConjectures/OEIS/217703.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/217703.lean#L101",
+    "name": "conjecture_3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/Sun-Conjectures-ii-iii-/blob/7016c789cbe3b36aff4a5bcaa3ece16ea9331f8e/lean/DMSolutions/OEIS_A217703/Solution.lean#L19-L23"
+    ],
+    "id": "36251b31d2a39b46707b36b1",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/217703.lean",
+    "source_sha256": "19a5100a58d56302b7d7852ffa574acfb50fc45a1ce1261950b4e4d8f5ab3c38",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0962/36251b31d2a39b46707b36b1.json"
+  }
+}

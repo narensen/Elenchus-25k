@@ -1,0 +1,7 @@
+ID: 7d3f4ae590af82be362a340d-0
+Source: Mathlib/Analysis/BoxIntegral/UnitPartition.lean:192
+Declaration: BoxIntegral.unitPartition.setFiniteIndex (local_name setFinite_index)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped: hs₁ : NullMeasurableSet s (volume)
+Verdict: PROVEN
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/BoxIntegral/UnitPartition.lean lines 192-203

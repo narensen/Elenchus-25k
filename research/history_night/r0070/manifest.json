@@ -1,0 +1,30 @@
+{
+  "9baee405182a11dcba7aee63": {
+    "path": "FormalConjectures/ErdosProblems/985.lean",
+    "line": 43,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/985.lean#L43",
+    "name": "erdos_985",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9baee405182a11dcba7aee63",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/985.lean",
+    "source_sha256": "ce27294fa3315d83cb5eba23b6f86fc2caef57223388ca08f21fe893aad173f7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0070/9baee405182a11dcba7aee63.json"
+  },
+  "7b8c88ffca12c400c79c573f": {
+    "path": "FormalConjectures/ErdosProblems/985.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/985.lean#L55",
+    "name": "erdos_985.variants.two_three_five_primitive_root",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7b8c88ffca12c400c79c573f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/985.lean",
+    "source_sha256": "ce27294fa3315d83cb5eba23b6f86fc2caef57223388ca08f21fe893aad173f7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0070/7b8c88ffca12c400c79c573f.json"
+  }
+}

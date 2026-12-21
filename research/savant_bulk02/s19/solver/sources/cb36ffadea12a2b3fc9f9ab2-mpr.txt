@@ -1,0 +1,7 @@
+ID: cb36ffadea12a2b3fc9f9ab2-mpr
+Source: Mathlib/Algebra/Ring/CentroidHom.lean:211 (CentroidHom.cancel_right)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: iff_direction mpr (g₁ = g₂ → g₁.comp f = g₂.comp f given Surjective f)
+Notes: Independent proof by substitution; does not invoke cancel_right or its aliases.

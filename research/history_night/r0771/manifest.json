@@ -1,0 +1,16 @@
+{
+  "d4106c8795c4d231d800a343": {
+    "path": "FormalConjectures/Kourovka/17_41.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/17_41.lean#L71",
+    "name": "kourovka_17_41.variants.maximal",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d4106c8795c4d231d800a343",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/17_41.lean",
+    "source_sha256": "423991b7d7b108fefdc298c9bdd4c9d8bfa33b5be2c13d0afb64b1e64f2e2f86",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0771/d4106c8795c4d231d800a343.json"
+  }
+}

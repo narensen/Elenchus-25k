@@ -1,0 +1,11 @@
+source: Mathlib/Analysis/Normed/Module/Convex.lean:74
+declaration: norm_sum_smul_le
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: delete h1 : sum i in t, w i = 1
+status: BROKEN (checked by Lean)
+locators:
+- convex_closedBall: Mathlib/Analysis/Normed/Module/Convex.lean:68
+- proof of norm_sum_smul_le uses Convex.sum_mem with h0, h1, hz
+counterexample: t = empty, r = -1, w and z arbitrary (E = ULift R, iota = ULift PEmpty).
+h0 and hz are vacuous, the conclusion is 0 <= -1, and the deleted premise is 0 = 1.

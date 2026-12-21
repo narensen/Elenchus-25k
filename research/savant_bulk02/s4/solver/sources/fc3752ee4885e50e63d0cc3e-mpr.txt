@@ -1,0 +1,21 @@
+ID: fc3752ee4885e50e63d0cc3e-mpr
+Source: Mathlib/AlgebraicGeometry/Birational/Dominant.lean:59 (local_name isDominant_hom_iff_of_equiv)
+Declaration: AlgebraicGeometry.Scheme.PartialMap.isDominant_hom_iff_of_equiv
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mpr: IsDominant g.hom -> IsDominant f.hom under f.equiv g.
+
+Definitions inspected in the installed Mathlib:
+- Scheme.PartialMap.equiv (Mathlib/AlgebraicGeometry/Birational/RationalMap.lean:258): unfolds to
+  exists W dense, W <= f.domain, W <= g.domain, (f.restrict W).hom = (g.restrict W).hom.
+- isDominant_hom_iff_isDominant_restrict_hom (Dominant.lean:53): IsDominant f.hom iff
+  IsDominant (f.restrict U hU hU').hom for U dense open inside the domain.
+- IsDominant for Scheme morphisms (Mathlib/AlgebraicGeometry/Morphisms/Separated.lean? and
+  Mathlib/Topology/... ): IsDominant f means DenseRange f.
+Proof strategy: unpack the equivalence and apply the restriction criterion on the common dense open
+to f and g, then transport along the equality of restricted homs. The source iff itself is not
+invoked. Local compilation under flock /tmp/elen-lean-0 with Lean 4.37.1 passed, and an isDefEq
+check mirroring replay_mathlib.py (expected mpr implication built from the source declaration)
+reported target ok.
+
+Standalone target elaboration: raw target elaborates unchanged.

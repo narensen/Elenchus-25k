@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/FiniteAbelian/Basic.lean:232
+Declaration: Subgroup.isFiniteRelIndex_map_powMonoidHom_of_fg
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Inspected: IsFiniteRelIndex (Mathlib/GroupTheory/Index.lean:690), isFiniteRelIndex_iff_finiteIndex (:734), relIndex_bot_left (:279), Nat.card_eq_zero_of_infinite, IsMulFG instances (Mathlib/GroupTheory/Finiteness.lean:412,456), Multiplicative/Int lemmas (Mathlib/Algebra/Group/Int/TypeTags.lean:30).
+Dropped premise: hn : n != 0. Retained: hB : IsMulFG B.
+Counterexample: A = Multiplicative Int, B = Subgroup.zpowers (ofAdd 1), n = 0. map (powMonoidHom 0) B = bottom. relIndex bottom B = Nat.card B = 0 because B is infinite (injection n |-> ofAdd n), so IsFiniteRelIndex fails.
+Verdict: BROKEN. Certificate compiled in ~/ElenchusPilot; axioms propext, Classical.choice, Quot.sound only.

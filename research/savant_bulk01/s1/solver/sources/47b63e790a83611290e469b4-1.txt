@@ -1,0 +1,8 @@
+Source: Mathlib/RingTheory/Polynomial/HilbertPoly.lean:254
+Declaration: Polynomial.natDegree_hilbertPoly_of_ne_zero_of_rootMultiplicity_lt
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: p.rootMultiplicity 1 < d
+
+Disposition: UNSOLVED. Not solved within the item budget: the hilbertPoly/rootMultiplicity API was not assembled in budget.

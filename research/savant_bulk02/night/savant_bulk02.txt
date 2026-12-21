@@ -1,0 +1,4 @@
+Newly bound: []
+bulk02 sealed (53 shards, 265 rows): B=139 P=92 solved=231 U=34 src_miss=2
+bulk02 in-progress (14 shards, 33 files): B=31 P=1 solved=32 U=1
+Undispatched (20): ['s80', 's81', 's82', 's83', 's84', 's85', 's86', 's87', 's88', 's89', 's90', 's91', 's92', 's93', 's94', 's95', 's96', 's97', 's98', 's99']

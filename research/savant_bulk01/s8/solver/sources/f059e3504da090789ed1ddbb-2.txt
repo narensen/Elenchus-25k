@@ -1,0 +1,16 @@
+id: f059e3504da090789ed1ddbb-2
+source: Mathlib/Order/CompleteLattice/Lemmas.lean:165
+declaration: disjoint_of_sSup_disjoint_of_le_of_le
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- disjoint_of_sSup_disjoint_of_le_of_le, line 165 (proof: grind)
+- disjoint_of_sSup_disjoint, line 170 (companion)
+- Disjoint def: Mathlib/Order/Disjoint.lean:50 (forall x, x <= a -> x <= b -> x <= bot)
+- disjoint_self: Mathlib/Order/Disjoint.lean:102
+mutation: multiple (premise deletion), dropped hd : Disjoint a b
+disposition: BROKEN. Witness alpha = ULift.{u_1} Prop (two-element complete lattice), a = b = top,
+  c = d = {top}. Retained hypotheses hold; conclusion Disjoint {top} {top} fails; dropped premise
+  Disjoint top top fails.
+local verification: flock /tmp/elen-lean-0 lake env lean on the record code; exit 0.

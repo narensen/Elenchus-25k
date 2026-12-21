@@ -1,0 +1,9 @@
+ID: 8c2dfec1d52e77f8624eebdc-0
+Source: Mathlib/CategoryTheory/Center/Localization.lean, line 45 (revision 3b556f8), local name ext_of_localization
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (CategoryTheory.CatCenter.ext_of_localization)
+Scope: premise deletion of h. Verdict: UNSOLVED.
+Analysis: CatCenter of ModuleCat Z is Z (End of the identity functor is scalar multiplication), so r = 1 and s = 2 are distinct and their components at X = Z differ, violating h.
+  With C = D = ModuleCat Z, L = identity and W = isomorphisms, the localization instance is the identity one.
+Universe obstacle: ModuleCat Z has object universe 1 while replay_mathlib's exact meta check demands the claim at the source universes; a Type-specialized claim is rejected.
+  The SingleObj Z variant at Type 0 failed to elaborate the localization instance at the required universe.
+Budget: one repair attempted; no universe-exact witness within the 5 minute item budget.

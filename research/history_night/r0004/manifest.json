@@ -1,0 +1,34 @@
+{
+  "2f07b53e9ea1cd84daac5716": {
+    "path": "FormalConjectures/Wikipedia/MinimalPrime.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MinimalPrime.lean#L148",
+    "name": "base_ten_minimal_primes_card",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053"
+    ],
+    "id": "2f07b53e9ea1cd84daac5716",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MinimalPrime.lean",
+    "source_sha256": "7eb0e9acc8e92d1fcc2f24a654b859b749d0fdc7bce0422575dcc6dcd6f7f68c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0004/2f07b53e9ea1cd84daac5716.json"
+  },
+  "1650fd13d9e19935ff228677": {
+    "path": "FormalConjectures/Wikipedia/MinimalPrime.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MinimalPrime.lean#L157",
+    "name": "base_ten_minimal_primes_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053"
+    ],
+    "id": "1650fd13d9e19935ff228677",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MinimalPrime.lean",
+    "source_sha256": "7eb0e9acc8e92d1fcc2f24a654b859b749d0fdc7bce0422575dcc6dcd6f7f68c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0004/1650fd13d9e19935ff228677.json"
+  }
+}

@@ -1,0 +1,19 @@
+Pinned Mathlib source audit for 33a8dad94ccf69c5a8894a51-mp
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean
+Line: 303
+Declaration: rel_iff_cov' (manifest local_name rel_iff_cov')
+Signature:
+  theorem rel_iff_cov' (hcov : Covariant M N μ r) (hcontra : Contravariant M N μ r) {m : M}
+      {a b : N} : r (μ m a) (μ m b) ↔ r a b
+Section context: namespace? section Variants, variable {M N : Type*} (μ : M → N → N) (r : N → N → Prop).
+Definitions (Defs.lean lines 82, 91):
+  Covariant M N μ r := ∀ (m) {n₁ n₂}, r n₁ n₂ → r (μ m n₁) (μ m n₂)
+  Contravariant M N μ r := ∀ (m) {n₁ n₂}, r (μ m n₁) (μ m n₂) → r n₁ n₂
+Direction investigated: mp, from r (μ m a) (μ m b) to r a b.
+Retained hypotheses: hcov : Covariant M N μ r, hcontra : Contravariant M N μ r.
+Semantics: r is an arbitrary binary relation; no order or algebra structure is assumed.
+Independent proof: apply hcontra at m to the assumed relation. hcov is not needed in this
+  direction; it proves the converse. Does not use the source iff or aliases.
+Axioms of the standalone certificate: none.

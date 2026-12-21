@@ -1,0 +1,8 @@
+id: 71d9ed4b570f5041b1b6c41d-0
+source: Mathlib/Order/BooleanGenerators.lean:110 (mem_of_isAtom_of_le_sSup_atoms)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hS', 'BooleanGenerators S']
+
+Disposition: BROKEN. Deleted hS (BooleanGenerators S), which forces every member of S to be an atom (Mathlib/Order/BooleanGenerators.lean:59-70). Witness α=Set (ULift Bool), S={⊤}, a={up true}: a is an atom (Set.isAtom_singleton, Mathlib/Order/Atoms.lean:1116), a ≤ sSup S = ⊤, a ∉ S, and ⊤ is not an atom. Original lemma at BooleanGenerators.lean:110.

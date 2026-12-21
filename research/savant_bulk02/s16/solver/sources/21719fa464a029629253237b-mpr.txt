@@ -1,0 +1,23 @@
+ID: 21719fa464a029629253237b-mpr
+Declaration: Ideal.iSup_iInf_eq_top_iff_pairwise (Mathlib.RingTheory.Coprime.Ideal)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/RingTheory/Coprime/Ideal.lean
+Manifest source line: 34
+Installed line: 37
+Signature (installed): theorem iSup_iInf_eq_top_iff_pairwise {t : Finset ι} (h : t.Nonempty) (I : ι → Ideal R) :
+  (⨆ i ∈ t, ⨅ (j) (_ : j ∈ t) (_ : j ≠ i), I j) = ⊤ ↔
+    (t : Set ι).Pairwise fun i j => I i ⊔ I j = ⊤
+Mutation: iff_direction, direction mpr
+Target: ∀ {ι : Type u_1} {R : Type u_2} [inst : CommSemiring R] {t : Finset ι},
+  t.Nonempty → ∀ (I : ι → Ideal R), ((↑t).Pairwise fun i j => I i ⊔ I j = ⊤) → ⨆ i ∈ t, ⨅ j ∈ t, ⨅ (_ : j ≠ i), I j = ⊤
+
+Locators / notes:
+- Read the installed declaration at Mathlib/RingTheory/Coprime/Ideal.lean:37 and its proof.
+  The mpr branch uses `Ideal.sup_iInf_eq_top` (Mathlib/RingTheory/Ideal/Operations.lean:471)
+  and the sum criterion `Submodule.mem_iSup_finset_iff_exists_sum`.
+- The independent proof `mpr_aux` repeats the induction only for the converse direction:
+  cons induction on the nonempty finset, the singleton case with μ = 1, and the step with
+  u ∈ I a, v ∈ ⨅ b ∈ t, I b, u + v = 1, ν a = v, ν i = u * μ i.
+- It never invokes the source iff, its aliases, or any theorem proved from it.
+- Universes preserved: ι : Type u_1 and R : Type u_2 as in the target.

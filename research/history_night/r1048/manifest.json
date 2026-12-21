@@ -1,0 +1,16 @@
+{
+  "c782fc6df4bf9fa900d7d8a9": {
+    "path": "FormalConjectures/Paper/ZagierMZV.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ZagierMZV.lean#L106",
+    "name": "zagier_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c782fc6df4bf9fa900d7d8a9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ZagierMZV.lean",
+    "source_sha256": "68fdccd8b50d58601cf501611aecb95d9225597d9d285d99f62cbdeeefe54c85",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1048/c782fc6df4bf9fa900d7d8a9.json"
+  }
+}

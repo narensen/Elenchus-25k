@@ -1,0 +1,1 @@
+{"id": "cee64e7c79ff4b18bcdd14ee-0", "verdict": "UNSOLVED", "reason": "Dropped hf : f <= f'. Supremum of a.e. functions is pointwise, so f = 2, g = 0, f' = 1 refutes it while g <= f' holds; the concrete AEEqFun order computation was not completed within budget."}

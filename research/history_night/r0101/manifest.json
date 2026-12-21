@@ -1,0 +1,18 @@
+{
+  "3e42c4652861b229cc8bb3d6": {
+    "path": "FormalConjectures/OEIS/317940.lean",
+    "line": 199,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/317940.lean#L199",
+    "name": "f_nonnegative",
+    "category": "solved",
+    "proof_links": [
+      "https://domthedeveloper.github.io/crl/math/a317940/proof/A317940_verified.lean"
+    ],
+    "id": "3e42c4652861b229cc8bb3d6",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/317940.lean",
+    "source_sha256": "99685ec7bebff4b4ba4c51df0bd87f4c9658e9e6d25b69b940164c7ea3ce21ba",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0101/3e42c4652861b229cc8bb3d6.json"
+  }
+}

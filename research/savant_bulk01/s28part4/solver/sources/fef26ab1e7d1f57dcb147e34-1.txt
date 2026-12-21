@@ -1,0 +1,6 @@
+Source: Mathlib/CategoryTheory/Category/ReflQuiv.lean:293 CategoryTheory.Cat.FreeRefl.functor_ext
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: delete h₂ : ∀ {v w} (f : v ⟶ w), F.map (homMk f) = eqToHom (h₁ v) ≫ G.map (homMk f) ≫ eqToHom (h₁ w).symm.
+Counterexample: V the parallel pair (A, B with p q : A → B), D a one-object category with endomorphism monoid Z/2; F(p)=F(q)=0, G(p)=1, G(q)=0; all objects to the single object.
+Supporting declarations: FreeRefl.lift', FreeRefl.lift'_map, FreeRefl.quotientFunctor, Paths.ext_functor.
+Local check: claim and joint compile under the pinned toolchain with only propext, Classical.choice, Quot.sound.

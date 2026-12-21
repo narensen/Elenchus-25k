@@ -1,0 +1,16 @@
+ID: 8518698752ecdcde2bf3c8b4-0
+Source: Mathlib/Probability/Decision/Risk/Countable.lean:76 (avgRisk_const_of_fintype), source id 8518698752ecdcde2bf3c8b4
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Toolchain: leanprover/lean4:v4.37.1
+Deletion: ['hℓ', 'Measurable ℓ']
+Local lookup: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Probability/Decision/Risk/Countable.lean
+Notes: avgRisk is defined in Mathlib/Probability/Decision/Risk/Defs.lean:49 as the outer lower
+Lebesgue integral over theta of the inner lower integral over y. The source proof of
+avgRisk_const_of_fintype rewrites with avgRisk_fintype' h_l, whose only use of h_l is
+lintegral_tsum inside avgRisk_countable'. Counterexample built in the draft: Theta = ULift Bool
+with bottom measurable space, Y = ULift (Fin 2) discrete, X = PUnit, mu = dirac (), pi = dirac
+true, kappa = const (dirac 0 + dirac 1), loss l theta 0 = 1[theta = true],
+l theta 1 = 1[theta = false]. LHS = 1, RHS = 0. Joint witness: same data, not measurable l and
+l (up true) does not satisfy the deleted premise's conclusion; the deleted premise Measurable l
+is false for this loss.

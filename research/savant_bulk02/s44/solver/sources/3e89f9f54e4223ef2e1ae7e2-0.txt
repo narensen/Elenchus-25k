@@ -1,0 +1,30 @@
+ID: 3e89f9f54e4223ef2e1ae7e2-0
+Source: Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean:87
+  (local name riemannZeta_eulerProduct_hasProd)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Signature inspected:
+  theorem riemannZeta_eulerProduct_hasProd (hs : 1 < s.re) :
+      HasProd (fun p : Primes => (1 - (p : ℂ) ^ (-s))⁻¹) (riemannZeta s)
+  -- the source file has `open Filter Nat EulerProduct` and `open scoped Topology`
+
+Supporting facts used:
+  riemannZeta_zero : riemannZeta 0 = -1/2
+  hasProd_zero_zero [Nonempty β] [L.LeAtTop] : HasProd (fun _ => 0 : β → α) 0 L
+  HasProd.unique : HasProd f a₁ → HasProd f a₂ → a₁ = a₂
+
+Deletion: hs (1 < s.re).
+Target after deletion: ∀ {s : ℂ}, HasProd (fun p => (1 - ↑↑p ^ (-s))⁻¹) (riemannZeta s)
+
+Verdict: BROKEN. Witness s = 0:
+  - (p : ℂ) ^ (-(0:ℂ)) = 1, so each multiplier is (1 - 1)⁻¹ = 0;
+  - HasProd (fun _ => 0) 0 holds, so HasProd (fun _ => 0) (riemannZeta 0)
+    would force riemannZeta 0 = 0 by uniqueness;
+  - riemannZeta_zero gives riemannZeta 0 = -1/2, contradiction;
+  - the deleted premise fails: ¬ (1 < (0 : ℂ).re).
+Note: the raw target elaborates standalone with `open Nat` in the preamble
+(checked); no explicit_target was needed.
+Certificate compiled locally under flock /tmp/elen-lean-0 in ~/ElenchusPilot:
+  claim : ¬ (∀ {s : ℂ}, HasProd (fun p : Primes => (1 - ((p : ℕ) : ℂ) ^ (-s))⁻¹) (riemannZeta s))
+  joint : ∃ (s : ℂ), ¬ HasProd (fun p : Primes => (1 - ((p : ℕ) : ℂ) ^ (-s))⁻¹) (riemannZeta s) ∧ ¬ (1 < s.re)

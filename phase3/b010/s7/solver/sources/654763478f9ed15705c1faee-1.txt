@@ -1,0 +1,11 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Topology/Coherent.lean
+Checked declarations/lines:
+- IsCoherentWith class and isOpen_of_forall_induced, lines 20-40
+- IsCoherentWith.isOpen_iff line 43
+- IsCoherentWith.enlarge line 67 (mutated source)
+- IsCoherentWith.mono line 73
+Notes: enlarge uses hT only to transfer the trace test from S to T. Counterexample:
+X = ℝ, S = {univ}, T = ∅. IsCoherentWith {univ} holds trivially; IsCoherentWith ∅ would
+force every set open, but {0} is not open in ℝ (a ball of radius ε around 0 contains ε/2).
+The deleted hypothesis fails: univ is contained in no member of ∅.

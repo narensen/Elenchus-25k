@@ -1,0 +1,1 @@
+{"id": "16b32ce15d0186c1bffd1a1e-0", "verdict": "UNSOLVED", "reason": "At f x = 0 the two sides differ: f = 0 and g = exp at x = 0 give logDeriv (0/exp) 0 = 0 but logDeriv 0 0 - logDeriv exp 0 = -1. The target is universe-polymorphic in the fields and the needed NontriviallyNormedField structures on ULift were not assembled within budget."}

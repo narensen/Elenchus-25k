@@ -1,0 +1,8 @@
+ID: 00559b4a902abfa19546ce89-1
+Source: Mathlib/Data/NNRat/Defs.lean:354
+Decl: NNRat.ext_num_den
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hd : p.den = q.den (premise deletion)
+Target fragment: (hn : p.num = q.num) : p = q
+Verdict: BROKEN
+Record: solver/00559b4a902abfa19546ce89-1.json (replay-gated locally before sealing)

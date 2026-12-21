@@ -1,0 +1,50 @@
+{
+  "61661e29764ce8537072aac0": {
+    "path": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "line": 143,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean#L143",
+    "name": "microscopic_weighting_iff_finite_concentration",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/microscopic-weighting-counterexample/blob/eff8979/lean/MicroscopicWeightingCounterexampleFC.lean#L886-L894"
+    ],
+    "id": "61661e29764ce8537072aac0",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "source_sha256": "d9af14893c2d992f7a0a3e49f4a89e15de8b00a1650e08c8997f408dbead8c98",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0357/61661e29764ce8537072aac0.json"
+  },
+  "ebb0cd1b4bcb6e7f4da15f00": {
+    "path": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "line": 155,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean#L155",
+    "name": "hasFiniteConcentration_of_hasMicroscopicWeighting",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "ebb0cd1b4bcb6e7f4da15f00",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "source_sha256": "d9af14893c2d992f7a0a3e49f4a89e15de8b00a1650e08c8997f408dbead8c98",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0357/ebb0cd1b4bcb6e7f4da15f00.json"
+  },
+  "a0ad80902dc703734a920f4e": {
+    "path": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean#L166",
+    "name": "hasMicroscopicWeighting_iff_of_isUnit",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "a0ad80902dc703734a920f4e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean",
+    "source_sha256": "d9af14893c2d992f7a0a3e49f4a89e15de8b00a1650e08c8997f408dbead8c98",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0357/a0ad80902dc703734a920f4e.json"
+  }
+}

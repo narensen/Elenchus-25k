@@ -1,0 +1,50 @@
+{
+  "df3d69506a6286d4b89214c2": {
+    "path": "FormalConjectures/ErdosProblems/267.lean",
+    "line": 36,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/267.lean#L36",
+    "name": "erdos_267",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-267/Research/Basic.lean"
+    ],
+    "id": "df3d69506a6286d4b89214c2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/267.lean",
+    "source_sha256": "2e0b675f124f089628e3bebbfbe6b493ff4f8b1ce73f720988e4ad16b659624b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0927/df3d69506a6286d4b89214c2.json"
+  },
+  "2d848d6fb43833ebe8f41b3d": {
+    "path": "FormalConjectures/ErdosProblems/267.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/267.lean#L62",
+    "name": "erdos_267.variants.specialization_pow_two",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/2663234a28260853790aa5752d8d4550ff0ab1ca/FormalConjectures/ErdosProblems/267.lean#L56"
+    ],
+    "id": "2d848d6fb43833ebe8f41b3d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/267.lean",
+    "source_sha256": "2e0b675f124f089628e3bebbfbe6b493ff4f8b1ce73f720988e4ad16b659624b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0927/2d848d6fb43833ebe8f41b3d.json"
+  },
+  "feb9d3a6a0a2f241c0663170": {
+    "path": "FormalConjectures/ErdosProblems/267.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/267.lean#L73",
+    "name": "erdos_267.variants.fibonacci_inverse_sum",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000040"
+    ],
+    "id": "feb9d3a6a0a2f241c0663170",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/267.lean",
+    "source_sha256": "2e0b675f124f089628e3bebbfbe6b493ff4f8b1ce73f720988e4ad16b659624b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0927/feb9d3a6a0a2f241c0663170.json"
+  }
+}

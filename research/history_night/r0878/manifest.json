@@ -1,0 +1,18 @@
+{
+  "b737aaaebf7fb12b6cac17b1": {
+    "path": "FormalConjectures/OEIS/224515.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/224515.lean#L109",
+    "name": "exists_xor_sq_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/224515.wip.lean#L268"
+    ],
+    "id": "b737aaaebf7fb12b6cac17b1",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/224515.lean",
+    "source_sha256": "325b96cd6505bd89a47d31e090525a33ebaaf23b268fe2378f582d4385447b28",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0878/b737aaaebf7fb12b6cac17b1.json"
+  }
+}

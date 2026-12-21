@@ -1,0 +1,32 @@
+{
+  "7ee39c89bd115a81bbd00c4d": {
+    "path": "FormalConjectures/ErdosProblems/158.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/158.lean#L66",
+    "name": "erdos_158.variants.isSidon'",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000008"
+    ],
+    "id": "7ee39c89bd115a81bbd00c4d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/158.lean",
+    "source_sha256": "a733efb9bc81e7ff29d8d31ac619b6035b672936195e305e1e0a917decb968fd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0432/7ee39c89bd115a81bbd00c4d.json"
+  },
+  "095c2ead0143dbb3c7f41a33": {
+    "path": "FormalConjectures/ErdosProblems/158.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/158.lean#L75",
+    "name": "erdos_158.variants.isSidon",
+    "category": "solved",
+    "proof_links": [],
+    "id": "095c2ead0143dbb3c7f41a33",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/158.lean",
+    "source_sha256": "a733efb9bc81e7ff29d8d31ac619b6035b672936195e305e1e0a917decb968fd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0432/095c2ead0143dbb3c7f41a33.json"
+  }
+}

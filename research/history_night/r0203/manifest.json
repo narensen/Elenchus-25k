@@ -1,0 +1,48 @@
+{
+  "c9feee01fef2ec5af08dd696": {
+    "path": "FormalConjectures/GreensOpenProblems/24.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/24.lean#L67",
+    "name": "upper_trivial",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c9feee01fef2ec5af08dd696",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/24.lean",
+    "source_sha256": "9eb25464d8fd2523efa95a416305945401576162e54fa49b87425b888c9ea4dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0203/c9feee01fef2ec5af08dd696.json"
+  },
+  "ad041e7bc6eb8719bacce80b": {
+    "path": "FormalConjectures/GreensOpenProblems/24.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/24.lean#L81",
+    "name": "upper_HL",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "ad041e7bc6eb8719bacce80b",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/24.lean",
+    "source_sha256": "9eb25464d8fd2523efa95a416305945401576162e54fa49b87425b888c9ea4dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0203/ad041e7bc6eb8719bacce80b.json"
+  },
+  "924e8fd3344f1c3cc1594a21": {
+    "path": "FormalConjectures/GreensOpenProblems/24.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/24.lean#L88",
+    "name": "lower_HL",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "924e8fd3344f1c3cc1594a21",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/24.lean",
+    "source_sha256": "9eb25464d8fd2523efa95a416305945401576162e54fa49b87425b888c9ea4dc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0203/924e8fd3344f1c3cc1594a21.json"
+  }
+}

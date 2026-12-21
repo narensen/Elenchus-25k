@@ -1,0 +1,6 @@
+ID: a4c89552fab3b723e7315ce3-1
+Declaration: exists_eq_const_mul_setIntegral_of_ae_nonneg
+Source: Mathlib/MeasureTheory/Integral/MeanValue.lean:38 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hs_meas
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hs_meas' was not completed and verified in this run. No unverified record is submitted.

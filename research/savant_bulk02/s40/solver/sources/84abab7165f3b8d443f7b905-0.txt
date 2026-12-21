@@ -1,0 +1,1 @@
+Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean:118 spectrum.map_polynomial_aeval_of_nonempty (installed 58f6e1ab). hnon used only in constant-polynomial branch via scalar_eq. Counterexample uses A = RatFunc C, a = RatFunc.X, p = 0; RatFunc.eq_C_iff with num_X = X and denom_X = 1 rules out X = C c; spectrum.zero_eq gives sigma 0 = {0}.

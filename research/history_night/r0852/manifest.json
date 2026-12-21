@@ -1,0 +1,32 @@
+{
+  "3a4e57c0062d91cde724c87c": {
+    "path": "FormalConjectures/Wikipedia/SkewesNumber.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SkewesNumber.lean#L62",
+    "name": "littlewood_pi_minus_li_infinite_sign_changes",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000040"
+    ],
+    "id": "3a4e57c0062d91cde724c87c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SkewesNumber.lean",
+    "source_sha256": "ae055903a5eda5f4f30ac90b2f06ed23e5c56016c8da5e042a036c41a68e1931",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0852/3a4e57c0062d91cde724c87c.json"
+  },
+  "ed3630f242db808cf8a972b1": {
+    "path": "FormalConjectures/Wikipedia/SkewesNumber.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SkewesNumber.lean#L75",
+    "name": "skewes_crossover_known_bounds",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ed3630f242db808cf8a972b1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SkewesNumber.lean",
+    "source_sha256": "ae055903a5eda5f4f30ac90b2f06ed23e5c56016c8da5e042a036c41a68e1931",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0852/ed3630f242db808cf8a972b1.json"
+  }
+}

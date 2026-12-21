@@ -1,0 +1,30 @@
+{
+  "b7c33c3ec5b2ceb93b97526c": {
+    "path": "FormalConjectures/ErdosProblems/1144.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1144.lean#L69",
+    "name": "erdos_1144",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b7c33c3ec5b2ceb93b97526c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1144.lean",
+    "source_sha256": "8aa84e2aee54c6a378c16fc77ca1fce02658364b8e6fc3843e2e5b52a79df796",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0274/b7c33c3ec5b2ceb93b97526c.json"
+  },
+  "43cd991e2c8f7100df609563": {
+    "path": "FormalConjectures/ErdosProblems/1144.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1144.lean#L82",
+    "name": "erdos_1144.variants.atherfold",
+    "category": "solved",
+    "proof_links": [],
+    "id": "43cd991e2c8f7100df609563",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1144.lean",
+    "source_sha256": "8aa84e2aee54c6a378c16fc77ca1fce02658364b8e6fc3843e2e5b52a79df796",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0274/43cd991e2c8f7100df609563.json"
+  }
+}

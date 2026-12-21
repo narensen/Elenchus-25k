@@ -1,0 +1,7 @@
+source: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean:97
+local_name: tendsto_integral_exp_inner_smul_cocompact_of_continuous_compact_support
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+declaration: tendsto_integral_exp_inner_smul_cocompact_of_continuous_compact_support
+drop: ['hf2', 'HasCompactSupport f']

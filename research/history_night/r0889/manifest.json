@@ -1,0 +1,58 @@
+{
+  "9ca07959a04258180c8fb646": {
+    "path": "FormalConjectures/ErdosProblems/222.lean",
+    "line": 49,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L49",
+    "name": "sumTwoSq_gap_le",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9ca07959a04258180c8fb646",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/222.lean",
+    "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0889/9ca07959a04258180c8fb646.json"
+  },
+  "e94cfe15191b28dc333cd664": {
+    "path": "FormalConjectures/ErdosProblems/222.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L55",
+    "name": "sumTwoSq_gap_isBigO",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e94cfe15191b28dc333cd664",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/222.lean",
+    "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0889/e94cfe15191b28dc333cd664.json"
+  },
+  "61b52f0121033d53580cda49": {
+    "path": "FormalConjectures/ErdosProblems/222.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L62",
+    "name": "sumTwoSq_gap_unbounded",
+    "category": "solved",
+    "proof_links": [],
+    "id": "61b52f0121033d53580cda49",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/222.lean",
+    "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0889/61b52f0121033d53580cda49.json"
+  },
+  "a0bc1b1c82b5bb2909bf6920": {
+    "path": "FormalConjectures/ErdosProblems/222.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L68",
+    "name": "richards_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a0bc1b1c82b5bb2909bf6920",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/222.lean",
+    "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0889/a0bc1b1c82b5bb2909bf6920.json"
+  }
+}

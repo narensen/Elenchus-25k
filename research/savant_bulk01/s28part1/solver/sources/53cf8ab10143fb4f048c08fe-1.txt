@@ -1,0 +1,20 @@
+ID: 53cf8ab10143fb4f048c08fe-1
+Source: Mathlib/MeasureTheory/Measure/Hausdorff.lean:145
+Declaration: MeasureTheory.OuterMeasure.IsMetric.finset_iUnion_of_pairwise_separated
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Definitions inspected:
+- MeasureTheory.OuterMeasure.IsMetric (Hausdorff.lean:140):
+  ∀ s t, Metric.AreSeparated s t → μ (s ∪ t) = μ s + μ t
+- Metric.AreSeparated (Mathlib/Topology/MetricSpace/MetricSeparated.lean:101):
+  ∃ r, r ≠ 0 ∧ ∀ x ∈ s, ∀ y ∈ t, r ≤ edist x y
+- MeasureTheory.Measure.dirac, Measure.toOuterMeasure
+
+Counterexample used:
+- X = ℝ (ULift ℝ in claim), μ = (Measure.dirac 0).toOuterMeasure, I = univ on Bool,
+  s i = univ for both indices.
+- μ(⋃ i ∈ I, s i) = μ univ = 1, but ∑ i ∈ I, μ(s i) = 1 + 1 = 2.
+- AreSeparated univ univ fails since edist 0 0 = 0 and a separating r must be ≠ 0.
+- IsMetric holds: separated sets are disjoint, and the Dirac atom 0 lies in at most one.
+No external source needed beyond the pinned Mathlib definitions above.

@@ -1,0 +1,30 @@
+Pinned Mathlib source audit for e030e1016e507ef66a6c394b-mp
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/CategoryTheory/Abelian/Injective/Ext.lean
+Line: 212
+Declaration: CategoryTheory.InjectiveResolution.extMk_eq_zero_iff
+(manifest local_name extMk_eq_zero_iff)
+Signature:
+  lemma extMk_eq_zero_iff (f : X ⟶ R.cocomplex.X n) (m : ℕ) (hm : n + 1 = m)
+      (hf : f ≫ R.cocomplex.d n m = 0) (p : ℕ) (hp : p + 1 = n) :
+      R.extMk f m hm hf = 0 ↔
+        ∃ (g : X ⟶ R.cocomplex.X p), g ≫ R.cocomplex.d p n = f
+Direction assigned: mp, i.e. R.extMk f m hm hf = 0 → ∃ g, g ≫ d p n = f with f, m, hm,
+hf, p, hp retained.
+Definitions inspected: extMk is defined at Ext.lean:141 as the inverse image under the
+equivalence extEquivCohomologyClass of the cohomology class of the single-to-cochain cocycle
+Cocycle.fromSingleMk; extEquivCohomologyClass_extMk at line 149 and
+extEquivCohomologyClass_zero at line 134 record its class and zero. The intermediate equivalence
+is extEquivCohomologyClass (Ext.lean:45) and CohomologyClass.mk_eq_zero_iff at
+Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean:109 identifies a class with
+zero iff the cocycle lies in coboundaries. Cocycle.fromSingleMk_mem_coboundaries_iff at
+Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean:332 converts that membership to
+the existence of g with g ≫ d p n = f.
+Independent proof used: apply extEquivCohomologyClass.apply_eq_iff_eq, rewrite with
+extEquivCohomologyClass_extMk, extEquivCohomologyClass_zero, CohomologyClass.mk_eq_zero_iff,
+Cocycle.fromSingleMk_mem_coboundaries_iff and cochainComplex_d, then transport the resulting g
+through cochainComplexXIso p p using cancel_mono.
+Dependency provenance: all cited lemmas are defined before Ext.lean:212 or in imported modules
+and do not reference extMk_eq_zero_iff or any alias of it; the reverse direction is not used.
+Verified by kernel replay and #print axioms.

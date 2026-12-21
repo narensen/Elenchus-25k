@@ -1,0 +1,30 @@
+{
+  "ba52188e02bcb860ccd88a9d": {
+    "path": "FormalConjectures/ErdosProblems/1165.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1165.lean#L97",
+    "name": "erdos_1165",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ba52188e02bcb860ccd88a9d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1165.lean",
+    "source_sha256": "209a972441d8c7895182a8b73d0f3b3e1f26996c3d33cd7276ba151a3da2fc09",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1243/ba52188e02bcb860ccd88a9d.json"
+  },
+  "9df2b790eb9ec875ce51c9ba": {
+    "path": "FormalConjectures/ErdosProblems/1165.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1165.lean#L112",
+    "name": "erdos_1165.variants.hao_li_okada_zheng",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9df2b790eb9ec875ce51c9ba",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1165.lean",
+    "source_sha256": "209a972441d8c7895182a8b73d0f3b3e1f26996c3d33cd7276ba151a3da2fc09",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1243/9df2b790eb9ec875ce51c9ba.json"
+  }
+}

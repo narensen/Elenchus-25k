@@ -1,0 +1,17 @@
+Source locators for 6f0b4fc1c392c5e619d7f7fb-0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+- Original inventory revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- File: Mathlib/NumberTheory/Cyclotomic/Basic.lean, around line 447
+- Declaration: IsCyclotomicExtension.adjoin_roots_cyclotomic_eq_adjoin_root_cyclotomic {n : ℕ} [NeZero n] [IsDomain B] {ζ : B}
+    (hζ : IsPrimitiveRoot ζ n) : adjoin A ((cyclotomic n A).rootSet B) = adjoin A {ζ}
+- Related:
+  - adjoin_roots_cyclotomic_eq_adjoin_nth_roots (same file, around line 427)
+  - Polynomial.cyclotomic_one : cyclotomic 1 R = X - 1 (Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean:283)
+  - Algebra.adjoin_singleton_one (Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean:663)
+  - Algebra.mem_bot (Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean:236)
+  - ULift.algebra' (Mathlib/Algebra/Algebra/Basic.lean:84) for Algebra (ULift ℤ) (ULift ℚ)
+- Mutation: delete hζ : IsPrimitiveRoot ζ n.
+- Counterexample: A = ULift.{u} ℤ, B = ULift.{v} ℚ, n = 1, ζ = ULift.up (1/2).
+  cyclotomic 1 = X - 1 has root set {1}; adjoin ℤ {1} = ⊥, while 1/2 ∈ adjoin ℤ {1/2} but 1/2 is not in the image of ℤ.
+  Also IsPrimitiveRoot (1/2) 1 is false since (1/2)^1 ≠ 1.
+- Standalone target note: the raw target contains `A[ζ]`, which standalone parses as GetElem notation; explicit_target writes Algebra.adjoin A {ζ}.

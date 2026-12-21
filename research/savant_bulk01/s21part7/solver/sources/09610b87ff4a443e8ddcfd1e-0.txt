@@ -1,0 +1,14 @@
+ID 09610b87ff4a443e8ddcfd1e-0
+Declaration Polynomial.sum_over_range'
+Source Mathlib/Algebra/Polynomial/Degree/Support.lean:64 (installed Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped premise h : ∀ n, f n 0 = 0
+Inspected: Polynomial.sum (Finsupp.sum over p.support), Finsupp.sum_of_support_subset, supp_subset_range,
+  Polynomial.natDegree_zero, and the source proof, which uses h to discard the zero-coefficient terms
+  outside the support after rewriting the range sum as a support sum.
+Counterexample: p = 0, n = 1, f = fun _ _ => 1 (in arbitrary universes u, v take
+  R = ULift.{u} ℕ and S = ULift.{v} ℕ). Then natDegree 0 = 0 < 1, p.sum f = 0, while
+  ∑ a ∈ range 1, f a (coeff 0 a) = f 0 0 = 1. The dropped premise fails at the same witness.
+Universe note: the refutation is stated with R : Type u and S : Type v via ULift, so it applies to the
+  universal statement at every pair of universes.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained assumptions, ¬ conclusion, ¬ dropped premise).

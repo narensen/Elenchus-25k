@@ -1,0 +1,5 @@
+ID: e76f59de8659b6ef01ba90f7-1
+Declaration: Polynomial.cyclotomic_dvd_of_mahlerMeasure_eq_one
+Source: Mathlib/NumberTheory/MahlerMeasure.lean:218 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hpdeg : p.degree ≠ 0
+Verdict: BROKEN

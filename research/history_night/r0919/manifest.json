@@ -1,0 +1,18 @@
+{
+  "da33a60a906716a243a3f3aa": {
+    "path": "FormalConjectures/ErdosProblems/450.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/450.lean#L74",
+    "name": "erdos_450.linear_scale_suffices",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-450/Research/TuranAnswer.lean"
+    ],
+    "id": "da33a60a906716a243a3f3aa",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/450.lean",
+    "source_sha256": "41f6c3de6924d325296110f3de488a8bc0b27b28946af9356755f98e43d3295e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0919/da33a60a906716a243a3f3aa.json"
+  }
+}

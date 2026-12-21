@@ -1,0 +1,24 @@
+ID: 3e11fe14793cf2dbe41ed21a-0
+Source: Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Exp.lean:53 (theorem expRatTaylor_mem)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: hb : b != 0
+Target retained: a.natAbs <= b, 0 < n
+
+Definitions inspected:
+- Inclusion.IntervalDyadicReal.expRatTaylor (Exp.lean:49): let X := hypergeomPartialSum (fun _ => a) (fun j => b * (j + 1)) 0 n;
+  ratBall (n * X.sumNum) ((n + 1) * |X.termNum|) (n * X.den) prec
+- Inclusion.IntervalDyadicReal.ratBall (Rational.lean:63): Interval.Icc (rat (mkRat (c - r) d) prec).lb
+  (rat (mkRat (c + r) d) prec).ub
+- Inclusion.IntervalDyadicReal.rat (Rational.lean:47): singleton of x.toDyadic prec when its toRat equals x
+- Inclusion.IntervalDyadicReal.hypergeomPartialSum (Series.lean:80): denominator is the product of q j
+- Inclusion.IntervalDyadicReal.mem_iff_mem_map (Basic.lean:32), Inclusion.Interval.mem_map_iff (Interval/Basic.lean)
+
+Counterexample checked in Lean:
+- a = 0, b = 0, n = 1, prec = 0
+- hypergeomPartialSum (fun _ => (0:Z)) (fun j => 0 * (j + 1)) 0 1 has den = 0
+- Rat.toDyadic 0 0 = 0, so rat 0 0 is the singleton at 0 and ratBall _ _ 0 0 = Icc 0 0
+- Real.exp ((0:Z) / (0:N)) = 1, and 1 is not in Icc 0 0
+- claim : negation of the mutated target; joint : same witness with a.natAbs <= b, 0 < n,
+  failed conclusion and failed deleted premise (b = 0)
+- #print axioms claim/joint: propext, Classical.choice, Quot.sound only

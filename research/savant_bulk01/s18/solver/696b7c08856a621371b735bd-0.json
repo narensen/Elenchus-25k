@@ -1,0 +1,1 @@
+{"id": "696b7c08856a621371b735bd-0", "verdict": "UNSOLVED", "reason": "Dropped hp : MeasurableSet {z | p z}. The a.e. transfer is available for measurable p, but for arbitrary p the outer-measure extension of the bind measure leaves the join of per-fiber null sets potentially positive; neither a formal proof nor a counterexample was found within the item budget."}

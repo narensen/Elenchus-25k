@@ -1,0 +1,35 @@
+ID: 6617e601247897ca3f473b49-2
+Source: Mathlib/GroupTheory/NoncommPiCoprod.lean:55
+Declaration: Subgroup.eq_one_of_noncommProd_eq_one_of_iSupIndep
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem eq_one_of_noncommProd_eq_one_of_iSupIndep {ι : Type*} (s : Finset ι) (f : ι → G) (comm)
+    (K : ι → Subgroup G) (hind : iSupIndep K) (hmem : ∀ x ∈ s, f x ∈ K x)
+    (heq1 : s.noncommProd f comm = 1) : ∀ i ∈ s, f i = 1
+
+Dropped premise: heq1 : s.noncommProd f comm = 1
+
+Locators consulted:
+- Mathlib/Order/SupIndep.lean:359: def iSupIndep t := ∀ i, Disjoint (t i) (⨆ (j) (_ : j ≠ i), t j)
+- Mathlib/Order/SupIndep.lean: iSupIndep_subsingleton [Subsingleton ι] (t : ι → α)
+- Mathlib/Data/Finset/NoncommProd.lean:315: noncommProd_singleton; :331 noncommProd_eq_pow_card
+- Source file's proof: induction on s; the dropped hypothesis is reverted and used to show the newly inserted factor is 1 from the independence of the K i.
+
+Counterexample (mathematical):
+Take ι = ULift PUnit (a subsingleton), G = ULift ℤˣ, K = ⊤, s = univ, f = constant -1
+(where -1 is the unit of ℤ). Then:
+- iSupIndep K holds because the index type is a subsingleton (the supremum over
+  j ≠ i is empty).
+- ∀ x ∈ s, f x ∈ K x is trivial since K x = ⊤.
+- s.noncommProd f comm = -1 ≠ 1, and the conclusion ∀ i ∈ s, f i = 1 fails
+  because f at the unique index is -1 ≠ 1.
+Thus both the conclusion and the dropped premise fail, with the retained
+hypotheses holding.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].
+- explicit_target is the target with the coercion annotated as ((↑s : Set ι)),
+  which is required for standalone elaboration.

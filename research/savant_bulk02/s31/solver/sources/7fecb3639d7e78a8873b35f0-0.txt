@@ -1,0 +1,14 @@
+ID: 7fecb3639d7e78a8873b35f0-0
+Source: Mathlib/LinearAlgebra/Charpoly/Basic.lean:110
+Declaration: LinearMap.minpoly_coeff_zero_of_injective
+Signature: theorem minpoly_coeff_zero_of_injective [Nontrivial R] (hf : Function.Injective f) :
+    (minpoly R f).coeff 0 ≠ 0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (verified in ~/ElenchusPilot/lake-manifest.json)
+Mutation: premise deletion of hf : Function.Injective f
+Locators inspected in installed source:
+- Mathlib/LinearAlgebra/Charpoly/Basic.lean:110 the source theorem (proof uses X_dvd_iff and minpoly.monic)
+- Mathlib/FieldTheory/Minpoly/Field.lean:273 minpoly.zero : minpoly A (0 : B) = X (used for the witness f = 0)
+- Mathlib/Algebra/Module/ULift.lean: ULift.module / ULift.module' (module structures across universes)
+- Mathlib/Algebra/Ring/ULift.lean:129 instance commRing [CommRing R] : CommRing (ULift R)
+- Mathlib/RingTheory/Finiteness/Basic.lean:296 instance self : Module.Finite R R
+Witness check: R = ULift.{u} Q, M = ULift.{v} Q, f = 0. Then minpoly R 0 = X, whose constant coefficient is 0, while 0 is not injective. The retained assumptions (CommRing, AddCommGroup, Module, Free, Finite, Nontrivial) all hold; the deleted premise fails.

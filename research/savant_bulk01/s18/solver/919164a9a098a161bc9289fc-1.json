@@ -1,0 +1,1 @@
+{"id": "919164a9a098a161bc9289fc-1", "verdict": "UNSOLVED", "reason": "Dropped hx1 : x in M. With M = top in a nontrivial group, x = 2 has x^-1 in M but x != 1; the IsMulPointed top instance plumbing was not completed within budget."}

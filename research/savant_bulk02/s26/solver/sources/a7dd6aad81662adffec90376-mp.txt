@@ -1,0 +1,31 @@
+ID: a7dd6aad81662adffec90376-mp
+Source: Mathlib/Analysis/Calculus/FDeriv/Equiv.lean:482 (local_name hasFDerivWithinAt_comp_smul_iff_smul)
+Declaration: hasFDerivWithinAt_comp_smul_iff_smul
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mp: HasFDerivWithinAt (f <| c • ·) f' s x ->
+HasFDerivWithinAt (c • f) f' (c • s) (c • x), under hc : c ≠ 0.
+
+Definitions inspected in the installed Mathlib:
+- ContinuousLinearEquiv.comp_right_hasFDerivWithinAt_iff (FDeriv/Equiv.lean:189):
+  HasFDerivWithinAt (f ∘ iso) (f'.comp iso) (iso ⁻¹' s) x <->
+  HasFDerivWithinAt f f' s (iso x).
+- ContinuousLinearEquiv.smulLeft (Topology/Algebra/Module/Equiv/Basic.lean:609):
+  for a group G acting on M, g |-> (m |-> g • m) as M ≃L[R] M; here G = 𝕜ˣ.
+- ContinuousLinearEquiv.smulLeft_apply_apply: smulLeft g x = g • x.
+- HasFDerivWithinAt.const_smul (FDeriv/Add.lean:64): h.const_smul c is the record
+  HasFDerivWithinAt (c • f) (c • f') s x.
+- Set.smul_mem_smul_set_iff₀ (GroupWithZero/Action/Pointwise/Set.lean:131):
+  ha : a ≠ 0 -> (a • x ∈ a • A ↔ x ∈ A). The pointwise set smul instances are
+  scoped under `Pointwise`, hence `open scoped Pointwise` in the code.
+
+Proof strategy: let u = Units.mk0 c hc and e = smulLeft u, so e z = c • z. From h,
+via comp_right_hasFDerivWithinAt_iff with f' := c⁻¹ • f', using
+(c⁻¹ • f').comp e = f', e ⁻¹' (c • s) = s and e x = c • x, obtain
+HasFDerivWithinAt f (c⁻¹ • f') (c • s) (c • x); then const_smul c gives derivative
+c • (c⁻¹ • f') = f'. The source equivalence is not invoked.
+
+Local compilation under flock /tmp/elen-lean-2 with Lean 4.37.1 passed; #print axioms
+claim gave [propext, Classical.choice, Quot.sound].
+Standalone target elaboration: raw target elaborates unchanged (with universe u_1 u_2 u_3
+and `open scoped Pointwise`).

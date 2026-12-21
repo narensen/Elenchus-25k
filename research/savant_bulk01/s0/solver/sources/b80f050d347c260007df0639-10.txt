@@ -1,0 +1,7 @@
+ID b80f050d347c260007df0639-10
+Source _private.Mathlib.LinearAlgebra.RootSystem.Finite.G2.0.RootPairing.EmbeddedG2.isOrthogonal_short_and_long_aux
+Path Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean:488
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₄ : d' = 2 * a' + b'
+Verdict UNSOLVED
+Reason Deleting h₄ : d' = 2 * a' + b' from the private root-system declaration _private.Mathlib.LinearAlgebra.RootSystem.Finite.G2.0.RootPairing.EmbeddedG2.isOrthogonal_short_and_long_aux. Private declarations are not accessible from a standalone file, so the computation would have to be rebuilt from public G2/root-pairing definitions, which I did not complete in budget.

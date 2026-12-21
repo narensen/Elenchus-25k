@@ -1,0 +1,34 @@
+{
+  "0ef2b1ea8aa21eee45a65ea6": {
+    "path": "FormalConjectures/ErdosProblems/42.lean",
+    "line": 44,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/42.lean#L44",
+    "name": "erdos_42",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Shashi456/erdos-formalizations/blob/main/Erdos/P42/CompactCayley/Proof.lean"
+    ],
+    "id": "0ef2b1ea8aa21eee45a65ea6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/42.lean",
+    "source_sha256": "c501a823cedf5cc9ee4bac50aba044c9c2aa59c0f2b14c40166c7123e2df8127",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1439/0ef2b1ea8aa21eee45a65ea6.json"
+  },
+  "21441fb83dae6837e73cff65": {
+    "path": "FormalConjectures/ErdosProblems/42.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/42.lean#L59",
+    "name": "erdos_42.variants.constructive",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/erdos-42-constructive-variant/blob/1f82c76be43cb56f22e2f7f792e392d5fb3ff78c/lean/Erdos42Constructive.lean"
+    ],
+    "id": "21441fb83dae6837e73cff65",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/42.lean",
+    "source_sha256": "c501a823cedf5cc9ee4bac50aba044c9c2aa59c0f2b14c40166c7123e2df8127",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1439/21441fb83dae6837e73cff65.json"
+  }
+}

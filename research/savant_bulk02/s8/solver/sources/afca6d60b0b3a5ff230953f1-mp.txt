@@ -1,0 +1,27 @@
+ID: afca6d60b0b3a5ff230953f1-mp
+Source: Mathlib/Basic/Rel/Separated.lean:64
+Declaration: SetRel.isSeparated_insert_of_notMem
+Signature:
+  lemma isSeparated_insert_of_notMem [R.IsSymm] (hx : x ∉ s) :
+      IsSeparated R (insert x s) ↔ IsSeparated R s ∧ ∀ y ∈ s, ¬ x ~[R] y
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: iff_direction, direction mp:
+  x ∉ s → IsSeparated R (insert x s) → IsSeparated R s ∧ ∀ y ∈ s, (x, y) ∉ R,
+  with [R.IsSymm] retained.
+Universe: `variable {X : Type*}`, manifest target uses u_1.
+
+Definitions (same file):
+- SetRel.IsSeparated R s := s.Pairwise fun x y => ¬ x ~[R] y
+- Set.Pairwise s r := ∀ ⦃a⦄, a ∈ s → ∀ ⦃b⦄, b ∈ s → a ≠ b → r a b
+- R.IsSymm : Symmetric R (instance argument)
+
+Notes:
+- Source proof: `pairwise_insert_of_symm_of_notMem hx` after packaging
+  `Std.Symm fun x y => ¬(x, y) ∈ R`. The mp direction of the equivalence is the
+  "separated on a superset implies separated on a subset, and the new point is unrelated"
+  direction. The independent certificate unfolds IsSeparated/Pairwise directly and does not
+  invoke the source equivalence or any pairwise_insert alias.
+- [R.IsSymm] is retained but unused in this direction: symmetry is only needed for the
+  converse, which must transfer ¬ y ~[R] x to ¬ x ~[R] y.
+- hx : x ∉ s is used to derive x ≠ y for y ∈ s, so that the pairwise hypothesis applies.

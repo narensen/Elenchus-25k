@@ -1,0 +1,29 @@
+ID: cf760b8f2a6ce08f52b35ea7-0
+Source: Mathlib/SetTheory/ZFC/Cardinal.lean:59
+  (local_name card_pair_of_ne)
+Declaration: ZFSet.card_pair_of_ne
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: premise deletion of h : x ≠ y from
+  ∀ {x y : ZFSet.{u}}, x ≠ y → {x, y}.card = 2
+leaving
+  ∀ {x y : ZFSet.{u}}, {x, y}.card = 2.
+
+Definitions inspected in the installed Mathlib:
+- ZFSet.card (SetTheory/ZFC/Cardinal.lean): the cardinality of a ZF-set as a Cardinal.
+- ZFSet.card_singleton: card {x} = 1.
+- ZFSet.card_insert (h : x ∉ y): card (insert x y) = card y + 1.
+- ZFSet.card_pair_of_ne: card {x, y} = 2 when x ≠ y.
+
+Disposition: BROKEN. Witness x = y = ∅ satisfies the retained assumptions (there are none
+besides the ZFSet type), falsifies the conclusion ({∅, ∅}.card = 1 ≠ 2) and violates the
+removed premise (∅ ≠ ∅ is false). The witness is a genuine counterexample, not an inference
+from the source proof.
+Local compilation under flock /tmp/elen-lean-2 with Lean 4.37.1 passed for
+  theorem claim : ¬ (∀ {x y : ZFSet.{u}}, ZFSet.card {x, y} = 2)
+  theorem joint : ∃ (x y : ZFSet.{u}), ¬ (ZFSet.card {x, y} = 2) ∧ ¬ (x ≠ y)
+and #print axioms gave [propext, Classical.choice, Quot.sound] for both.
+
+Standalone target elaboration: raw target does not elaborate standalone ({x, y} has no
+expected type for the field notation .card). explicit_target used instead:
+  ∀ {x y : ZFSet.{u}}, ZFSet.card {x, y} = 2

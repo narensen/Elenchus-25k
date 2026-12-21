@@ -1,0 +1,16 @@
+{
+  "b769692b0102a8379b8b6071": {
+    "path": "FormalConjectures/Wikipedia/SierpinskiNumber.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L55",
+    "name": "selfridge_78557",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b769692b0102a8379b8b6071",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SierpinskiNumber.lean",
+    "source_sha256": "5914930d3b181ca6d4473383a92bf2316274b829bf8b850e4b2d13fc4208094b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1052/b769692b0102a8379b8b6071.json"
+  }
+}

@@ -1,0 +1,19 @@
+id: 24dd9e7bfcd8e9a05a1ac439-0
+source_id: 24dd9e7bfcd8e9a05a1ac439
+declaration: Matrix.inv_inj
+mathlib_path: Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean
+source_line: 491 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed_line: 494 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: theorem inv_inj (h : A⁻¹ = B⁻¹) (h' : IsUnit A.det) : A = B
+dropped_hypothesis: h : A⁻¹ = B⁻¹
+pinned_definitions:
+- Matrix.inv_inj (NonsingularInverse.lean:494)
+- Matrix.mul_nonsing_inv (NonsingularInverse.lean:208) : IsUnit A.det → A * A⁻¹ = 1
+- Matrix.left_inv_eq_left_inv (NonsingularInverse.lean:481) : B * A = 1 → C * A = 1 → B = C
+- Matrix.isUnit_nonsing_inv_det_iff (NonsingularInverse.lean:441) : IsUnit A⁻¹.det ↔ IsUnit A.det
+- Matrix.inv_zero (NonsingularInverse.lean:506) : (0 : Matrix n n α)⁻¹ = 0
+solver_model: opencode-go/subq-savant-1.4-free
+notes: With only IsUnit A.det, A is invertible but B is arbitrary. Over a
+nontrivial commutative ring, A = 1 and B = 0 refute the conclusion; they also
+refute the dropped premise since 1⁻¹ = 1 ≠ 0 = 0⁻¹.

@@ -1,0 +1,11 @@
+ID: 33692c3db68760ccbf1def5a-0
+Source: Mathlib/MeasureTheory/Group/Convolution.lean:181 (MeasureTheory.Measure.map_mconv_monoidHom)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: hL : Measurable L
+Definitions inspected:
+- Measure.map, Mathlib/MeasureTheory/Measure/Map.lean:110: if the function is not a.e. measurable, map is 0 for the zero measure and dirac Classical.ofNonempty otherwise (map is built from map_l, which is 0 for non-measurable functions)
+- map_map, Map.lean:209; map_map_of_aemeasurable; map_prod_map, Mathlib/MeasureTheory/Measure/Prod.lean:879; map_prod_map_of_aemeasurable, Prod.lean:866
+- mconv (Measure.mconv), MeasureTheory/Group/Convolution.lean
+Attempt: case split on AEMeasurable L mu / nu. The a.e.-measurable case follows from the a.e. versions of map_map and map_prod_map; the non-a.e.-measurable case reduces to a Dirac identity that is not provable for an arbitrary monoid hom.
+Blocker: no nonmeasurable monoid hom counterexample available; AddMonoidHom.continuous_of_measurable (Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean:81) would be the key step of a Hamel-basis construction, which is beyond budget.
+Verdict: UNSOLVED. No proof or refutation verified.

@@ -1,0 +1,32 @@
+{
+  "eb9dbf66d944d6eb8ca8f500": {
+    "path": "FormalConjectures/Wikipedia/Hadamard.lean",
+    "line": 203,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Hadamard.lean#L203",
+    "name": "HadamardConjecture.variants.first_cases",
+    "category": "solved",
+    "proof_links": [],
+    "id": "eb9dbf66d944d6eb8ca8f500",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Hadamard.lean",
+    "source_sha256": "5789d993934c3a61395d724d2c4b0265cd74ac086b1042d5149038c2b74c5e15",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0192/eb9dbf66d944d6eb8ca8f500.json"
+  },
+  "1d2cb0664dd51e5d7e9e5ade": {
+    "path": "FormalConjectures/Wikipedia/Hadamard.lean",
+    "line": 214,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Hadamard.lean#L214",
+    "name": "HadamardConjecture.variants.\u00ab167\u00bb",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-17-000002&version=1"
+    ],
+    "id": "1d2cb0664dd51e5d7e9e5ade",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Hadamard.lean",
+    "source_sha256": "5789d993934c3a61395d724d2c4b0265cd74ac086b1042d5149038c2b74c5e15",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0192/1d2cb0664dd51e5d7e9e5ade.json"
+  }
+}

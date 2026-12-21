@@ -1,0 +1,12 @@
+id: bf4cdb53f0d864e3afe4b077-1
+declaration: tendsto_rpow_atBot_of_base_lt_one
+source: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean:76
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hb₁', 'b < 1']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: SOLVED
+verdict BROKEN. Witness b = 1. 1^x = 1 is constant and does not tend to atTop (preimage of Ioi 1 is empty, not in the proper filter atBot); b < 1 also fails. Both claim and joint compiled.
+repair: first submission refuted the wrong function type (the manifest's fun x => b ^ x is ℕ-indexed, default npow). Original preserved at solver/repair/bf4cdb53f0d864e3afe4b077-1.original.json; corrected record resubmitted and DONE resealed. Corrected claim and joint compiled and passed replay.
+repair 2: the raw target does not round-trip (fun x => b ^ x elaborates to ℕ-indexed npow while the source uses real rpow). Added explicit_target with fun x : ℝ => b ^ x, resubmitted, resealed, and replay now passes. Second draft preserved at /tmp/opencode/s3work/second_bf4cdb53f0d864e3afe4b077-1.json.

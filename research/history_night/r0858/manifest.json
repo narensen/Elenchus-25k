@@ -1,0 +1,30 @@
+{
+  "5ceb461316c0391eddfe85a8": {
+    "path": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TwinPrimes.lean#L48",
+    "name": "twin_primes.variants.chen",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5ceb461316c0391eddfe85a8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+    "source_sha256": "8032276093789d02cc99010fb0638e833a0adad0bba4e84a3da8439eca17fc11",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0858/5ceb461316c0391eddfe85a8.json"
+  },
+  "39c48dcc8ff6d2dc78c2c0c2": {
+    "path": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TwinPrimes.lean#L61",
+    "name": "twin_primes.variants.bounded_gaps",
+    "category": "solved",
+    "proof_links": [],
+    "id": "39c48dcc8ff6d2dc78c2c0c2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+    "source_sha256": "8032276093789d02cc99010fb0638e833a0adad0bba4e84a3da8439eca17fc11",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0858/39c48dcc8ff6d2dc78c2c0c2.json"
+  }
+}

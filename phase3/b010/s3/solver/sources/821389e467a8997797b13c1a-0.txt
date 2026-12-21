@@ -1,0 +1,8 @@
+Shard s3 source locators, record 821389e467a8997797b13c1a-0 (premise deletion: ∀ ⦃y⦄, y ∈ s ∩ t → G.Adj x y)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+- Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean:303 lemma exists_isFiveWheelLike_succ_of_not_adj_le_two (source of the mutation; manifest cites line 300 from source revision 3b556f81)
+- Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean:128 structure IsFiveWheelLike (field card_inter : #(s ∩ t) = k)
+- Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean:288 private lemma exist_not_adj_of_adj_inter
+- Mathlib/Combinatorics/SimpleGraph/Clique.lean:572 lemma IsNClique.exists_not_adj_of_cliqueFree_succ
+Counterexample graph is defined locally in the submitted code on ULift.{u_1} (Fin 6); no external data.
+Checked in ~/ElenchusPilot/.lake/packages/mathlib at the installed revision.

@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Function/ConditionalExpectation/LebesgueBochner.lean:84 MeasureTheory.condLExp_eNorm
+dropped: hf; Integrable f μ
+disposition: UNSOLVED. Conditional expectation of a non-integrable function; a counterexample at the rigid universe u_1 was not completed within budget.

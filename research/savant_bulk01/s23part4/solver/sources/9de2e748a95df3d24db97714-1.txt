@@ -1,0 +1,11 @@
+id: 9de2e748a95df3d24db97714-1
+declaration: SetRel.leftDual_rightDual_le_of_le
+manifest source: Mathlib/Order/Rel/GaloisConnection.lean:97 @ revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed source: Mathlib/Order/Rel/GaloisConnection.lean:100 @ revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+installed path: /home/naren/ElenchusPilot/.lake/packages/mathlib/Mathlib/Order/Rel/GaloisConnection.lean
+signature: theorem leftDual_rightDual_le_of_le {I I' : Set β} (h : I' ∈ R.rightFixedPoints) (h₁ : I ≤ I') : R.leftDual (R.rightDual I) ≤ I'
+dropped premise: h₁ : I ≤ I'
+definitions checked: SetRel.leftDual (line 60), SetRel.rightDual (line 65), SetRel.rightFixedPoints (line 76), gc_leftDual_rightDual (line 57); SetRel is Set (α × β) in the installed revision (Mathlib/Basic/Rel.lean)
+toolchain: leanprover/lean4:v4.37.1
+lean check: flock /tmp/elen-lean-2 lake env lean (run in ~/ElenchusPilot)
+disposition: BROKEN. Counterexample α = β = ULift Unit, R = ∅, I = univ, I' = ∅: ∅ is a right fixed point, but leftDual (rightDual univ) = univ ⊄ ∅, and ¬ I ≤ I'. Local replay_mathlib and prompt_replay both pass.

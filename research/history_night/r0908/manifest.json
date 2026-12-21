@@ -1,0 +1,18 @@
+{
+  "26f4d64be356ff2a71e08527": {
+    "path": "FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean#L63",
+    "name": "circulant_hadamard_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/LinearAlgebra/CirculantHadamard/Main.lean#L21"
+    ],
+    "id": "26f4d64be356ff2a71e08527",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean",
+    "source_sha256": "860fec3103fafd24d8174282eb5615c73ed92a4a8935481ffed6e8c294f39dec",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0908/26f4d64be356ff2a71e08527.json"
+  }
+}

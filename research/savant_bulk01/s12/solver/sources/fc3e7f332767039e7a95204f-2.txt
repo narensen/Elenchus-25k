@@ -1,0 +1,13 @@
+ID: fc3e7f332767039e7a95204f-2
+Declaration: Affine.Triangle.sSameSide_affineSpan_pair_point_incenter
+Source: Mathlib/Geometry/Euclidean/Incenter/Basic.lean:897 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h₂₃ : i₂ ≠ i₃
+Verdict: BROKEN
+Witness: i₁=0, i₂=i₃=1 in the standard triangle; line[p₁,p₁]={p₁}.
+  - Retained: 0≠1, 0≠1.
+  - Deleted premise false: ¬ (1≠1).
+  - Conclusion false: SSameSide {p₁} p₀ incenter would give SameRay(p₀-p₁, incenter-p₁),
+    placing the incenter on line[p₀,p₁], contradicting incenter_notMem_affineSpan_pair.
+Universe note: E=ULift of the standard space to u_1 and P=ULift to u_2; ULift InnerProductSpace and
+  NormedAddTorsor instances supplied locally, so the claim is refuted at arbitrary rigid u_1,u_2.
+Local check: compiled under flock /tmp/elen-lean-0; claim axioms only propext, Classical.choice, Quot.sound.

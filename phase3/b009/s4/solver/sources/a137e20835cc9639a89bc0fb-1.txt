@@ -1,0 +1,5 @@
+Source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean, line 60 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Polynomial.Chebyshev.one_lt_eval_T_real
+Mutation: premise deletion of hx : 1 < x.
+Checked source definitions: Mathlib/RingTheory/Polynomial/Chebyshev.lean line 67 defines Chebyshev T; line 125 T_one : T R 1 = X. Source proof at RootsExtrema.lean lines 64-68 uses cosh_arcosh hx, T_real_cosh and one_lt_cosh with arcosh x ≠ 0.
+Counterexample witness checked in Lean: n=1, x=0; retained n ≠ 0 holds; Chebyshev T_1 is X so eval at 0 is 0 and not >1; deleted premise 1 < 0 is false. Axioms: propext, Classical.choice, Quot.sound.

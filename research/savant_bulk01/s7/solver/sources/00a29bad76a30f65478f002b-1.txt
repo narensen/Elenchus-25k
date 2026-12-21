@@ -1,0 +1,6 @@
+ID: 00a29bad76a30f65478f002b-1
+Declaration: Submodule.isPrimary_decomposition_pairwise_ne_radical
+Source: Mathlib/RingTheory/Lasker.lean:61 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hs' : ∀ ⦃J⦄, J ∈ s → J.IsPrimary
+Verdict: UNSOLVED
+Reason: Mutation drops hs' : ∀ J ∈ s, J.IsPrimary from isPrimary_decomposition_pairwise_ne_radical. A counterexample would be a non-Noetherian module where N has no primary decomposition at all, which is a substantial ring-theoretic construction; not completed within budget.

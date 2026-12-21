@@ -1,0 +1,4 @@
+Source: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean:98, integral_cexp_neg_mul_Ioi_neg_log (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
+Used: original lemma at x = 1, Real.log_zero, Real.log_one
+Witness: x = 0, s = 1. Re s = 1 > 0; integral over Ioi 0 of exp(-u) = 1 = 1^1/1, but 0^1/1 = 0; 0 < 0 fails.

@@ -1,0 +1,18 @@
+{
+  "53a9eec8616c7768a50a0801": {
+    "path": "FormalConjectures/OEIS/62567.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/62567.lean#L114",
+    "name": "a_three_pow_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/62567.wip.lean#L324"
+    ],
+    "id": "53a9eec8616c7768a50a0801",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/62567.lean",
+    "source_sha256": "62804866fda3bbd9df3f91d0282719ba1b69ffc44a69ecab0bffd4dc2e491d0c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0756/53a9eec8616c7768a50a0801.json"
+  }
+}

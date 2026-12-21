@@ -1,0 +1,16 @@
+Source notes for 883f88a3a706302ae5dd3744-mp
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (pinned toolchain leanprover/lean4:v4.37.1)
+Source record revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Source file: Mathlib/Algebra/Ring/Subring/Pointwise.lean, line 158
+Source declaration: Subring.pointwise_smul_le_pointwise_smul_iff₀
+Mutation: iff_direction, direction mp
+Target: a ≠ 0 → ∀ {S T : Subring R}, a • S ≤ a • T → S ≤ T
+Definitions inspected: Subring pointwise scalar action, SetLike order.
+Component lemmas used: Subring.smul_mem_pointwise_smul_iff₀
+  (Mathlib/Algebra/Ring/Subring/Pointwise.lean:148, proved from smul_mem_smul_set_iff₀ on sets),
+  Subring.smul_mem_pointwise_smul. The source equivalence pointwise_smul_le_pointwise_smul_iff₀
+  is NOT used, nor any alias of it.
+Independent verification: compiled standalone in ~/ElenchusPilot under the pinned toolchain;
+  exact target elaborates as a standalone proposition; #print axioms claim reports only
+  propext, Classical.choice, Quot.sound.
+Universe handling: u_1 and u_2 preserved verbatim; no specialization.

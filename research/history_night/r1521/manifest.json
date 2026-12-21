@@ -1,0 +1,18 @@
+{
+  "171701856cbd693a29850a86": {
+    "path": "FormalConjectures/OEIS/108081.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/108081.lean#L93",
+    "name": "count_words_in_x_is_a_shifted",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/niketp03/atlas-fc-verified/blob/15e4b3a7584e218cec531aeaf71cce72a8a9ecb1/AtlasFCSolutions/OeisA108081.lean#L3720"
+    ],
+    "id": "171701856cbd693a29850a86",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/108081.lean",
+    "source_sha256": "8ef696c247dd206d3ef87963118ea268828b6bc5b5b765e1f52b86e343957223",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1521/171701856cbd693a29850a86.json"
+  }
+}

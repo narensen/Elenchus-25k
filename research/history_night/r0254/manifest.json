@@ -1,0 +1,18 @@
+{
+  "ff713a471fd81e5994b3ed3e": {
+    "path": "FormalConjectures/Arxiv/2507.17780/2.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2507.17780/2.lean#L74",
+    "name": "tx_graffiti_conjecture_2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000014"
+    ],
+    "id": "ff713a471fd81e5994b3ed3e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2507.17780/2.lean",
+    "source_sha256": "84b53f3d4b304ab0c94a025a6fcbbd19be1f52be8a782a44d8d653458bbc902c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0254/ff713a471fd81e5994b3ed3e.json"
+  }
+}

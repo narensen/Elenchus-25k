@@ -1,0 +1,8 @@
+id: adb38fbb8045fd5980bfeffb-0
+source: Mathlib/Order/Filter/Pi.lean:106 (hasBasis_pi_same_index)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h', '∀ i : ι, (f i).HasBasis p (s i)']
+
+Disposition: BROKEN. Deleted h (each f i has basis p (s i)); retained h_dir only gives mutual refinement. Witness iota=ULift Unit, alpha i=ULift Bool, f i=principal {up true}, kappa=ULift Unit, p=True, s=univ: h_dir trivial; claimed basis sets are all univ generating bottom, while pi f = principal {const true}; {g | g () = true} is in pi f but contains no univ. Also principal {up true} does not have basis (True, univ). Checked Mathlib/Order/Filter/Pi.lean:106-118 and hasBasis_pi at 105.

@@ -1,0 +1,50 @@
+{
+  "eeca00681b5dbd8344e0ffc9": {
+    "path": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L92",
+    "name": "gaschutz_non_inner_p_power_automorphism",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028"
+    ],
+    "id": "eeca00681b5dbd8344e0ffc9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "source_sha256": "798fbfbfd2833dd76ee49d2b10956ffa48799a5853e6f1ca4df070379d1e2162",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1225/eeca00681b5dbd8344e0ffc9.json"
+  },
+  "d41b1e6d7c1fb8d39461405f": {
+    "path": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L103",
+    "name": "gaschutz_hasNonInnerAut_of_card_gt_prime",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000028"
+    ],
+    "id": "d41b1e6d7c1fb8d39461405f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "source_sha256": "798fbfbfd2833dd76ee49d2b10956ffa48799a5853e6f1ca4df070379d1e2162",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1225/d41b1e6d7c1fb8d39461405f.json"
+  },
+  "b281814d66956a69a78a719f": {
+    "path": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "line": 113,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NonInnerAutomorphism.lean#L113",
+    "name": "abdollahi_class_two_non_inner_order_p",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000060"
+    ],
+    "id": "b281814d66956a69a78a719f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NonInnerAutomorphism.lean",
+    "source_sha256": "798fbfbfd2833dd76ee49d2b10956ffa48799a5853e6f1ca4df070379d1e2162",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1225/b281814d66956a69a78a719f.json"
+  }
+}

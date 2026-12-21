@@ -1,0 +1,38 @@
+ID: 4d215851db7da778e6250c47-0
+Source ID: 4d215851db7da778e6250c47
+Source: FiniteField.natCard_algHom_of_finrank_dvd
+File: Mathlib/FieldTheory/Finite/GaloisField.lean (installed line 299; collection revision line 296)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: FiniteField.natCard_algHom_of_finrank_dvd
+  (section variable {F K L : Type*} [Field F] [Field K] [Algebra F K] [Field L] [Algebra F L] [Finite L])
+Mutation: premise_deletion, drop ["h", "Module.finrank F K ∣ Module.finrank F L"]
+Target: ∀ {F : Type u_3} {K : Type u_4} {L : Type u_5} [inst : Field F] [inst_1 : Field K]
+  [inst_2 : Algebra F K] [inst_3 : Field L] [inst_4 : Algebra F L] [Finite L],
+  Nat.card (K →ₐ[F] L) = Module.finrank F K
+
+Definitions inspected (installed revision):
+- GaloisField, Mathlib/FieldTheory/Finite/GaloisField.lean (~line 60): SplittingField of X^(p^n)-X over ZMod p.
+- GaloisField.finrank, GaloisField.lean:79: Module.finrank (ZMod p) (GaloisField p n) = n for n ≠ 0.
+- GaloisField.card, GaloisField.lean:117: Nat.card (GaloisField p n) = p ^ n for n ≠ 0.
+- FiniteField.nonempty_algHom_of_finrank_dvd, GaloisField.lean:285.
+- FiniteField.card_algHom_of_finrank_dvd, GaloisField.lean:306.
+- FiniteField.nonempty_algHom_iff_finrank_dvd, GaloisField.lean:311.
+- Module.card_eq_pow_finrank (Mathlib/LinearAlgebra/Dimension/...): Fintype.card V = Fintype.card K ^ finrank K V.
+- Nat.card_zmod, Nat.card_ulift, ULift.field, ULift.algebra, ULift.algebra'.
+
+Verdict: BROKEN.
+Counterexample: F = ULift.{u_3} (ZMod 2), K = ULift.{u_4} (GaloisField 2 2), L = ULift.{u_5} (ZMod 2),
+  with the ULift field and algebra instances ([Finite L] holds).
+  - Module.finrank F K = 2 and Module.finrank F L = 1 (from |V| = |K|^finrank: 4 = 2^2, 2 = 2^1),
+    hence ¬ (Module.finrank F K ∣ Module.finrank F L).
+  - A field homomorphism K → L is injective, so Nat.card K = 4 ≤ 2 = Nat.card L would be required;
+    hence IsEmpty (K →ₐ[F] L), so Nat.card (K →ₐ[F] L) = 0 ≠ 2 = Module.finrank F K.
+Proof outline: theorem claim : ¬ target, applying the universal statement to these data and
+  deriving 0 = 2 from the empty hom type; theorem joint : ∃ (F : Type u_3) (K : Type u_4) (L : Type u_5)
+  (_ : Field F) (_ : Field K) (_ : Algebra F K) (_ : Field L) (_ : Algebra F L) (_ : Finite L),
+  ¬ (Module.finrank F K ∣ Module.finrank F L) ∧ Nat.card (K →ₐ[F] L) ≠ Module.finrank F K,
+  with the same witnesses.
+Dependency audit: not an iff-direction item. The witness uses GaloisField.card/finrank only
+  indirectly through cardinality computations; the emptiness uses RingHom.injective and
+  Nat.card_le_card_of_injective. It does not use natCard_algHom_of_finrank_dvd.
+Axioms from #print axioms claim / joint: propext, Classical.choice, Quot.sound.

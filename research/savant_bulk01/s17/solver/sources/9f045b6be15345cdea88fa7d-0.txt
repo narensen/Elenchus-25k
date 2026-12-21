@@ -1,0 +1,14 @@
+ID: 9f045b6be15345cdea88fa7d-0
+Source: ValueDistribution transitivity lemma (manifest records local path)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₂₃ : (characteristic f₂ ⊤ - f₃) =O[atTop] (1 : ℝ → ℝ)
+Retained hypothesis: h₁₂ : (f₁ - characteristic f₂ ⊤) =O[atTop] (1 : ℝ → ℝ)
+Definitions inspected: Asymptotics.IsBigO; isBigO_iff; isBigO_one_iff;
+ValueDistribution.characteristic_zero : characteristic 0 ⊤ = fun _ => 0.
+Verdict: BROKEN
+Witness: f₁ = 0, f₂ = 0, f₃ = fun x => x.
+  - h₁₂ holds since characteristic 0 ⊤ = 0.
+  - (0 - fun x => x) = -x is not O(1) at atTop (unbounded).
+  - (characteristic 0 ⊤ - fun x => x) = -x is not O(1) either.
+Lean check: /tmp/opencode/s17/r49.lean compiled with core Lean 4.37.1 + Mathlib.

@@ -1,0 +1,29 @@
+ID: 468f6d9be656c7132ed6da63-0
+Source: AlgebraicGeometry.Scheme.precoverage_mono
+File: Mathlib/AlgebraicGeometry/Sites/MorphismProperty.lean, line 97
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: AlgebraicGeometry.Scheme.precoverage_mono
+Mutation: premise deletion, dropped h : P ≤ Q
+Target: ∀ {P Q : CategoryTheory.MorphismProperty AlgebraicGeometry.Scheme},
+  AlgebraicGeometry.Scheme.precoverage P ≤ AlgebraicGeometry.Scheme.precoverage Q
+
+Relevant definitions inspected:
+- AlgebraicGeometry.Scheme.precoverage (MorphismProperty.lean:84): jointlySurjectivePrecoverage ⊓ P.precoverage.
+- AlgebraicGeometry.Scheme.ofArrows_mem_precoverage_iff (:88), singleton_mem_precoverage_iff (:94).
+- CategoryTheory.MorphismProperty.precoverage (CategoryTheory/Sites/MorphismProperty.lean:42):
+  coverings X := { S | ∀ Y f, S f → P f }.
+- CategoryTheory.MorphismProperty.precoverage_monotone (:73) and precoverage_inf (:77).
+- CategoryTheory.Precoverage (CategoryTheory/Sites/Precoverage.lean:48): structure with coverings : ∀ X, Set (Presieve X);
+  PartialOrder is pointwise inclusion (:59).
+- CategoryTheory.Types.jointlySurjectivePrecoverage (Sites/JointlySurjective.lean:37).
+
+Verdict: BROKEN.
+Counterexample: P = ⊤, Q = ⊥, S = AlgebraicGeometry.Scheme.empty, R = Presieve.singleton (𝟙 S).
+  R ∈ precoverage ⊤ S: R is jointly surjective (identity is surjective) and every arrow satisfies ⊤.
+  R ∉ precoverage ⊥ S: ⊥.precoverage S only contains presieves all of whose arrows satisfy ⊥,
+  but R contains 𝟙 S and ⊥ (𝟙 S) is false.
+  Hence precoverage ⊤ ≰ precoverage ⊥.
+Dropped premise violated: ⊤ ≰ ⊥, witnessed by 𝟙 S (⊤ holds, ⊥ does not).
+Joint: ∃ P Q : MorphismProperty Scheme.{u}, ¬ (precoverage P ≤ precoverage Q) ∧ ¬ (P ≤ Q), same P = ⊤, Q = ⊥.
+Universe handling: S is Scheme.empty.{u}; claim and joint are stated at the same Scheme.{u}.
+Axioms: claim and joint depend on propext, Classical.choice, Quot.sound only.

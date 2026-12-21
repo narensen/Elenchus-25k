@@ -1,0 +1,30 @@
+{
+  "2a31ffc794180a905e733921": {
+    "path": "FormalConjectures/Wikipedia/SelfAvoidingWalk.lean",
+    "line": 155,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SelfAvoidingWalk.lean#L155",
+    "name": "tendsto_connectiveConstant_integerLattice",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2a31ffc794180a905e733921",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SelfAvoidingWalk.lean",
+    "source_sha256": "bd402f4311dbe50762fe5976dbbdd77235572859574e20f98cb9b02126962b61",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0273/2a31ffc794180a905e733921.json"
+  },
+  "726e0b537112b4cd5d364edf": {
+    "path": "FormalConjectures/Wikipedia/SelfAvoidingWalk.lean",
+    "line": 184,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SelfAvoidingWalk.lean#L184",
+    "name": "connectiveConstant_hexagonalLattice",
+    "category": "solved",
+    "proof_links": [],
+    "id": "726e0b537112b4cd5d364edf",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SelfAvoidingWalk.lean",
+    "source_sha256": "bd402f4311dbe50762fe5976dbbdd77235572859574e20f98cb9b02126962b61",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0273/726e0b537112b4cd5d364edf.json"
+  }
+}

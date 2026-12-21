@@ -1,0 +1,50 @@
+{
+  "6c08587c082d213aff1c9b52": {
+    "path": "FormalConjectures/ErdosProblems/125.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/125.lean#L65",
+    "name": "erdos_125",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/300bf771bdbef43d7b9aa2521e633a50fd54dd28/FormalConjectures/ErdosProblems/125.lean"
+    ],
+    "id": "6c08587c082d213aff1c9b52",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/125.lean",
+    "source_sha256": "f206abf27f07a99d596111acfc2e635c4692aff1d650ca194f29704dab7dfbb8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0310/6c08587c082d213aff1c9b52.json"
+  },
+  "cd51d0dcbc4c301dae1ecba3": {
+    "path": "FormalConjectures/ErdosProblems/125.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/125.lean#L78",
+    "name": "erdos_125.variants.positive_lower_density",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean#L468"
+    ],
+    "id": "cd51d0dcbc4c301dae1ecba3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/125.lean",
+    "source_sha256": "f206abf27f07a99d596111acfc2e635c4692aff1d650ca194f29704dab7dfbb8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0310/cd51d0dcbc4c301dae1ecba3.json"
+  },
+  "34b296308b0a2bd1ce2f488c": {
+    "path": "FormalConjectures/ErdosProblems/125.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/125.lean#L119",
+    "name": "erdos_125.variants.positive_unequal_density",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/0bc740d2351c53713e66d9340e83f7d2c1ddecab/FormalConjectures/ErdosProblems/125.lean#L860"
+    ],
+    "id": "34b296308b0a2bd1ce2f488c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/125.lean",
+    "source_sha256": "f206abf27f07a99d596111acfc2e635c4692aff1d650ca194f29704dab7dfbb8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0310/34b296308b0a2bd1ce2f488c.json"
+  }
+}

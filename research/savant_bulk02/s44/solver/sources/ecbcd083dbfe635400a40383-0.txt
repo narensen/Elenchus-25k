@@ -1,0 +1,31 @@
+ID: ecbcd083dbfe635400a40383-0
+Source: Mathlib/GroupTheory/GroupAction/Defs.lean:105
+  (local name mem_orbit_of_mem_orbit_submonoid, full name MulAction.mem_orbit_of_mem_orbit_submonoid)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Signature inspected:
+  lemma mem_orbit_of_mem_orbit_submonoid {S : Submonoid M} {a b : α}
+      (h : a ∈ orbit S b) : a ∈ orbit M b :=
+    orbit_submonoid_subset S _ h
+  lemma orbit_submonoid_subset (S : Submonoid M) (a : α) : orbit S a ⊆ orbit M a
+
+Deletion: h (a ∈ orbit S b).
+Target after deletion: ∀ {M : Type u_1} {α : Type u_3} [inst : Monoid M]
+  [inst_1 : MulAction M α] {S : Submonoid M} {a b : α}, a ∈ MulAction.orbit M b
+
+Verdict: BROKEN. Witness (lifted to the statement's universes with ULift):
+  M = ULift ℕ with its multiplicative monoid, α = ULift ℕ with the regular
+  multiplication action, S = ⊥, a = up 1, b = up 0.
+  - orbit M b = {m * 0 | m} = {0}, so a ∉ orbit M b;
+  - orbit S b ⊆ orbit M b (source lemma), hence a ∉ orbit S b too (deleted premise false).
+
+Note: the orbit of a Submonoid S is the range of s ↦ (s : M) • b, so
+orbit S b ⊆ orbit M b always. The counterexample shows the reverse membership
+is not automatic.
+
+Certificate compiled locally under flock /tmp/elen-lean-0 in ~/ElenchusPilot:
+  claim : ¬ (∀ {M : Type u1} {α : Type u3} [Monoid M] [MulAction M α]
+    {S : Submonoid M} {a b : α}, a ∈ MulAction.orbit M b)
+  joint : ∃ (M : Type u1) (α : Type u3) (_ : Monoid M) (_ : MulAction M α)
+    (S : Submonoid M) (a b : α), a ∉ MulAction.orbit M b ∧ ¬ a ∈ MulAction.orbit S b

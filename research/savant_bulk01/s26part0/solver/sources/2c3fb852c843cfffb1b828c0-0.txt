@@ -1,0 +1,6 @@
+Source: Mathlib/LinearAlgebra/Projectivization/Collinear.lean:111 (Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1)
+Declaration: Projectivization.line_unique
+Signature: lemma line_unique {x y : ℙ K V} (hxy : x ≠ y) (p q : Submodule K V) (hp1 : Module.finrank K p = 2) (hq1 : Module.finrank K q = 2) (hp2 : x ∈ p.projectivization) (hp3 : y ∈ p.projectivization) (hq2 : x ∈ q.projectivization) (hq3 : y ∈ q.projectivization) : p = q
+Dropped premise: hxy : x ≠ y
+Definitions inspected: Projectivization.mk; Submodule.projectivization; Submodule.mk_mem_projectivization_iff (mk K v hv ∈ s.projectivization ↔ v ∈ s); Projectivization.line_unique'; Module.finrank_span_eq_card; LinearMap.proj.
+Counterexample witness: K = ℚ, V = Fin 3 → ℚ, x = y = mk e₀, p = span{e₀,e₁}, q = span{e₀,e₂}; finranks 2, all memberships hold, p ≠ q, x = y.

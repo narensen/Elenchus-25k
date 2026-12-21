@@ -1,0 +1,21 @@
+ID: f8746db5efdfad8c8ab21e5e-1
+Source: Mathlib/RingTheory/Spectrum/Prime/LTSeries.lean:57
+Local name: exist_mem_one_of_mem_two
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: h₁ : p₁ < p₂
+Retained hypotheses: h₀ : p₀ < p₁, hx : x ∈ p₂.asIdeal
+
+Definitions inspected: PrimeSpectrum R with its order; asIdeal; OrderBot instance for IsDomain
+(asIdeal_bot : (⊥ : PrimeSpectrum R).asIdeal = ⊥); PrimeSpectrum.comapEquiv : PrimeSpectrum R ≃o
+PrimeSpectrum S for a ring equivalence R ≃+* S.
+
+Verdict: BROKEN
+Witness: R = ULift ℤ, p₀ = p₂ = ⊥, p₁ = image of the prime (2) under comapEquiv (ULift.ringEquiv),
+x = 0.
+  - p₀ < p₁ holds since (2) ≠ (0).
+  - 0 ∈ p₂.asIdeal.
+  - No q satisfies p₀ < q < p₂ = p₀, because q < ⊥ contradicts bot_le.
+  - The deleted premise p₁ < p₂ fails since ⊥ ≤ p₁.
+Lean check: /tmp/opencode/s17/r6.lean compiled with core Lean 4.37.1 + Mathlib.

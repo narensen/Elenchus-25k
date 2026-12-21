@@ -1,0 +1,15 @@
+ID: bcf2d45a0f8e7e42eadd72ba-0
+Source declaration: mul_bounded_of_bounded_of_bounded
+Source file: Mathlib/Topology/Bornology/BoundedOperation.lean:121-127 (Mathlib source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed checkout: ~/ElenchusPilot/.lake/packages/mathlib, revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped hypothesis: f_bdd : ∃ C, ∀ x y, dist (f x) (f y) ≤ C
+Retained hypothesis: g_bdd : ∃ C, ∀ x y, dist (g x) (g y) ≤ C
+
+Definitions inspected:
+- BoundedMul: Mathlib/Topology/Bornology/BoundedOperation.lean:92-95, class with isBounded_mul : product of bounded sets is bounded
+- Metric.isBounded_iff / Metric.isBounded_range_iff: Mathlib/Topology/MetricSpace/Bounded.lean
+- ULift pseudo-metric instance: Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean:203-213 (dist_up_up is simp)
+
+Counterexample: R = X = ℝ (ULift ℝ in the claim), f = id, g = fun _ => 1.
+g has bounded range (diameter 0), f * g = id, whose range is ℝ and is unbounded:
+for every C, dist 0 (C+1) = |C+1| > C.

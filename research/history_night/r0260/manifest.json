@@ -1,0 +1,44 @@
+{
+  "d575e82144c3091e37c43bed": {
+    "path": "FormalConjectures/ErdosProblems/387.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/387.lean#L51",
+    "name": "erdos_387",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d575e82144c3091e37c43bed",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/387.lean",
+    "source_sha256": "ad16f2e6abb7a5c3754c4c5fae72c1d01dd7b0a45519f1c962744eeb60535367",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0260/d575e82144c3091e37c43bed.json"
+  },
+  "f0bf554b7c42537c0f2399b3": {
+    "path": "FormalConjectures/ErdosProblems/387.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/387.lean#L67",
+    "name": "erdos_387.variants.easy",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f0bf554b7c42537c0f2399b3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/387.lean",
+    "source_sha256": "ad16f2e6abb7a5c3754c4c5fae72c1d01dd7b0a45519f1c962744eeb60535367",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0260/f0bf554b7c42537c0f2399b3.json"
+  },
+  "672b2467c1c9213f13f23d0e": {
+    "path": "FormalConjectures/ErdosProblems/387.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/387.lean#L87",
+    "name": "erdos_387.variants.guy",
+    "category": "solved",
+    "proof_links": [],
+    "id": "672b2467c1c9213f13f23d0e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/387.lean",
+    "source_sha256": "ad16f2e6abb7a5c3754c4c5fae72c1d01dd7b0a45519f1c962744eeb60535367",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0260/672b2467c1c9213f13f23d0e.json"
+  }
+}

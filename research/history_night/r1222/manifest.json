@@ -1,0 +1,32 @@
+{
+  "ab09a29599f271d1cb3e33c3": {
+    "path": "FormalConjectures/ErdosProblems/974.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/974.lean#L60",
+    "name": "erdos_974",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos974.lean"
+    ],
+    "id": "ab09a29599f271d1cb3e33c3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/974.lean",
+    "source_sha256": "ad022456e6317a389dac6ea22de06a31654c206d8023bf6780a4eb5e64a70214",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1222/ab09a29599f271d1cb3e33c3.json"
+  },
+  "0c167356259e36cd2c035104": {
+    "path": "FormalConjectures/ErdosProblems/974.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/974.lean#L76",
+    "name": "erdos_974.variants.two_tuples",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0c167356259e36cd2c035104",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/974.lean",
+    "source_sha256": "ad022456e6317a389dac6ea22de06a31654c206d8023bf6780a4eb5e64a70214",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1222/0c167356259e36cd2c035104.json"
+  }
+}

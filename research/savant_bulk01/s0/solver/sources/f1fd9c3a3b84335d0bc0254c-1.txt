@@ -1,0 +1,8 @@
+ID f1fd9c3a3b84335d0bc0254c-1
+Source BooleanSubalgebra.inf_mem
+Path Mathlib/Order/BooleanSubalgebra.lean:54
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hb : b ∈ L.
+Inspected BooleanSubalgebra (Sublattice extension with supClosed/infClosed/compl/bot).
+Local counterexample (universe-generic): α = Set (ULift Bool), L = {∅, univ}, a = univ,
+b = {up true}. a ∈ L; a ⊓ b = b ∉ L; b ∉ L.

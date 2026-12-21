@@ -1,0 +1,13 @@
+id: 678236b8ad3c7f5216e8c7d7-1
+source_id: 678236b8ad3c7f5216e8c7d7
+declaration: Nat.multinomial_congr_of_eq_on_inter
+source: Mathlib/Data/Nat/Choose/Multinomial.lean:113
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hg : forall a in t \ s, g a = 0
+target: ∀ {α : Type u_1} [inst : DecidableEq α] {f g : α → ℕ} {s t : Finset α},
+  (∀ a ∈ s \ t, f a = 0) → (∀ a ∈ s ∩ t, f a = g a) → Nat.multinomial s f = Nat.multinomial t g
+verdict: BROKEN
+witness: alpha = ULift Bool at universe u_1, s = empty, t = {true,false}, f = 0, g = 1
+checks: premise families vacuous; multinomial empty f = 1, multinomial t g = 2; deleted vanishing fails at true
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

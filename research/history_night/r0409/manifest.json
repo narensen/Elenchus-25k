@@ -1,0 +1,32 @@
+{
+  "e8faf60341fabd0e372a7b08": {
+    "path": "FormalConjectures/ErdosProblems/915.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/915.lean#L63",
+    "name": "erdos_915",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos915.lean#L362"
+    ],
+    "id": "e8faf60341fabd0e372a7b08",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/915.lean",
+    "source_sha256": "ca43e6e161c85fe710a906b91142279e426fb1b27aa9d38fc3a74c1911b72b8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0409/e8faf60341fabd0e372a7b08.json"
+  },
+  "37aac24c41b8b941bde2c45a": {
+    "path": "FormalConjectures/ErdosProblems/915.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/915.lean#L80",
+    "name": "erdos_915.variants.edge_disjoint",
+    "category": "solved",
+    "proof_links": [],
+    "id": "37aac24c41b8b941bde2c45a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/915.lean",
+    "source_sha256": "ca43e6e161c85fe710a906b91142279e426fb1b27aa9d38fc3a74c1911b72b8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0409/37aac24c41b8b941bde2c45a.json"
+  }
+}

@@ -1,0 +1,7 @@
+ID: 0e7811c7cfddfe73c6fd2d6f-0
+Source: Mathlib/Analysis/Calculus/SmoothSeries.lean:168
+Declaration: deriv_tsum_apply
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped: hu : Summable u
+Verdict: UNSOLVED
+Attempt: target elaborated standalone. Mathematical counterexample: a_n(x)=x/(1+nx^2), g_n=a_n-a_{n+1}; then tsum g = x so LHS deriv at 0 is 1, while deriv g_n 0 = 0 for every n so RHS tsum is 0. Formalization blocked by (a) proving summability of the telescoping series with a 1/n^2 majorant and (b) the universe-polymorphic negation: the refutation must be lifted to arbitrary universes u_1 u_2 u_4 via ULift, and ULift ℝ lacks NontriviallyNormedField/NormedSpace instances. No valid proof or refutation within the item budget.

@@ -1,0 +1,6 @@
+ID: 27651a6be8a2d12dcecaf96a-0
+Declaration: rescale_to_shell_zpow
+Source: Mathlib/Analysis/Normed/Module/Seminorm/Norm.lean:93 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hc
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hc' was not completed and verified in this run. No unverified record is submitted.

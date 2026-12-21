@@ -1,0 +1,9 @@
+id: d4c0c5f7f4fea9276bef0729-2
+source_id: d4c0c5f7f4fea9276bef0729
+declaration: exists_add_sum_map_aroots_eq_zero
+source: Mathlib/NumberTheory/Transcendental/Lindemann/AlgebraicPart.lean:198
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: v0 : v ≠ 0
+verdict: UNSOLVED
+reason: Dropping v != 0 leaves v = 0, for which the hypothesis sum_i v i * phi (ofAdd (u i)) = 0 holds trivially while the existential conclusion is a nontrivial statement about integral polynomial root sums in S. Deciding whether that conclusion still holds for v = 0 requires the full Lindemann-Weierstrass argument, and constructing a concrete algebraic counterexample (S = algebraic closure of Q, phi, u, v) is a major formalization; not feasible within the item budget.

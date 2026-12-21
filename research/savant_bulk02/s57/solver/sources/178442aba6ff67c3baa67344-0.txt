@@ -1,0 +1,31 @@
+ID: 178442aba6ff67c3baa67344-0
+Declaration: IsCyclotomicExtension.Rat.nrRealPlaces_eq_zero
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Source path: Mathlib/NumberTheory/NumberField/Cyclotomic/Embeddings.lean
+Manifest source line: 35
+Signature (installed): theorem nrRealPlaces_eq_zero [IsCyclotomicExtension {n} ℚ K] (hn : 2 < n) :
+  haveI := IsCyclotomicExtension.numberField {n} ℚ K
+  nrRealPlaces K = 0
+Hypotheses: hn : 2 < n
+Mutation: single premise deletion (hn)
+Target: ∀ {n : ℕ} [NeZero n] (K : Type u) [inst : Field K] [inst_1 : CharZero K]
+  [inst_2 : IsCyclotomicExtension {n} ℚ K],
+  NumberField.InfinitePlace.nrRealPlaces K = 0
+Explicit target: same with the haveI of the source statement restored, since the raw target
+  cannot synthesize NumberField K standalone.
+
+Relevant definitions inspected:
+- nrRealPlaces (Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean:436):
+  card { w : InfinitePlace K // IsReal w }.
+- nrRealPlaces_eq_one_of_finrank_eq_one (InfinitePlace/Basic.lean:499).
+- IsCyclotomicExtension.numberField (Cyclotomic/Basic.lean:411).
+- IsCyclotomicExtension.singleton_one_of_algebraMap_bijective (Cyclotomic/Basic.lean:280).
+- finrank_ulift (LinearAlgebra/Dimension/Constructions.lean:120): finrank R (ULift M) = finrank R M.
+- IsPrimitiveRoot.nrRealPlaces_eq_zero_of_two_lt (InfinitePlace/Basic.lean:516) is what the source uses.
+
+Verdict: BROKEN.
+Counterexample: n = 1, K = ULift ℚ (at the ambient universe). algebraMap ℚ K is bijective, giving
+  CharZero and IsCyclotomicExtension {1}; finrank ℚ K = finrank ℚ ℚ = 1, so nrRealPlaces K = 1 ≠ 0,
+  while 2 < 1 is false.
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

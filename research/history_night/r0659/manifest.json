@@ -1,0 +1,60 @@
+{
+  "b4a644fb57b92efa3137816c": {
+    "path": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "line": 155,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L155",
+    "name": "killed_by_rank",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Counterexamples/GrothendieckPower.lean#L882-L892"
+    ],
+    "id": "b4a644fb57b92efa3137816c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "source_sha256": "02a2dcb32b8755198749bf00687ecd1a4376434b1faf0d2b09cff4bb2ec87baa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0659/b4a644fb57b92efa3137816c.json"
+  },
+  "fcd38a309d7a5bb5979c4ec0": {
+    "path": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "line": 165,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L165",
+    "name": "killed_by_rank.variants.field",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fcd38a309d7a5bb5979c4ec0",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "source_sha256": "02a2dcb32b8755198749bf00687ecd1a4376434b1faf0d2b09cff4bb2ec87baa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0659/fcd38a309d7a5bb5979c4ec0.json"
+  },
+  "408685e71ca8f89a44e25d20": {
+    "path": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L176",
+    "name": "killed_by_rank.variants.reduced_base",
+    "category": "solved",
+    "proof_links": [],
+    "id": "408685e71ca8f89a44e25d20",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "source_sha256": "02a2dcb32b8755198749bf00687ecd1a4376434b1faf0d2b09cff4bb2ec87baa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0659/408685e71ca8f89a44e25d20.json"
+  },
+  "1d81de6a0da0a8a62a244b45": {
+    "path": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "line": 188,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L188",
+    "name": "killed_by_rank.variants.commutative",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1d81de6a0da0a8a62a244b45",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean",
+    "source_sha256": "02a2dcb32b8755198749bf00687ecd1a4376434b1faf0d2b09cff4bb2ec87baa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0659/1d81de6a0da0a8a62a244b45.json"
+  }
+}

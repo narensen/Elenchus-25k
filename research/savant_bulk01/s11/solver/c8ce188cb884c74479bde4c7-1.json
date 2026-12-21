@@ -1,0 +1,1 @@
+{"id": "c8ce188cb884c74479bde4c7-1", "verdict": "UNSOLVED", "reason": "Without C.Exact the tensored complex need not be exact: a concrete non-exact short complex of modules with M = R (so tensoring is the identity) would refute the statement. Computing its homology in Lean was beyond the item budget."}

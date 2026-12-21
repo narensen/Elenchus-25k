@@ -1,0 +1,26 @@
+ID: ba6f99370c590f6ee6ef4059-mp
+Source: Mathlib/Topology/LocallyClosed.lean:274
+  (local_name isLocallyClosedAt_congr)
+Declaration: isLocallyClosedAt_congr
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mp: from
+  s =ᶠ[𝓝 x] t → (IsLocallyClosedAt s x ↔ IsLocallyClosedAt t x)
+to
+  s =ᶠ[𝓝 x] t → IsLocallyClosedAt s x → IsLocallyClosedAt t x.
+
+Definitions inspected in the installed Mathlib:
+- IsLocallyClosedAt (Topology/Defs/Filter.lean:257): ∃ U ∈ 𝓝 x, ∃ Z, IsClosed Z ∧ U ∩ s = U ∩ Z.
+- isLocallyClosedAt_iff_exists_isClosed_eventuallyEqSet (LocallyClosed.lean:245):
+  IsLocallyClosedAt s x ↔ ∃ Z, IsClosed Z ∧ s =ᶠ[𝓝 x] Z.
+- Filter.EventuallyEq.trans and Filter.EventuallyEq.symm.
+
+Proof strategy: rewrite both the hypothesis and the goal with the closed-set
+characterization. From hs : ∃ Z, IsClosed Z ∧ s =ᶠ Z and h : s =ᶠ t, transitivity of eventual
+equality gives t =ᶠ Z via h.symm.trans hs. The source iff and its helper
+IsLocallyClosedAt.congr are not invoked.
+Local compilation under flock /tmp/elen-lean-2 with Lean 4.37.1 passed; the replay-style
+isDefEq check for the mp implication reported target ok and #print axioms claim gave
+[propext, Classical.choice, Quot.sound].
+
+Standalone target elaboration: raw target elaborates unchanged (with universe u_1 declared).

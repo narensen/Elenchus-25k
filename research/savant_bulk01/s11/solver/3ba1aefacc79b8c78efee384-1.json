@@ -1,0 +1,1 @@
+{"id": "3ba1aefacc79b8c78efee384-1", "verdict": "UNSOLVED", "reason": "Dropping the divisibility premise leaves p^(i+1) ∣ x ∨ p ∣ y, which fails for p = 2, x = y = 1. The target is universe-polymorphic in the monoid M and lifting the witness through ULift together with the Prime instance was not completed within budget."}

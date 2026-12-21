@@ -1,0 +1,8 @@
+source: Mathlib/MeasureTheory/Constructions/Cylinders.lean:355
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: MeasureTheory.sdiff_mem_measurableCylinders
+signature: theorem sdiff_mem_measurableCylinders (hs : s ∈ measurableCylinders α)
+    (ht : t ∈ measurableCylinders α) :
+    s \ t ∈ measurableCylinders α
+mutation: drop ht (t ∈ measurableCylinders α)
+notes: The mutation is false. Take iota = Unit, alpha () = Bool with the trivial measurable space bot. Then every measurable cylinder is empty or univ (base sets over a finite coordinate set live in a Pi of bot spaces, hence are empty or univ). Take s = univ (a cylinder) and t = {x | x () = false} (not a cylinder). Then s \ t = t is not a cylinder, while s is. Partial attempt saved as solver/attempts/9ce8794f14dc3f7091b9d2f2-1.lean; the remaining gap was instance elaboration for Pi = bot on the base space. Budget expired.

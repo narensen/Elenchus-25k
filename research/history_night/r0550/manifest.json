@@ -1,0 +1,30 @@
+{
+  "6a8b06eb7dfcfe4c6f9409b7": {
+    "path": "FormalConjectures/Wikipedia/ResolutionOfSingularities.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L116",
+    "name": "resolution_of_singularities_of_charZero",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6a8b06eb7dfcfe4c6f9409b7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ResolutionOfSingularities.lean",
+    "source_sha256": "424fe7fcf689b208a6e96fbaeaa2dde74b70ccae372fbe164d24c85044db7795",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0550/6a8b06eb7dfcfe4c6f9409b7.json"
+  },
+  "af763ab60c25ef8a0eadd25c": {
+    "path": "FormalConjectures/Wikipedia/ResolutionOfSingularities.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L133",
+    "name": "resolution_of_singularities_of_topologicalKrullDim_le_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "af763ab60c25ef8a0eadd25c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ResolutionOfSingularities.lean",
+    "source_sha256": "424fe7fcf689b208a6e96fbaeaa2dde74b70ccae372fbe164d24c85044db7795",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0550/af763ab60c25ef8a0eadd25c.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "725d7921d5f377ebcf90c8a8": {
+    "path": "FormalConjectures/Wikipedia/SumOfThreeCubes.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SumOfThreeCubes.lean#L77",
+    "name": "isSumOfThreeCubesRat_any",
+    "category": "solved",
+    "proof_links": [],
+    "id": "725d7921d5f377ebcf90c8a8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SumOfThreeCubes.lean",
+    "source_sha256": "5ba2edab4e93687d150cd76a88cf16bbf8d8a4d978f8dabd6594d3fe8db49c81",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0664/725d7921d5f377ebcf90c8a8.json"
+  }
+}

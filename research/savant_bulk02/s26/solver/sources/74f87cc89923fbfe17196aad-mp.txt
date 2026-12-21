@@ -1,0 +1,30 @@
+ID: 74f87cc89923fbfe17196aad-mp
+Source: Mathlib/CategoryTheory/Abelian/EpiWithInjectiveKernel.lean:62
+  (local_name epiWithInjectiveKernel_iff_of_isZero)
+Declaration: CategoryTheory.Abelian.epiWithInjectiveKernel_iff_of_isZero
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mp: from
+  IsZero Y → (epiWithInjectiveKernel f ↔ Injective X)
+to
+  IsZero Y → epiWithInjectiveKernel f → Injective X.
+
+Definitions inspected in the installed Mathlib:
+- Abelian.epiWithInjectiveKernel (EpiWithInjectiveKernel.lean:37):
+  MorphismProperty C := fun _ _ f => Epi f ∧ Injective (kernel f).
+- Injective.iso_iff (Preadditive/Injective/Basic.lean:104): Injective P ↔ Injective Q for P ≅ Q.
+- IsZero.eq_of_tgt: any two morphisms into a zero object are equal, in particular
+  𝟙 X ≫ f = 0 for f : X ⟶ Y when Y is zero.
+- kernel.ι f : kernel f ⟶ X and kernel.lift (f := f) (𝟙 X) (h : 𝟙 X ≫ f = 0) : X ⟶ kernel f,
+  with kernel.lift_ι.
+
+Proof strategy: h.2 is Injective (kernel f). Since Y is zero, 𝟙 X ≫ f = 0, so kernel.lift
+provides X ⟶ kernel f; together with kernel.ι f it forms an isomorphism kernel f ≅ X (the
+two inverse laws are kernel.lift_ι and the equalizer universal property). Injective.iso_iff
+then transports injectivity. The source iff is not invoked. Note the mp direction only uses
+the second component of epiWithInjectiveKernel; the epi component is used in the converse.
+Local compilation under flock /tmp/elen-lean-2 with Lean 4.37.1 passed; the replay-style
+isDefEq check for the mp implication reported target ok and #print axioms claim gave
+[propext, Classical.choice, Quot.sound].
+
+Standalone target elaboration: raw target elaborates unchanged (with universe u_1 v_1 declared).

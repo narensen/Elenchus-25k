@@ -1,0 +1,1 @@
+{"id": "0e31b6e36d94e02560cb3fd1-0", "verdict": "UNSOLVED", "reason": "The deletion fails only if a real infinite place has full real field range, which requires completion-isomorphism and fieldRange machinery for a concrete number field; no standalone certificate was obtained within the item budget."}

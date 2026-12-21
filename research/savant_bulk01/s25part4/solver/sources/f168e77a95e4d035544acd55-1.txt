@@ -1,0 +1,15 @@
+ID: f168e77a95e4d035544acd55-1
+Source declaration: CategoryTheory.Prod.hom_ext
+Source file: Mathlib/CategoryTheory/Products/Basic.lean:52-57 (Mathlib source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed checkout: ~/ElenchusPilot/.lake/packages/mathlib, revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped hypothesis: h₂ : f.2 = g.2
+Retained hypothesis: h₁ : f.1 = g.1
+
+Definitions inspected:
+- CategoryStruct: Mathlib/CategoryTheory/Core.lean (fields Hom, id, comp only; the laws live in Category)
+- Product category instance CategoryTheory.prod: Mathlib/CategoryTheory/Products/Basic.lean:44-51, Hom X Y := (X.1 ⟶ Y.1) × (X.2 ⟶ Y.2)
+- Prod.ext / hom_ext: Mathlib/CategoryTheory/Products/Basic.lean:52-57
+
+Counterexample: C = D = the one-object category with Hom = Bool (identity true, composition &&),
+witness X = Y = the unique object, f = (true, true), g = (true, false).
+f.1 = g.1 = true holds, f.2 = g.2 fails, and f ≠ g.

@@ -1,0 +1,20 @@
+Pinned Mathlib source audit for 5caab640a4e24a3a74c609ba-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Analysis/SpecialFunctions/Arcosh.lean
+Line: 121
+Declaration: Real.arcosh_lt_arcosh (manifest local_name arcosh_lt_arcosh)
+Signature:
+  theorem arcosh_lt_arcosh {x y : ℝ} (hx : 0 < x) (hy : 0 < y) :
+      arcosh x < arcosh y ↔ x < y
+Definitions inspected: Real.arcosh x = log (x + √(x^2 - 1)) at line 63.
+Direction assigned: mpr, i.e. from x < y to Real.arcosh x < Real.arcosh y with 0 < x and
+0 < y retained.
+Independent proof used: Real.strictMonoOn_arcosh hx hy hxy.
+Dependency provenance:
+- Real.strictMonoOn_arcosh is declared earlier at line 112 of the same file as
+  StrictMonoOn arcosh (Ioi 0). Its proof composes strictMonoOn_log with monotonicity of
+  x ↦ x + √(x^2 - 1) on Ioi 0; it does not reference arcosh_lt_arcosh or arcosh_le_arcosh.
+- Applying StrictMonoOn directly to hx, hy and x < y yields the assigned implication without
+  invoking the original equivalence or its le_iff_le wrapper.
+Verified by kernel replay and #print axioms.

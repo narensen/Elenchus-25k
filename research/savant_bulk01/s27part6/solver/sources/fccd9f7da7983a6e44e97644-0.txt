@@ -1,0 +1,18 @@
+ID: fccd9f7da7983a6e44e97644-0
+Source: WithTop.add_lt_add
+File: Mathlib/Algebra/Order/Monoid/Unbundled/WithTop.lean, line 186 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: WithTop.add_lt_add
+Dropped premise xz : x < z.
+
+Definitions inspected (same file):
+- WithTop.add_lt_add_left (line 180) needs hx : x != top and h : y < z.
+- WithTop.add_lt_add_right (line 184) needs hz : z != top.
+- The source proof: apply (WithTop.add_lt_add_left xz.ne_top yw).trans_le; cases w; simp;
+  exact (WithTop.add_lt_add_right coe_ne_top xz).le.
+- Addition on WithTop: top + a = top and a + top = top.
+
+Counterexample: alpha = Nat, w = 1, x = z = top, y = 0 in WithTop Nat. The retained hypothesis
+y < w holds, but top + 0 = top and top + 1 = top, so the conclusion top < top is false. The dropped
+premise x < z is also false. For arbitrary u_1 the draft uses ULift.{u_1} Nat with the lifted order
+and local AddLeftStrictMono/AddRightStrictMono instances.

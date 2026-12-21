@@ -1,0 +1,32 @@
+{
+  "1a2a67259b65219c1137858b": {
+    "path": "FormalConjectures/ErdosProblems/824.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/824.lean#L71",
+    "name": "erdos_824",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17"
+    ],
+    "id": "1a2a67259b65219c1137858b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/824.lean",
+    "source_sha256": "539880fbd99ea8da0f8ab1217bb46a4de5d0409f062dce133de553ad580ffd6c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1369/1a2a67259b65219c1137858b.json"
+  },
+  "97f416cb4cf1e3eae0144eeb": {
+    "path": "FormalConjectures/ErdosProblems/824.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/824.lean#L81",
+    "name": "erdos_824.variants.pollack_pomerance",
+    "category": "solved",
+    "proof_links": [],
+    "id": "97f416cb4cf1e3eae0144eeb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/824.lean",
+    "source_sha256": "539880fbd99ea8da0f8ab1217bb46a4de5d0409f062dce133de553ad580ffd6c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1369/97f416cb4cf1e3eae0144eeb.json"
+  }
+}

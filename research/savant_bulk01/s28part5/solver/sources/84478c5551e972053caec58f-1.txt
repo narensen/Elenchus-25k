@@ -1,0 +1,33 @@
+Source locator for 84478c5551e972053caec58f-1
+
+Origin: Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean line 123,
+  declaration NumberField.mixedEmbedding.adjust_f
+  (theorem adjust_f in namespace NumberField.mixedEmbedding)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local checkout: ~/ElenchusPilot/.lake/packages/mathlib
+
+Relevant supporting definitions (same pinned checkout):
+- Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean:
+  InfinitePlace, InfinitePlace.mult, mult_pos,
+  card_eq_nrRealPlaces_add_nrComplexPlaces, card_add_two_mul_card_eq_rank
+- Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean: adjust_f's statement
+- Mathlib/NumberTheory/Cyclotomic/Basic.lean: CyclotomicField, IsCyclotomicExtension instance
+- Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean: NumberField instances
+
+Mutation: premise hf : ∀ w, w ≠ w₁ → f w ≠ 0 deleted.
+
+Status: UNSOLVED (budget expired). A counterexample needs a NumberField K at an
+arbitrary universe u_1 with at least two infinite places, f vanishing at some
+w ≠ w₁ and B ≠ 0, so the product ∏ w, (g w) ^ w.mult is 0 ≠ B for every g.
+ℚ has a single infinite place; two-place candidates such as CyclotomicField 5 ℚ
+or AdjoinRoot (X^2 - 2) live in Type 0, and lifting them to Type u_1 via ULift
+while transporting NumberField and InfinitePlace is not available in this
+Mathlib revision.
+
+Attempts: (1) K = CyclotomicField 5 ℚ with the IsCyclotomicExtension cardinality
+formula - failed at universe u_1 because CyclotomicField ties the base field's
+universe to its own; (2) K = CyclotomicField 5 (ULift ℚ) with a manual
+NumberField instance - cardinality lemmas require IsCyclotomicExtension over ℚ,
+not ULift ℚ; (3) K = ULift (two-place field) - no InfinitePlace transport API in
+the pinned Mathlib.

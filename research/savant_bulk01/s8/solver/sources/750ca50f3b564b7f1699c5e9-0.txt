@@ -1,0 +1,9 @@
+id: 750ca50f3b564b7f1699c5e9-0
+source: Mathlib/Data/List/Lattice.lean:134
+declaration: subset_inter
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₁', 'l ⊆ l₁']
+disposition: BROKEN. Counterexample and joint witness are recorded in solver/750ca50f3b564b7f1699c5e9-0.json;
+  the record code was compiled locally with flock /tmp/elen-lean-0 lake env lean (exit 0).

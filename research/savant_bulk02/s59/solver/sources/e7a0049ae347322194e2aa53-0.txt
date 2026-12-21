@@ -1,0 +1,12 @@
+ID e7a0049ae347322194e2aa53-0
+Source CategoryTheory.initiallySmall_of_small_weakly_initial_set
+Path Mathlib/CategoryTheory/Limits/FinallySmall.lean:245
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hs : forall i, exists j in s, Nonempty (j -> i)
+Inspected class InitiallySmall (line 105), InitiallySmall.mk', initiallySmall_of_initial_of_initiallySmall,
+initiallySmall_iff_of_isCofiltered (line 224), InitiallySmall.exists_small_weakly_initial_set (line 238).
+Verdict UNSOLVED
+Analysis: for u <= v the target holds (J is v-small, univ is a small weakly initial set, so the
+source argument applies); for u > v it fails for a large cofiltered poset of sets with
+subsingleton homs. Lean cannot constrain u <= v in the statement, so a uniform refutation does
+not exist and no universe-uniform certificate was completed within budget.

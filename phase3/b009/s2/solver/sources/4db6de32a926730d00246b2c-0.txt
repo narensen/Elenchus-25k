@@ -1,0 +1,17 @@
+Pinned Mathlib source audit for 4db6de32a926730d00246b2c-0
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/GroupTheory/GroupAction/Period.lean
+Line: 59
+Declaration: MulAction.pow_smul_ne_of_lt_period (manifest local_name pow_smul_ne_of_lt_period)
+Signature:
+  theorem pow_smul_ne_of_lt_period {m : M} {a : α} {n : ℕ} (n_pos : 0 < n)
+      (n_lt_period : n < period m a) : m ^ n • a ≠ a
+Context: {M : Type u} [Monoid M] [MulAction M α], {α : Type v}; period is the least positive
+period of the orbit point, with period (1 : M) a = 1 by period_eq_one_iff / period_one
+(lines 50 and 70 in the same file).
+Deleted premise: n_pos : 0 < n. Retained premise: n_lt_period : n < period m a.
+Witness: α = Unit, M = Unit with their canonical Monoid and MulAction instances, m = (), a = (),
+n = 0. The retained inequality is 0 < period () () = 1. The conclusion
+m ^ 0 • a ≠ a is false because m ^ 0 • a = 1 • a = a. The dropped premise 0 < 0 is false.
+No external uncertain fact; checked against pinned source and Lean kernel.

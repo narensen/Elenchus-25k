@@ -1,0 +1,25 @@
+id: 68ab860b5fe70f8649460bad-1
+source_id: 68ab860b5fe70f8649460bad
+declaration: ENNReal.HolderConjugate.toReal_of_ne_top
+mathlib_path: Mathlib/Basic/Real/ConjExponents.lean
+source_line: 516 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed_line: 519 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: lemma toReal_of_ne_top (hp : p ≠ ∞) (hq : q ≠ ∞) [HolderConjugate p q] :
+    p.toReal.HolderConjugate q.toReal
+dropped_hypothesis: hq : q ≠ ∞
+pinned_definitions:
+- ENNReal.HolderTriple (Mathlib/Basic/ENNReal/Holder.lean:45) : class HolderTriple (p q : ℝ≥0∞) (r : semiOutParam ℝ≥0∞)
+- ENNReal.HolderConjugate (Holder.lean:49) : abbrev HolderConjugate (p q : ℝ≥0∞) := HolderTriple p q 1
+- ENNReal.holderConjugate_iff (Holder.lean:51) : HolderConjugate p q ↔ p⁻¹ + q⁻¹ = 1
+- ENNReal.HolderTriple.instInfty (Holder.lean:68) : instance instInfty (p : ℝ≥0∞) : HolderTriple p ∞ p
+- ENNReal.HolderTriple.lt_top_iff_one_lt (Holder.lean:178) : p < ∞ ↔ 1 < q
+- Real.HolderTriple (ConjExponents.lean:53) : structure with fields inv_add_inv_eq_inv, left_pos, right_pos
+- Real.HolderConjugate (ConjExponents.lean:63) : abbrev HolderConjugate (p q : ℝ) := HolderTriple p q 1
+- ENNReal.HolderConjugate.toReal_iff (ConjExponents.lean:505)
+- ENNReal.toReal_top (Mathlib/Basic/ENNReal/Basic.lean:293) : ∞.toReal = 0
+- ENNReal.toReal_one (Mathlib/Basic/ENNReal/Basic.lean:295) : (1 : ℝ≥0∞).toReal = 1
+solver_model: opencode-go/subq-savant-1.4-free
+notes: Holder conjugacy in ENNReal is p⁻¹ + q⁻¹ = 1. With q = ∞ the equation
+forces p = 1, and the real conclusion would need the exponent q.toReal = 0 to
+be positive. The dropped hq is what excludes the infinite exponent.

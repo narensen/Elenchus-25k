@@ -1,0 +1,11 @@
+id: a9984d3919569ee1b0c7d78e-mpr
+source_id: a9984d3919569ee1b0c7d78e
+declaration: ContinuousLinearMap.isFredholm_codRestrict_iff
+path: Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean
+line: 596
+local_name: isFredholm_codRestrict_iff
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean:596 (isFredholm_codRestrict_iff)
+notes: Pinned Fredholm/Basic.lean source checked: isFredholm_codRestrict_iff rewrites codRestrict via subtypeL comp_iff_right and subtypeL_comp_codRestrict. Direction mpr uses Submodule.isFredholm_subtypeL and general comp_iff_right without the codRestrict equivalence or aliases.

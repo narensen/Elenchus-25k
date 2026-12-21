@@ -1,0 +1,7 @@
+Declaration: Module.End.surjective_of_iterate_surjective
+Pinned Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Mathlib/Algebra/Module/LinearMap/End.lean:190 (source declaration)
+- Mathlib/Algebra/Module/LinearMap/End.lean:196 (proof uses Surjective.of_comp after pow_succ)
+- Mathlib/Algebra/Module/LinearMap/End.lean:186 (iterate_succ)
+- Mathlib/Algebra/Module/LinearMap/End.lean:182 (iterate_bijective)
+Counterexample: R = M = ULift N, f' = 0, n = 1; f' is not surjective on a nontrivial module and neither is f'^1 = 0, while n != 0.

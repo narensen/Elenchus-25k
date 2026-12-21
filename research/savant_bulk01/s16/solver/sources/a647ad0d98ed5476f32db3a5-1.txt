@@ -1,0 +1,3 @@
+source: Mathlib/Topology/MetricSpace/Pseudo/Basic.lean:253 (finite_cover_balls_of_compact)
+mutation: drop he : 0 < e
+finding: BROKEN. s={0} compact, e=0: every ball is empty so no finite t covers s; 0<0 false.

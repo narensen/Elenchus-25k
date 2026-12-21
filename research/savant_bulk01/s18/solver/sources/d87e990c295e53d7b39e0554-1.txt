@@ -1,0 +1,12 @@
+ID: d87e990c295e53d7b39e0554-1
+Source: Mathlib/Topology/MetricSpace/Sequences.lean:39 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: tendsto_subseq_of_bounded
+Signature: theorem tendsto_subseq_of_bounded (hs : IsBounded s) {x : ℕ → X} (hx : ∀ n, x n ∈ s) :
+    ∃ a ∈ closure s, ∃ φ : ℕ → ℕ, StrictMono φ ∧ Tendsto (x ∘ φ) atTop (𝓝 a)
+Dropped premise: hx : ∀ n, x n ∈ s
+Retained premise: hs : IsBounded s
+Locator checked: read the installed declaration; the proof uses hx to place the sequence inside s before extracting a convergent subsequence.
+Counterexample: X = ULift R, s = empty, x = constant 0. IsBounded empty holds; conclusion requires a in closure empty = empty, impossible.
+  Dropped premise fails since x 0 is not in empty.
+Standalone universe note: witness at ULift R for the rigid universe of X.

@@ -1,0 +1,18 @@
+{
+  "40d9fedd36e703093045d25f": {
+    "path": "FormalConjectures/Wikipedia/SmithNumber.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SmithNumber.lean#L99",
+    "name": "mcdaniel_infinitely_many_smith_numbers",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053"
+    ],
+    "id": "40d9fedd36e703093045d25f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SmithNumber.lean",
+    "source_sha256": "632861be7eda3320d08d215f7d7c1cc490aa35226123853a3623483dbd1af297",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0622/40d9fedd36e703093045d25f.json"
+  }
+}

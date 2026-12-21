@@ -1,0 +1,15 @@
+# Source locators for c505734af8fa3dc961f4c789-mp
+
+- Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Source declaration: sameRay_iff_inv_norm_smul_eq_of_ne
+- File: Mathlib/Analysis/Normed/Module/Ray.lean, line 75
+- Mutation: iff_direction, direction mp (SameRay implies equal normalized vectors)
+
+Independent ingredient used in the proof (not the source equivalence or a direction of it):
+- SameRay.norm_smul_eq, Mathlib/Analysis/Normed/Module/Ray.lean, line 43
+  (`SameRay ℝ x y → ‖x‖ • y = ‖y‖ • x`, proved directly from the ray representation)
+- norm_ne_zero_iff, inv_mul_cancel₀
+
+The proof does not call sameRay_iff_inv_norm_smul_eq_of_ne nor its mp alias
+SameRay.inv_norm_smul_eq.

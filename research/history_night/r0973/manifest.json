@@ -1,0 +1,18 @@
+{
+  "5cd6f5055492006e5f04c04b": {
+    "path": "FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean#L166",
+    "name": "exists_periodic_golay_pair_106",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000003&version=1"
+    ],
+    "id": "5cd6f5055492006e5f04c04b",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean",
+    "source_sha256": "8406a25bc6117aa512d49880d38d4416364d2054db3907d51aea3093406a7bdc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0973/5cd6f5055492006e5f04c04b.json"
+  }
+}

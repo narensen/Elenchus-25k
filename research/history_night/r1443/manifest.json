@@ -1,0 +1,18 @@
+{
+  "89ff59e2de45d61f687f6604": {
+    "path": "FormalConjectures/Wikipedia/UntouchableNumber.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UntouchableNumber.lean#L102",
+    "name": "chen_zhao_untouchable_lower_density",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000053"
+    ],
+    "id": "89ff59e2de45d61f687f6604",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UntouchableNumber.lean",
+    "source_sha256": "a95071a2622b94ae66752dadf25a3b8ab87de0d91cdfcd10e0390786e81e2df9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1443/89ff59e2de45d61f687f6604.json"
+  }
+}

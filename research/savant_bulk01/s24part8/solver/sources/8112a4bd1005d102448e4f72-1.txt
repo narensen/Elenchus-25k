@@ -1,0 +1,14 @@
+id: 8112a4bd1005d102448e4f72-1
+source: Mathlib/Analysis/Calculus/Darboux.lean:30 (exists_hasDerivWithinAt_eq_of_gt_of_lt)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hf : ∀ x ∈ Icc a b, HasDerivWithinAt f (f' x) (Icc a b) x
+locators:
+- Mathlib/Analysis/Calculus/Darboux.lean:30 original theorem and proof (uses hf to differentiate g = f - m*x and to get a minimum via tangent cone)
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:428 HasDerivAt.unique
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:437 UniqueDiffWithinAt.eq_deriv
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:801 hasDerivWithinAt_const
+- Mathlib/Analysis/Calculus/TangentCone/Real.lean:103 uniqueDiffOn_Icc
+notes: Counterexample a=0, b=2, f=0, f'=step(1) with values 0 below 1 and 2 from 1, m=1.
+  m is not in f' '' Ioo 0 2; the deleted premise fails at x=1 by uniqueness of the derivative within
+  Icc 0 2 at the interior point 1. Verified with flock /tmp/elen-lean-0 lake env lean.

@@ -1,0 +1,9 @@
+Source: Mathlib/Analysis/Real/Pi/Bounds.lean:66 (local_name sqrtTwoAddSeries_step_up)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem sqrtTwoAddSeries_step_up (c d : ℕ) {a b n : ℕ} {z : ℝ} (hz : sqrtTwoAddSeries (c / d) n ≤ z)
+    (hb : 0 < b) (hd : 0 < d) (h : (2 * b + a) * d ^ 2 ≤ c ^ 2 * b) :
+    sqrtTwoAddSeries (a / b) (n + 1) ≤ z
+Mutation: drop ['hb', '0 < b'].
+Why unresolved: the deleted positivity of the denominator b is needed for the rational step a/b and for the monotonicity of sqrtTwoAddSeries; with b = 0 the fraction is degenerate.
+Decision: UNSOLVED.

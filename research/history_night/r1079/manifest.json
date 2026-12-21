@@ -1,0 +1,30 @@
+{
+  "d216811bbc665a910b0997e0": {
+    "path": "FormalConjectures/Wikipedia/WhiteheadGroup.lean",
+    "line": 158,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/WhiteheadGroup.lean#L158",
+    "name": "bass_heller_swan_free_abelian",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d216811bbc665a910b0997e0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/WhiteheadGroup.lean",
+    "source_sha256": "d71680cf67c99a8ad2ef40be6ca1166d507f70e9c89103d16fcce438c52f3eb8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1079/d216811bbc665a910b0997e0.json"
+  },
+  "c9f4b08aaa60ff5fef360ec1": {
+    "path": "FormalConjectures/Wikipedia/WhiteheadGroup.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/WhiteheadGroup.lean#L170",
+    "name": "hasTrivialWhiteheadGroup_cyclic_iff",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c9f4b08aaa60ff5fef360ec1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/WhiteheadGroup.lean",
+    "source_sha256": "d71680cf67c99a8ad2ef40be6ca1166d507f70e9c89103d16fcce438c52f3eb8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1079/c9f4b08aaa60ff5fef360ec1.json"
+  }
+}

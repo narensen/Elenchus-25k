@@ -1,0 +1,18 @@
+{
+  "75ba4dc7efbc539649609750": {
+    "path": "FormalConjectures/OEIS/102722.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/102722.lean#L101",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-102722-asymptotic/blob/0e3bf1bc6dfd04627f926b07fb8d25f4395a5072/lean/OEIS102722FC.lean#L18-L24"
+    ],
+    "id": "75ba4dc7efbc539649609750",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/102722.lean",
+    "source_sha256": "97e8b87011e645708fe3d85b535fd30239185321150e99179de293a75bdab208",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0340/75ba4dc7efbc539649609750.json"
+  }
+}

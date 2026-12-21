@@ -1,0 +1,16 @@
+Source: Mathlib/NumberTheory/DiophantineApproximation/Basic.lean:250
+(pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Rat.den_le_and_le_num_le_of_sub_lt_one_div_den_sq
+Signature: theorem den_le_and_le_num_le_of_sub_lt_one_div_den_sq {ξ q : ℚ}
+    (h : |ξ - q| < 1 / (q.den : ℚ) ^ 2) :
+    q.den ≤ ξ.den ∧ ⌈ξ * q.den⌉ - 1 ≤ q.num ∧ q.num ≤ ⌊ξ * q.den⌋ + 1
+
+Notes:
+- Read the source proof in the pinned file: it normalizes h to
+  |ξ * q.den - q.num| < 1 / q.den and then bounds q.den by ξ.den (splitting on ξ = q)
+  and bounds q.num by floor/ceil of ξ * q.den.
+- Counterexample checked in Lean: ξ = 0, q = 1/2. Then q.den = 2 > 1 = ξ.den, so the
+  conclusion fails, and |0 - 1/2| = 1/2 is not < 1/(2^2) = 1/4, so the deleted premise
+  h fails for the same witness. The joint theorem records both failures.
+- No universe parameters in this declaration (all types are Type 0: ℚ, ℕ, ℤ).
+- #print axioms claim/joint reports only propext, Classical.choice, Quot.sound.

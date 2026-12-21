@@ -1,0 +1,8 @@
+ID: 7658eb34c6b9b72b1166deaf-1
+Source: Mathlib/Data/Set/Disjoint.lean:63
+Decl: Set.disjoint_of_subset
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop ht : t₁ ⊆ t₂ (premise deletion)
+Target fragment: (hs : s₁ ⊆ s₂) (h : Disjoint s₂ t₂) : Disjoint s₁ t₁
+Verdict: BROKEN
+Record: solver/7658eb34c6b9b72b1166deaf-1.json (replay-gated locally before sealing)

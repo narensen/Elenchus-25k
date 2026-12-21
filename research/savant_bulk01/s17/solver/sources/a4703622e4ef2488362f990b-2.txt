@@ -1,0 +1,10 @@
+ID: a4703622e4ef2488362f990b-2
+Source: Mathlib/LinearAlgebra/RootSystem/Irreducible.lean:296
+Local name: eq_top_of_mem_invtSubmodule_of_forall_eq_univ
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₂ : ∀ Φ, Φ.Nonempty → P.root '' Φ ⊆ q → (∀ i ∉ Φ, q ≤ ker (P.coroot' i)) → Φ = univ
+Retained: P.IsRootSystem, q ≠ ⊥, ∀ i, q ∈ invtSubmodule (P.reflection i)
+Analysis: h₂ is a maximality condition on root subsets; without it a proper invariant q (e.g. one
+component of a decomposable root system) is not excluded. Constructing a concrete RootPairing
+witness exceeded the item budget. Verdict: UNSOLVED.

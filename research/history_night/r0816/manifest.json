@@ -1,0 +1,18 @@
+{
+  "b41edefc286832e91fa333dd": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture392b.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture392b.lean#L51",
+    "name": "conjecture392b",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000048"
+    ],
+    "id": "b41edefc286832e91fa333dd",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture392b.lean",
+    "source_sha256": "9b2025207032466dc165977fb401f6fb77ef377957c85ac8b321a9faa3f14100",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0816/b41edefc286832e91fa333dd.json"
+  }
+}

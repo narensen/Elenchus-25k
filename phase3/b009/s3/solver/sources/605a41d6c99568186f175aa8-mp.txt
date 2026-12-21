@@ -1,0 +1,14 @@
+Source: Mathlib/CategoryTheory/Abelian/Projective/Ext.lean, pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest lists line 208; local pinned file has the declaration at line 211)
+Declaration: CategoryTheory.ProjectiveResolution.extMk_eq_zero_iff
+Statement inspected:
+lemma extMk_eq_zero_iff (f : R.complex.X n ⟶ Y) (m : ℕ) (hm : n + 1 = m)
+    (hf : R.complex.d m n ≫ f = 0)
+    (p : ℕ) (hp : p + 1 = n) :
+    R.extMk f m hm hf = 0 ↔
+      ∃ (g : R.complex.X p ⟶ Y), R.complex.d n p ≫ g = f
+
+Definitions/lemmas inspected: extEquivCohomologyClass_zero (line 134), extMk (line 141), extEquivCohomologyClass_extMk (line 149); CohomologyClass.mk_eq_zero_iff in Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean line 109; Cocycle.toSingleMk_mem_coboundaries_iff in Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean line 416; cochainComplex_d and cochainComplexXIso in Ext.lean.
+
+Mutation: iff_direction, direction mp. Target asks for R.extMk f m hm hf = 0 → ∃ g, R.complex.d n p ≫ g = f under hm, hf, hp.
+
+Submitted proof replicates the forward chain through extEquivCohomologyClass, CohomologyClass.mk_eq_zero_iff, Cocycle.toSingleMk_mem_coboundaries_iff, and cochainComplex_d, then cancels the epimorphism cochainComplexXIso (-n) n rfl. It does not invoke extMk_eq_zero_iff or any alias of it. Raw target omits the universe parameter of HasExt and fails standalone elaboration, so explicit_target writes HasExt.{w} C with universe w declared.

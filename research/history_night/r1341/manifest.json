@@ -1,0 +1,18 @@
+{
+  "07228f45985f911ca83e3174": {
+    "path": "FormalConjectures/OEIS/3161.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/3161.lean#L76",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/41f7b2ba762827a74f1651e76a2ad6d77be6a021/LeanOeisProofs/NewFormalization/A003161.lean#L1717"
+    ],
+    "id": "07228f45985f911ca83e3174",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/3161.lean",
+    "source_sha256": "489a329c3df761b18fee92edfc1d71232283fcc666f625dfa8adb080d959bed5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1341/07228f45985f911ca83e3174.json"
+  }
+}

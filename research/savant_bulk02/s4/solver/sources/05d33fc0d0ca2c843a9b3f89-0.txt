@@ -1,0 +1,24 @@
+ID: 05d33fc0d0ca2c843a9b3f89-0
+Source: Mathlib/Data/PFunctor/Univariate/Basic.lean:176 (local_name iget_map)
+Declaration: PFunctor.iget_map
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: premise deletion dropping h : i.1 = x.1.
+
+Definitions inspected in the installed Mathlib:
+- PFunctor.Obj.iget (Basic.lean:172): if h : i.1 = x.1 then x.2 (cast (congr_arg _ h) i.2)
+  else default. Comment: "takes the component of x designated by i if any or returns a
+  default value".
+- PFunctor.Idx (Basic.lean:168): Sigma x : P.A, P.B x.
+- PFunctor.Obj (Basic.lean:48): Sigma x : P.A, P.B x -> alpha, with CoeFun for PFunctor.
+- fst_map (Basic.lean:177): (P.map f x).1 = x.1, so the shape is preserved by map.
+Verdict: BROKEN. ULift witness at arbitrary universes: P.A = ULift Bool, P.B = constant
+ULift PUnit, x.1 = up true, i.1 = up false, alpha = beta = ULift Bool,
+f = constant (up true). Then both igets hit the default branch (up false), while
+f (x.iget i) = up true, and i.1 != x.1.
+Raw target does not elaborate standalone: the coercion notation `↑P α` fails with
+"invalid coercion notation, expected type is not known". explicit_target replaces it by
+`P α`, which elaborates and prints back as `↑P α`. Local compilation under
+flock /tmp/elen-lean-0 with Lean 4.37.1 passed; replay-style isDefEq check against
+mkNot expected (h removed from binder list) reported target ok, and
+#print axioms claim / joint reported only [propext, Quot.sound].

@@ -1,0 +1,16 @@
+ID: eff2c71bdfcf65e0ab469867-1
+Source: Mathlib.ENat.sum_lt_sum_of_nonempty
+File: Mathlib/Data/ENat/BigOperators.lean, line 81 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: sum_lt_sum_of_nonempty (namespace ENat, section Sum)
+Deleted hypothesis: Hlt : ∀ i ∈ s, f i < g i
+
+Relevant definitions inspected:
+- ENat.sum_lt_sum_of_nonempty {s : Finset α} (hs : s.Nonempty) {f g : α → ℕ∞}
+  (Hlt : ∀ i ∈ s, f i < g i) : ∑ i ∈ s, f i < ∑ i ∈ s, g i
+- Original proof: induction on hs using Nonempty.cons_induction; the cons step splits
+  Hlt via forall_mem_cons and uses ENat.add_lt_add.
+- ℕ∞ is WithTop ℕ; its order is the usual one and 0 < 0 is false.
+
+Necessity check: with s = {a}, f = g = fun _ => 0, both sums are 0, so the conclusion
+fails and Hlt fails at a. Hence Hlt is necessary.

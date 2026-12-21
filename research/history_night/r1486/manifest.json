@@ -1,0 +1,64 @@
+{
+  "1346196e859689080e0a476a": {
+    "path": "FormalConjectures/ErdosProblems/522.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/522.lean#L120",
+    "name": "erdos_522",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/erdos-522-strong-law/blob/9374493206d192708ef50f90f2752aa0dc690e16/lean/Erdos522StrongLawFC.lean#L9086-L9089",
+      "https://github.com/chreia/erdos-522/blob/b3c1d7c089fcada59cc48cf664cd3d02157407ca/lean/Erdos522/Probability/IndependentCoefficientRadialLaws.lean#L39-L47",
+      "https://github.com/chreia/erdos-522/blob/57af1556d1b40f37d09d1270495acc0f282ff0fc/lean/Erdos522/Bridge/FormalConjectures.lean#L238-L253"
+    ],
+    "id": "1346196e859689080e0a476a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/522.lean",
+    "source_sha256": "f1b3c423b6817af693ab2f5a3b99b7d0cd107e98165fd1fb34f4d73dee641864",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1486/1346196e859689080e0a476a.json"
+  },
+  "64f6f4650ce4b9f7d95e29cc": {
+    "path": "FormalConjectures/ErdosProblems/522.lean",
+    "line": 147,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/522.lean#L147",
+    "name": "erdos_522.variants.zero_one",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/erdos-522-strong-law/blob/9374493206d192708ef50f90f2752aa0dc690e16/lean/Erdos522StrongLawFC.lean#L9101-L9104"
+    ],
+    "id": "64f6f4650ce4b9f7d95e29cc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/522.lean",
+    "source_sha256": "f1b3c423b6817af693ab2f5a3b99b7d0cd107e98165fd1fb34f4d73dee641864",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1486/64f6f4650ce4b9f7d95e29cc.json"
+  },
+  "7892360c7a8bb85da041e5a8": {
+    "path": "FormalConjectures/ErdosProblems/522.lean",
+    "line": 160,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/522.lean#L160",
+    "name": "erdos_522.variants.number_real_roots",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7892360c7a8bb85da041e5a8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/522.lean",
+    "source_sha256": "f1b3c423b6817af693ab2f5a3b99b7d0cd107e98165fd1fb34f4d73dee641864",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1486/7892360c7a8bb85da041e5a8.json"
+  },
+  "d76c94aba4f3719a53644ad8": {
+    "path": "FormalConjectures/ErdosProblems/522.lean",
+    "line": 172,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/522.lean#L172",
+    "name": "erdos_522.variants.yakir_solution",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d76c94aba4f3719a53644ad8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/522.lean",
+    "source_sha256": "f1b3c423b6817af693ab2f5a3b99b7d0cd107e98165fd1fb34f4d73dee641864",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1486/d76c94aba4f3719a53644ad8.json"
+  }
+}

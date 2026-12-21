@@ -1,0 +1,30 @@
+{
+  "25caab45c451c2e16f9a1c33": {
+    "path": "FormalConjectures/Kourovka/18_117.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/18_117.lean#L62",
+    "name": "kourovka_18_117.variants.alternating",
+    "category": "solved",
+    "proof_links": [],
+    "id": "25caab45c451c2e16f9a1c33",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/18_117.lean",
+    "source_sha256": "63188f7145cf893161071db442a34995c28ae32663dc7d3f9a4f14d2140de406",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1196/25caab45c451c2e16f9a1c33.json"
+  },
+  "be95a409d4309328d4bc0bcf": {
+    "path": "FormalConjectures/Kourovka/18_117.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/18_117.lean#L72",
+    "name": "kourovka_18_117.variants.ore",
+    "category": "solved",
+    "proof_links": [],
+    "id": "be95a409d4309328d4bc0bcf",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/18_117.lean",
+    "source_sha256": "63188f7145cf893161071db442a34995c28ae32663dc7d3f9a4f14d2140de406",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1196/be95a409d4309328d4bc0bcf.json"
+  }
+}

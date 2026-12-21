@@ -1,0 +1,34 @@
+{
+  "e670d0ebdf2ed70ce9661cd3": {
+    "path": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/RiemannHypothesis.lean#L57",
+    "name": "riemannHypothesis",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/leanprover-community/riemann-hypothesis"
+    ],
+    "id": "e670d0ebdf2ed70ce9661cd3",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "source_sha256": "7699274d57b7af381004e7574c0de93478e84bcf8d2ae87f649fb3cbba832152",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1025/e670d0ebdf2ed70ce9661cd3.json"
+  },
+  "8917c103be8d3da43806f44a": {
+    "path": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/RiemannHypothesis.lean#L85",
+    "name": "generalized_riemann_hypothesis",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/src/Main.lean#L54"
+    ],
+    "id": "8917c103be8d3da43806f44a",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "source_sha256": "7699274d57b7af381004e7574c0de93478e84bcf8d2ae87f649fb3cbba832152",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1025/8917c103be8d3da43806f44a.json"
+  }
+}

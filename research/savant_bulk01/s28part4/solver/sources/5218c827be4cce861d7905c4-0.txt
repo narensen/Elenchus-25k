@@ -1,0 +1,4 @@
+Source: Mathlib/CategoryTheory/Limits/Shapes/Pullback/Categorical/CatCospanTransform.lean:156 CategoryTheory.Limits.CatCospanTransform.hom_ext
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: delete hl : θ.left = θ'.left.
+Status: UNSOLVED. CatCospanTransformMorphism has fields left, right, base plus two coherence proofs; with B' thin the left coherence is vacuous, so distinct left natural transformations with equal right and base should exist. Constructing a full CatCospanTransform with CatCommSq isomorphisms in all six universes exceeded the attempt budget.

@@ -1,0 +1,46 @@
+{
+  "7c5a038a37792457fef76eb8": {
+    "path": "FormalConjectures/OptimizationConstants/1a.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/1a.lean#L57",
+    "name": "c1a_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7c5a038a37792457fef76eb8",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/1a.lean",
+    "source_sha256": "95d5fd3c05614e2f1694516e191d48e9a84ab2829090f97d52563f1db837d9b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0954/7c5a038a37792457fef76eb8.json"
+  },
+  "61836832cb86ea6128ae1859": {
+    "path": "FormalConjectures/OptimizationConstants/1a.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/1a.lean#L62",
+    "name": "c1a_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "61836832cb86ea6128ae1859",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/1a.lean",
+    "source_sha256": "95d5fd3c05614e2f1694516e191d48e9a84ab2829090f97d52563f1db837d9b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0954/61836832cb86ea6128ae1859.json"
+  },
+  "41a79d402ca46b491fa697ec": {
+    "path": "FormalConjectures/OptimizationConstants/1a.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/1a.lean#L72",
+    "name": "mem_Ico_c1a",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000041&version=1"
+    ],
+    "id": "41a79d402ca46b491fa697ec",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/1a.lean",
+    "source_sha256": "95d5fd3c05614e2f1694516e191d48e9a84ab2829090f97d52563f1db837d9b9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0954/41a79d402ca46b491fa697ec.json"
+  }
+}

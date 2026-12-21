@@ -1,0 +1,16 @@
+source: Mathlib/Probability/Distributions/Gaussian/Real.lean:650 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+declaration: ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun
+mutation: delete hypothesis hY : HasLaw Y (gaussianReal m₂ v₂) P
+notes:
+- The source proof rewrites with IndepFun.map_add_eq_map_conv_map₀', hX.map_eq, hY.map_eq
+  and gaussianReal_conv_gaussianReal.
+- Inspected definitions in Mathlib/Probability/HasLaw.lean (HasLaw is a structure with
+  aemeasurable and map_eq fields) and Mathlib/Probability/Distributions/Gaussian/Real.lean.
+- Supporting declarations: ProbabilityTheory.indepFun_const_right,
+  ProbabilityTheory.HasLaw.id, ProbabilityTheory.integral_id_gaussianReal,
+  ProbabilityTheory.gaussianReal_zero_var, MeasureTheory.Measure.map_map, MeasureTheory.Measure.map_id.
+- Counterexample: Ω = ULift.{u_1} ℝ, P = (gaussianReal 0 1).map ULift.up, X = ULift.down,
+  Y = 0, m₁ = 0, v₁ = 1, m₂ = 1, v₂ = 0. Then P.map (X+Y) = gaussianReal 0 1, while
+  gaussianReal (0+1) (1+0) = gaussianReal 1 1; the two differ by their integral (0 vs 1).
+  The deleted hypothesis would require HasLaw 0 (gaussianReal 1 0) P, i.e.
+  dirac 0 = dirac 1, which is false.

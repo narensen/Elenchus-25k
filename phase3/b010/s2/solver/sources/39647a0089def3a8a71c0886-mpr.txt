@@ -1,0 +1,24 @@
+Pinned Mathlib source audit for 39647a0089def3a8a71c0886-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean
+Line: 703
+Declaration: HomologicalComplex.exactAt_iff' (manifest local_name exactAt_iff')
+Signature:
+  lemma exactAt_iff' (hi : c.prev j = i) (hk : c.next j = k) :
+      K.ExactAt j ↔ (K.sc' i j k).Exact
+Section context: namespace HomologicalComplex (HomologicalComplex C c),
+  [Category.{v_1, u_1} C] [HasZeroMorphisms C], K : HomologicalComplex C c, i j k : ι.
+Definitions in the same file:
+  ExactAt := (K.sc i).Exact (line 694),
+  sc' := (shortComplexFunctor' C c i j k).obj K (line 102),
+  sc := (shortComplexFunctor C c i).obj K (line 105),
+  isoSc' (hi : c.prev j = i) (hk : c.next j = k) : K.sc j ≅ K.sc' i j k (line 107).
+Direction investigated: mpr, from (K.sc' i j k).Exact to K.ExactAt j.
+Retained hypotheses: hi : c.prev j = i, hk : c.next j = k.
+Semantics: HomologicalComplex C c is a graded object with differentials indexed by a ComplexShape
+  ι; ExactAt j is exactness of the three-term complex through degree j.
+Independent proof: substitute hi and hk, after which K.sc' i j k is definitionally K.sc j and
+  K.ExactAt j is definitionally (K.sc j).Exact, so the assumption is the goal. Does not use the
+  source equivalence, isoSc' or exact_iff_of_iso.
+Axioms of the standalone certificate: propext, Classical.choice, Quot.sound.

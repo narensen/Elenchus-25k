@@ -1,0 +1,16 @@
+{
+  "ff6e4da5273f4e369f820d44": {
+    "path": "FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean#L60",
+    "name": "GromovPolynomialGrowthTheorem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ff6e4da5273f4e369f820d44",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean",
+    "source_sha256": "564f3ac5fb001be67f98adc8bc02853408354ca584d4f0a644f8053fcc522251",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0504/ff6e4da5273f4e369f820d44.json"
+  }
+}

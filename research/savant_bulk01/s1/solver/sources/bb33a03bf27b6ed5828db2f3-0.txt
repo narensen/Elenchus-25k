@@ -1,0 +1,8 @@
+Source: Mathlib/Probability/Distributions/Beta.lean:37
+Declaration: ProbabilityTheory.beta_pos
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: 0 < α
+
+Counterexample alpha=0, beta=1: Gamma 0 = 0 so beta 0 1 = 0 while 0 < 1. Kernel-checked claim and joint in solver/bb33a03bf27b6ed5828db2f3-0.json.

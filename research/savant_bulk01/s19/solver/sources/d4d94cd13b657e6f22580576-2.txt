@@ -1,0 +1,7 @@
+source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean:76 (Real.arcsin_lt_arcsin)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 9255c97f571494cff39aebf9919d5bbc2f65c7a4098ff1c69e011aa46368822a split: sft
+drop: ['hy', 'y ≤ 1']
+verdict: BROKEN
+counterexample: x = 1, y = 2; arcsin 1 = arcsin 2 = pi/2, so the strict inequality fails and 2 <= 1 fails.
+key Mathlib facts: Real.arcsin_one, Real.arcsin_of_one_le.

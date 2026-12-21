@@ -1,0 +1,8 @@
+ID: b23e590534665bfb60da142a-0
+Source: Mathlib/Basic/Real/Sign.lean, line 90 (revision 3b556f8), local name sign_mul_pos_of_ne_zero
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (Real.sign_mul_pos_of_ne_zero)
+Scope: premise deletion of hr (r ≠ 0). Verdict: BROKEN.
+Witness: r = 0.
+Checked: Real.sign_zero gives sign 0 = 0, so sign 0 * 0 = 0 and ¬ (0 < 0); also ¬ (0 ≠ 0).
+Universe handling: the target has no universes.
+Repair: none needed; the source theorem is recovered by restoring hr.

@@ -1,0 +1,21 @@
+ID: 3d8d802c31d874cf582d58fc-0
+Source: Mathlib/RingTheory/Polynomial/ContentIdeal.lean:185
+Local name: Polynomial.contentIdeal_mul_eq_top_of_contentIdeal_eq_top
+Source revision (catalog): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: hp : p.contentIdeal = ⊤
+
+Definitions and lemmas inspected in the pinned checkout:
+- Polynomial.contentIdeal (def, span of the coefficients)
+- Polynomial.contentIdeal_zero : (0 : R[X]).contentIdeal = ⊥
+- Polynomial.contentIdeal_one : (1 : R[X]).contentIdeal = ⊤
+- Polynomial.contentIdeal_mul_le_mul_contentIdeal,
+  Polynomial.mul_contentIdeal_le_radical_contentIdeal_mul
+- bot_ne_top for ideals of a nontrivial ring
+
+Deletion check:
+Witness R = ULift ℚ, p = 0, q = 1. Retained premise: q.contentIdeal = ⊤.
+Conclusion fails: (p * q).contentIdeal = (0).contentIdeal = ⊥ ≠ ⊤.
+Dropped premise fails: p.contentIdeal = ⊥ ≠ ⊤.
+Formal counterexample: theorem claim and theorem joint; axiom check clean.

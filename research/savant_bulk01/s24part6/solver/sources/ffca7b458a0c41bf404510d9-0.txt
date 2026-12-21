@@ -1,0 +1,17 @@
+ID ffca7b458a0c41bf404510d9-0
+Source MeasureTheory.MeasurePreserving.setLIntegral_comp_preimage_emb
+Path Mathlib/MeasureTheory/Integral/Lebesgue/Map.lean:138 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hge : MeasurableEmbedding g.
+Inspected MeasureTheory.lintegral (iSup over simple functions), lintegral_map, lintegral_map',
+  MeasurePreserving.map_eq, Measure.restrict_apply', Measure.dirac_apply' and the source proof
+  (rw [← hg.map_eq, hge.restrict_map, hge.lintegral_map]).
+Local counterexample (finite, Type 0): α = A with two points and the discrete σ-algebra,
+  β = B with two points and the indiscrete σ-algebra, g constant at B.t,
+  μ = Measure.dirac A.a, ν = Measure.dirac B.t, s = univ, f = indicator {B.t}.
+  Measure preservation holds (map g μ = δ B.t). The right integral is 0 because every simple
+  function below f is supported in a measurable subset of {B.t}, and the only measurable
+  subsets of {B.t} are empty. The left integral is 1 since f ∘ g is constant 1 and μ is a
+  Dirac mass. The map g is not injective, so the deleted premise fails.
+  Note: map g (μ.restrict (g ⁻¹' s)) = ν.restrict s still holds from measure preservation
+  alone, so the failure is precisely in the lower integral of a non-measurable f.

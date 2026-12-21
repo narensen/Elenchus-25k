@@ -1,0 +1,6 @@
+ID: 25bb843e9964911cf87f34bd-0
+Declaration: LinearPMap.resolventLM_sub_resolventLM'
+Source: Mathlib/LinearAlgebra/Resolvent.lean:148 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hz₁
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hz₁' was not completed and verified in this run. No unverified record is submitted.

@@ -1,0 +1,23 @@
+Source: Mathlib/Analysis/Asymptotics/TVS.lean, line 155 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Asymptotics.isLittleOTVS_congr
+Statement inspected:
+theorem isLittleOTVS_congr (hf : f₁ =ᶠ[l] f₂) (hg : g₁ =ᶠ[l] g₂) :
+    f₁ =o[𝕜; l] g₁ ↔ f₂ =o[𝕜; l] g₂
+
+Mutation: iff_direction, direction mp. The target keeps both eventual-equality hypotheses and asks for f₁ =o g₁ → f₂ =o g₂.
+
+Source proof inspected (same declaration):
+  simp only [isLittleOTVS_iff_tendsto_div]
+  congr! 5 with U hU V hV
+  exact tendsto_congr' (hf.comp₂ (egauge _ _ · / egauge _ _ ·) hg)
+
+The submitted proof does not reproduce the `congr!` step: it rewrites the premise and the goal with the gauge characterisation and transports the limit at a fixed pair of gauge neighbourhoods.
+
+Independent facts used:
+- Asymptotics.isLittleOTVS_iff_tendsto_div (same file, line 136): f =o[𝕜; l] g ↔ ∀ U ∈ 𝓝 0, ∃ V ∈ 𝓝 0, Tendsto (fun x ↦ egauge 𝕜 U (f x) / egauge 𝕜 V (g x)) l (𝓝 0)
+- Filter.tendsto_congr' (Tendsto is unchanged under EventuallyEq of the functions)
+- Filter.EventuallyEq.comp₂ (eventual equality is preserved by a binary map)
+
+Dependency audit: isLittleOTVS_iff_tendsto_div is proved from isLittleOTVS_iff and the neighbourhood basis `nhds_bot_basis_Iic` of ℝ≥0∞, using `ENNReal.div_le_iff_le_mul`, `pos_iff_ne_zero` and `EventuallyLE`; it does not reference isLittleOTVS_congr. tendsto_congr' and comp₂ are general Filter lemmas. The `IsLittleOTVS.congr'` alias of the source is not used. None of the facts used depend on the source equivalence, so the directed proof is independent of it.
+
+Standalone elaboration: the raw target elaborates without changes, so no explicit_target is needed.

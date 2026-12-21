@@ -1,0 +1,8 @@
+id: 2f3f7d239a929a4acc138037-1
+source: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean:1249 (induce_mono)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hs', "s ⊆ s'"]
+
+Disposition: BROKEN. induce replaces the vertex set: (G'.induce s).verts = s and (G''.induce s').verts = s', so the conclusion forces s ⊆ s'. Witness V=ULift Unit, G=bottom, G'=G''=top, s=univ, s'=empty. Checked Mathlib/Combinatorics/SimpleGraph/Subgraph.lean:1210-1215 (induce) and 476-485 (PartialOrder instance).

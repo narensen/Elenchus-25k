@@ -1,0 +1,9 @@
+id: 8d123804f537a3c2787df958-0
+source: Mathlib/Algebra/Group/Subgroup/Ker.lean:613
+declaration: subgroupOf_sup
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hA', 'A ≤ B']
+disposition: UNSOLVED. subgroupOf_sup drops hA : A ≤ B. The statement is still mathematically true by the modular law, but Mathlib only provides IsModularLattice (Subgroup C) for commutative C, and the element chase for a general group did not complete within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,19 @@
+ID: b49fdca2c06d866a6160f835-1
+Source: Mathlib/Topology/Algebra/Group.lean (mul_mem_connectedComponent_one; manifest path recorded)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hh : h ∈ connectedComponent (1 : G)
+Retained hypothesis: hg : g ∈ connectedComponent (1 : G)
+
+Definitions inspected: connectedComponent x is the maximal preconnected set containing x;
+isPreconnected_connectedComponent; IsPreconnected.subset_isClopen (for a clopen t meeting s,
+s ⊆ t); isClopen_discrete.
+
+Verdict: BROKEN
+Witness: G = Multiplicative (ZMod 2) with the discrete topology, g = 1, h = ofAdd 1 (the
+nontrivial element).
+  - 1 ∈ connectedComponent 1.
+  - connectedComponent 1 ⊆ {1}, so h = g*h is not in it.
+  - h ∉ connectedComponent 1.
+Lean check: /tmp/opencode/s17/r38.lean compiled with core Lean 4.37.1 + Mathlib.

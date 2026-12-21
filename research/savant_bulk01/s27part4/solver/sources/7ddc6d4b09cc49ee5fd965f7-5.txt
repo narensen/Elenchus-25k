@@ -1,0 +1,26 @@
+# 7ddc6d4b09cc49ee5fd965f7-5
+source: Mathlib/Analysis/Calculus/ParametricIntegral.lean:222
+  hasFDerivAt_integral_of_dominated_of_fderiv_le
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ["h_diff", "∀ᵐ a ∂μ, ∀ x ∈ s, HasFDerivAt (F · a) (F' x a) x"]
+
+inspected:
+- h_diff is used in the proof to obtain differentiability of (F · a) at x₀ a.e. and a
+  Lipschitz bound on a ball around x₀; the dominated convergence step then identifies the
+  derivative of x ↦ ∫ a, F x a ∂μ.
+
+attempt:
+- Counterexample at Type level: α = Unit, μ = dirac (), H = E = ℝ, F x _ = 0,
+  F' x _ = ContinuousLinearMap.id ℝ ℝ, bound = 1, s = univ, x₀ = 0.
+  All retained hypotheses hold: the zero function is measurable and integrable, id is
+  strongly measurable, ‖id‖ = 1 ≤ 1 = bound and the constant 1 is integrable for dirac.
+  But ∫ a, F' 0 a ∂μ = id while the derivative of the zero function is 0.
+- ¬ HasFDerivAt (fun _ => 0) id 0 is verified in
+  solver/attempts/7ddc6d4b09cc49ee5fd965f7-5_core.lean.
+- The exact target cannot be certified for the same universe obstruction as the analysis
+  targets: RCLike 𝕜 at the rigid universe u_2, and similar witnesses would be needed for
+  all other type variables.
+
+verdict: UNSOLVED

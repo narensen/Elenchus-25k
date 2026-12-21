@@ -1,0 +1,17 @@
+ID: d8f780f53ba6f760df34979b-1
+Shard: s21part6
+Source: Mathlib/Algebra/Group/Submonoid/Units.lean:131
+Declaration: Submonoid.mul_mem_units
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: h₂ : y ∈ S.units
+Related declarations inspected:
+- Submonoid.mem_units_iff : x ∈ S.units ↔ (x : M) ∈ S ∧ ((x⁻¹ : Mˣ) : M) ∈ S.
+- Submonoid.val_mem_of_mem_units, Submonoid.inv_val_mem_of_mem_units.
+- Submonoid.mul_mem, Submonoid.inv_mem_units.
+Counterexample: M = ULift.{u} ℤ, S = ⊥ (the trivial submonoid), x = 1, y = -1.
+Then x ∈ S.units but x * y = -1 ∉ S.units (the underlying element -1 is not in ⊥), and y ∉ S.units.
+Verdict: BROKEN. Both the negated target and the joint statement (same witness, retained
+premise true, conclusion false, deleted premise false) were compiled in a fresh Lean process
+with only propext, Classical.choice, Quot.sound as axioms.

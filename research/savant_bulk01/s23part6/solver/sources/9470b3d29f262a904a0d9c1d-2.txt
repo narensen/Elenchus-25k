@@ -1,0 +1,12 @@
+Source: Mathlib/MeasureTheory/Integral/SetToL1/SimpleFunc.lean:197 L1.SimpleFunc.setToL1S_nonneg
+Pinned revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Signature: theorem setToL1S_nonneg (h_zero : forall s, MeasurableSet s -> mu s = 0 -> T s = 0)
+  (h_add : FinMeasAdditive mu T)
+  (hT_nonneg : forall s, MeasurableSet s -> mu s < infinity -> forall x, 0 <= x -> 0 <= T s x)
+  {f : alpha ->1s[mu] G''} (hf : 0 <= f) : 0 <= setToL1S T f
+Dropped hypotheses: hT_nonneg
+Key definitions consulted: setToL1S (:64), setToL1S_indicatorConst (:168), setToL1S_const (:180),
+  FinMeasAdditive (MeasureTheory/Integral/FinMeasAdditive.lean:56), Lp.simpleFunc.coeFn_nonneg
+  (MeasureTheory/Function/SimpleFuncDenseLp.lean:748), indicatorConstLp_coeFn
+  (MeasureTheory/Function/LpSpace/Indicator.lean:127), Measure.dirac_apply_of_mem (Measure/Dirac/Def.lean:68)
+Counterexample: alpha = Unit, mu = dirac (), G' = G'' = R, T s = -(indicator s) . id; f = 1 on univ.

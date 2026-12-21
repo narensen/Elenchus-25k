@@ -1,0 +1,34 @@
+{
+  "9114a0c76b3f47360d1b7cb2": {
+    "path": "FormalConjectures/OEIS/248802.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/248802.lean#L75",
+    "name": "a_ten_mul_add_two_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/248802.wip.lean#L208"
+    ],
+    "id": "9114a0c76b3f47360d1b7cb2",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/248802.lean",
+    "source_sha256": "54b78a9c6b20a4b43907eb3c37983d37517e7b7510a28e3c6491d4acc4d0ac4e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0965/9114a0c76b3f47360d1b7cb2.json"
+  },
+  "7d9bf5b3bf2fc56d80958fee": {
+    "path": "FormalConjectures/OEIS/248802.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/248802.lean#L88",
+    "name": "a_fifty_eight_mul_add_twenty_six_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/248802.wip.lean#L982"
+    ],
+    "id": "7d9bf5b3bf2fc56d80958fee",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/248802.lean",
+    "source_sha256": "54b78a9c6b20a4b43907eb3c37983d37517e7b7510a28e3c6491d4acc4d0ac4e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0965/7d9bf5b3bf2fc56d80958fee.json"
+  }
+}

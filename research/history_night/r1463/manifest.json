@@ -1,0 +1,152 @@
+{
+  "69a5889a9d3b6ef992ee6c6e": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L64",
+    "name": "zero_divisor_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Algebra/GroupRing/Main.lean#L13"
+    ],
+    "id": "69a5889a9d3b6ef992ee6c6e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/69a5889a9d3b6ef992ee6c6e.json"
+  },
+  "990a4162baf931f34817d5f0": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L98",
+    "name": "idempotent_conjecture.variants.charZero",
+    "category": "solved",
+    "proof_links": [],
+    "id": "990a4162baf931f34817d5f0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/990a4162baf931f34817d5f0.json"
+  },
+  "77b90de77f1131ffa696be8b": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L157",
+    "name": "UnitConjecture.counterexamples.i",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000045"
+    ],
+    "id": "77b90de77f1131ffa696be8b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/77b90de77f1131ffa696be8b.json"
+  },
+  "f13fb81ffa9c0956195a4a86": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 167,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L167",
+    "name": "UnitConjecture.counterexamples.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000045"
+    ],
+    "id": "f13fb81ffa9c0956195a4a86",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/f13fb81ffa9c0956195a4a86.json"
+  },
+  "4002cedfe5e5afd34c5e241a": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 182,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L182",
+    "name": "counter_unit_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4002cedfe5e5afd34c5e241a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/4002cedfe5e5afd34c5e241a.json"
+  },
+  "2d6986ced8945a1531758685": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 194,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L194",
+    "name": "counter_unit_conjecture_weak",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2d6986ced8945a1531758685",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/2d6986ced8945a1531758685.json"
+  },
+  "d38f626b800d845a85e003a9": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 211,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L211",
+    "name": "direct_finiteness_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d38f626b800d845a85e003a9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/d38f626b800d845a85e003a9.json"
+  },
+  "5808ec0c3e65eb2f78f62145": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 222,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L222",
+    "name": "direct_finiteness_conjecture.variants.char_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5808ec0c3e65eb2f78f62145",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/5808ec0c3e65eb2f78f62145.json"
+  },
+  "0304d7ad5bdf4fc78d4ebddd": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 232,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L232",
+    "name": "direct_finiteness_conjecture.variants.char_zero",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000016&version=1"
+    ],
+    "id": "0304d7ad5bdf4fc78d4ebddd",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/0304d7ad5bdf4fc78d4ebddd.json"
+  },
+  "7afba1113e10507c770edb3b": {
+    "path": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "line": 255,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Kaplansky.lean#L255",
+    "name": "counter_zero_divisor_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Algebra/GroupRing/Main.lean#L13"
+    ],
+    "id": "7afba1113e10507c770edb3b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Kaplansky.lean",
+    "source_sha256": "121f627fba2db51f99c978a648217216200a2e4544924606bd9645c7426d8b62",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1463/7afba1113e10507c770edb3b.json"
+  }
+}

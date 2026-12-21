@@ -1,0 +1,9 @@
+Source locators for 0c5e30b641082159839f0e05-0
+==============================================
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1
+- Mathlib/Tactic/NormNum/NatSqrt.lean:26  lemma nat_sqrt_helper {x y r : Nat} (hr : y*y + r = x) (hle : Nat.ble r (2*y)) : Nat.sqrt x = y (mutated declaration)
+- Mathlib/Tactic/NormNum/NatSqrt.lean:31  proof uses Nat.sqrt_add_eq' with Nat.le_of_ble_eq_true
+- Mathlib/Tactic/NormNum/NatSqrt.lean:44  proveNatSqrt instantiates x, y = sqrt x, r = x - y*y
+- Mathlib/Data/Nat/Sqrt.lean  Nat.sqrt_add_eq', Nat.sqrt_eq', characterization y*y <= x < (y+1)*(y+1)
+Counterexample: x = 1, y = 0, r = 0. Retained premise Nat.ble 0 0 = true; conclusion Nat.sqrt 1 = 0 is false;
+deleted premise 0*0 + 0 = 1 is false.

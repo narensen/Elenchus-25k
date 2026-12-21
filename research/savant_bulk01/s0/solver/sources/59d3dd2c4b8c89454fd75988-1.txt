@@ -1,0 +1,7 @@
+ID 59d3dd2c4b8c89454fd75988-1
+Source CategoryTheory.Triangulated.TStructure.isIso₂_truncGT_map_of_isLE
+Path Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean:349
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₁ : t.IsLE T.obj₁ n₀
+Verdict UNSOLVED
+Reason Deleting h₁ : t.IsLE T.obj₁ n₀ from isIso₂_truncGT_map_of_isLE. Refuting it needs a distinguished triangle T with T.obj₁ not ≤ n₀ and a non-isomorphism T.mor₂ after truncGT, built inside the triangulated/t-structure API. Not completed in budget.

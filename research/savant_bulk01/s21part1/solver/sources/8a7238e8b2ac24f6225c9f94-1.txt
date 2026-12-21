@@ -1,0 +1,11 @@
+Source: Mathlib/Algebra/SkewMonoidAlgebra/Basic.lean:449 (SkewMonoidAlgebra.sum_sum_index)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- SkewMonoidAlgebra is a structure wrapping coeff : G →₀ k; sum f g := f.coeff.sum g (Basic.lean:373-382).
+- sum_sum_index statement and proof (Basic.lean:449-457): rewrite with Finsupp.sum_sum_index using h_zero and h_add.
+- Finsupp.sum_single_add_single (Algebra/BigOperators/Finsupp/Basic.lean:441).
+- Finsupp.sum_add_index' (Algebra/BigOperators/Finsupp/Basic.lean:359).
+Counterexample checked in Lean (flock /tmp/elen-lean-2, ~/ElenchusPilot):
+- f = single true 1 + single false 1, g a m = single () m, h n = if n = 0 then 0 else 1.
+- inner sum = single () 2; LHS = h 2 = 1; RHS = h 1 + h 1 = 2; h_zero holds, h_add fails at (1,1).

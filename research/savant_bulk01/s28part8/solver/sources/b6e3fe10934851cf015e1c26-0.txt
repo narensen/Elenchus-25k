@@ -1,0 +1,11 @@
+ID: b6e3fe10934851cf015e1c26-0
+SOURCE: Mathlib/Algebra/Star/Unitary.lean:304 smul_mem_of_mem
+SOURCE REVISION (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+INSTALLED REVISION: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+TOOLCHAIN: leanprover/lean4:v4.37.1
+MUTATION: premise deletion of hr : r ∈ unitary R
+INSPECTED: the proof is simp [mem_iff, smul_smul, mul_smul_comm, smul_mul_assoc, hr, ha];
+  hr supplies star r * r = 1 and r * star r = 1.
+COUNTEREXAMPLE: R = A = ULift ℝ, r = 0, a = 1.  1 ∈ unitary, 0 • 1 = 0 ∉ unitary since
+  star 0 * 0 = 0 ≠ 1.
+LOCAL CHECK: compiled in ~/ElenchusPilot with flock /tmp/elen-lean-0, no errors.

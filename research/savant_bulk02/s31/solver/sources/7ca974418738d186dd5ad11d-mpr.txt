@@ -1,0 +1,15 @@
+ID: 7ca974418738d186dd5ad11d-mpr
+Source: Mathlib/Data/DFinsupp/Interval.lean (manifest line 63; declaration at line 66)
+Declaration: Finset.mem_dfinsupp_iff_of_support_subset
+Signature: theorem mem_dfinsupp_iff_of_support_subset {t : Π₀ i, Finset (α i)} (ht : t.support ⊆ s) :
+    f ∈ s.dfinsupp t ↔ ∀ i, f i ∈ t i
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (verified in ~/ElenchusPilot/lake-manifest.json)
+Mutation: iff_direction, direction mpr: (∀ i, f i ∈ t i) → f ∈ s.dfinsupp ⇑t, under ht.
+Locators inspected in installed source:
+- Mathlib/Data/DFinsupp/Interval.lean:38 def dfinsupp (s : Finset ι) (t : ∀ i, Finset (α i))
+- Mathlib/Data/DFinsupp/Interval.lean:51 mem_dfinsupp_iff : f ∈ s.dfinsupp t ↔ f.support ⊆ s ∧ ∀ i ∈ s, f i ∈ t i
+- Mathlib/Data/DFinsupp/Interval.lean:66 the source equivalence
+- Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean:79 scoped[Pointwise] attribute [instance] Finset.one Finset.zero
+  (this is why the elab of Π₀ i, Finset (α i) uses the pointwise singleton zero and needs `open scoped Pointwise`)
+- Mathlib/Data/DFinsupp/Defs.lean: structure DFinsupp [∀ i, Zero (β i)], DFinsupp.mem_support_iff
+Provenance: the independent proof uses only Finset.mem_dfinsupp_iff (line 51) and DFinsupp.mem_support_iff; it does not reference the source equivalence or any alias.

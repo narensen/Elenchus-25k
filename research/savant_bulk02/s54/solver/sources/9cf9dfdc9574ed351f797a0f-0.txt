@@ -1,0 +1,11 @@
+ID: 9cf9dfdc9574ed351f797a0f-0
+Source: Mathlib/NumberTheory/ModularForms/EisensteinSeries/IsBoundedAtImInfty.lean:38 (EisensteinSeries.summable_norm_eisSummand)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: hk : 3 <= k
+Definitions inspected:
+- eisSummand, Mathlib/NumberTheory/ModularForms/EisensteinSeries/Defs.lean:187: eisSummand k v z = (v 0 * z + v 1) ^ (-k) : Complex
+- UpperHalfPlane.I and Inhabited instance, Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean:44,55
+- Finite.of_summable_const, Mathlib/Topology/Algebra/InfiniteSum/Order.lean:582
+Witness: k = 0, z = UpperHalfPlane.I. For every v : Fin 2 -> Int, zpow 0 = 1, so the norm is constantly 1 on the infinite type Fin 2 -> Int, which is not summable (a summable constant positive family forces a finite index type).
+Note: the source proof is the two-dimensional p-series comparison summable_one_div_norm_rpow with 2 < k, so the threshold k >= 3 is exactly the convergence range.
+Verdict: BROKEN (claim refuted, joint witness included in code).

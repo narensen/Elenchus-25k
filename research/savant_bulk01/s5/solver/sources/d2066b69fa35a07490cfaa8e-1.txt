@@ -1,0 +1,11 @@
+ID: d2066b69fa35a07490cfaa8e-1
+Source: Mathlib/Tactic/BicategoryLike.lean (Mathlib.Tactic.BicategoryLike.mk_eq_of_cons)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop e_η : η = η'.
+Verdict: BROKEN.
+Witness: one-object category OneCat = ULift.{u} Unit with Hom = ULift.{v} Bool,
+comp = &&, id = true; α = α' = ηs = ηs' = true, η = true, η' = false.
+α ≫ η ≫ ηs = true ≠ false = α' ≫ η' ≫ ηs'; η ≠ η'.
+Local check: flock /tmp/elen-lean-1 lake env lean, no axioms.

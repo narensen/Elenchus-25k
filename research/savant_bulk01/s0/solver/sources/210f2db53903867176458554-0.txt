@@ -1,0 +1,7 @@
+ID 210f2db53903867176458554-0
+Source Submodule.add_mem_sup
+Path Mathlib/Algebra/Module/Submodule/Lattice.lean:273
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hs : s ∈ S
+Verdict BROKEN
+Verified Lean witness in solver/210f2db53903867176458554-0.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

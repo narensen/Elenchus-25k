@@ -1,0 +1,10 @@
+import Mathlib
+open MeasureTheory
+#check Measure.prod_eq_generateFrom
+#check Measure.prod_eq
+#check tendsto_of_lintegral_tendsto_of_monotone
+#check tendsto_of_lintegral_tendsto_of_monotone_aux
+#check WittVector.RecursionBase.solution_ne_zero
+#check MeasureTheory.integral_norm_le_of_forall_fin_meas_integral_eq
+#check MeasureTheory.lintegral_eNorm_le_of_forall_fin_meas_integral_eq
+#check MeasureTheory.tendsto_integral_filter_of_dominated_convergence

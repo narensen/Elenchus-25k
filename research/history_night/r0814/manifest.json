@@ -1,0 +1,18 @@
+{
+  "50c3ebc71432501f963b0aba": {
+    "path": "FormalConjectures/Arxiv/2602.05192/FirstProof6.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2602.05192/FirstProof6.lean#L59",
+    "name": "epsilon_light_subset_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/frenzymath/Archon-FirstProof-Results/blob/main/FirstProof/FirstProof6/Problem6.lean"
+    ],
+    "id": "50c3ebc71432501f963b0aba",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2602.05192/FirstProof6.lean",
+    "source_sha256": "4c97036a6faf2eaccafd1244c29ee11e9357eb37f9e154b72952a7331f5fd0e4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0814/50c3ebc71432501f963b0aba.json"
+  }
+}

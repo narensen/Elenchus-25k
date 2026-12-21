@@ -1,0 +1,50 @@
+{
+  "96ccb3cdbf75368e6a95f427": {
+    "path": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L78",
+    "name": "solvable_of_cyc_lt",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/das-dey-sharma-conjecture-5-5/blob/7a2600dd6471536cf246ad8d78d756e130d2fe9e/lean/Conjecture55FC.lean#L15-L18"
+    ],
+    "id": "96ccb3cdbf75368e6a95f427",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "source_sha256": "51b1f0ba0bd0237cd4f0c4f493b3f7e2515f3c3a5e10ae7724cc40a600c93d2c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0708/96ccb3cdbf75368e6a95f427.json"
+  },
+  "54346050a199126f626d7d8f": {
+    "path": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L89",
+    "name": "nilpotent_of_cyc_lt",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036"
+    ],
+    "id": "54346050a199126f626d7d8f",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "source_sha256": "51b1f0ba0bd0237cd4f0c4f493b3f7e2515f3c3a5e10ae7724cc40a600c93d2c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0708/54346050a199126f626d7d8f.json"
+  },
+  "730283ddaf9af963fff82e0e": {
+    "path": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L101",
+    "name": "solvable_of_cyc_lt_two_pow_succ",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036"
+    ],
+    "id": "730283ddaf9af963fff82e0e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean",
+    "source_sha256": "51b1f0ba0bd0237cd4f0c4f493b3f7e2515f3c3a5e10ae7724cc40a600c93d2c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0708/730283ddaf9af963fff82e0e.json"
+  }
+}

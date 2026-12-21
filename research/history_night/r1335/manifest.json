@@ -1,0 +1,74 @@
+{
+  "3a1e3dccc4c0f549df30d455": {
+    "path": "FormalConjectures/ErdosProblems/968.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L68",
+    "name": "erdos_968",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/PrimeGaps/RatioCorollary.lean#L30"
+    ],
+    "id": "3a1e3dccc4c0f549df30d455",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/968.lean",
+    "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1335/3a1e3dccc4c0f549df30d455.json"
+  },
+  "d0ddbaf449793dd4c3d97c8f": {
+    "path": "FormalConjectures/ErdosProblems/968.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L78",
+    "name": "erdos_968.variants.sum_abs_diff_isTheta_log_sq",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d0ddbaf449793dd4c3d97c8f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/968.lean",
+    "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1335/d0ddbaf449793dd4c3d97c8f.json"
+  },
+  "cd7cc5b4bf4d42d56c28eb3b": {
+    "path": "FormalConjectures/ErdosProblems/968.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L89",
+    "name": "erdos_968.variants.decreasing_steps_pos_lower_density",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cd7cc5b4bf4d42d56c28eb3b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/968.lean",
+    "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1335/cd7cc5b4bf4d42d56c28eb3b.json"
+  },
+  "49736b6b3480ed57dfb2d68f": {
+    "path": "FormalConjectures/ErdosProblems/968.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L102",
+    "name": "erdos_968.variants.infinite_increasingTriples",
+    "category": "solved",
+    "proof_links": [],
+    "id": "49736b6b3480ed57dfb2d68f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/968.lean",
+    "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1335/49736b6b3480ed57dfb2d68f.json"
+  },
+  "71393a2f632a3b44095bb694": {
+    "path": "FormalConjectures/ErdosProblems/968.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L114",
+    "name": "erdos_968.variants.infinite_decreasingTriples",
+    "category": "solved",
+    "proof_links": [],
+    "id": "71393a2f632a3b44095bb694",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/968.lean",
+    "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1335/71393a2f632a3b44095bb694.json"
+  }
+}

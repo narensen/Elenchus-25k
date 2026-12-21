@@ -1,0 +1,11 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Probability/Distributions/Gaussian/Fernique.lean, Real.lean, Basic.lean; Mathlib/MeasureTheory/Function/L1Space/Integrable.lean; Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean
+Checked declarations/lines:
+- integrable_exp_sq_of_conv_neg, Fernique.lean lines 118-142 (mutated source)
+- gaussianReal and gaussianReal_of_var_ne_zero, Real.lean lines 222-226
+- toReal_gaussianPDF and gaussianPDFReal_def, Real.lean lines 49-55 and 175-177
+- integrable_withDensity_iff, L1Space/Integrable.lean lines 870-878
+- integrable_exp_neg_mul_sq_iff, GaussianIntegral.lean lines 131-133
+- isGaussian_gaussianReal, Basic.lean lines 62-72
+- ContinuousLinearEquiv.neg, Measure.conv (Group/Convolution.lean)
+Notes: Counterexample on E = ULift ℝ uses pushforward of gaussianReal 0 1 under the continuous linear equivalence ℝ ≃L ℝ. Hint holds for C=-1 by dominance of exp(-||x||²) <= 1 and probability measure. For C'=1 integrability would transfer along the equivalence to gaussianReal 0 1, contradict integrable_exp_neg_mul_sq_iff for b=-1/2 after the density computation.

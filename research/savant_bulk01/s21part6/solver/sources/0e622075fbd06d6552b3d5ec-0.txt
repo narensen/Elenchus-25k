@@ -1,0 +1,25 @@
+ID: 0e622075fbd06d6552b3d5ec-0
+Shard: s21part6
+Source: Mathlib/Algebra/Homology/Homotopy.lean:363
+Declaration: Homotopy.nullHomotopicMap_f_of_not_rel_left
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hk₀ : ∀ l : ι, ¬c.Rel k₀ l
+Related declarations inspected:
+- Homotopy.nullHomotopicMap (f i = dNext i hom + prevD i hom).
+- Homotopy.nullHomotopicMap_f (needs r₂₁ and r₁₀), nullHomotopicMap_f_of_not_rel_right.
+- Homotopy.dNext, Homotopy.prevD, Homotopy.dNext_nat, Homotopy.prevD_nat.
+- ComplexShape.down, ComplexShape.down_mk, ChainComplex.of, ChainComplex.of_d.
+Mathematical counterexample: over a chain complex with X n = M for all n, d 0 = 1, d 1 = 0
+(and d n = 0 otherwise), take k₁ = 2, k₀ = 1 and hom 0 1 = 1, hom _ _ = 0. Then
+dNext 1 hom = d 1 0 ≫ hom 0 1 = 1, prevD 1 hom = hom 1 2 ≫ d 2 1 = 0, so
+(nullHomotopicMap hom).f 1 = 1 while hom 1 2 ≫ d 2 1 = 0. Without hk₀ the extra term
+dNext k₀ hom survives.
+Formal attempt: a one-object preadditive category with object type in universe u and
+endomorphism ring ULift.{v} ℤ was constructed and typechecked
+(solver/attempts/0e622075fbd06d6552b3d5ec-0.lean), so the counterexample is available at any
+object/hom universes. The remaining obstacle is index universe: the target quantifies
+{ι : Type u_1} and the concrete index type ℕ lives in Type 0, so the counterexample must be
+transported to ULift.{u_1} ℕ together with its ComplexShape and chain complex; that transport was
+not completed within the item budget. Status: UNSOLVED, no completed certificate.

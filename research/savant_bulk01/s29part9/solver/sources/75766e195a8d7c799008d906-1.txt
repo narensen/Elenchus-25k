@@ -1,0 +1,35 @@
+Source locator
+==============
+ID: 75766e195a8d7c799008d906-1
+Family: 7c63b53c4b5a704c7844889f967b197141842e7f3fad6e9aae95c34bfacf19aa
+Declared source: Mathlib/Analysis/Convex/Basic.lean:498 (Convex_subadditive_le)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Inspected definitions and nearby lemmas
+--------------------------------------
+- Mathlib/Analysis/Convex/Basic.lean:498 theorem Convex_subadditive_le
+  [SMul 𝕜 E] {f : E → 𝕜} (hf1 : ∀ x y, f (x + y) ≤ (f x) + (f y))
+  (hf2 : ∀ ⦃c⦄ x, 0 ≤ c → f (c • x) ≤ c * f x) (B : 𝕜) :
+  Convex 𝕜 { x | f x ≤ B }
+  Proof: convex_iff_segment_subset, then hf1 for additivity and hf2 for
+  scaling each endpoint by the segment coefficients.
+- Mathlib/Analysis/Convex/Basic.lean:55 def Convex := ∀ ⦃x⦄, x ∈ s → StarConvex 𝕜 x s
+- Mathlib/Analysis/Convex/Star.lean:71 def StarConvex:
+  ∀ ⦃y⦄, y ∈ s → ∀ ⦃a b : 𝕜⦄, 0 ≤ a → 0 ≤ b → a + b = 1 → a • x + b • y ∈ s
+- Mathlib/Algebra/Order/Floor/Ring.lean:432 Int.fract_add_le :
+  fract (a + b) ≤ fract a + fract b
+- Mathlib/Algebra/Order/Floor/Ring.lean:441 Int.fract_nonneg, :448 fract_lt_one
+- Mathlib/Algebra/Order/Ring/InjSurj.lean:25 Function.Injective.isOrderedRing
+  (pullback of IsOrderedRing along an injective map)
+- Mathlib/Order/ULift.lean:31 ULift.down_le : down a ≤ down b ↔ a ≤ b
+
+Counterexample used
+-------------------
+𝕜 = ULift.{u_1} ℝ, E = ULift.{u_2} ℝ (universe polymorphism preserved),
+f x = ULift.up (Int.fract (2 * x.down)).
+- hf1 holds: fract (2(x+y)) = fract (2x + 2y) ≤ fract (2x) + fract (2y).
+- Conclusion fails at B = 1/2: f(1/4) = 1/2, f(1/2) = 0, but the midpoint
+  (1/2)•(1/4) + (1/2)•(1/2) = 3/8 has f(3/8) = fract(3/4) = 3/4 > 1/2.
+- Deleted premise fails: (1/2)•(1/2) = 1/4 and f(1/4) = 1/2 > 0 = (1/2) * f(1/2).
+- IsOrderedRing (ULift ℝ) is the pullback along ULift.down.
+Verdict: BROKEN. No source locator beyond Mathlib needed.

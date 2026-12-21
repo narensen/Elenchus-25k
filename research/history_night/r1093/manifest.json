@@ -1,0 +1,30 @@
+{
+  "1d8a199a374786502781127d": {
+    "path": "FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L68",
+    "name": "problem_11.parts.ii",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1d8a199a374786502781127d",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean",
+    "source_sha256": "a5032cbe615b438397f4ef589966fe20bc3cd0edb644f9e8a45931d4ab86be50",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1093/1d8a199a374786502781127d.json"
+  },
+  "77790c65292937a2709c8584": {
+    "path": "FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean#L104",
+    "name": "problem_11.variants.double_recurrence",
+    "category": "solved",
+    "proof_links": [],
+    "id": "77790c65292937a2709c8584",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/1103.3808/MultipleErgodicAverages.lean",
+    "source_sha256": "a5032cbe615b438397f4ef589966fe20bc3cd0edb644f9e8a45931d4ab86be50",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1093/77790c65292937a2709c8584.json"
+  }
+}

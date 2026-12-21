@@ -1,0 +1,13 @@
+id: b192aaf8867b28cea0372f82-mp
+source id: b192aaf8867b28cea0372f82
+Mathlib path: Mathlib/LinearAlgebra/AffineSpace/Slope.lean line 171 declaration slope_neg_iff_of_le
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain leanprover/lean4:v4.37.1
+installed file: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/LinearAlgebra/AffineSpace/Slope.lean
+installed signature: lemma slope_neg_iff_of_le (hxy : x ≤ y) : slope f x y < 0 ↔ f y < f x
+mutation: iff_direction mp drop=
+direction: mp of slope f x y < 0 ↔ f y < f x (iff_direction)
+strategy: independent direct proof from slope_def_module. First show x ≠ y (else slope = 0),
+then x < y, so 0 < y - x and 0 < (y-x)⁻¹. PosSMulMono multiplies slope ≤ 0 by y - x >= 0,
+and (y-x) • (y-x)⁻¹ = 1 gives f y - f x <= 0 via sub_nonpos. Strictness: f y = f x would give
+slope = 0. Do not invoke slope_neg_iff_of_le, slope_pos_iff_of_le or slope_nonneg_iff_of_le.

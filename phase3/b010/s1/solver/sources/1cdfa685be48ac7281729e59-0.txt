@@ -1,0 +1,9 @@
+Source: Mathlib/LinearAlgebra/AffineSpace/Combination.lean:645 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Finset.affineCombinationLineMapWeights_apply_of_ne
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem affineCombinationLineMapWeights_apply_of_ne [DecidableEq ι] {i j t : ι} (hi : t ≠ i) (hj : t ≠ j) (c : k) : affineCombinationLineMapWeights i j c t = 0
+Deletion: hi, the hypothesis t ≠ i
+Definitions inspected: Finset.affineCombinationLineMapWeights (Combination.lean:629, c • weightedVSubVSubWeights k j i + Pi.single i 1), weightedVSubVSubWeights, Pi.single, and the companion lemmas affineCombinationLineMapWeights_apply_left (weight at i equals 1 - c when i ≠ j), affineCombinationLineMapWeights_apply_right (weight at j equals c), affineCombinationLineMapWeights_self, sum_affineCombinationLineMapWeights
+Witness: k = ULift ℚ, ι = ULift Bool, i = t = ULift.up false, j = ULift.up true, c = 0
+Checks: i ≠ j holds; the left formula gives weight at t = i equal to 1 - 0 = 1 ≠ 0. The dropped premise is violated because t = i. The retained premise t ≠ j holds.
+Dependencies: the refutation uses affineCombinationLineMapWeights_apply_left, which does not depend on the mutated theorem. #print axioms claim and joint report only propext, Classical.choice, Quot.sound.

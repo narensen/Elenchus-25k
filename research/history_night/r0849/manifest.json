@@ -1,0 +1,16 @@
+{
+  "33b6db448be489570e42ca40": {
+    "path": "FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean",
+    "line": 139,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean#L139",
+    "name": "wedderburn_albert_degree_three_cyclic",
+    "category": "solved",
+    "proof_links": [],
+    "id": "33b6db448be489570e42ca40",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean",
+    "source_sha256": "016138a00ae2f5cf5de50d0afc1c76a825996490f9edcd3ea32f9e66d6b35aef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0849/33b6db448be489570e42ca40.json"
+  }
+}

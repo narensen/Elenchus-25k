@@ -1,0 +1,11 @@
+id: ab68e13d3cc3280dd3f3269f-0
+declaration: Set.IccExtend_eq_self
+manifest source: Mathlib/Order/Interval/Set/ProjIcc.lean:239 @ revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed source: Mathlib/Order/Interval/Set/ProjIcc.lean:242 @ revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+installed path: /home/naren/ElenchusPilot/.lake/packages/mathlib/Mathlib/Order/Interval/Set/ProjIcc.lean
+signature: theorem IccExtend_eq_self (f : α → β) (ha : ∀ x < a, f x = f a) (hb : ∀ x, b < x → f x = f b) : IccExtend h (f ∘ (↑)) = f
+dropped premise: ha : ∀ x < a, f x = f a
+definitions checked: Set.IccExtend (line 165: f ∘ projIcc a b h); Set.IccExtend_of_le_left (line 195); Set.IccExtend_of_right_le (line 199); projIcc clamps to [a, b]
+toolchain: leanprover/lean4:v4.37.1
+lean check: flock /tmp/elen-lean-2 lake env lean (run in ~/ElenchusPilot)
+disposition: BROKEN. Counterexample α = ULift ℕ, β = ULift Bool, a = b = 1, f x = if x = 0 then false else true: hb holds, IccExtend h (f ∘ ↑) 0 = f 1 = true ≠ false = f 0, and ha fails at 0 < 1. Local replay_mathlib and prompt_replay both pass.

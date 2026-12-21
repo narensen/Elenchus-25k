@@ -1,0 +1,19 @@
+ID: c9c30317fbb2d34e46e7bb51-2
+Source: Mathlib/MeasureTheory/Integral/PeakFunction.lean:395 (tendsto_integral_comp_smul_smul_of_integrable)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: h : Tendsto (fun x => ||x|| ^ finrank R F * phi x) (cobounded F) (nhds 0)
+Inspected definitions:
+  - tendsto_integral_peak_smul_of_integrable_of_tendsto (PeakFunction.lean:225)
+  - Module.finrank, Bornology.cobounded, hasBasis_cobounded_compl_closedBall
+  - IsAddHaarMeasure (translation invariance only)
+Genuine Lean attempt (~/tmp scratch id5_attempt.lean, compiled):
+  After the standard reductions (t = closedBall 0 1, x0 = 0, nonnegativity of the kernel, integrability of
+  phi from its integral being 1) the proof reaches the goal
+    TendstoUniformlyOn (fun i x => i ^ finrank R F * phi (i • x)) 0 atTop u^c
+  for an arbitrary neighbourhood u of 0, which is precisely the condition supplied by the deleted
+  hypothesis h (see PeakFunction.lean:406-...). I could not prove it, and believe it is false in general:
+  take phi >= 0 with integral 1 having tall thin spikes at radii U_k, and an integrable g continuous at 0
+  with a 1/sqrt|.|-type singularity at a fixed y != 0. For c = U_k the mass of c^d phi(c .) sits at y,
+  the product with g is integrable with integral of order mass_k * sqrt(U_k / width_k), which is unbounded
+  along U_k -> infinity, so the integral does not converge to g(0).
+No complete Lean counterexample or proof was obtained within budget.

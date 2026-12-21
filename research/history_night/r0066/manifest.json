@@ -1,0 +1,18 @@
+{
+  "7deafd9ac4e3097c5aec8e32": {
+    "path": "FormalConjectures/Paper/Rupert.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/Rupert.lean#L114",
+    "name": "is_every_convex_polyhedron_rupert",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/jcreedcmu/Noperthedron/blob/1ee88118097acc9db768b44b3c6ea9f60a4e4b67/KernelCaseAnalysis/ProofOfMainTheorem.lean#L21"
+    ],
+    "id": "7deafd9ac4e3097c5aec8e32",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/Rupert.lean",
+    "source_sha256": "13d04dc893815444c6a8cbcdc8d0a87697d0ea4b1bfb4a9fe283f021ea55c08f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0066/7deafd9ac4e3097c5aec8e32.json"
+  }
+}

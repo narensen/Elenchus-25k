@@ -1,0 +1,25 @@
+ID 6ca896cca7fbf824807c3eaf-0
+Source: Mathlib/Analysis/Normed/Field/Lemmas.lean line 68 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+Declaration: Filter.tendsto_mul_left_cobounded
+  theorem tendsto_mul_left_cobounded {a : α} (ha : a ≠ 0) :
+      Tendsto (a * ·) (cobounded α) (cobounded α)
+Dropped hypothesis: ha : a ≠ 0
+
+Locators inspected in installed Mathlib:
+- Mathlib/Analysis/Normed/Field/Lemmas.lean: Filter.map_mul_left_cobounded (map (a * ·) (cobounded α) = cobounded α
+  for a ≠ 0, via DilationEquiv.mulLeft and DilationEquiv.map_cobounded), and
+  Filter.tendsto_mul_left_cobounded = (map_mul_left_cobounded ha).le.
+- Mathlib/Analysis/Normed/Group/Bounded.lean: comap_norm_atTop' (comap norm atTop = cobounded E),
+  Filter.hasBasis_cobounded_norm (basis {x | i ≤ ‖x‖} of cobounded E for a seminormed additive group).
+- Mathlib/Analysis/Normed/Field/Basic.lean: class NormedDivisionRing extends Norm, DivisionRing, MetricSpace;
+  NormedDivisionRing.induced builds the structure from an injective (non-unital) ring hom.
+- Mathlib/Algebra/Ring/ULift.lean: ULift.ringEquiv : ULift R ≃+* R.
+- Mathlib/Analysis/Normed/Ring/Basic.lean: ULift.normedRing, ULift.normOneClass, ULift.norm_def.
+
+Verdict reasoning: for a = 0 the map x ↦ 0 * x is constant 0. A constant map tends to cobounded only
+when pure 0 ≤ cobounded, i.e. every cobounded set contains 0. But cobounded contains {x | 0 < ‖x‖}
+(from the basis at i = 1), and ‖0‖ = 0, a contradiction. Hence the mutation is false (BROKEN).
+The counterexample is stated at universe u_1 via ULift.{u_1} ℝ with the induced normed division ring
+structure, so no universe is specialized. The dropped hypothesis a ≠ 0 is exactly what rules out the
+constant map: for nonzero a multiplication is a dilation equivalence preserving cobounded.

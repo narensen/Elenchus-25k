@@ -1,0 +1,1 @@
+{"id": "3a101e7c55a2e07288da4479-0", "verdict": "UNSOLVED", "reason": "A negative divisor at one point makes the truncated counting function negative for r > 1, but constructing the locallyFinsupp witness and evaluating logCounting needs API work beyond the item budget."}

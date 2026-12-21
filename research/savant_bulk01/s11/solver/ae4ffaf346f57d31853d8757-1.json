@@ -1,0 +1,1 @@
+{"id": "ae4ffaf346f57d31853d8757-1", "verdict": "UNSOLVED", "reason": "The matrix [[1,-1],[-1,1]] over a linearly ordered ring has strictly negative off-diagonal entries and determinant zero, but the target is universe-polymorphic in S and n, and lifting the witness through ULift while keeping the determinant computation manageable was not completed within budget."}

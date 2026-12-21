@@ -1,0 +1,17 @@
+Source: Mathlib/Analysis/Normed/Order/UpperLower.lean:140
+Declaration: dist_le_dist_of_le
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma dist_le_dist_of_le {a₁ a₂ b₁ b₂ : α} (ha : a₂ ≤ a₁) (h₁ : a₁ ≤ b₁) (hb : b₁ ≤ b₂) :
+    dist a₁ b₁ ≤ dist a₂ b₂
+  with variables {α : Type u_1} [NormedAddCommGroup α] [Lattice α] [IsOrderedAddMonoid α] [HasSolidNorm α]
+Dropped hypothesis: hb : b₁ ≤ b₂
+Installed declaration (same revision, verified in ~/ElenchusPilot):
+  dist_le_dist_of_le {α : Type u_1} [NormedAddCommGroup α] [Lattice α] [IsOrderedAddMonoid α]
+    [HasSolidNorm α] {a₁ a₂ b₁ b₂ : α} (ha : a₂ ≤ a₁) (h₁ : a₁ ≤ b₁) (hb : b₁ ≤ b₂) :
+    dist a₁ b₁ ≤ dist a₂ b₂
+Counterexample: α = ULift.{u} ℝ, a₁ = ULift.up 0, a₂ = ULift.up 0, b₁ = ULift.up 10, b₂ = ULift.up 0.
+  Then ha : 0 ≤ 0 and h₁ : 0 ≤ 10 hold, but dist a₁ b₁ = 10 > 0 = dist a₂ b₂, and b₁ ≤ b₂ fails.
+Instances needed on ULift.{u} ℝ: NormedAddCommGroup (ULift.normedAddCommGroup) and Lattice (ULift.instLattice)
+  exist; IsOrderedAddMonoid and HasSolidNorm were constructed by transfer through ULift.down.
+Facts used: ULift.dist_eq, ULift.le (down-level order).
+Dependency audit: ULift.dist_eq and the ULift order instances do not reference dist_le_dist_of_le.

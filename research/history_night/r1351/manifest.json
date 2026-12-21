@@ -1,0 +1,44 @@
+{
+  "07b786da75c21aa05a0026f5": {
+    "path": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/HallRatioConjecture.lean#L59",
+    "name": "hall_ratio_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "07b786da75c21aa05a0026f5",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "source_sha256": "c7befd84fab2ef3c28eefebdf25f3f316cc1ba0df584293ddb7fcc4247cbb138",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1351/07b786da75c21aa05a0026f5.json"
+  },
+  "924a45f0cd89984bc62cb6f1": {
+    "path": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "line": 118,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/HallRatioConjecture.lean#L118",
+    "name": "hall_ratio_conjecture.variants.hallRatio_le_fractionalChromaticNumber",
+    "category": "solved",
+    "proof_links": [],
+    "id": "924a45f0cd89984bc62cb6f1",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "source_sha256": "c7befd84fab2ef3c28eefebdf25f3f316cc1ba0df584293ddb7fcc4247cbb138",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1351/924a45f0cd89984bc62cb6f1.json"
+  },
+  "4de3e5a8151cb8d03be3b92d": {
+    "path": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "line": 135,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/HallRatioConjecture.lean#L135",
+    "name": "hall_ratio_conjecture.variants.unbounded",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4de3e5a8151cb8d03be3b92d",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/HallRatioConjecture.lean",
+    "source_sha256": "c7befd84fab2ef3c28eefebdf25f3f316cc1ba0df584293ddb7fcc4247cbb138",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1351/4de3e5a8151cb8d03be3b92d.json"
+  }
+}

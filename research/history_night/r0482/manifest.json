@@ -1,0 +1,32 @@
+{
+  "81092f042fc9da80dc9548cd": {
+    "path": "FormalConjectures/ErdosProblems/848.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/848.lean#L65",
+    "name": "erdos_848",
+    "category": "solved",
+    "proof_links": [],
+    "id": "81092f042fc9da80dc9548cd",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/848.lean",
+    "source_sha256": "922721c06b3dbb7df63d48f12ba6d01b9e7aca0dc1981f85bbdda32b8d6a68b3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0482/81092f042fc9da80dc9548cd.json"
+  },
+  "b742782dff0cdc2c7060e50c": {
+    "path": "FormalConjectures/ErdosProblems/848.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/848.lean#L79",
+    "name": "erdos_848.variants.asymptotic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/The-Obstacle-Is-The-Way/erdos-banger/blob/1cc2ac8e9d70516e979733c6ea5c4d2eb652d1f5/formal/lean/Erdos/848.lean"
+    ],
+    "id": "b742782dff0cdc2c7060e50c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/848.lean",
+    "source_sha256": "922721c06b3dbb7df63d48f12ba6d01b9e7aca0dc1981f85bbdda32b8d6a68b3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0482/b742782dff0cdc2c7060e50c.json"
+  }
+}

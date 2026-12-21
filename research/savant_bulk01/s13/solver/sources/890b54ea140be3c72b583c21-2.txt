@@ -1,0 +1,27 @@
+ID: 890b54ea140be3c72b583c21-2
+Source: Mathlib/NumberTheory/SumFourSquares.lean:58 (manifest line 55)
+Declaration: Int.lt_of_sum_four_squares_eq_mul
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem lt_of_sum_four_squares_eq_mul {a b c d k m : ℕ}
+    (h : a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2 = k * m)
+    (ha : 2 * a < m) (hb : 2 * b < m) (hc : 2 * c < m) (hd : 2 * d < m) : k < m
+
+Dropped premise: hb : 2 * b < m
+
+Locators consulted:
+- Mathlib/NumberTheory/SumFourSquares.lean:58 (the theorem, proved by nlinarith)
+- The four bounds imply each square is < m^2 / 4, so the total is < m^2.
+
+Counterexample:
+a = c = d = 0, b = 100, k = 10000, m = 1.
+- a^2 + b^2 + c^2 + d^2 = 10000 = 10000 * 1 = k * m.
+- 2a = 0 < 1, 2c = 0 < 1, 2d = 0 < 1.
+- k = 10000 is not < 1 = m.
+- The deleted premise fails: 2 * 100 = 200 is not < 1.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,23 @@
+Source locator for 701c7401969ec30395967388-0
+
+Origin: Mathlib/Data/Set/Constructions.lean line 62,
+  declaration FiniteInter.finiteInterClosure_induction
+  (lemma finiteInterClosure_induction in namespace FiniteInter)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local checkout: ~/ElenchusPilot/.lake/packages/mathlib
+
+Relevant supporting definitions (same pinned checkout):
+- Mathlib/Data/Set/Constructions.lean lines 40-58:
+  private inductive MemFiniteInterClosure, def finiteInterClosure,
+  lemma subset_finiteInterClosure, theorem finiteInterClosure_finiteInter : FiniteInter ...
+- Set.empty_ne_univ (Mathlib/Data/Set/Basic.lean:569)
+
+Mutation: "basic" and its type
+  ∀ (s) (hs : s ∈ S), motive s (subset_finiteInterClosure S hs)
+deleted. Retained: motive Set.univ univ_mem and the binary-intersection step.
+Counterexample: α = PUnit, S = {∅}, motive s _ := (s = Set.univ).
+Local check: solver/work/701c7401969ec30395967388-0.lean elaborates; #print axioms
+claim / joint report only propext, Classical.choice, Quot.sound.
+Note: the raw manifest target contains pretty-printer placeholders ⋯; the explicit
+target fills them with the canonical proof terms.

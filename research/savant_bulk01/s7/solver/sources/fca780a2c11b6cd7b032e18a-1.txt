@@ -1,0 +1,6 @@
+ID: fca780a2c11b6cd7b032e18a-1
+Declaration: HomologicalComplex.pathObject.isZero_X
+Source: Mathlib/Algebra/Homology/HomotopyFiber.lean:86 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h₂ : ∀ (j : α), c.Rel j i → IsZero (K.X j)
+Verdict: UNSOLVED
+Reason: Mutation drops h₂ : ∀ j, c.Rel j i → IsZero (K.X j) from pathObject.isZero_X. The path object at i is built from the neighbours, so a nonzero neighbour can make it nonzero, but a homological-complex counterexample with all the biproduct structure was not constructed within budget.

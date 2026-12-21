@@ -1,0 +1,1 @@
+{"id": "de8936e20d4419397b52f760-0", "verdict": "UNSOLVED", "reason": "Without A ≤ B the statement fails: A = ⊤ and B = ⊥ in a nontrivial bounded lattice satisfy B ≠ ⊤ but ⊤ ≠ ⊥. The target is in ValuationSubring K, where exhibiting a proper nonzero valuation subring and the Krull dimension instance for ⊤ was not completed within budget."}

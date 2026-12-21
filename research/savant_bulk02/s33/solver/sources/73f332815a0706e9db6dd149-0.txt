@@ -1,0 +1,14 @@
+ID: 73f332815a0706e9db6dd149-0
+Source: Mathlib/Probability/Distributions/Poisson/Basic.lean:105 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Name: ProbabilityTheory.integral_poissonMeasure'
+Signature: lemma integral_poissonMeasure' [CompleteSpace E] {r : ℝ≥0} {f : ℕ → E}
+    (hf : Integrable f Po(r)) : ∫ n, f n ∂Po(r) = ∑' n, (exp (-r) * r ^ n / (n)!) • f n
+Mutation: premise deletion of hf : Integrable f Po(r)
+Inspected: poissonMeasure as a weighted sum of diracs (Basic.lean:43); integrable_poissonMeasure_iff
+(Basic.lean:78) equates integrability with summability of the norm series; hasSum_integral_poissonMeasure
+and integral_poissonMeasure' (Basic.lean:90,108); integral_poissonMeasure (Basic.lean:128) proves the
+finite-dimensional case without integrability; integral_undef (non-integrable functions integrate to 0)
+and tsum_eq_zero_of_not_summable.
+Disposition: UNSOLVED. Finite-dimensional E is true by Mathlib integral_poissonMeasure; general E would
+need an infinite-dimensional witness of an unconditionally but not absolutely summable weighted series
+(e.g. e_n/n in a Hilbert space) to refute, or a general argument to prove. No completed result in budget.

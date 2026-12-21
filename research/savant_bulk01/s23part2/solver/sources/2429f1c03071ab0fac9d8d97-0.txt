@@ -1,0 +1,17 @@
+ID 2429f1c03071ab0fac9d8d97-0
+Source add'_eq
+Path Mathlib/CategoryTheory/Localization/CalculusOfFractions/Preadditive.lean line 123 (installed checkout)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hφ₁ : f₁ = φ.fst.map L (inverts L W).
+Inspected Localization.Preadditive.add' (line 113: defined from `exists_leftFraction₂ L W f₁ f₂`),
+  add'_zero (line 150: add' W f (L.map 0) = f), add'_comm, add'_assoc, LeftFraction₂.add.
+Mathematical status: the target is false. Given hφ₂ only, take f₂ = L.map 0 and any
+  φ : W.LeftFraction₂ X Y with φ.snd = 0 (e.g. both fraction components 0 and s = 𝟙).
+  Then hφ₂ holds by LeftFraction.map_ofHom, while the conclusion says
+  add' W f₁ (L.map 0) = φ.add.map L = L.map (0 + 0) = L.map 0. By add'_zero the left side is f₁,
+  so the target would force f₁ = L.map 0 for every f₁ : L.obj X ⟶ L.obj Y. Choosing any
+  nontrivial hom (e.g. f₁ = 𝟙 in a preadditive category with a nonzero object) contradicts it.
+Blocked on: building a preadditive category C at the assigned universes (u_1, v_1), a
+  localization target D at (u_2, v_2), a functor L : C ⥤ D with L.IsLocalization W and
+  W.HasLeftCalculusOfFractions for W = isomorphisms C (no Mathlib instance exists for the
+  isomorphisms calculus at arbitrary universes). Not completed within the item budget.

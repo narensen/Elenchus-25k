@@ -1,0 +1,29 @@
+ID: ecd47117f32fd761825b81a3-0
+Source: AddSubgroup.finrank_eq_of_isFiniteRelIndex
+File: Mathlib/GroupTheory/IndexNSmul.lean, line 89 (installed);
+      manifest records source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 at line 86.
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4,
+toolchain leanprover/lean4:v4.37.1)
+Local name: AddSubgroup.finrank_eq_of_isFiniteRelIndex
+
+Relevant definitions inspected in the installed snapshot:
+- AddSubgroup.IsFiniteRelIndex (Mathlib/GroupTheory/Index.lean:684): class with field
+  `relIndex H K ≠ 0`.
+- AddSubgroup.relIndex_bot_right (Index.lean, additive version of :283): `H.relIndex ⊥ = 1`.
+- Module.finrank_top / Module.finrank_bot (Mathlib/LinearAlgebra/Dimension/Finrank.lean:142,
+  Mathlib/LinearAlgebra/Dimension/Finite.lean:392): ranks of the top and bottom submodules.
+- finrank_ulift (Mathlib/LinearAlgebra/Dimension/Constructions.lean:120) and
+  Module.finrank_self: `finrank ℤ (ULift ℤ) = 1`.
+- AddSubgroup.toIntSubmodule: AddSubgroup M ≃o Submodule ℤ M.
+
+Verdict: BROKEN (premise deletion of `h : A ≤ B`).
+Counterexample at an arbitrary universe u_1: M = ULift.{u_1} ℤ, A = ⊤, B = ⊥.
+Then B is finitely generated and torsion-free as a ℤ-module (it is the zero module),
+and A.IsFiniteRelIndex B holds because relIndex ⊤ ⊥ = 1. But
+finrank ℤ ↥A = finrank ℤ (ULift ℤ) = 1 while finrank ℤ ↥B = 0, so the conclusion fails.
+The deleted premise fails too: ⊤ ≤ ⊥ would force the nontrivial group ULift ℤ to be
+trivial (the element ULift.up 1 would be 0).
+
+Local check: claim is the negation of the kept-premise target; joint exhibits the same
+witness data with `¬ (A ≤ B) ∧ finrank ℤ ↥A ≠ finrank ℤ ↥B`.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

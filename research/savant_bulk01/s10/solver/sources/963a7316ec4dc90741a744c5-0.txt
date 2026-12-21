@@ -1,0 +1,8 @@
+ID: 963a7316ec4dc90741a744c5-0
+Source: Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean:350
+Decl: setIntegral_withDensity_eq_setIntegral_toReal_smul₀'
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hf : AEMeasurable f (μ.restrict s) (premise deletion)
+Target fragment: [SFinite μ] {f : X → ℝ≥0∞} (s : Set X) (hf_top : ∀ᵐ x ∂μ.restrict s, f x < ∞) (g : X → E) : ∫ x in s, g x ∂μ.withDensity f = ∫ x in s, (f x).toReal • g x ∂μ
+Verdict: UNSOLVED
+Reason: Without a.e. measurability of the density the equality of integrals can fail, but constructing a non-aemeasurable density witness on the rigid measure-space universes exceeds the item budget.

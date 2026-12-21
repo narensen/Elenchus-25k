@@ -1,0 +1,23 @@
+Source notes for 6987ca4c0aa3e7bf2bcf5b4e-2 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: Associates.count_le_count_of_le
+  Mathlib/RingTheory/UniqueFactorizationDomain/FactorSet.lean:319
+  binders: {α : Type u_1} [CommMonoidWithZero α] [UniqueFactorizationMonoid α]
+    [DecidableEq (Associates α)] [∀ p : Associates α, Decidable (Irreducible p)]
+    {a b p : Associates α} (hb : b ≠ 0) (hp : Irreducible p) (h : a ≤ b)
+  conclusion: p.count a.factors ≤ p.count b.factors
+  proof: count_le_count_of_factors_le hb hp (factors_mono h), i.e. a ≤ b gives
+    a.factors ≤ b.factors and Multiset.count is monotone for multiset inclusion.
+
+Definitions inspected:
+- Associates.factors : Associates α → FactorSet α (WithTop of Multiset of irreducible associates)
+- Associates.count p s = if Irreducible p then multiset count else 0 (FactorSet.lean:121)
+- count_mul (FactorSet.lean:509): count p (a*b).factors = count p a.factors + count p b.factors
+- count_self (FactorSet.lean:499): count p p.factors = 1
+- factors_le (FactorSet.lean:288): a.factors ≤ b.factors ↔ a ≤ b
+
+Counterexample: α = ULift.{u_1} ℕ, p = Associates.mk (ULift.up 2) (irreducible via
+MulEquiv.ulift.irreducible_iff), b = p, a = p*p. count p a.factors = 1+1 = 2,
+count p b.factors = 1, and a ≤ b fails since it would imply 2 ≤ 1 by count_le_count_of_le.
+Verdict: BROKEN.

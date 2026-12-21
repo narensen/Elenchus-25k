@@ -1,0 +1,48 @@
+{
+  "d955bf7f94d1335d9e4713c3": {
+    "path": "FormalConjectures/ErdosProblems/392.lean",
+    "line": 45,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/392.lean#L45",
+    "name": "erdos_392",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/d82a35ecc798ada27f82a88b559f25b753f63a73/PrimeNumberTheoremAnd/IEANTN/Erdos392.lean"
+    ],
+    "id": "d955bf7f94d1335d9e4713c3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/392.lean",
+    "source_sha256": "a1223b681f51601fcc87fadd9d6c668a2c727b50dadb303fbc4ab436c9ba4aeb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0590/d955bf7f94d1335d9e4713c3.json"
+  },
+  "67c9d87693a635575ac175d5": {
+    "path": "FormalConjectures/ErdosProblems/392.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/392.lean#L59",
+    "name": "erdos_392.variants.lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "67c9d87693a635575ac175d5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/392.lean",
+    "source_sha256": "a1223b681f51601fcc87fadd9d6c668a2c727b50dadb303fbc4ab436c9ba4aeb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0590/67c9d87693a635575ac175d5.json"
+  },
+  "c47a2ed5a0943cdd40a5b715": {
+    "path": "FormalConjectures/ErdosProblems/392.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/392.lean#L73",
+    "name": "erdos_392.variants.implication",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos392_erdos_392_variants_implication.lean#L177"
+    ],
+    "id": "c47a2ed5a0943cdd40a5b715",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/392.lean",
+    "source_sha256": "a1223b681f51601fcc87fadd9d6c668a2c727b50dadb303fbc4ab436c9ba4aeb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0590/c47a2ed5a0943cdd40a5b715.json"
+  }
+}

@@ -1,0 +1,7 @@
+ID a99cb192e6e3cbc355a39ce5-1
+Source AbsolutelyContinuousOnInterval.mul
+Path Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean:308
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hg : AbsolutelyContinuousOnInterval g a b
+Verdict UNSOLVED
+Reason Deleting hg : AbsolutelyContinuousOnInterval g a b from AbsolutelyContinuousOnInterval.mul. With f = 1 (absolutely continuous) and g a non-absolutely-continuous function such as an indicator of a fat Cantor set, the product g is not absolutely continuous. Proving non-absolute-continuity on an interval was not completed in budget.

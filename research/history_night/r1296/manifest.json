@@ -1,0 +1,108 @@
+{
+  "1e8cc8376b42e5c78ceabda6": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 83,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L83",
+    "name": "lonely_runner_conjecture.variants.tao_2017",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000047"
+    ],
+    "id": "1e8cc8376b42e5c78ceabda6",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/1e8cc8376b42e5c78ceabda6.json"
+  },
+  "5fcedc19c708dede020abc98": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L102",
+    "name": "lonely_runner_conjecture.variants.up_to_five_runners",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000046"
+    ],
+    "id": "5fcedc19c708dede020abc98",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/5fcedc19c708dede020abc98.json"
+  },
+  "82de634a239fb3c4278c8b06": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L119",
+    "name": "lonely_runner_conjecture.variants.up_to_eighteen_runners",
+    "category": "solved",
+    "proof_links": [],
+    "id": "82de634a239fb3c4278c8b06",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/82de634a239fb3c4278c8b06.json"
+  },
+  "e433dfdcdeb4c499014220d2": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L131",
+    "name": "lonely_runner_conjecture.variants.prime_reflection",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000046"
+    ],
+    "id": "e433dfdcdeb4c499014220d2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/e433dfdcdeb4c499014220d2.json"
+  },
+  "c8d7ab440e188460fdcbe845": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 144,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L144",
+    "name": "lonely_runner_conjecture.variants.bounded_one_point_nine",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c8d7ab440e188460fdcbe845",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/c8d7ab440e188460fdcbe845.json"
+  },
+  "9997cdfab99f502e5fe6a019": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L157",
+    "name": "lonely_runner_conjecture.variants.zhang_question_8_4",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000046"
+    ],
+    "id": "9997cdfab99f502e5fe6a019",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/9997cdfab99f502e5fe6a019.json"
+  },
+  "32acd12395f757af376aa679": {
+    "path": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L170",
+    "name": "lonely_runner_conjecture.variants.two_entry_modifications",
+    "category": "solved",
+    "proof_links": [],
+    "id": "32acd12395f757af376aa679",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean",
+    "source_sha256": "42fa987a54ef41d684320fbc0babac6420d710241831617c2acb888c5fc16488",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1296/32acd12395f757af376aa679.json"
+  }
+}

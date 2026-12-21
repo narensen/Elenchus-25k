@@ -1,0 +1,11 @@
+Source locators for 3e8c9818fb7e73e0c9e92b46-1
+==============================================
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1
+- Mathlib/LinearAlgebra/Matrix/SemiringInverse.lean:328  theorem isAddUnit_mul {A : Matrix m n R} {B : Matrix n m R} {d : m → R} (hAB : A * B = diagonal d) (i j : m) (k : n) (hij : i ≠ j) : IsAddUnit (A i k * B k j)  (mutated declaration)
+- Mathlib/LinearAlgebra/Matrix/SemiringInverse.lean:331  proof: revert k; rw [← IsAddUnit.sum_univ_iff, ← Matrix.mul_apply, hAB, diagonal_apply_ne _ hij]; exact isAddUnit_zero
+- Mathlib/Algebra/Group/Units/Defs.lean:76  structure AddUnits with fields val, neg, val_neg, neg_val
+- Mathlib/Algebra/Group/Units/Basic.lean  IsAddUnit, IsAddUnit.sum_univ_iff
+- Mathlib/Algebra/Matrix/Defs.lean  Matrix.mul_apply, Matrix.diagonal
+Counterexample: m = n = ULift PUnit, R = ULift Nat, A = B = (2), d = 4. Then A*B = diagonal d,
+but at i = j the entry is 4, not an additive unit of Nat (4 + b = 0 has no solution).
+Dropped premise i ≠ j fails at i = j.

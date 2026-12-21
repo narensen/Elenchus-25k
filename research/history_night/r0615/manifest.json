@@ -1,0 +1,72 @@
+{
+  "aff2ccad65de3a552b6f097f": {
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L146",
+    "name": "transcendental_eulerMascheroniConstant_or_gompertzConstant",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aff2ccad65de3a552b6f097f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0615/aff2ccad65de3a552b6f097f.json"
+  },
+  "1d03eb43a0bb22a592305959": {
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L170",
+    "name": "transcendental_gamma_one_div_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1d03eb43a0bb22a592305959",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0615/1d03eb43a0bb22a592305959.json"
+  },
+  "12507f2d41473a5590f5a1df": {
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "line": 179,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L179",
+    "name": "transcendental_gamma_one_div_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "12507f2d41473a5590f5a1df",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0615/12507f2d41473a5590f5a1df.json"
+  },
+  "35d8356c90addc8ef0035935": {
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "line": 188,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L188",
+    "name": "transcendental_gamma_one_div_four",
+    "category": "solved",
+    "proof_links": [],
+    "id": "35d8356c90addc8ef0035935",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0615/35d8356c90addc8ef0035935.json"
+  },
+  "bd16c16e0d6d38dbb4b59217": {
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "line": 197,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Transcendental.lean#L197",
+    "name": "transcendental_gamma_one_div_six",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bd16c16e0d6d38dbb4b59217",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "source_sha256": "fe5323e3da9f79fb3950535bd66b5f23fbab410a266eac99d98af76f7c8751bf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0615/bd16c16e0d6d38dbb4b59217.json"
+  }
+}

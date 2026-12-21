@@ -1,0 +1,8 @@
+ID: a7a4abade2dc0a2065874b90-0
+Source: Mathlib/RingTheory/MvPolynomial/Ideal.lean:223
+Decl: MonomialOrder.sPolynomial_mem_ideal
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hp : p ∈ I (premise deletion)
+Target fragment: {R : Type*} [CommRing R] {I : Ideal <| MvPolynomial σ R} {p q : MvPolynomial σ R} (hq : q ∈ I) : m.sPolynomial p q ∈ I
+Verdict: UNSOLVED
+Reason: With I = (X), p = Y, q = X the S-polynomial is Y - X, which is not in I, while q is. The monomial-order API and the non-membership proof exceed the item budget.

@@ -1,0 +1,34 @@
+{
+  "74758d69fa39f8f006bf897a": {
+    "path": "FormalConjectures/OpenQuantumProblems/40.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/40.lean#L101",
+    "name": "refined_bmv.parts.upper",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000009&version=1"
+    ],
+    "id": "74758d69fa39f8f006bf897a",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/40.lean",
+    "source_sha256": "c791e5c2f51db5e923ff0a498f31a2f655ec7fd472f54640e9864b2c03a717d7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0961/74758d69fa39f8f006bf897a.json"
+  },
+  "6218f8df6486afed7b4d78e5": {
+    "path": "FormalConjectures/OpenQuantumProblems/40.lean",
+    "line": 127,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/40.lean#L127",
+    "name": "refined_bmv.variants.golden_thompson",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000018&version=1"
+    ],
+    "id": "6218f8df6486afed7b4d78e5",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/40.lean",
+    "source_sha256": "c791e5c2f51db5e923ff0a498f31a2f655ec7fd472f54640e9864b2c03a717d7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0961/6218f8df6486afed7b4d78e5.json"
+  }
+}

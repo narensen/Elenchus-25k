@@ -1,0 +1,16 @@
+ID: cbaa6ff6a501b6ff0ce3f240-1
+Source: Mathlib/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean:113
+Declaration: MeasureTheory.tendsto_integral_filter_of_dominated_convergence
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: h_bound : ∀ᶠ n in l, ∀ᵐ a ∂μ, ‖F n a‖ ≤ bound a (together with bound and bound_integrable)
+Retained: hF_meas; h_lim; [IsFiniteMeasure μ]; [l.IsCountablyGenerated]
+
+Relevant declarations inspected:
+- DominatedConvergence.lean:113 tendsto_integral_filter_of_dominated_convergence
+- DominatedConvergence.lean tendsto_lintegral_filter_of_dominated_convergence (the lintegral form)
+- MeasureTheory/Integral/Bochner/SumMeasure.lean integral_sum_dirac
+- MeasureTheory/Integral/Bochner/Set.lean integral_indicator_const
+- MeasureTheory/Measure/Prod.lean Measure.prod_dirac_dirac
+
+Mathematical note: on a finite measure space a.e. pointwise convergence plus a.e. strong measurability does not control integrals without a uniform dominating integrable bound.  A mass-escaping sequence shows the conclusion can fail.  The formal counterexample uses α = ℕ with μ = Σ 2^{-(n+1)} δ_n, F n = 2^{n+1} on {n} and 0 elsewhere, f = 0.  Each F n is a.e. strongly measurable and F n → 0 pointwise, while ∫ F n = 1 for every n.  This is formalized at universe 0 (G = ℝ); the universe-polymorphic target is refuted at that instance.

@@ -1,0 +1,18 @@
+{
+  "1ba804336ee30c368e4b368e": {
+    "path": "FormalConjectures/OEIS/46969.lean",
+    "line": 137,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/46969.lean#L137",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/epoch-research/LeanOpenProblems-results/blob/f02efd9a8c5fc6a735d2a90c33e24f7278ce0ffc/runs/oeis-full-50usd-ant-j0j0g4uzligm1k41/oeis_a046969_conjecture_2/Submission/Spec.lean#L845"
+    ],
+    "id": "1ba804336ee30c368e4b368e",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/46969.lean",
+    "source_sha256": "0ec066f19fb83f401b9ff7500a9ed177084764763b836c5a1821d7daf9594f77",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0266/1ba804336ee30c368e4b368e.json"
+  }
+}

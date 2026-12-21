@@ -1,0 +1,66 @@
+{
+  "f54f96ecfdcbaf1006877c21": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "line": 49,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L49",
+    "name": "problem_10_53",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000011"
+    ],
+    "id": "f54f96ecfdcbaf1006877c21",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "source_sha256": "13ff6f8b662dcdfd7e5b27c8dd3137a1345737c453778ae1f7a7cea07216bf0c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0201/f54f96ecfdcbaf1006877c21.json"
+  },
+  "468bebf43fa3f2b2863086da": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L61",
+    "name": "problem_10_53.variants.all_bases",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000011"
+    ],
+    "id": "468bebf43fa3f2b2863086da",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "source_sha256": "13ff6f8b662dcdfd7e5b27c8dd3137a1345737c453778ae1f7a7cea07216bf0c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0201/468bebf43fa3f2b2863086da.json"
+  },
+  "45dceb9a78ac14732eb15e72": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L73",
+    "name": "problem_10_53.variants.uncountable",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000011"
+    ],
+    "id": "45dceb9a78ac14732eb15e72",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "source_sha256": "13ff6f8b662dcdfd7e5b27c8dd3137a1345737c453778ae1f7a7cea07216bf0c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0201/45dceb9a78ac14732eb15e72.json"
+  },
+  "07d24a8c05ed21b72e84ac43": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean#L89",
+    "name": "problem_10_53.variants.temur",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000011"
+    ],
+    "id": "07d24a8c05ed21b72e84ac43",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean",
+    "source_sha256": "13ff6f8b662dcdfd7e5b27c8dd3137a1345737c453778ae1f7a7cea07216bf0c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0201/07d24a8c05ed21b72e84ac43.json"
+  }
+}

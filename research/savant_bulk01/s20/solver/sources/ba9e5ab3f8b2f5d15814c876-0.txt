@@ -1,0 +1,3 @@
+source: Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean:251 CStarAlgebra.norm_sub_mul_self_le
+dropped: hx₀; 0 ≤ x
+disposition: UNSOLVED. Counterexample over ℝ (x = -3, y = -3, z = 1, c = 2) needs a CStarAlgebra instance on ULift ℝ at universe u_2; such an instance is not available and building it exceeded budget.

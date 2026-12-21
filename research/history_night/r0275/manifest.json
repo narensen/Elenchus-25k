@@ -1,0 +1,16 @@
+{
+  "2563f772ff0134141b2ae1bb": {
+    "path": "FormalConjectures/OEIS/1146.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/1146.lean#L64",
+    "name": "divisibility_fact",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2563f772ff0134141b2ae1bb",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/1146.lean",
+    "source_sha256": "5b42e2223c47e9e14e0f32eed093cb3d8d32c0aeb6e9117640287d3f60d78d8c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0275/2563f772ff0134141b2ae1bb.json"
+  }
+}

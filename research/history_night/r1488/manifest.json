@@ -1,0 +1,32 @@
+{
+  "7b379a3e0e22479404e35778": {
+    "path": "FormalConjectures/ErdosProblems/509.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/509.lean#L98",
+    "name": "erdos_509.variants.Cartan_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    ],
+    "id": "7b379a3e0e22479404e35778",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/509.lean",
+    "source_sha256": "11231fe3fd2495110e34dd5ee2a1e3ca1571c1ba874ee4f0fede47fee169539e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1488/7b379a3e0e22479404e35778.json"
+  },
+  "264f628a40185261aafdef17": {
+    "path": "FormalConjectures/ErdosProblems/509.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/509.lean#L120",
+    "name": "erdos_509.variants.Pommerenke_connected",
+    "category": "solved",
+    "proof_links": [],
+    "id": "264f628a40185261aafdef17",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/509.lean",
+    "source_sha256": "11231fe3fd2495110e34dd5ee2a1e3ca1571c1ba874ee4f0fede47fee169539e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1488/264f628a40185261aafdef17.json"
+  }
+}

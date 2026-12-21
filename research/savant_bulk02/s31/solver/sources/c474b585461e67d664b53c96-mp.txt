@@ -1,0 +1,13 @@
+ID: c474b585461e67d664b53c96-mp
+Source: Mathlib/RingTheory/Ideal/IdempotentFG.lean (manifest line 36; declaration at line 39)
+Declaration: Ideal.isIdempotentElem_iff_eq_bot_or_top
+Signature: theorem isIdempotentElem_iff_eq_bot_or_top {R : Type*} [CommRing R] [IsDomain R] (I : Ideal R)
+    (h : I.FG) : IsIdempotentElem I ↔ I = ⊥ ∨ I = ⊤
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (verified in ~/ElenchusPilot/lake-manifest.json)
+Mutation: iff_direction, direction mp: IsIdempotentElem I → I = ⊥ ∨ I = ⊤, under h : I.FG.
+Locators inspected in installed source:
+- Mathlib/RingTheory/Ideal/IdempotentFG.lean:22 Ideal.isIdempotentElem_iff_of_fg (upstream, not the source equivalence)
+- Mathlib/RingTheory/Finiteness/Nakayama.lean:85 Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul
+- Mathlib/RingTheory/Ideal/Operations.lean:70 Ideal.smul_eq_mul : I • J = I * J
+- Mathlib/RingTheory/Ideal/Lattice.lean:48 Ideal.eq_top_of_unit_mem
+Provenance: the independent proof uses Nakayama plus the domain property via mul_eq_zero; it never references isIdempotentElem_iff_eq_bot_or_top or isIdempotentElem_iff_of_fg.

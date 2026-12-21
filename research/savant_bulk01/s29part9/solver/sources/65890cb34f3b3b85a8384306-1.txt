@@ -1,0 +1,30 @@
+Source locator
+==============
+ID: 65890cb34f3b3b85a8384306-1
+Family: e89e76bccc90557bd02135b6177a28c58e15b6c7ecad639ce8983cbcd35624b9
+Declared source: Mathlib/Analysis/Oscillation.lean:158 (IsCompact.uniform_oscillation)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Inspected definitions and nearby lemmas
+--------------------------------------
+- Mathlib/Analysis/Oscillation.lean:42 noncomputable def oscillation:
+  oscillation f x = ⨅ S ∈ (𝓝 x).map f, ediam S.
+- Mathlib/Analysis/Oscillation.lean:158 theorem IsCompact.uniform_oscillation
+  {K : Set E} (comp : IsCompact K) {f : E → F} {ε : ENNReal}
+  (hK : ∀ x ∈ K, oscillation f x < ε) :
+  ∃ δ > 0, ∀ x ∈ K, ediam (f '' eball x (ENNReal.ofReal δ)) ≤ ε
+  Proof: converts hK to oscillationWithin univ, then uses
+  IsCompact.uniform_oscillationWithin to extract a finite subcover.
+- Mathlib/Topology/EMetricSpace/Diam.lean:51 edist_le_ediam_of_mem.
+- Mathlib/Topology/EMetricSpace/Defs.lean:69 mem_eball: y ∈ eball x ε ↔ edist y x < ε.
+
+Counterexample used
+-------------------
+E = ULift.{u} ℝ, F = ULift.{v} ℝ (universe polymorphism preserved),
+K = {ULift.up 0} (compact singleton),
+f x = if x = up 0 then up 0 else up 1, ε = 0.
+- Conclusion fails: for every δ > 0, δ/2 is a nonzero point of the ball
+  around 0, so the image contains up 0 and up 1 and has ediameter ≥ 1 > 0 = ε.
+- Deleted premise fails: oscillation f (up 0) = 1, not < 0
+  (the proof only needs 0 ≤ oscillation, which is automatic).
+Verdict: BROKEN. No source locator beyond Mathlib needed.

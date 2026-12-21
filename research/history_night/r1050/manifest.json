@@ -1,0 +1,18 @@
+{
+  "896ce8ba3f39ad859e9acc26": {
+    "path": "FormalConjectures/ErdosProblems/277.lean",
+    "line": 42,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/277.lean#L42",
+    "name": "erdos_277",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/1268917deaaaa0d674f651287027baa26cea9920/src/latest/ErdosProblems/Erdos277.lean#L1294"
+    ],
+    "id": "896ce8ba3f39ad859e9acc26",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/277.lean",
+    "source_sha256": "5ffeb2c6de24591d869f3ee40478297c7583a45c12e61bd8b54e3ed45cb36bd2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1050/896ce8ba3f39ad859e9acc26.json"
+  }
+}

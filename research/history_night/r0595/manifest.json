@@ -1,0 +1,16 @@
+{
+  "ca9ec547a2abb5e06a628d2a": {
+    "path": "FormalConjectures/Arxiv/2507.17780/4.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2507.17780/4.lean#L94",
+    "name": "tx_graffiti_conjecture_4",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ca9ec547a2abb5e06a628d2a",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2507.17780/4.lean",
+    "source_sha256": "d3198215de2599b70043424f49a5f8e2c7a6264f73ae39ee295a25318063239b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0595/ca9ec547a2abb5e06a628d2a.json"
+  }
+}

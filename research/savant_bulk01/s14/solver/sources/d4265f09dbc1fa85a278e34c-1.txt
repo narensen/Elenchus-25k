@@ -1,0 +1,13 @@
+Source: Mathlib/CategoryTheory/Localization/CalculusOfFractions/OfAdjunction.lean:60
+  (local_name hasRightCalculusOfFractions)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma hasRightCalculusOfFractions (adj : F ⊣ G) (W : MorphismProperty C₁)
+    [W.IsMultiplicative] (hW : W.IsInvertedBy G) (hW' : (W.functorCategory _) adj.counit) :
+    W.HasRightCalculusOfFractions
+Mutation: delete hW' (the counit component belongs to W applied to the functor category).
+Attempt: inspected the source. The original proof reduces to the left-calculus version for the
+  opposite adjunction, where hW' is used to fill the `hs` field of every left fraction and the
+  common right factor in the extension axiom. Without hW' no such filler is available and I found
+  neither a proof nor an explicit counterexample of W.HasRightCalculusOfFractions within budget.
+Decision: UNSOLVED. Necessity cannot be inferred from proof use alone.

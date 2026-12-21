@@ -1,0 +1,8 @@
+Source: Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean:147
+Declaration: gelfandRadius_le_of_bound
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: ∀ n, ‖a ^ n‖ ≤ C * r ^ n
+
+Disposition: UNSOLVED. Not solved within the item budget: the a=1, r=0 counterexample needs the gelfandRadius 1 = 1 API which was not assembled in budget.

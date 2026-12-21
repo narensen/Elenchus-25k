@@ -1,0 +1,36 @@
+ID: f0d4d9de51e24d52facc05eb-1
+verdict: BROKEN (premise deletion of hfx)
+source: Mathlib/RingTheory/Norm/Basic.lean:175
+declaration: Algebra.norm_eq_prod_embeddings_gen
+signature: theorem norm_eq_prod_embeddings_gen [Algebra R F] (pb : PowerBasis R S)
+    (hE : ((minpoly R pb.gen).map (algebraMap R F)).Splits) (hfx : IsSeparable R pb.gen) :
+    algebraMap R F (norm R pb.gen) =
+      (@Finset.univ _ (PowerBasis.AlgHom.fintype pb)).prod fun σ => σ pb.gen
+dropped premise: hfx : IsSeparable R pb.gen
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+
+Definitions and lemmas inspected (pinned Mathlib checkout):
+- Algebra.PowerBasis.norm_gen_eq_prod_roots, Mathlib/RingTheory/Norm/Basic.lean:72
+- Algebra.PowerBasis.norm_gen_eq_coeff_zero_minpoly, Mathlib/RingTheory/Norm/Basic.lean:65
+- Algebra.PowerBasis.AlgHom.fintype, Mathlib/RingTheory/PowerBasis.lean:340
+- Algebra.PowerBasis.liftEquiv', Mathlib/RingTheory/PowerBasis.lean:325
+- Algebra.PowerBasis.algHom_ext, Mathlib/RingTheory/PowerBasis.lean:134
+- Polynomial.aroots_mul / aroots_X_sub_C / aroots_pow, Mathlib/Algebra/Polynomial/Roots.lean:515-570
+- AdjoinRoot.powerBasis and minpoly_powerBasis_gen_of_monic, Mathlib/RingTheory/AdjoinRoot.lean:825,835
+- IsSeparable (element version), Mathlib/FieldTheory/Separable.lean:552
+  def IsSeparable (x : K) : Prop := Polynomial.Separable (minpoly F x)
+
+Witness: R = F = Q, S = AdjoinRoot ((X - C 2)^2), pb = AdjoinRoot.powerBasis,
+  pb.gen = class of X = 2 + eps with eps^2 = 0.
+- minpoly Q pb.gen = (X - 2)^2 splits over Q (retained hypothesis holds).
+- Algebra.norm Q pb.gen = 4 (mult by 2+eps has matrix [[2,0],[1,2]] in basis 1,eps).
+- The algebra maps S -> Q are a subsingleton (eps maps to y with y^2 = 0, so y = 0)
+  and nonempty, hence the embedding product is 2.
+- 4 != 2, so the conclusion fails.
+- IsSeparable Q pb.gen fails: (X-2)^2 is not separable (derivative 2(X-2) shares a factor).
+
+Diagnostics: /tmp/opencode/s26part8/id1.lean compiles rc 0 with
+  flock /tmp/elen-lean-0 lake env lean (from ~/ElenchusPilot, lock 0 as assigned).
+Claim and joint are both checked in the file. Early dead ends: product over the
+aroots subtype needed an explicit Fintype instance; the AlgHom approach avoided it.

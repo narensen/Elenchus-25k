@@ -1,0 +1,18 @@
+{
+  "61d241987c28e02e3615de52": {
+    "path": "FormalConjectures/GreensOpenProblems/18.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/18.lean#L81",
+    "name": "green_18.bmz_corners",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000024"
+    ],
+    "id": "61d241987c28e02e3615de52",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/18.lean",
+    "source_sha256": "0dcb8dd6c5f608b231ed739cd76838296f3190a915061dfc216303137c7e4079",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0577/61d241987c28e02e3615de52.json"
+  }
+}

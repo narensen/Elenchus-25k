@@ -1,0 +1,11 @@
+ID: 6340edd13452e48cf674bde6-1
+Source: Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean:78 (private ext')
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h₂ : f.toLp = g.toLp.
+Verdict: PROVEN. The structure BesselPotentialSpace bundles toDistr, toLp and a proof
+besselPotential s toDistr = toLp (Defs line 52-58), so toLp is a function of toDistr.
+h₂ is derived via ker_toTemperedDistributionCLM_eq_bot (Analysis/Distribution/TemperedDistribution.lean:220).
+The raw target's ↑ coercion is ambiguous standalone, so an explicit target using f.toDistr was used.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

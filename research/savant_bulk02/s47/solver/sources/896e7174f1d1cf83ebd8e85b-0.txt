@@ -1,0 +1,21 @@
+ID: 896e7174f1d1cf83ebd8e85b-0
+Source: RegularExpression.deriv_char_of_ne
+File: Mathlib/Computability/RegularExpressions.lean, line 167
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: RegularExpression.deriv_char_of_ne
+Mutation: premise deletion, drop ["h", "a ≠ b"]
+Target: ∀ {α : Type u_1} {a b : α} [inst : DecidableEq α], (RegularExpression.char a).deriv b = 0
+
+Relevant definitions inspected:
+- RegularExpressions.lean:46: inductive RegularExpression α | zero | epsilon | char | plus | comp | star.
+- RegularExpressions.lean:72/75: One and Zero instances (1 = epsilon, 0 = zero).
+- RegularExpressions.lean:149: def deriv : RegularExpression α → α → RegularExpression α,
+    with | char a₁, a₂ => if a₁ = a₂ then 1 else 0.
+- RegularExpressions.lean:165: deriv_char_self (a) : deriv (char a) a = 1.
+- RegularExpressions.lean:167: deriv_char_of_ne (h : a ≠ b) : deriv (char a) b = 0 := ite_eq_right h.
+
+Verdict: BROKEN.
+Witness: α = PUnit, a = b = (). deriv (char ()) () = 1 by deriv_char_self, and 1 ≠ 0 since
+epsilon and zero are distinct constructors (closed by nomatch). The deleted premise a ≠ b fails at
+a = b. Joint carries the DecidableEq witness explicitly and uses @deriv α inst.
+Proof checked in ~/ElenchusPilot with flock /tmp/elen-lean-3.

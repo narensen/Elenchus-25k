@@ -1,0 +1,92 @@
+{
+  "5c87c6d9af97994d7f46d67b": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L75",
+    "name": "bondy_conjecture.variants.one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "5c87c6d9af97994d7f46d67b",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/5c87c6d9af97994d7f46d67b.json"
+  },
+  "e958d1960bac78bda202ebf0": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L87",
+    "name": "bondy_conjecture.variants.two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "e958d1960bac78bda202ebf0",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/e958d1960bac78bda202ebf0.json"
+  },
+  "262ad4191824123652a1dd2e": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L99",
+    "name": "bondy_conjecture.variants.three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "262ad4191824123652a1dd2e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/262ad4191824123652a1dd2e.json"
+  },
+  "e8129a41e7ef60c929bcbbee": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 111,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L111",
+    "name": "bondy_conjecture.variants.four",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000066&version=1"
+    ],
+    "id": "e8129a41e7ef60c929bcbbee",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/e8129a41e7ef60c929bcbbee.json"
+  },
+  "f5037f3b16aff47caec0b691": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 125,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L125",
+    "name": "bondy_conjecture.variants.large_explicit",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f5037f3b16aff47caec0b691",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/f5037f3b16aff47caec0b691.json"
+  },
+  "4d865b093fc9677d8f76c177": {
+    "path": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "line": 140,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L140",
+    "name": "bondy_conjecture.variants.large",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4d865b093fc9677d8f76c177",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean",
+    "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0052/4d865b093fc9677d8f76c177.json"
+  }
+}

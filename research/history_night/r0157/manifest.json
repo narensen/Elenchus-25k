@@ -1,0 +1,18 @@
+{
+  "3f8ef4fca55461e9e6fe03ea": {
+    "path": "FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L110",
+    "name": "berge_fulkerson_conjecture.variants.petersen",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052"
+    ],
+    "id": "3f8ef4fca55461e9e6fe03ea",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean",
+    "source_sha256": "0fb9aebfde9d7d80166d417260911693fc5df560c0b11ea349d3fac8d6408adf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0157/3f8ef4fca55461e9e6fe03ea.json"
+  }
+}

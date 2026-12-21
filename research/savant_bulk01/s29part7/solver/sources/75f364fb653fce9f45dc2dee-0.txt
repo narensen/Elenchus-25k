@@ -1,0 +1,19 @@
+ID: 75f364fb653fce9f45dc2dee-0
+Source: Quotient.list_ind
+File: Mathlib/Data/Fintype/Quotient.lean, line 60
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Local name: Quotient.list_ind
+
+Relevant definitions inspected:
+- Quotient.listChoice (same file, line 46) and listChoice_mk (line 55)
+- List.Pi.head/tail/cons_eta (used by the original proof)
+- Quotient.ind (Quot initial API)
+
+Verdict: BROKEN. The deleted hypothesis is the induction step f. With l = [()], the universal
+setoid on PUnit, C := fun _ => False and q := fun _ _ => Quotient.mk _ PUnit.unit, the mutated
+statement yields C q, i.e. False. The joint witness has the same q and C, satisfies the retained
+data, has the false conclusion ¬ C q, and falsifies the deleted premise since
+(fun _ _ => PUnit.unit) inhabits its domain.
+Replay-style check passed locally (claim type matches the kept-premise target after dropping f,
+joint compiles, axioms propext/Classical.choice/Quot.sound only).

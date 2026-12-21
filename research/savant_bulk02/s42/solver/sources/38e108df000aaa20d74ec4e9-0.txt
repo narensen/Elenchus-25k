@@ -1,0 +1,9 @@
+id: 38e108df000aaa20d74ec4e9-0
+source: Mathlib/Topology/Category/TopCat/Monoidal.lean:130
+declaration: TopCat.I.ext
+signature: lemma ext {x y : I.{u}} (h : homeomorph x = homeomorph y) : x = y
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+target: ∀ {x y : ↑TopCat.I}, x = y
+dropped: ['h', 'homeomorph x = homeomorph y']
+notes: Checked Mathlib/Topology/Category/TopCat/Monoidal.lean: I = ULift unitInterval, homeomorph : I = unitInterval, ext is injectivity of homeomorph, and homeomorph_zero/homeomorph_one are simp lemmas. Counterexample: x = 0, y = 1; homeomorph 0 = 0 and homeomorph 1 = 1 in [0,1].

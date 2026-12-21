@@ -1,0 +1,18 @@
+{
+  "e229ef962cba2a3538ba8343": {
+    "path": "FormalConjectures/ErdosProblems/181.lean",
+    "line": 44,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/181.lean#L44",
+    "name": "erdos_181",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
+    ],
+    "id": "e229ef962cba2a3538ba8343",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/181.lean",
+    "source_sha256": "143e99cdcbbdec7f7d28fb26a8a362272e19c9e0ca30b9690fa7b67f45821fd4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1258/e229ef962cba2a3538ba8343.json"
+  }
+}

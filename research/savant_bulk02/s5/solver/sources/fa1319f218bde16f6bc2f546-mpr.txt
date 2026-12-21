@@ -1,0 +1,24 @@
+ID: fa1319f218bde16f6bc2f546-mpr
+Source: isMIntegralCurveOn_iff_isMIntegralCurveAt
+File: Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean, line 151 (installed);
+      manifest records source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 at line 148.
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4,
+toolchain leanprover/lean4:v4.37.1)
+Local name: isMIntegralCurveOn_iff_isMIntegralCurveAt
+Mutation: iff_direction, direction mpr (the implication right-to-left).
+
+Relevant definitions inspected in the installed snapshot:
+- IsMIntegralCurveOn (Basic.lean:70): `∀ t ∈ s, HasMFDerivAt[s] γ t ((1 : ℝ →L[ℝ] ℝ).smulRight (v (γ t)))`.
+- IsMIntegralCurveAt (Basic.lean:76): `∀ᶠ t in 𝓝 t₀, HasMFDerivAt γ t ((1).smulRight (v (γ t)))`.
+- IsMIntegralCurveAt.isMIntegralCurveOn (Basic.lean:141): the local-to-within lemma used.
+- HasMFDerivAt.hasMFDerivWithinAt and Filter.eventually_iff_exists_mem: ingredients of that lemma.
+- isMIntegralCurveOn_iff_isMIntegralCurveAt (Basic.lean:151): the source iff; NOT used.
+
+Verdict: PROVEN.
+Proof: given `hs : IsOpen s` and `h : ∀ t ∈ s, IsMIntegralCurveAt γ v t`, apply
+`IsMIntegralCurveAt.isMIntegralCurveOn h`. It unfolds the within-derivative goal and upgrades
+the eventual derivative at t to a derivative within s on a neighbourhood of t.
+
+Note: `hs` is not needed for this direction; openness is used only in the converse direction.
+Local check: claim elaborates standalone as the exact mpr target, and its axioms are
+propext/Classical.choice/Quot.sound only.

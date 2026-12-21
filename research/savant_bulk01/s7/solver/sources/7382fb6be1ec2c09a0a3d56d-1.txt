@@ -1,0 +1,6 @@
+ID: 7382fb6be1ec2c09a0a3d56d-1
+Declaration: _private.Mathlib.NumberTheory.ModularForms.QExpansionInjective.0.ModularForm.gradedCoe_analyticAt
+Source: Mathlib/NumberTheory/ModularForms/QExpansionInjective.lean:89 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hΓ : h ∈ Γ.strictPeriods
+Verdict: UNSOLVED
+Reason: Mutation drops hΓ : h ∈ Γ.strictPeriods from gradedCoe_analyticAt. The modular-form cusp function API is heavy and no counterexample could be certified within the per-item budget.

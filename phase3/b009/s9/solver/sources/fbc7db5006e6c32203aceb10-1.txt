@@ -1,0 +1,10 @@
+Source: Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean:491 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: SimpleGraph.Walk.IsCycle.exists_isCycle_snd_verts_eq
+Installed statement:
+  lemma exists_isCycle_snd_verts_eq {p : G.Walk v v} (h : p.IsCycle) (hadj : p.toSubgraph.Adj v w) :
+      ∃ (p' : G.Walk v v), p'.IsCycle ∧ p'.snd = w ∧ p'.toSubgraph.verts = p.toSubgraph.verts
+Mutation: deletion of hadj : p.toSubgraph.Adj v w.
+Raw target omits the type annotation on p', so standalone prompt elaboration requires explicit_target with `∃ (p' : G.Walk v v),`.
+Counterexample: V = ULift.{u,0} (Fin 4), G = ⊤, v = ULift.up 0, w = ULift.up 3, p the 3-cycle 0 -> 1 -> 2 -> 0 in G. p.IsCycle holds (length 3, tail support [1,2,0] nodup). p.toSubgraph.verts = {0,1,2}; 3 is not in it. Any p' with p'.IsCycle has p'.not_nil, hence p'.snd ∈ p'.support.tail from Walk.snd_mem_tail_support and p'.snd ∈ p'.toSubgraph.verts via Walk.mem_verts_toSubgraph. If p'.snd = 3 and verts coincide, 3 would be in p.toSubgraph.verts, contradiction. Deleted premise fails because p.toSubgraph.Adj 0 3 would put 3 in verts (edge_vert on adj_symm).
+joint theorem packages the same witness with p.IsCycle, false conclusion, and ¬ p.toSubgraph.Adj v w.
+Axioms for claim and joint: [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,14 @@
+id: 91475340f11f99ac0cb6f84b-0
+source_id: 91475340f11f99ac0cb6f84b
+declaration: max_le_mul_of_one_le
+source: Mathlib/Algebra/Order/Monoid/Unbundled/MinMax.lean:127
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ha : 1 ≤ a
+target: ∀ {α : Type u_1} [inst : LinearOrder α] [inst_1 : MulOneClass α] [MulLeftMono α] [MulRightMono α] {a b : α},
+  1 ≤ b → max a b ≤ a * b
+verdict: BROKEN
+witness: alpha = ULift Nat at universe u_1, a = 0, b = 1 (joint at Nat)
+checks: 1 <= b holds; max 0 1 = 1 not <= 0 * 1 = 0; deleted 1 <= 0 fails
+local_instances: MulLeftMono and MulRightMono on ULift Nat proved from Nat.mul_le_mul_left/right
+local_lean: claim and joint compile; axioms only propext, Quot.sound

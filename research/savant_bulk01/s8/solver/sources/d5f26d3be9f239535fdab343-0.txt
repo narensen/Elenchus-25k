@@ -1,0 +1,18 @@
+id: d5f26d3be9f239535fdab343-0
+source: Mathlib/Geometry/Manifold/MFDeriv/Tangent.lean:76
+declaration: inTangentCoordinates_eq_mfderiv_comp
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- inTangentCoordinates def: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean:526
+- inTangentCoordinates_eq: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean:539
+- inTangentCoordinates_eq_mfderiv_comp: Tangent.lean:76
+- inTangentCoordinates_eq_mfderiv_comp_abuse: Tangent.lean:105 (same hypotheses)
+- mfderiv def: Mathlib/Geometry/Manifold/MFDeriv/Defs.lean:352 (if-then-else on MDifferentiableAt)
+- mvfderiv: Mathlib/Geometry/Manifold/MFDeriv/NormedSpace.lean:610
+mutation: multiple (premise deletion), dropped hx : f x ∈ (chartAt H (f x₀)).source
+disposition: UNSOLVED. Raw target needs explicit_target (scoped notations d%, mfderiv[...], ∘SL do not round-trip
+  standalone). hx is consumed by inTangentCoordinates_eq, left_inv and map_source in the original proof; without it
+  extChartAt (f x) may lie outside the chart target and the mfderiv terms degrade to the junk value 0. Necessity is not
+  established from proof use alone; no standalone proof or verified counterexample within budget.

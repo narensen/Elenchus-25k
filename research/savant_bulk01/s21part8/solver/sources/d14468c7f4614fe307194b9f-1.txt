@@ -1,0 +1,13 @@
+ID: d14468c7f4614fe307194b9f-1
+Source: Mathlib/RingTheory/OrderOfVanishing/Basic.lean:275
+Declaration: Ring.ordMonoidWithZeroHom_eq_coe
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hn : Ring.ord R x = n
+Definition consulted: Ring.ord R x := Module.length R (R ⧸ Ideal.span {x}) : ℕ∞ (Basic.lean, line 33)
+Related declarations: Ring.ord_one (line 39), ordMonoidWithZeroHom_eq_ord (line 270), ordMonoidWithZeroHom_eq_zero_iff (line 260)
+Notes: ordMonoidWithZeroHom R x is the canonical image of the ENat-valued Ring.ord R x inside
+WithZero (Multiplicative ℤ) when x is a non-zero-divisor. The deleted hypothesis is the only
+link between the natural number n and Ring.ord R x. Local refutation checked with Lean:
+R = ULift.{u} ℤ, x = 1, n = 1; map_one gives ordMonoidWithZeroHom R 1 = 1 = ofAdd 0, while
+ofAdd 1 ≠ ofAdd 0, and Ring.ord R 1 = 0 ≠ 1.

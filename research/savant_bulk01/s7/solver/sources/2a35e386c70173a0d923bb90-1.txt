@@ -1,0 +1,6 @@
+ID: 2a35e386c70173a0d923bb90-1
+Declaration: AnalyticAt.unique_eventuallyEq_zpow_smul_ne_zero
+Source: Mathlib/Analysis/Analytic/IsolatedZeros.lean:136 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hn : ∃ g, AnalyticAt 𝕜 g z₀ ∧ g z₀ ≠ 0 ∧ ∀ᶠ z in 𝓝[≠] z₀, f z = (z - z₀) ^ n • g z
+Verdict: UNSOLVED
+Reason: Mutation drops hn, the local zpow expansion at exponent n. The result is mathematically true (the vanishing order is unique) but the proof requires comparing two expansions with zpow at a punctured neighborhood, which was not completed within budget.

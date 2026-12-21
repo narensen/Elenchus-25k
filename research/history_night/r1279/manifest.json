@@ -1,0 +1,194 @@
+{
+  "d6a3fbb29fc38c037d41a76b": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L166",
+    "name": "KotheConjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000015&version=1"
+    ],
+    "id": "d6a3fbb29fc38c037d41a76b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/d6a3fbb29fc38c037d41a76b.json"
+  },
+  "19345fd3b5ea5e0615a3466d": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 176,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L176",
+    "name": "KotherConjecture.variants.le_KotherRadical",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000015&version=1"
+    ],
+    "id": "19345fd3b5ea5e0615a3466d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/19345fd3b5ea5e0615a3466d.json"
+  },
+  "4ea7c32abccad5f8166ee616": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 188,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L188",
+    "name": "KotherConjecture.variants.general_matrix",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000015&version=1"
+    ],
+    "id": "4ea7c32abccad5f8166ee616",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/4ea7c32abccad5f8166ee616.json"
+  },
+  "64730051f2a50a4ac523358e": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 199,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L199",
+    "name": "KotherConjecture.variants.two_by_two_matrix",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000015&version=1"
+    ],
+    "id": "64730051f2a50a4ac523358e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/64730051f2a50a4ac523358e.json"
+  },
+  "7f0ff0d6b7013932cef97433": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 210,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L210",
+    "name": "KotherConjecture.variants.matrixOver_KotherRadical",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000015&version=1"
+    ],
+    "id": "7f0ff0d6b7013932cef97433",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/7f0ff0d6b7013932cef97433.json"
+  },
+  "da4b5ecc7ebf416a8c6b520c": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 301,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L301",
+    "name": "KotherConjecture.variants.general_matrix_of_KotheConjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "da4b5ecc7ebf416a8c6b520c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/da4b5ecc7ebf416a8c6b520c.json"
+  },
+  "af7c36ad1f6e45a2e42fa0a9": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 311,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L311",
+    "name": "KotherConjecture.variants.KotheConjecture_of_le_KotherRadical",
+    "category": "solved",
+    "proof_links": [],
+    "id": "af7c36ad1f6e45a2e42fa0a9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/af7c36ad1f6e45a2e42fa0a9.json"
+  },
+  "b5eaf58a46b2c184e768665c": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 321,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L321",
+    "name": "KotherConjecture.variants.le_KotherRadical_of_KotheConjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b5eaf58a46b2c184e768665c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/b5eaf58a46b2c184e768665c.json"
+  },
+  "962d6d9d9194e47965cefbf2": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 348,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L348",
+    "name": "KotherConjecture.variants.general_matrix_of_le_KotherRadical",
+    "category": "solved",
+    "proof_links": [],
+    "id": "962d6d9d9194e47965cefbf2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/962d6d9d9194e47965cefbf2.json"
+  },
+  "7b756569cc736383c3db32cc": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 411,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L411",
+    "name": "KotherConjecture.variants.general_matrix_of_two_by_two_matrix",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7b756569cc736383c3db32cc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/7b756569cc736383c3db32cc.json"
+  },
+  "ed7bc4d6b70f68bfa34f5259": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 433,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L433",
+    "name": "KotherConjecture.variants.general_matrix_of_matrixOver_KotherRadical",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ed7bc4d6b70f68bfa34f5259",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/ed7bc4d6b70f68bfa34f5259.json"
+  },
+  "f60e9d1c19b11ac966490bb0": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 445,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L445",
+    "name": "KotherConjecture.variants.matrixOver_KotherRadical_of_general_matrix",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f60e9d1c19b11ac966490bb0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/f60e9d1c19b11ac966490bb0.json"
+  },
+  "887c3421a5e20bd8344a3b8e": {
+    "path": "FormalConjectures/Wikipedia/Koethe.lean",
+    "line": 491,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Koethe.lean#L491",
+    "name": "amitsur_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "887c3421a5e20bd8344a3b8e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Koethe.lean",
+    "source_sha256": "b9a0f1d3c2763be7a1e34bb1460a85c1a53df7256fb915b208cae36019bc87c8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1279/887c3421a5e20bd8344a3b8e.json"
+  }
+}

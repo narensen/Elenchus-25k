@@ -1,0 +1,17 @@
+ID: 3efe258f943263a5f73ac4fc-0
+Source: Mathlib/RingTheory/WittVector/FrobeniusFractionField.lean:150
+Declaration: WittVector.RecursionBase.solution_ne_zero
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: ha₁ : a₁.coeff 0 ≠ 0
+Retained: ha₂ : a₂.coeff 0 ≠ 0; [Fact (Nat.Prime p)] [Field k] [IsAlgClosed k]
+
+Relevant declarations inspected:
+- FrobeniusFractionField.lean:140 solution_pow : ∃ x : k, x ^ (p - 1) = a₂.coeff 0 / a₁.coeff 0
+- FrobeniusFractionField.lean:144 solution := Classical.choose (solution_pow p a₁ a₂)
+- FrobeniusFractionField.lean:147 solution_spec : solution p a₁ a₂ ^ (p - 1) = a₂.coeff 0 / a₁.coeff 0
+- FrobeniusFractionField.lean:160 solution_spec' (requires ha₁)
+- WittVector/Defs.lean:303 one_coeff_zero : (1 : 𝕎 R).coeff 0 = 1
+- WittVector/Defs.lean zero_coeff : (0 : 𝕎 R).coeff n = 0
+
+Mathematical note: solution is a chosen (p-1)-st root of a₂.coeff 0 / a₁.coeff 0.  If a₁.coeff 0 = 0 the quotient is 0, so the chosen root satisfies x^(p-1) = 0; for p prime p-1 > 0 and k is a field, hence x = 0.  Taking a₂ = 1 makes the retained hypothesis true.  The premise ha₁ is therefore necessary for the nonzero conclusion.

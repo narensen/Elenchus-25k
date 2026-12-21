@@ -1,0 +1,35 @@
+{
+  "8a822788bb6d0539be497775": {
+    "path": "FormalConjectures/Wikipedia/EulerBrick.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EulerBrick.lean#L104",
+    "name": "cuboidOne",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/34c93bbad127a9a5354b9d53478d338eb65edb88/FormalConjectures/Wikipedia/EulerBrick.lean#L1804",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-20-000005"
+    ],
+    "id": "8a822788bb6d0539be497775",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EulerBrick.lean",
+    "source_sha256": "7a5c033572d52f8c4ab3e520c9f70763434044ea88524a087d93e1d5d3326ccd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1005/8a822788bb6d0539be497775.json"
+  },
+  "65a04544e5e15fd4a6639a62": {
+    "path": "FormalConjectures/Wikipedia/EulerBrick.lean",
+    "line": 153,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/EulerBrick.lean#L153",
+    "name": "cuboid_perfect_euler_brick",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000047"
+    ],
+    "id": "65a04544e5e15fd4a6639a62",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/EulerBrick.lean",
+    "source_sha256": "7a5c033572d52f8c4ab3e520c9f70763434044ea88524a087d93e1d5d3326ccd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1005/65a04544e5e15fd4a6639a62.json"
+  }
+}

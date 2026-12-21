@@ -1,0 +1,31 @@
+Source locators for 11994f95a83f2296ab93dcb6-0
+=================================================
+Pinned project: ~/ElenchusPilot, toolchain leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source revision in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Primary declaration:
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:65
+  RatFunc.eq_C_of_minpolyX_coeff_eq_zero (hf : (f.minpolyX K⟮f⟯).coeff f.denom.natDegree = 0) :
+    ∃ c, f = RatFunc.C c
+
+Definitions and supporting lemmas inspected (same repository):
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:45  RatFunc.minpolyX
+    f.num.map (algebraMap K A) - C (algebraMap K[f] A ⟨f, _⟩) * f.denom.map (algebraMap K A)
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:29  RatFunc.adjoin_X : K⟮(X : K⟮X⟯)⟯ = ⊤
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:78  RatFunc.minpolyX_eq_zero_iff
+- Mathlib/FieldTheory/RatFunc/AsPolynomial.lean:121  RatFunc.num_X : num (X : K⟮X⟯) = Polynomial.X
+- Mathlib/FieldTheory/RatFunc/AsPolynomial.lean:125  RatFunc.denom_X : denom (X : K⟮X⟯) = 1
+- Mathlib/FieldTheory/RatFunc/AsPolynomial.lean:128  RatFunc.X_ne_zero
+- Mathlib/FieldTheory/RatFunc/Degree.lean:57  RatFunc.intDegree_C
+- Mathlib/FieldTheory/RatFunc/Degree.lean:61  RatFunc.intDegree_X
+- Mathlib/FieldTheory/IntermediateField/Adjoin/Defs.lean:614
+  IntermediateField.AdjoinSimple.coe_gen : (AdjoinSimple.gen F α : E) = α
+- Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean:40
+  scoped instance IntermediateField.algebraAdjoinAdjoin : Algebra (Algebra.adjoin F S) (adjoin F S)
+
+Witness: K = ULift.{u_1} ℚ, f = RatFunc.X. Then f is not constant
+(intDegree X = 1, intDegree (C c) = 0), and the deleted premise is false:
+denom X = 1 has natDegree 0, and coeff 0 of minpolyX = T - X is -X != 0.
+
+No external mathematical source is needed.

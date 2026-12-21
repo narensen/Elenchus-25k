@@ -1,0 +1,15 @@
+ID: ac9a0bc362fc215968c8bf4f-0
+Kind: premise deletion (drop h : ∀ n, s n =ᵐ[μ] t)
+Source: Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean:107  theorem limsup_ae_eq_of_forall_ae_eq (s : ℕ → Set α) {t : Set α}
+    (h : ∀ n, s n =ᵐ[μ] t) : limsup (α := Set α) s atTop =ᵐ[μ] t
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+
+Locators used:
+- Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean:107 the source lemma
+- Mathlib/MeasureTheory/OuterMeasure/Defs.lean:70 class OuterMeasureClass (F : Type*) (α : outParam Type*) [FunLike F (Set α) ℝ≥0∞]
+- Mathlib/MeasureTheory/OuterMeasure/AE.lean:51 def ae (μ : F) : Filter α
+- Mathlib/MeasureTheory/OuterMeasure/AE.lean:145 theorem ae_iff {p : α → Prop} : (∀ᵐ a ∂μ, p a) ↔ μ { a | ¬p a } = 0
+- Mathlib/Order/Filter/Basic.lean:955 theorem eventuallyEqSet_iff {s t : Set α} {l : Filter α} : s =ᶠ[l] t ↔ ∀ᶠ x in l, x ∈ s ↔ x ∈ t
+
+Notes: The witness is universe-polymorphic: α = ULift Unit in universe u_1 and F = ULift Unit in universe u_3, with the FunLike coercion constantly equal to the Dirac measure at the unique point and the OuterMeasureClass structure inherited from that Dirac measure. Then s ≡ univ has limsup univ, and univ =ᵐ[μ] ∅ would force the Dirac measure of univ to vanish by ae_iff. The deleted hypothesis h is false at this witness because univ is not a.e. equal to ∅ for a nonzero measure.

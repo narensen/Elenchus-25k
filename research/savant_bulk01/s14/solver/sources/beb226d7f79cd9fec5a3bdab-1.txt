@@ -1,0 +1,15 @@
+Source: Mathlib/NumberTheory/LSeries/Nonvanishing.lean:227
+  (local_name _private...DirichletCharacter.re_log_comb_nonneg')
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+private lemma re_log_comb_nonneg' {a : ℝ} (ha₀ : 0 ≤ a) (ha₁ : a < 1) {z : ℂ} (hz : ‖z‖ = 1) :
+      0 ≤ 3 * (-log (1 - a)).re + 4 * (-log (1 - a * z)).re + (-log (1 - a * z ^ 2)).re
+Mutation: delete ha₁ (a < 1).
+Decision: BROKEN. Witness a = 2, z = -1 (both ha₀ and hz hold).
+  The expression equals 3*0 + 4*(-log 3) + 0 = -4 log 3 < 0:
+  1 - 2 = -1, 1 - 2*(-1) = 3, 1 - 2*(-1)^2 = -1;
+  re(log(-1)) = log|-1| = 0, re(log 3) = log 3.
+  Deleted premise fails: ¬ (2 < 1).
+Lean check: claim and joint compile under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound. Uses Complex.log_ofReal_re, Real.log_eq_zero,
+Real.log_pos.

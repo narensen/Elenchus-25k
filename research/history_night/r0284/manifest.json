@@ -1,0 +1,44 @@
+{
+  "37fae90d1fac3f4d965665dc": {
+    "path": "FormalConjectures/OptimizationConstants/7b.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7b.lean#L48",
+    "name": "irrational_gamma_one_div_four",
+    "category": "solved",
+    "proof_links": [],
+    "id": "37fae90d1fac3f4d965665dc",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7b.lean",
+    "source_sha256": "fe47e8b986d118c1f3f9b31d5d96a6c6d2f965a0261b4c41d36a19cfc2f832fa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0284/37fae90d1fac3f4d965665dc.json"
+  },
+  "91ee88ca11a6b74deb72a313": {
+    "path": "FormalConjectures/OptimizationConstants/7b.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7b.lean#L54",
+    "name": "c7b_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "91ee88ca11a6b74deb72a313",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7b.lean",
+    "source_sha256": "fe47e8b986d118c1f3f9b31d5d96a6c6d2f965a0261b4c41d36a19cfc2f832fa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0284/91ee88ca11a6b74deb72a313.json"
+  },
+  "700864573876be49b4ac5193": {
+    "path": "FormalConjectures/OptimizationConstants/7b.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OptimizationConstants/7b.lean#L65",
+    "name": "c7b_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "700864573876be49b4ac5193",
+    "split": "research_only",
+    "family": "FormalConjectures/OptimizationConstants/7b.lean",
+    "source_sha256": "fe47e8b986d118c1f3f9b31d5d96a6c6d2f965a0261b4c41d36a19cfc2f832fa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0284/700864573876be49b4ac5193.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "1bc84aff6ec7f12f62d64ddc": {
+    "path": "FormalConjectures/Wikipedia/Selfridge.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Selfridge.lean#L146",
+    "name": "selfridge_seq_conjecture.variants.sufficient_condition",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1bc84aff6ec7f12f62d64ddc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Selfridge.lean",
+    "source_sha256": "ccb397cd4178ada7a60befb2018ae58ecf27ebd8300be574d12706814e937fc2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1444/1bc84aff6ec7f12f62d64ddc.json"
+  }
+}

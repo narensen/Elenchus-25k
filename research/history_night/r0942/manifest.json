@@ -1,0 +1,19 @@
+{
+  "9aab87dd4f61a3de3e0eb8f1": {
+    "path": "FormalConjectures/ErdosProblems/679.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/679.lean#L58",
+    "name": "erdos_679.parts.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AItoBit/erdos-679-additive-refutation/blob/4a53d358d1b7ade35d6f696f501c99b4d88c9e4c/Solution.lean",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000003"
+    ],
+    "id": "9aab87dd4f61a3de3e0eb8f1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/679.lean",
+    "source_sha256": "2a586ac9f506230b588a7c4bed43549e4452ca5ece9df8ce879dc5aa54b7d476",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0942/9aab87dd4f61a3de3e0eb8f1.json"
+  }
+}

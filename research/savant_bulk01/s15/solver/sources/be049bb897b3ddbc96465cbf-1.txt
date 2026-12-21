@@ -1,0 +1,8 @@
+id: be049bb897b3ddbc96465cbf-1
+source: Mathlib/Analysis/SpecialFunctions/OrdinaryHypergeometric.lean:133 (ordinaryHypergeometricSeries_eq_zero_of_neg_nat)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hk', 'k < n']
+
+Disposition: BROKEN. Deleted k < n; witness n=k=0, a=b=c=0, since the zeroth hypergeometric term is 1 (ordinaryHypergeometricSeries_apply_eq at n=0). Checked Mathlib/Analysis/SpecialFunctions/OrdinaryHypergeometric.lean:69-110 and the iff variant at 168-171.

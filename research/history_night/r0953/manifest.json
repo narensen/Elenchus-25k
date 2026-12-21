@@ -1,0 +1,50 @@
+{
+  "a93099af963797ff24f3a6c1": {
+    "path": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "line": 127,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReinhardtConjecture.lean#L127",
+    "name": "octagon_density",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000008"
+    ],
+    "id": "a93099af963797ff24f3a6c1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "source_sha256": "4e77daf36be89263977906d89da8796a1dcde8880c0d339cd1483a7a932c0b00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0953/a93099af963797ff24f3a6c1.json"
+  },
+  "603d31df6ebd238ac1c41566": {
+    "path": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "line": 137,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReinhardtConjecture.lean#L137",
+    "name": "reinhardt",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000008"
+    ],
+    "id": "603d31df6ebd238ac1c41566",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "source_sha256": "4e77daf36be89263977906d89da8796a1dcde8880c0d339cd1483a7a932c0b00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0953/603d31df6ebd238ac1c41566.json"
+  },
+  "6d6e56a993ef66de6542674a": {
+    "path": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ReinhardtConjecture.lean#L148",
+    "name": "reinhardt_equality",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-09-000008"
+    ],
+    "id": "6d6e56a993ef66de6542674a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ReinhardtConjecture.lean",
+    "source_sha256": "4e77daf36be89263977906d89da8796a1dcde8880c0d339cd1483a7a932c0b00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0953/6d6e56a993ef66de6542674a.json"
+  }
+}

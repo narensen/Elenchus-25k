@@ -1,0 +1,7 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/GroupTheory/OreLocalization/Basic.lean, private theorem smul'_char (line 216): source of the premise-deletion mutation, drops huv : u * r₁ = v * s₂.
+- Mathlib/GroupTheory/OreLocalization/Basic.lean, theorem oreDiv_eq_iff (line 129): r₁ /ₒ s₁ = r₂ /ₒ s₂ ↔ ∃ u : S, ∃ v : R, u • r₂ = v • r₁ ∧ u * s₂ = v * s₁.
+- Mathlib/GroupTheory/OreLocalization/OreSet.lean: def oreNum (line 79), def oreDenom (line 84), theorem ore_eq (line 90), instance oreSetComm (line 122), oreSetComm_oreNum (line 129), oreSetComm_oreDenom (line 133).
+- Mathlib/Algebra/Group/Submonoid/Membership.lean: Submonoid.mem_powers_iff (line 327).
+
+Local check in ~/ElenchusPilot: in OreLocalization (Submonoid.powers 2) ℤ, (1 : ℤ) /ₒ 1 ≠ (0 : ℤ) /ₒ 1, proved by oreDiv_eq_iff: a hypothetical equality forces u = v = 0 for some u in the powers of 2, contradicting u ≠ 0. The same witness u = 1, v = 0 violates the deleted premise 1 * 1 = 0 * 1.

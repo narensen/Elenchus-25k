@@ -1,0 +1,24 @@
+ID: a0b1f4205c0feb28c551fb34-0
+Source: Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean:63 (Matrix.IsAdjMatrix.apply_diag_ne)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators (installed Mathlib):
+- Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean:44-52
+  structure IsAdjMatrix [Zero α] [One α] (A : Matrix V V α) : Prop where
+    zero_or_one : ∀ i j, A i j = 0 ∨ A i j = 1
+    symm : A.IsSymm
+    apply_diag : ∀ i, A i i = 0
+- Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean:63-65
+  theorem apply_diag_ne [MulZeroOneClass α] [Nontrivial α] (h : IsAdjMatrix A) (i : V) :
+      ¬A i i = 1 := by simp [h.apply_diag i]
+
+Findings:
+- Dropping h leaves `∀ i, ¬ A i i = 1` for an arbitrary matrix over a nontrivial MulZeroOneClass.
+- Counterexample: A the all-ones matrix, V = PUnit, α = ULift ℕ (at universes u_2, u_1).
+  Then A i i = 1, so the conclusion fails, and A is not an adjacency matrix because
+  IsAdjMatrix.apply_diag would force A i i = 0, contradicting 1 ≠ 0.
+- Joint records A i i = 1 and ¬ A.IsAdjMatrix for the same witness.
+- Verified with scripts/replay_mathlib.py (ok=true, axioms propext/Classical.choice/Quot.sound)
+  and scripts/prompt_replay.py (ok=true, raw target).

@@ -1,0 +1,9 @@
+id: fda4fa9ff1a148ebd5c0eb8a-0
+source_id: fda4fa9ff1a148ebd5c0eb8a
+declaration: linearIndependent_mul_of_flat
+source: Mathlib/RingTheory/LinearDisjoint.lean:456
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hf : Module.Flat R A ∨ Module.Flat R B
+verdict: UNSOLVED
+reason: Dropping flatness removes the hypothesis that makes the multiplication map of the two linearly independent families injective; for non-flat algebras there are linear dependencies among products even when each family is independent. A formal counterexample needs Subalgebras A, B of an algebra over a commutative ring at universes u, v and index types at u_1, u_2, plus the LinearDisjoint structure and explicit dependent families; not completed within the item budget.

@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/GroupAction/FixedPoints.lean:183
+Declaration: MulAction.smul_subset_of_set_mem_fixedBy
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Inspected: MulAction.fixedBy (Defs.lean:124), set_mem_fixedBy_of_subset_fixedBy (FixedPoints.lean:167), Set.mem_smul_set_iff_inv_smul_mem, Set.smul_set_singleton.
+Dropped premise: s_in_fixedBy : s in fixedBy (Set alpha) g. Retained: t_ss_s : t subset s.
+Counterexample: alpha = ULift Bool, G = ULift (Equiv.Perm Bool), g = up (swap false true), s = t = {up false}. t subset s holds, but g bullet t = {up true} is not a subset of s; and g bullet s != s, so s is not in fixedBy (Set alpha) g.
+Verdict: BROKEN. Certificate compiled in ~/ElenchusPilot; axioms propext, Classical.choice, Quot.sound only.

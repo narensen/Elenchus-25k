@@ -1,0 +1,16 @@
+Pinned Mathlib source audit for 06940a6688454a946e23dece-0
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Algebra/Ring/Divisibility/Basic.lean
+Line: 176
+Declaration: NonUnitalCommRing.dvd_mul_sub_mul (manifest local_name dvd_mul_sub_mul)
+Signature:
+  theorem dvd_mul_sub_mul {k a b x y : α} (hab : k ∣ a - b) (hxy : k ∣ x - y) :
+      k ∣ a * x - b * y
+Section context: section NonUnitalCommRing, variable [NonUnitalCommRing α].
+Deleted premise: hab : k ∣ a - b. Retained premise: hxy : k ∣ x - y.
+Semantics of ∣: standard existential divisibility in the ring; no extra hypotheses.
+Witness: α = ℤ (lifted to Type u_1 via ULift for the universally quantified claim), k = 2,
+a = 1, b = 0, x = 1, y = 1. Then k ∣ x - y is 2 ∣ 0, the conclusion 2 ∣ 1 fails,
+and the dropped premise 2 ∣ 1 also fails.
+No external uncertain fact; checked directly against pinned source and Lean kernel.

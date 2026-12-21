@@ -1,0 +1,5 @@
+Source: Mathlib/Data/Finmap.lean, line 606 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Finmap.union_cancel
+Mutation: iff_direction mp (forward implication s1.Disjoint s3 -> s2.Disjoint s3 -> s1 ∪ s3 = s2 ∪ s3 -> s1 = s2).
+Checked definitions in installed source: line 577 defines Disjoint s1 s2 := ∀ x ∈ s1, x ∉ s2; line 292 ext_lookup; line 517 lookup_union_left; line 524 lookup_union_left_of_not_in; line 262 lookup_eq_none.
+Dependency provenance: proof reconstructs the implication using Finmap.ext_lookup, Finmap.lookup_union_left, Finmap.lookup_union_left_of_not_in, Finmap.lookup_eq_none and disjointness only. It does not reference Finmap.union_cancel or any alias. Axioms: propext, Classical.choice, Quot.sound.

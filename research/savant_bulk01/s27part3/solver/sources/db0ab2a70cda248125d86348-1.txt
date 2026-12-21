@@ -1,0 +1,9 @@
+id: db0ab2a70cda248125d86348-1
+source: Mathlib/RingTheory/Ideal/Over.lean:230 under_map_eq_map_under
+source_id: db0ab2a70cda248125d86348
+toolchain: leanprover/lean4:v4.37.1
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+local_mathlib: ~/ElenchusPilot/.lake/packages/mathlib
+inspected: under_map_eq_map_under and map_under_le_under_map (Mathlib/RingTheory/Ideal/Over.lean:222-234); IsCoatom.le_iff_eq; Ideal.comap_ne_top.
+probe: ULift algebra/IsScalarTower instances resolve for ULift.{u} ℤ / ULift.{u} ℚ (/tmp/opencode/s27part3/id5probe.lean).
+counterexample sketch: A=B=C=ℤ, D=ℚ, P=(2); h₁ maximal, map ℤ ℚ (2)=⊤ so conclusion ⊤=(2) fails.

@@ -1,0 +1,7 @@
+ID: f9d99f4772f133539f524fd9-0
+Source: Mathlib/Analysis/Fourier/FourierTransform.lean:165
+Declaration: VectorFourier.fourierIntegral_continuous
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped: he : Continuous e
+Verdict: UNSOLVED
+Attempt: inspected source proof; he is essential (convergent_iff and integrand continuity). Mathematical counterexample via discontinuous AddChar ℝ Circle with μ = Dirac 1; no such AddChar in Mathlib and Hamel-basis construction exceeded budget.

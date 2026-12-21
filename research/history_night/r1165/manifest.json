@@ -1,0 +1,78 @@
+{
+  "d423b41714626fc3920e4a96": {
+    "path": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "line": 56,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L56",
+    "name": "zariski_cancellation_problem",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Algebra/AffineCancellation/Main.lean#L32"
+    ],
+    "id": "d423b41714626fc3920e4a96",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "source_sha256": "c5ce5b34987b579a5087efc4b2463f67eab8fe847c18c72e7ff582404886172a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1165/d423b41714626fc3920e4a96.json"
+  },
+  "a0aa8cfe80f986495a771c88": {
+    "path": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L70",
+    "name": "zariski_cancellation_problem.variants.false_complex_four",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Algebra/AffineCancellation/Main.lean#L32"
+    ],
+    "id": "a0aa8cfe80f986495a771c88",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "source_sha256": "c5ce5b34987b579a5087efc4b2463f67eab8fe847c18c72e7ff582404886172a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1165/a0aa8cfe80f986495a771c88.json"
+  },
+  "4613124dd6bb9ff40ebb48b7": {
+    "path": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L79",
+    "name": "zariski_cancellation_problem.variants.dim_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4613124dd6bb9ff40ebb48b7",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "source_sha256": "c5ce5b34987b579a5087efc4b2463f67eab8fe847c18c72e7ff582404886172a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1165/4613124dd6bb9ff40ebb48b7.json"
+  },
+  "d5d9cdd9c7b96d500379627e": {
+    "path": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L87",
+    "name": "zariski_cancellation_problem.variants.dim_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000065&version=1"
+    ],
+    "id": "d5d9cdd9c7b96d500379627e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "source_sha256": "c5ce5b34987b579a5087efc4b2463f67eab8fe847c18c72e7ff582404886172a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1165/d5d9cdd9c7b96d500379627e.json"
+  },
+  "a9200b02f8a787a712977e74": {
+    "path": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "line": 96,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L96",
+    "name": "zariski_cancellation_problem.variants.false_pos_card",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a9200b02f8a787a712977e74",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean",
+    "source_sha256": "c5ce5b34987b579a5087efc4b2463f67eab8fe847c18c72e7ff582404886172a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1165/a9200b02f8a787a712977e74.json"
+  }
+}

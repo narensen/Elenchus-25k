@@ -1,0 +1,50 @@
+{
+  "7c132c6c6e86c83ef7123b41": {
+    "path": "FormalConjectures/Paper/WeakTiling.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/WeakTiling.lean#L87",
+    "name": "problem_4_1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/weak-tiling-bounded-density/blob/5d10499e1932cc017b7aaf8e931926dc969bd8f7/lean/WeakTilingProblem41FC.lean#L11484-L11487"
+    ],
+    "id": "7c132c6c6e86c83ef7123b41",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/WeakTiling.lean",
+    "source_sha256": "f27a9e85f18b01084805d984293d58e5d39e51ce65f0c2791b0a2389be6d747e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0164/7c132c6c6e86c83ef7123b41.json"
+  },
+  "4029ee53e1ec7bdae281652f": {
+    "path": "FormalConjectures/Paper/WeakTiling.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/WeakTiling.lean#L107",
+    "name": "problem_4_2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000042"
+    ],
+    "id": "4029ee53e1ec7bdae281652f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/WeakTiling.lean",
+    "source_sha256": "f27a9e85f18b01084805d984293d58e5d39e51ce65f0c2791b0a2389be6d747e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0164/4029ee53e1ec7bdae281652f.json"
+  },
+  "a13060403f503ac4df333533": {
+    "path": "FormalConjectures/Paper/WeakTiling.lean",
+    "line": 130,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/WeakTiling.lean#L130",
+    "name": "problem_4_3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/weak-tiling-counterexample/blob/5bf93234cc51f02fd7681407d77dcebde592f3ac/formal-conjectures-v4.27.0/WeakTilingCounterexample.lean"
+    ],
+    "id": "a13060403f503ac4df333533",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/WeakTiling.lean",
+    "source_sha256": "f27a9e85f18b01084805d984293d58e5d39e51ce65f0c2791b0a2389be6d747e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0164/a13060403f503ac4df333533.json"
+  }
+}

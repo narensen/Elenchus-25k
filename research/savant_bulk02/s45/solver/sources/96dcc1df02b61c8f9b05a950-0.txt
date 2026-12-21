@@ -1,0 +1,18 @@
+ID 96dcc1df02b61c8f9b05a950-0  (source_id 96dcc1df02b61c8f9b05a950)
+Source: Mathlib/Probability/ProbabilityMassFunction/Monad.lean:87, PMF.toMeasure_pure_apply
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 ; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped premise: hs : MeasurableSet s
+Mutation target: forall {alpha : Type u_1} (a : alpha) (s : Set alpha) [MeasurableSpace alpha],
+  (PMF.pure a).toMeasure s = if a in s then 1 else 0
+
+Definitions and lemmas inspected (installed Mathlib):
+- Mathlib/Probability/ProbabilityMassFunction/Basic.lean:215  def toMeasure [MeasurableSpace alpha] (p : PMF alpha) : Measure alpha := p.toOuterMeasure.toMeasure ...
+- Mathlib/Probability/ProbabilityMassFunction/Basic.lean:220  toOuterMeasure_apply_le_toMeasure_apply (s) : p.toOuterMeasure s <= p.toMeasure s
+- Mathlib/Probability/ProbabilityMassFunction/Basic.lean:223  toMeasure_apply_eq_toOuterMeasure_apply (hs : MeasurableSet s)
+- Mathlib/MeasureTheory/OuterMeasure/Induced.lean:356  OuterMeasure.trim_eq_iInf (s) : m.trim s = inf over measurable supersets t of m t
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean  Measure.dirac a = (OuterMeasure.dirac a).toMeasure ...
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean:45  dirac_apply' (a) (hs : MeasurableSet s) : dirac a s = s.indicator 1 a
+- Mathlib/MeasureTheory/Measure/Dirac/Basic.lean:84 dirac_apply [MeasurableSingletonClass alpha] (a) (s) : dirac a s = s.indicator 1 a
+
+Argument: (pure a).toMeasure = Measure.dirac a. On a non-measurable set the measure is the trimmed outer measure, i.e. the infimum over measurable supersets. On the universe-polymorphic two-point type Two with the trivial sigma-algebra, the only measurable superset of {b} is univ, so dirac a {b} = 1, while the indicator is 0 because a != b. This is a genuine counterexample; measurability of s is essential.
+Self-check: replay_mathlib.py on a copy of the shard returned ok=true (claim type defeq to the negation of the mutated source type; axioms [propext, Classical.choice, Quot.sound]).

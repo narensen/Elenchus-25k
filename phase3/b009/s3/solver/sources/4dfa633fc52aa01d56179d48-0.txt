@@ -1,0 +1,11 @@
+Source: Mathlib/Combinatorics/KatonaCircle.lean, line 116 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Numbering.disjoint_prefixed_prefixed
+Statement inspected:
+lemma disjoint_prefixed_prefixed (hst : ¬ s ⊆ t) (hts : ¬ t ⊆ s) :
+    Disjoint (prefixed s) (prefixed t)
+
+Definitions inspected in the same file: Numbering (line 31), IsPrefix (line 33), prefixed (line 52), mem_prefixed (line 54).
+
+Mutation: delete hypothesis hst : ¬ s ⊆ t. Target keeps ¬ t ⊆ s and concludes Disjoint (Numbering.prefixed s) (Numbering.prefixed t).
+
+Counterexample: X = ULift.{u_1} Unit, s = ∅, t = Finset.univ. The retained ¬ t ⊆ s holds because univ is nonempty. Every numbering f is in prefixed s (both sides of the IsPrefix condition are false) and in prefixed t (both sides are true since card univ = 1 and f x : Fin 1). So the prefixed sets intersect. The dropped premise ¬ s ⊆ t is false because ∅ ⊆ univ.

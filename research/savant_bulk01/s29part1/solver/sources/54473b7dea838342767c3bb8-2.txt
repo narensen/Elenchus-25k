@@ -1,0 +1,13 @@
+ID 54473b7dea838342767c3bb8-2
+Source Mathlib.NumberTheory.GaussSum.gaussSum_ne_zero_of_nontrivial
+Path Mathlib/NumberTheory/GaussSum.lean (manifest locator line 226; installed file line 229)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hψ : ψ.IsPrimitive
+Retained hypotheses R finite field, R' commutative integral domain, (Fintype.card R : R') ≠ 0, χ ≠ 1
+Verdict BROKEN
+Reason Counterexample R = ULift (ZMod 3), R' = ULift ℤ, ψ = 1 trivial additive character, χ = quadratic character.
+  gaussSum χ 1 = ∑ a, χ a = 0 by Mathlib's gaussSum_one_right (Mathlib/NumberTheory/GaussSum.lean:128),
+  which uses MulChar.sum_eq_zero_of_ne_one (Mathlib/NumberTheory/MulChar/Basic.lean:619).
+  (Fintype.card R : R') = (3 : ULift ℤ) ≠ 0.
+  ψ = 1 is not primitive: mulShift 1 1 = 1 with 1 ≠ 0 (AddChar.IsPrimitive, Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean:64).
+Check quadratic character used: Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic.quadraticChar (line 121); ¬ IsSquare (2 : ZMod 3) by finite case check.

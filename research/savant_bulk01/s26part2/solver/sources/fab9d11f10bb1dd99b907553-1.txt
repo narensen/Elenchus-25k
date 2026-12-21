@@ -1,0 +1,18 @@
+ID: fab9d11f10bb1dd99b907553-1
+Source: Mathlib/GroupTheory/Coxeter/Basic.lean:305 (private theorem relations_liftable)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Signature:
+private theorem relations_liftable {G : Type*} [Group G] {f : B → G} (hf : IsLiftable M f)
+    (r : FreeGroup B) (hr : r ∈ M.relationsSet) : (FreeGroup.lift f) r = 1
+Definitions inspected:
+- CoxeterMatrix.IsLiftable, Mathlib/GroupTheory/Coxeter/Basic.lean:302
+- CoxeterMatrix.relation / relationsSet, Mathlib/GroupTheory/Coxeter/Basic.lean:110-115
+- CoxeterMatrix.A, Mathlib/GroupTheory/Coxeter/Matrix.lean:103
+- CoxeterMatrix.diagonal, Mathlib/GroupTheory/Coxeter/Matrix.lean:80 (M i i = 1)
+Deleted premise: hr : r ∈ M.relationsSet
+Counterexample: B = Fin 1, M = CoxeterMatrix.A 1, G = Equiv.Perm Bool,
+  f = constant transposition, r = FreeGroup.of 0.
+  IsLiftable holds since M 0 0 = 1 and the transposition is an involution;
+  lift f r = transposition ≠ 1; r ∉ relationsSet (relationsSet = {s0^2}).
+Disposition: BROKEN. Claim and joint witness are in solver/fab9d11f10bb1dd99b907553-1.json.

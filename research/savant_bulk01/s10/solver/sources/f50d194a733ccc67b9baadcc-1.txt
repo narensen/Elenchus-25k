@@ -1,0 +1,8 @@
+ID: f50d194a733ccc67b9baadcc-1
+Source: Mathlib/MeasureTheory/Measure/Regular.lean:228
+Decl: MeasureTheory.Measure.InnerRegularWRT.eq_of_innerRegularWRT_of_forall_eq
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hν : ν.InnerRegularWRT p q (premise deletion)
+Target fragment: {ν : Measure α} (hμ : μ.InnerRegularWRT p q) (hμν : ∀ U, p U → μ U = ν U) {U : Set α} (hU : q U) : μ U = ν U
+Verdict: UNSOLVED
+Reason: Dropping inner regularity of ν removes the approximation by p-sets; a counterexample needs a non-inner-regular measure agreeing with μ on p-sets, which is not constructible in budget.

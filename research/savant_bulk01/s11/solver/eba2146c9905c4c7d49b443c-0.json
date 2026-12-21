@@ -1,0 +1,1 @@
+{"id": "eba2146c9905c4c7d49b443c-0", "verdict": "UNSOLVED", "reason": "The mutation is false for α : Type, but the target quantifies α : Sort u_1. At u_1 = 0 (α : Prop) proof irrelevance forces all four elements to coincide, so the statement is true there and no universe-uniform Lean counterexample exists."}

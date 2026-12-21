@@ -1,0 +1,8 @@
+ID: 388485c59db854fac8a23f0f-1
+Source: Mathlib/Analysis/Normed/Operator/Compact/Basic.lean:464 (isCompactOperator_of_tendsto)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hF : ∀ᶠ i in l, IsCompactOperator (F i)
+Verdict: UNSOLVED
+Reason: The mutation is false because a limit of continuous linear maps need not be compact (e.g. the identity is a limit of finite-rank projections but is not compact on an infinite-dimensional space). A formal witness needs an infinite-dimensional complete normed space at the required universes together with the proof that the identity is not a compact operator; not completed within the item budget.

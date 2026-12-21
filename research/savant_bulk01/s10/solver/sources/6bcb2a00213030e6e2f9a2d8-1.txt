@@ -1,0 +1,8 @@
+ID: 6bcb2a00213030e6e2f9a2d8-1
+Source: Mathlib/MeasureTheory/Measure/Haar/Unique.lean:725
+Decl: MeasureTheory.Measure.measure_isHaarMeasure_eq_smul_of_isEverywherePos
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h's : IsEverywherePos μ s (premise deletion)
+Target fragment: [LocallyCompactSpace G] (μ' μ : Measure G) [IsHaarMeasure μ] [IsHaarMeasure μ'] {s : Set G} (hs : MeasurableSet s) : μ' s = haarScalarFactor μ' μ • μ s
+Inspection: IsHaarMeasure (Group/Measure.lean:793) extends finite-on-compacts, left-invariance, open-positive only; Mathlib documents that regularity is not automatic on general locally compact groups. The deleted hypothesis is what makes the maximal-disjoint-family argument yield infinity on both sides in the uncountable case. Without it the remaining statement is the full proportionality μ' = c • μ for arbitrary Borel sets, which is not derivable from the available regularity instances; a failing model needs a non-regular left-invariant measure (measurable-cardinal style), so no Lean counterexample is constructible either.
+Disposition: UNSOLVED - independent of available axioms, no proof or refutation certifiable in budget.

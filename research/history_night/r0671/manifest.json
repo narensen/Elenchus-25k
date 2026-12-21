@@ -1,0 +1,30 @@
+{
+  "ce192395158cd129b10ac962": {
+    "path": "FormalConjectures/ErdosProblems/169.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/169.lean#L71",
+    "name": "erdos_169.variants.finite_extremal_sums",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ce192395158cd129b10ac962",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/169.lean",
+    "source_sha256": "07cf74d78c2149a1f919bc313d6d1095c35117ca9737e8dd636569928e9f2a8d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0671/ce192395158cd129b10ac962.json"
+  },
+  "04bc962b584ea0982691bc88": {
+    "path": "FormalConjectures/ErdosProblems/169.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/169.lean#L84",
+    "name": "erdos_169.variants.uniform_tail",
+    "category": "solved",
+    "proof_links": [],
+    "id": "04bc962b584ea0982691bc88",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/169.lean",
+    "source_sha256": "07cf74d78c2149a1f919bc313d6d1095c35117ca9737e8dd636569928e9f2a8d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0671/04bc962b584ea0982691bc88.json"
+  }
+}

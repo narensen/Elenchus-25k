@@ -1,0 +1,50 @@
+{
+  "327b63b3ed5fbcdf08ccc56f": {
+    "path": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PompeiuProblem.lean#L106",
+    "name": "pompeiu_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/jaumededios/Schiffer/blob/2938e277969c329caf154e48a3d8823f3635c7f1/Schiffer/FormalConjecturesSolution.lean#L446-L469"
+    ],
+    "id": "327b63b3ed5fbcdf08ccc56f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "source_sha256": "6dd8bbbf2d2a5ef6615a025905fb7efd3dd73b905eec9bc0d4d561cc2076307e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1556/327b63b3ed5fbcdf08ccc56f.json"
+  },
+  "09c841975598856d7304e884": {
+    "path": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PompeiuProblem.lean#L120",
+    "name": "ball_not_hasPompeiuProperty",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053"
+    ],
+    "id": "09c841975598856d7304e884",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "source_sha256": "6dd8bbbf2d2a5ef6615a025905fb7efd3dd73b905eec9bc0d4d561cc2076307e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1556/09c841975598856d7304e884.json"
+  },
+  "933608c295a5d2a5da5ff29a": {
+    "path": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PompeiuProblem.lean#L133",
+    "name": "not_hasPompeiuProperty_imp_ball",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/jaumededios/Schiffer/blob/2938e277969c329caf154e48a3d8823f3635c7f1/Schiffer/FormalConjecturesSolution.lean#L446-L469"
+    ],
+    "id": "933608c295a5d2a5da5ff29a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PompeiuProblem.lean",
+    "source_sha256": "6dd8bbbf2d2a5ef6615a025905fb7efd3dd73b905eec9bc0d4d561cc2076307e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1556/933608c295a5d2a5da5ff29a.json"
+  }
+}

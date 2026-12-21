@@ -1,0 +1,10 @@
+id: 1b91cb6bcdb3424b0d26a60a-0
+declaration: IsStarOrtho.prod
+source: Mathlib/Algebra/Star/Prod.lean:59
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hab', 'a ⋆⟂ b']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: SOLVED
+verdict BROKEN. Witness R = S = ULift ℂ, a = b = 1, x = y = 0. IsStarOrtho 0 0 holds; IsStarOrtho (1,0) (1,0) forces 1 = 0 in ℂ componentwise. Both claim and joint compiled.

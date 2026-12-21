@@ -1,0 +1,18 @@
+ID: 6f1c50f243273057d10a8073-2
+Source: CategoryTheory.Limits.Types.coequalizer_preimage_image_eq_of_preimage_eq
+File: Mathlib/CategoryTheory/Limits/Types/Coequalizers.lean, line 44 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: CategoryTheory.Limits.Types.coequalizer_preimage_image_eq_of_preimage_eq
+Dropped premise H : f ⁻¹' U = g ⁻¹' U.
+
+Definitions inspected (same file):
+- Function.Coequalizer.mk, Function.Coequalizer.desc and Function.Coequalizer.condition
+  (Mathlib/Logic/Function/Coequalizer.lean).
+- coequalizerColimit: the quotient map Bool-like Y -> Z is an explicit colimit cocone.
+- The source proof uses Quot.eqvGen_exact and the equivalence relation x ~ y iff (x in U <-> y in U).
+
+Counterexample: X = ULift Unit, Y = ULift Bool, Z = ULift Unit, f = const true, g = const false,
+pi = const (), U = {true}. The cofork condition e holds. The map pi is the coequalizer of f and g
+(it identifies the two points of Bool), and an explicit IsColimit (Cofork.of pi e) is constructed in
+the draft. But pi '' U = {()} and pi ⁻¹' {()} = Set.univ, which is not U. The dropped hypothesis also
+fails: f ⁻¹' U = univ while g ⁻¹' U = empty.

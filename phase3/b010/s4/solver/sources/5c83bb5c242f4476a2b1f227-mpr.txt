@@ -1,0 +1,15 @@
+Source: Mathlib/Topology/Algebra/GroupWithZero.lean:195
+Declaration: tendsto_div_nhds_one_iff_eq₀
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem tendsto_div_nhds_one_iff_eq₀
+    {l : Filter α} [l.NeBot] [T2Space G₀] {a b : G₀}
+    (hf : Tendsto f l (𝓝 a)) (hg : Tendsto g l (𝓝 b)) (hb : b ≠ 0) :
+    Tendsto (fun x ↦ f x / g x) l (𝓝 1) ↔ a = b
+Direction: mpr (a = b → Tendsto (fun x ↦ f x / g x) l (𝓝 1))
+Independent facts used: Filter.Tendsto.div (GroupWithZero.lean, stated just before the source
+theorem), div_self.
+Dependency audit: Tendsto.div is the continuity of division at a point with nonzero denominator,
+proved from div_eq_mul_inv, Tendsto.mul and Tendsto.inv₀; it is declared several lines before
+tendsto_div_nhds_one_iff_eq₀ and does not invoke it. div_self is the elementary group-with-zero
+identity b / b = 1 for b ≠ 0. The T2Space and NeBot assumptions are not needed for this direction.

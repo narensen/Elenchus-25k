@@ -1,0 +1,18 @@
+{
+  "84706739e5202c4ddae4bd4f": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_4.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_4.lean#L80",
+    "name": "spectrum_xi_alpha_pow_countable",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/8e2413a849b19822431772684d41cdc31637a409/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_4.lean#L682"
+    ],
+    "id": "84706739e5202c4ddae4bd4f",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_4.lean",
+    "source_sha256": "dc985c51735fc0c7f2162ab51d82684410d9550edee16fe00771c5b04ac03876",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1347/84706739e5202c4ddae4bd4f.json"
+  }
+}

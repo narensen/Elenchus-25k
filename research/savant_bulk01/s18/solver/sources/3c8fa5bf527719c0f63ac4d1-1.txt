@@ -1,0 +1,11 @@
+ID: 3c8fa5bf527719c0f63ac4d1-1
+Source: Mathlib/Tactic/CancelDenoms/Core.lean:65 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: Mathlib.Tactic.CancelDenoms.pow_subst
+Signature: theorem pow_subst {α} [CommRing α] {n e1 t1 k l : α} {e2 : ℕ}
+    (h1 : n * e1 = t1) (h2 : l * n ^ e2 = k) : k * (e1 ^ e2) = l * t1 ^ e2
+Dropped premise: h2 : l * n ^ e2 = k
+Retained premise: h1 : n * e1 = t1
+Locator checked: read lines 60-70 of the installed file; h2 is used in the proof `rw [← h2, ← h1, mul_pow, mul_assoc]`, so only proof use is recorded, necessity judged separately by counterexample.
+Counterexample: α = ℤ, n=e1=t1=k=1, l=0, e2=2. h1: 1*1=1. Conclusion: 1*1^2 = 0*1^2 is 1=0 false. Dropped premise: 0*1^2 = 1 is 0=1 false.
+Standalone universe note: claim is universe-polymorphic in α, so the Lean witness is taken in ULift ℤ and the resulting equation is pushed down by ULift.down.

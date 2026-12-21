@@ -1,0 +1,30 @@
+{
+  "fa2ab11de38e78c1a1585baf": {
+    "path": "FormalConjectures/Paper/HotSpots.lean",
+    "line": 180,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/HotSpots.lean#L180",
+    "name": "hot_spots_conjecture.variants.triangle",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fa2ab11de38e78c1a1585baf",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/HotSpots.lean",
+    "source_sha256": "0bf61197ccded58927a84741247e74f13236b3fc37aa144d6f478d0ed5006856",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0282/fa2ab11de38e78c1a1585baf.json"
+  },
+  "7bccfa4e2a47a3f3a3f87fe1": {
+    "path": "FormalConjectures/Paper/HotSpots.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/HotSpots.lean#L191",
+    "name": "hot_spots_conjecture.variants.convex_high_dim",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7bccfa4e2a47a3f3a3f87fe1",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/HotSpots.lean",
+    "source_sha256": "0bf61197ccded58927a84741247e74f13236b3fc37aa144d6f478d0ed5006856",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0282/7bccfa4e2a47a3f3a3f87fe1.json"
+  }
+}

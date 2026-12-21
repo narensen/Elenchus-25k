@@ -1,0 +1,16 @@
+{
+  "aa6bf10ab0b766dbcdab0dcc": {
+    "path": "FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean#L53",
+    "name": "bounded_burnside_problem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aa6bf10ab0b766dbcdab0dcc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean",
+    "source_sha256": "42082eb8f3c6d3ff11ad3a8d2007d9c02bdc34e283d9d838469efc2ba381a6cd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1432/aa6bf10ab0b766dbcdab0dcc.json"
+  }
+}

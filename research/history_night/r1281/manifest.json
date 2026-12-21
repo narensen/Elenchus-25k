@@ -1,0 +1,18 @@
+{
+  "fbce9fd20ec55e88d88fbae1": {
+    "path": "FormalConjectures/Paper/ReedOmegaDeltaChi.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ReedOmegaDeltaChi.lean#L67",
+    "name": "reed_conjecture_\u0394_6_\u03c9_2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000009&version=1"
+    ],
+    "id": "fbce9fd20ec55e88d88fbae1",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ReedOmegaDeltaChi.lean",
+    "source_sha256": "4d439ca45ad7827cc6b40ada9087c6d9cc2bc2b0b24b7915d385441fa97b1c4c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1281/fbce9fd20ec55e88d88fbae1.json"
+  }
+}

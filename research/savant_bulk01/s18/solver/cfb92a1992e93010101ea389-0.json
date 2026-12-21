@@ -1,0 +1,1 @@
+{"id": "cfb92a1992e93010101ea389-0", "verdict": "UNSOLVED", "reason": "Dropped hs : span R s = top. With s = empty the right side is the bottom span, and 1 * 1 is nonzero; the Submodule span computation was not completed within budget."}

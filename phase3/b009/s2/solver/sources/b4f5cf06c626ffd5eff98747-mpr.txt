@@ -1,0 +1,23 @@
+Pinned Mathlib source audit for b4f5cf06c626ffd5eff98747-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
+Line: 90
+Declaration: hasProd_iff_hasProd (manifest local_name hasProd_iff_hasProd)
+Signature:
+  theorem hasProd_iff_hasProd {g : γ → α}
+      (h₁ : ∀ u : Finset γ, ∃ v : Finset β, ∀ v', v ⊆ v' →
+        ∃ u', u ⊆ u' ∧ ∏ x ∈ u', g x = ∏ b ∈ v', f b)
+      (h₂ : ∀ v : Finset β, ∃ u : Finset γ, ∀ u', u ⊆ u' →
+        ∃ v', v ⊆ v' ∧ ∏ b ∈ v', f b = ∏ x ∈ u', g x) :
+      HasProd f a ↔ HasProd g a
+Direction assigned: mpr, i.e. from HasProd g a to HasProd f a with h₁ and h₂ retained.
+Independent proof used: le_trans (Filter.map_atTop_finsetProd_le_of_prod_eq h₁) hg.
+Dependency provenance:
+- Filter.map_atTop_finsetProd_le_of_prod_eq is declared at
+  Mathlib/Order/Filter/AtTopBot/BigOperators.lean:36 (before Basic.lean:90). It compares the
+  atTop maps of finite products using the h₁ cofinal product-equality hypothesis and does not
+  reference hasProd_iff_hasProd or its additive variant.
+- HasProd.hasProd_of_prod_eq at Basic.lean:83 is the same single-direction wrapper; the inlined
+  proof avoids even that wrapper and uses the underlying filter inequality directly.
+- No original equivalence or alias is invoked. Verified by kernel replay and #print axioms.

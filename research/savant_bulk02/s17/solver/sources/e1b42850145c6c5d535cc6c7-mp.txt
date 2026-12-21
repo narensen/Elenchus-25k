@@ -1,0 +1,34 @@
+ID: e1b42850145c6c5d535cc6c7-mp
+Mutation: iff_direction, direction mp (no premise deletion)
+Source: Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean:160
+  declaration: Matrix.isIrreducible_iff_exists_pow_pos
+  signature:
+    theorem isIrreducible_iff_exists_pow_pos
+        [Fintype n] [IsOrderedRing R] [PosMulStrictMono R] [Nontrivial R] [DecidableEq n]
+        (hA : ∀ i j, 0 ≤ A i j) :
+        IsIrreducible A ↔ ∀ i j, ∃ k > 0, 0 < (A ^ k) i j
+  revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Target (mp direction):
+∀ {n : Type u_1} {R : Type u_2} [inst : Ring R] [inst_1 : LinearOrder R] {A : Matrix n n R} [inst_2 : Fintype n]
+  [IsOrderedRing R] [PosMulStrictMono R] [Nontrivial R] [inst_6 : DecidableEq n],
+  (∀ (i j : n), 0 ≤ A i j) → A.IsIrreducible → ∀ (i j : n), ∃ k > 0, 0 < (A ^ k) i j
+
+Definitions inspected in the pinned checkout:
+- Matrix.IsIrreducible (Defs.lean:96) is a Prop structure:
+    nonneg (i j : n) : 0 ≤ A i j
+    connected : @IsSStronglyConnected n (toQuiver A)
+- Matrix.toQuiver (Defs.lean:86) has arrows i ⟶ j given by PLift (0 < A i j).
+- Matrix.pow_apply_pos_iff_nonempty_path (Defs.lean:117):
+    (hA : ∀ i j, 0 ≤ A i j) (k : ℕ) (i j : n) :
+    letI := toQuiver A
+    0 < (A ^ k) i j ↔ Nonempty {p : Path i j // p.length = k}
+
+Independence: the proof uses only the IsIrreducible fields and the path/power dictionary
+above. It does not invoke Matrix.isIrreducible_iff_exists_pow_pos, its aliases, or the
+reverse direction.
+
+Local verification: claim compiles under leanprover/lean4:v4.37.1 with
+flock /tmp/elen-lean-1 lake env lean; #print axioms reports only
+propext, Classical.choice, Quot.sound; replay_mathlib and prompt_replay pass in a
+private copy of the shard.

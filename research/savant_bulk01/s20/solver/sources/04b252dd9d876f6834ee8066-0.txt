@@ -1,0 +1,4 @@
+source: Mathlib/Tactic/NormNum/Pow.lean:260 isRat_zpow_pos
+dropped: pb : IsNat b nb
+target: IsRat (a^nb) num den -> IsRat (a^b) num den
+disposition: BROKEN. alpha=ULift Q, a=2, b=1, nb=0, num=den=1: IsRat 1 1 1 holds, IsRat 2 1 1 fails; IsNat 1 0 fails.

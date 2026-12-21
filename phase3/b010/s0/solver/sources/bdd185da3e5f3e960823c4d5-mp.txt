@@ -1,0 +1,7 @@
+Source: Mathlib/RingTheory/OrderOfVanishing/Noetherian.lean:69
+Declaration: Ring.ord_le_iff
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma ord_le_iff {a b : R} (ha : a ∈ nonZeroDivisors R) (hb : b ∈ nonZeroDivisors R) : ord R a ≤ ord R b ↔ ordMonoidWithZeroHom R a ≤ ordMonoidWithZeroHom R b
+Direction: mp (ord R a ≤ ord R b → ordMonoidWithZeroHom R a ≤ ordMonoidWithZeroHom R b)
+Independent proof: Ring.ord_ne_top (Basic.lean:310) for finiteness, ENat.natCast_toNat, Ring.ordMonoidWithZeroHom_eq_coe (Basic.lean:278), ENat.natCast_le_natCast, WithZero.coe_le_coe, Multiplicative.ofAdd_le.
+Dependency audit: the proof does not reference ord_le_iff, ordMonoidWithZeroHom_eq_ordMonoidHom, ordMonoidHom_eq_ord or any alias of the source equivalence. ord_ne_top is a finiteness lemma about non-zero-divisors, ordMonoidWithZeroHom_eq_coe unfolds the definition of ordMonoidWithZeroHom at a finite value, and the remaining lemmas are generic order facts about ENat, WithZero and Multiplicative. #print axioms reports only propext, Classical.choice and Quot.sound.

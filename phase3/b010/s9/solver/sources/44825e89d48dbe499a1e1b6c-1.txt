@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean:495 (manifest source revision; installed revision line 495)
+Declaration: mul_le_of_le_of_le_one
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem mul_le_of_le_of_le_one [MulLeftMono α] (hbc : b ≤ c) (ha : a ≤ 1) : b * a ≤ c
+Mutation: drop ha : a ≤ 1
+Witness: α = ULift.{u_1} ℕ, a = up 10, b = up 1, c = up 1. Retained hbc = 1 ≤ 1 by reflexivity. Conclusion false: b * a = up (1 * 10) = up 10 and ¬ (10 ≤ 1). Dropped premise false: ¬ (10 ≤ 1).
+Definitions inspected: MulLeftMono (abbrev for CovariantClass M M (· * ·) (· ≤ ·)), ULift multiplication and order instances (coordinatewise, definitional), Nat.instMulLeftMono, Nat.mul_le_mul_left.
+Result: BROKEN. The counterexample lives in every universe u_1 because ULift.{u_1} ℕ : Type u_1.

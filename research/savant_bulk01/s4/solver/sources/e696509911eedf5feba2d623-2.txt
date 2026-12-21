@@ -1,0 +1,9 @@
+id: e696509911eedf5feba2d623-2
+source_id: e696509911eedf5feba2d623
+declaration: eq_addChar_of_value_at_one
+source: Mathlib/NumberTheory/Padics/AddChar.lean:97
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hκ' : κ 1 = 1 + r
+verdict: UNSOLVED
+reason: Dropping hκ' removes the only constraint on κ 1. The conclusion κ = addChar_of_value_at_one r hr fixes the character by r, but there are continuous additive characters with κ 1 = 1 + r' for a different r' that still satisfies r'^x -> 0, e.g. R = Z_p, r = 0, κ = addChar_of_value_at_one p (p^x -> 0). Constructing and distinguishing these characters formally requires the p-adic AddChar API, the ring Z_p and its normed algebra structures at universe u_1; not completed within the item budget.

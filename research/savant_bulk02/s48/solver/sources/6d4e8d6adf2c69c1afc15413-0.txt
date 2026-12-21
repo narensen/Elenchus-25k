@@ -1,0 +1,6 @@
+Source locator for 6d4e8d6adf2c69c1afc15413-0
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1.
+- Mathlib/LinearAlgebra/Matrix/Gershgorin.lean:30 theorem eigenvalue_mem_ball (source declaration; hμ dropped).
+- Mathlib/LinearAlgebra/Eigenspace/Basic.lean: HasEigenvalue f μ is HasUnifEigenvalue f μ 1, with hasEigenvalue_iff : HasEigenvalue μ ↔ eigenspace μ ≠ ⊥ and eigenspace_def : eigenspace f μ = ker (f - μ • 1).
+- Instances used: Real.normedField (Mathlib/Analysis/Normed/Field/Basic.lean:338), Equiv.normedField (Mathlib/Analysis/Normed/Field/TransferInstance.lean) to transfer NormedField from ℝ to ULift ℝ at universe u_1.
+Counterexample check: n = ULift (Fin 0) is empty, so ∃ k, ... is impossible for A = 0, μ = 0. Joint witness A = 0, μ = 1 on Fin 1: closedBall 0 0 = {0} and eigenspace of the zero endomorphism at 1 is ker (-1) = ⊥.

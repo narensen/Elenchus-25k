@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/NormNum/NatFib.lean:79 Mathlib.Meta.NormNum.isFibAux_two_mul_add_one_done
+dropped: H; IsFibAux n a b
+disposition: BROKEN. n=0,a=b=0,n'=1,a'=0: 2n+1=n', a^2+b^2=a', fib 1=1 != 0; IsFibAux fails.

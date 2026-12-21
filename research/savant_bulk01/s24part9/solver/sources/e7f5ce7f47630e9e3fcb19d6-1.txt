@@ -1,0 +1,12 @@
+source_id: e7f5ce7f47630e9e3fcb19d6
+manifest path: Mathlib/Algebra/Group/End.lean:493 (local_name ofSubtype_subtypePerm_of_not_mem)
+pinned mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+inspected:
+  - Equiv.Perm.ofSubtype_subtypePerm_of_not_mem (the source theorem, dropped hypothesis ha : ¬ p a)
+  - Equiv.Perm.ofSubtype_subtypePerm_of_mem (sibling with ha : p a, conclusion g a)
+  - Equiv.Perm.ofSubtype_apply_of_not_mem / ofSubtype_apply_mem_iff_mem
+  - Equiv.Perm.subtypePerm and Equiv.Perm.ofSubtype signatures
+local counterexample (no external source needed):
+  alpha = ULift Bool, p = fun _ => True, g = swap of the two lifted booleans, a = up true.
+  p a holds, so the deleted premise ¬ p a fails; ofSubtype (g.subtypePerm hg) a = g a = up false ≠ a.

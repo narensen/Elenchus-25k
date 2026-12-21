@@ -1,0 +1,18 @@
+{
+  "8aa2c3b9d2d648e2b1c4bcd2": {
+    "path": "FormalConjectures/ErdosProblems/566.lean",
+    "line": 47,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/566.lean#L47",
+    "name": "erdos_566",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000004&version=1"
+    ],
+    "id": "8aa2c3b9d2d648e2b1c4bcd2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/566.lean",
+    "source_sha256": "8aa7611cadf77b1d57f546a89ccba2f168517f68c3a99850d963f6dd3efee1e9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0105/8aa2c3b9d2d648e2b1c4bcd2.json"
+  }
+}

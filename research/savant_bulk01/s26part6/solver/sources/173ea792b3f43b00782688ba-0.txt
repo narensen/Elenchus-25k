@@ -1,0 +1,13 @@
+ID: 173ea792b3f43b00782688ba-0
+Source: Mathlib/Topology/InductiveDimension/Classes.lean:156, theorem exists_isClopen_mem_of_isOpen (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0, installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+Locators inspected:
+- Mathlib/Topology/InductiveDimension/Classes.lean:130-160: isTopologicalBasis_isClopen, zeroDimensionalSpace_iff_nhds_hasBasis_isClopen, nhds_basis_isClopen, and the source theorem exists_isClopen_mem_of_isOpen, proved from isTopologicalBasis_isClopen.mem_nhds_iff applied to hU.mem_nhds hx. The dropped hypothesis hU : IsOpen U is used exactly to put U into the neighborhood filter of x.
+- Mathlib/Topology/Order.lean / Topology/Algebra/Order/Interval: nhds_basis_Ioo for ℚ (NoMinOrder, NoMaxOrder, OrderTopology), used to show that a singleton {0} is not open in ℚ: any interval Ioo a b with a < 0 < b contains a/2 ≠ 0.
+- Mathlib/Topology/Constructions.lean:1402-1406 / ULift topology: ULift.isOpen_iff (IsOpen s ↔ IsOpen (ULift.up ⁻¹' s)), used to transport non-openness from ℚ to ULift ℚ.
+- ZeroDimensionalSpace (ULift ℚ) is synthesized by instZeroDimensionalSpaceOfCompletelyRegularSpaceOfCountable.
+
+Counterexample:
+- X = ULift.{u_1} ℚ (zero-dimensional, countable completely regular), x = ULift.up 0, U = {x}.
+- x ∈ U holds.
+- Any clopen V with x ∈ V and V ⊆ {x} must equal {x}; but {x} is not open, since ULift.isOpen_iff would give IsOpen {0} in ℚ, which is false because ℚ has the order topology and every open interval around 0 contains a/2.

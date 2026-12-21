@@ -1,0 +1,46 @@
+{
+  "348aa76fc33e720acab57e4c": {
+    "path": "FormalConjectures/ErdosProblems/110.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/110.lean#L61",
+    "name": "erdos_110",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos110.lean#L161"
+    ],
+    "id": "348aa76fc33e720acab57e4c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/110.lean",
+    "source_sha256": "cf600e719c3111959595cfb21756838c22c1f2fc1412d9c9595af802543213f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1411/348aa76fc33e720acab57e4c.json"
+  },
+  "57af762caecdca1748579cf5": {
+    "path": "FormalConjectures/ErdosProblems/110.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/110.lean#L75",
+    "name": "erdos_110.variants.lambie_hanson",
+    "category": "solved",
+    "proof_links": [],
+    "id": "57af762caecdca1748579cf5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/110.lean",
+    "source_sha256": "cf600e719c3111959595cfb21756838c22c1f2fc1412d9c9595af802543213f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1411/57af762caecdca1748579cf5.json"
+  },
+  "35a675089946729291192e46": {
+    "path": "FormalConjectures/ErdosProblems/110.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/110.lean#L88",
+    "name": "erdos_110.variants.de_bruijn_erdos",
+    "category": "solved",
+    "proof_links": [],
+    "id": "35a675089946729291192e46",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/110.lean",
+    "source_sha256": "cf600e719c3111959595cfb21756838c22c1f2fc1412d9c9595af802543213f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1411/35a675089946729291192e46.json"
+  }
+}

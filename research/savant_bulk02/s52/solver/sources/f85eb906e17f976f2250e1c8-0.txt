@@ -1,0 +1,17 @@
+ID: f85eb906e17f976f2250e1c8-0
+Source: Mathlib/Algebra/Ring/Int/Units.lean:48
+Declaration: MonoidWithZeroHom.sq_one
+Signature: theorem sq_one (hb : IsUnit b) : f b ^ 2 = 1
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: hb : IsUnit b
+Target (mutated): ∀ {M : Type u_1} [MonoidWithZero M] (f : M →*₀ ℤ) {b : M}, f b ^ 2 = 1
+
+Checked facts / locators:
+- Int.isUnit_eq_one_or (hu : IsUnit u) : u = 1 ∨ u = -1 (same file, used by the source).
+- Int.isUnit_iff : IsUnit u ↔ u = 1 ∨ u = -1.
+- isUnit_iff_exists : IsUnit x ↔ ∃ b, x * b = 1 ∧ b * x = 1.
+- ULift ℤ : MonoidWithZero via the inherited instances; ULift.up_inj, ULift.down_injective.
+
+Counterexample: M = ULift ℤ (at the target universe), f = ULift.down : M →*₀ ℤ, b = ULift.up 2.
+Then f b = 2 and 2 ^ 2 = 4 ≠ 1. Also b is not a unit: from up 2 * c = 1 we get
+2 * c.down = 1, impossible for integers (omega). Verdict: BROKEN.

@@ -1,0 +1,17 @@
+ID: 60fe40fa0fe1d4dd4613d9d3-2
+Source: Mathlib.PNat.find_comp_succ
+File: Mathlib/Data/PNat/Find.lean, line 104 (declaration); PNat.find and its API earlier in the same file
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: find_comp_succ (namespace PNat)
+Deleted hypothesis: h1 : ¬ p 1
+
+Relevant definitions inspected:
+- PNat.find (h : ∃ n, p n) : the least n : ℕ+ with p n, built from Nat.findX.
+- PNat.find_spec : p (find h); PNat.find_min : m < find h → ¬ p m.
+- PNat.find_eq_one : find h = 1 ↔ p 1.
+- PNat.find_le : p n → find h ≤ n.
+- find_comp_succ proof: derives find h = find h₂ + 1 from find_spec h₂ and an
+  induction on n using h1 in the base case (n = 1), where simp [h1] closes since p 1 is false.
+
+Necessity check: p ≡ True satisfies both existentials, find h = find h₂ = 1, so the
+conclusion fails; p 1 is true, violating h1. Hence h1 is necessary.

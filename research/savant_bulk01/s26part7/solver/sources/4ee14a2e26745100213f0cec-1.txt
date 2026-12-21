@@ -1,0 +1,10 @@
+Source locators for 4ee14a2e26745100213f0cec-1
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (lean-toolchain v4.37.1)
+- Mathlib/RingTheory/UniqueFactorizationDomain/Finsupp.lean:62 (manifest source line) theorem associated_of_factorization_eq
+- Mathlib/RingTheory/UniqueFactorizationDomain/Finsupp.lean:36 noncomputable def factorization
+- Mathlib/RingTheory/UniqueFactorizationDomain/Finsupp.lean:43 theorem factorization_zero
+- Mathlib/RingTheory/UniqueFactorizationDomain/Finsupp.lean:46 theorem factorization_one
+- Mathlib/Algebra/GroupWithZero/Associated.lean:187 lemma associated_zero_iff : a ~ᵤ 0 ↔ a = 0
+- Mathlib/RingTheory/Polynomial/UniqueFactorization.lean:132 instance MvPolynomial.uniqueFactorizationMonoid (arbitrary variable type)
+- Mathlib/RingTheory/UniqueFactorizationDomain/NormalizedFactors.lean:380 UniqueFactorizationMonoid.strongNormalizationMonoid
+- Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean:389 theorem MulEquiv.uniqueFactorizationMonoid

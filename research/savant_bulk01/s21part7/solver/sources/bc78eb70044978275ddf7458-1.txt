@@ -1,0 +1,15 @@
+ID bc78eb70044978275ddf7458-1
+Declaration HahnSeries.SummableFamily.binomialFamily_mem_support
+Source Mathlib/RingTheory/HahnSeries/Binomial.lean:71 (installed Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped premise hg : g ∈ (binomialFamily x r n).support
+Inspected: binomialFamily x r := powerSeriesFamily (x - 1) (PowerSeries.binomialSeries A r);
+  binomialFamily_apply hx : binomialFamily x r n = Ring.choose r n • (x - 1) ^ n;
+  binomialFamily_orderTop_pos; orderTop_le_of_coeff_ne_zero (a support index is at least orderTop);
+  orderTop_single_le; support_one : support (1 : R⟦Γ⟧) = {0}.
+Counterexample: Γ = ULift.{u_1} ℤ, R = A = ULift ℚ, x = 1 + single (up 1) (up 1), so x - 1 = single (up 1) (up 1)
+  and 0 < (x - 1).orderTop by orderTop_single_le and 0 < up 1. Take r = 0, n = 0: binomialFamily x 0 0 = 1,
+  whose support is {0}; g = up (-1) is not in the support and 0 ≤ up (-1) is false.
+Universe note: all types are ULift of ℤ/ℚ into the universes u_1, u_2, u_3; IsOrderedCancelAddMonoid and
+  Algebra instances for the lifts are provided locally in the certificate.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained hx, some r n g with ¬ 0 ≤ g and g ∉ support).

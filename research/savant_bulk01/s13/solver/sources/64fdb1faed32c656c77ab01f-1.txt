@@ -1,0 +1,29 @@
+ID: 64fdb1faed32c656c77ab01f-1
+Source: Mathlib/MeasureTheory/Measure/Tight.lean:120 (manifest line 117)
+Declaration: MeasureTheory.IsTightMeasureSet.union
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+protected lemma union (hS : IsTightMeasureSet S) (hT : IsTightMeasureSet T) :
+    IsTightMeasureSet (S ∪ T)
+
+Dropped premise: hT : IsTightMeasureSet T
+
+Locators consulted:
+- Mathlib/MeasureTheory/Measure/Tight.lean:47: def IsTightMeasureSet S :=
+  Tendsto (⨆ μ ∈ S, μ) (cocompact 𝓧).smallSets (𝓝 0)
+- Mathlib/MeasureTheory/Measure/Tight.lean:59: isTightMeasureSet_iff_exists_isCompact_measure_compl_le
+- Mathlib/Topology/MetricSpace/Bounded.lean:100: isBounded_iff_subset_closedBall
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean: dirac_apply_of_mem
+
+Counterexample (mathematical):
+𝓧 = ULift ℝ (any noncompact space works), S = ∅, T = {δ_n : n ∈ ℕ}.
+- S is tight (the ε condition is vacuous).
+- T is not tight: for any compact K, K is bounded, so there is n with
+  up n ∉ K; then δ_n(Kᶜ) = 1, which cannot be ≤ ε for ε = 1/2.
+- Hence S ∪ T = T is not tight either, while S is.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

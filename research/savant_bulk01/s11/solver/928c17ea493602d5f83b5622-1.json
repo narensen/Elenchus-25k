@@ -1,0 +1,1 @@
+{"id": "928c17ea493602d5f83b5622-1", "verdict": "UNSOLVED", "reason": "Without (ker g).FG the kernel of g ∘ f is the preimage under a surjective f of ker g, so non-finite generation transfers, but a counterexample needs a ring with a non-finitely-generated ideal (a non-Noetherian ring) formalized in Lean, which exceeded the item budget."}

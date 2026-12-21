@@ -1,0 +1,10 @@
+ID: 0de317ca4814ade998d8bd06-0
+Declaration: QuotSMulTop.map_exact
+Source: Mathlib/RingTheory/QuotSMulTop.lean:117 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: hfg : Exact f g
+Original signature: lemma map_exact {f : M →ₗ[R] M'} {g : M' →ₗ[R] M''} (hfg : Exact f g) (hg : Surjective g) : Exact (map r f) (map r g)
+Definitions consulted: QuotSMulTop (M ⧸ r • ⊤); QuotSMulTop.map (Submodule.mapQLinear); QuotSMulTop.map_apply_mk; QuotSMulTop.map_id; QuotSMulTop.map_surjective; Function.Exact (∀ y, g y = 0 ↔ y ∈ Set.range f); Submodule.mem_smul_pointwise_iff_exists; Submodule.Quotient.mk_eq_zero.
+Disposition: BROKEN. Counterexample with R = ULift.v Z, r = 0, M and M'' the zero modules (quotients by ⊤), M' = ULift.v Z, f = g = 0. g is surjective because its codomain is a zero module; Exact (map 0 0) (map 0 0) would force every element of M' to vanish because the range of 0 is zero while the kernel of 0 is everything.
+Local check: compiled with flock /tmp/elen-lean-0 lake env lean (ElenchusPilot, Mathlib v4.37.1); axioms of claim and joint are exactly propext, Classical.choice, Quot.sound.

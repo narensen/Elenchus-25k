@@ -1,0 +1,10 @@
+ID: ac4d654fa10e6b387e2dfc3a-1
+SOURCE: Mathlib/RingTheory/Spectrum/Prime/Jacobson.lean:35 exists_isClosed_singleton_of_isJacobsonRing
+SOURCE REVISION (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+INSTALLED REVISION: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+TOOLCHAIN: leanprover/lean4:v4.37.1
+MUTATION: premise deletion of hs' : s.Nonempty
+INSPECTED: the proof uses hs'.ne_empty and the Jacobson property of Spec R to show that an
+  open set containing no closed point is empty.
+COUNTEREXAMPLE: R = ULift ℚ (a field is Jacobson), s = ∅.  IsOpen ∅ holds; no x ∈ ∅.
+LOCAL CHECK: compiled in ~/ElenchusPilot with flock /tmp/elen-lean-0, no errors.

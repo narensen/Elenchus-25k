@@ -1,0 +1,12 @@
+ID e9f5f308bac8ddddc8929b24-0
+Source SimpleGraph.map_lineGraph_le_of_le
+Path Mathlib/Combinatorics/SimpleGraph/LineGraph.lean:79
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : G <= G'
+Inspected lineGraph definition (line 37), lineGraph_bot, SimpleGraph.le_iff_adj
+(Basic.lean:217), map_adj / map_adj_apply (Combinatorics/SimpleGraph/Maps.lean:73,98),
+edgeSet_map.
+Verdict BROKEN
+Witness V = ULift.{u_1} (Fin 3), G = top, G' = bot. The mapped line graph of top has an
+edge between the images of {0,1} and {0,2}, while the mapped line graph of bot is bot.
+Also not (top <= bot). Verified by Lean with allowed axioms only.

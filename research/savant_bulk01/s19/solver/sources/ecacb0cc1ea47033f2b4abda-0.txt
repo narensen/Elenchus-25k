@@ -1,0 +1,7 @@
+source: Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean:117 (BirdDet.sumFrom_induct)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 53db3fd0bc4d2049f5c581f8bc28d0c07a850ab2da58493d25b1ff8ad503c4f5 split: sft
+drop: ['step', '∀ lo, lo < n → motive (lo + 1) → motive lo']
+verdict: BROKEN
+counterexample: n = 1, motive lo := lo < 1 -> False; stop is exactly the given implication, but motive 0 is false.
+key Mathlib facts: Nat.not_lt_zero.

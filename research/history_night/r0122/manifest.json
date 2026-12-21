@@ -1,0 +1,16 @@
+{
+  "ef6f43663a7da8103c18a0ca": {
+    "path": "FormalConjectures/ErdosProblems/366.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/366.lean#L50",
+    "name": "erdos_366.variants.three_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ef6f43663a7da8103c18a0ca",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/366.lean",
+    "source_sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0122/ef6f43663a7da8103c18a0ca.json"
+  }
+}

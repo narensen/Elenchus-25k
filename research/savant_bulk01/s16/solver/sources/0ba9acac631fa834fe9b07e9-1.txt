@@ -1,0 +1,3 @@
+source: Mathlib/Data/List/AllAny.lean:28 (any_of_mem)
+mutation: drop h₂ : p a
+finding: BROKEN. l=[a], p=fun _ => false: a ∈ l but l.any p = false, and p a fails.

@@ -1,0 +1,27 @@
+ID: 9a7fcd168d2e28be9f28fd61-0
+Source: Mathlib/Probability/Moments/CovarianceBilin.lean:214
+Declaration: ProbabilityTheory.covarianceOperator_apply
+Signature:
+  lemma covarianceOperator_apply (hμ : MemLp id 2 μ) (x : E) :
+      covarianceOperator μ x = ∫ y, ⟪x, y⟫ • y ∂μ
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: premise deletion of hμ : MemLp id 2 μ.
+Retained binders: {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ : Measure E} [CompleteSpace E] (x : E).
+Note: the source's universe parameter is u_1; the claim must reuse that level name.
+
+Why the deletion is not innocuous:
+- covarianceOperator_of_not_memLp : ¬MemLp id 2 μ → covarianceOperator μ = 0.
+- integral_smul_measure : ∫ f ∂(c • μ) = c.toReal • ∫ f ∂μ, and c.toReal = 0 for c = ∞,
+  so an infinite point mass is invisible to the Bochner integral.
+- The second moment ∫⁻ ‖y‖² ∂(∞ • δ_q) = ∞ * ‖q‖² is infinite when q ≠ 0.
+
+Counterexample (verified in Lean):
+  E = EuclideanSpace ℝ (ULift.{u_1} (Fin 2)), p = single 0 1, q = single 1 1,
+  μ = δ_p + ∞ • δ_q, x = p.
+  ¬ MemLp id 2 μ holds; covarianceOperator μ p = 0;
+  ∫ ⟪p,y⟫ • y ∂μ = p ≠ 0.
+Source proof of the original: `unique_continuousLinearMapOfBilin` plus `integral_inner` and
+`memLp_one_iff_integrable` for the integrability needed by the integral of the inner product.
+The source lemma is not used in the certificate except via the independent Mathlib lemmas above.

@@ -1,0 +1,46 @@
+{
+  "f1d5b7db733da4315bd24522": {
+    "path": "FormalConjectures/ErdosProblems/147.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/147.lean#L66",
+    "name": "erdos_147",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos147.lean#L799"
+    ],
+    "id": "f1d5b7db733da4315bd24522",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/147.lean",
+    "source_sha256": "00816659f6efa8d4d7b0cdc1c88d3b30aec456c5b9228ee508d08fbe9ee53f54",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1041/f1d5b7db733da4315bd24522.json"
+  },
+  "69fe75ff9478c38101e8c692": {
+    "path": "FormalConjectures/ErdosProblems/147.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/147.lean#L81",
+    "name": "erdos_147.variants.janzer_even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "69fe75ff9478c38101e8c692",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/147.lean",
+    "source_sha256": "00816659f6efa8d4d7b0cdc1c88d3b30aec456c5b9228ee508d08fbe9ee53f54",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1041/69fe75ff9478c38101e8c692.json"
+  },
+  "0bd45bca2454ba03a365cffd": {
+    "path": "FormalConjectures/ErdosProblems/147.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/147.lean#L94",
+    "name": "erdos_147.variants.cubic",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0bd45bca2454ba03a365cffd",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/147.lean",
+    "source_sha256": "00816659f6efa8d4d7b0cdc1c88d3b30aec456c5b9228ee508d08fbe9ee53f54",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1041/0bd45bca2454ba03a365cffd.json"
+  }
+}

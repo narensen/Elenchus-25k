@@ -1,0 +1,18 @@
+{
+  "0335f827c41f5e95ea012dcf": {
+    "path": "FormalConjectures/ErdosProblems/170.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/170.lean#L73",
+    "name": "erdos170.existing_bounds",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001"
+    ],
+    "id": "0335f827c41f5e95ea012dcf",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/170.lean",
+    "source_sha256": "af1da44294b6a9ff8f3adcd8f3c9d0c5da829322163b429ca11b8f98dc7b890e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0423/0335f827c41f5e95ea012dcf.json"
+  }
+}

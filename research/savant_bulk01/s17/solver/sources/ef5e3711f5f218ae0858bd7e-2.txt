@@ -1,0 +1,20 @@
+ID: ef5e3711f5f218ae0858bd7e-2
+Source: Mathlib/RingTheory/MvPowerSeries/Substitution.lean:356
+Local name: constantCoeff_subst_eq_zero
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hf : f.constantCoeff = 0
+Retained hypotheses: ha : HasSubst a, ha' : ∀ i, (a i).constantCoeff = 0
+
+Definitions inspected: HasSubst structure with HasSubst.zero;
+subst_zero_eq_C_constantCoeff : f.subst 0 = (C f.constantCoeff).map (algebraMap R S);
+constantCoeff_subst formula as a finite sum over d.
+
+Verdict: BROKEN
+Witness: σ = τ = ℚ, R = S = ℚ, a = 0, f = 1.
+  - HasSubst 0 and all constant coefficients of a are 0.
+  - subst 0 1 = 1, so constantCoeff is 1 ≠ 0.
+  - f.constantCoeff = 1 ≠ 0 (the deleted hypothesis fails).
+Lean check: /tmp/opencode/s17/r9.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target uses Type at universe 0 (as in other savant_bulk01 drafts).

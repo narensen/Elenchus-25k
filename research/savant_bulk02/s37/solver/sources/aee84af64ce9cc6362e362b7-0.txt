@@ -1,0 +1,11 @@
+ID aee84af64ce9cc6362e362b7-0
+Source: Mathlib/CategoryTheory/NatTrans.lean:72 (CategoryTheory.NatTrans.congr_app)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original: theorem congr_app {F G : C ⥤ D} {α β : NatTrans F G} (h : α = β) (X : C) : α.app X = β.app X
+Dropped: h : α = β
+Verdict: BROKEN. Counterexample: C0 = ULift PUnit with the one-morphism category (Hom = ULift PUnit),
+D0 = ULift PUnit with Hom = ULift Bool under conjunction, F0 = G0 the constant functor, alpha the
+natural transformation with component true and beta the one with component false. Both are natural
+because the source category has only identities, and their components at the unique object differ.
+Joint witness: alpha.app X != beta.app X and alpha != beta.
+Lean check: claim and joint compiled in ElenchusPilot; #print axioms clean (no axioms).

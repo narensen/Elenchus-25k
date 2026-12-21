@@ -1,0 +1,7 @@
+source: Mathlib/NumberTheory/LegendreSymbol/Basic.lean:295
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: ZMod.mod_four_ne_three_of_sq_eq_neg_sq
+signature: theorem mod_four_ne_three_of_sq_eq_neg_sq {x y : ZMod p} (hx : x != 0) (hxy : x ^ 2 = -y ^ 2) : p % 4 != 3
+mutation: drop hx (x != 0)
+notes: source proof reduces to exists_sq_eq_neg_one_iff via division by x (mod_four_ne_three_of_sq_eq_neg_sq' uses hy : y != 0).
+witness: p = 3, x = 0, y = 0 in ZMod 3; 0^2 = -0^2, 3 % 4 = 3, and x = 0.

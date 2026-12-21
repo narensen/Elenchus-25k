@@ -1,0 +1,34 @@
+{
+  "33c01f215a1af8a2dc894906": {
+    "path": "FormalConjectures/ErdosProblems/257.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/257.lean#L99",
+    "name": "erdos_257.variants.tsum_top",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/wcook04/plectis-erdos-lean/blob/c4eab2571b4692ee9c08d3ec138176f7fbfa09a9/verification/FCMergedIntegerAdapters/research/adapters/FormalConjecturesAdapter.lean#L121-L134"
+    ],
+    "id": "33c01f215a1af8a2dc894906",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/257.lean",
+    "source_sha256": "0a731155a22e510897bcb665e60eb286aee924d5f4de0d41c130cf79a906b0b6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1070/33c01f215a1af8a2dc894906.json"
+  },
+  "767bd227bd4259f6635d6b3c": {
+    "path": "FormalConjectures/ErdosProblems/257.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/257.lean#L121",
+    "name": "erdos_257.variants.summable_reciprocal_support",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/wcook04/plectis-erdos-lean/blob/ec92e5ce12c6117a24e4b532ea565ba332a1df7b/verification/FC257ReciprocalSupport/verification/Solutions/FC257Subtype.lean#L10-L17"
+    ],
+    "id": "767bd227bd4259f6635d6b3c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/257.lean",
+    "source_sha256": "0a731155a22e510897bcb665e60eb286aee924d5f4de0d41c130cf79a906b0b6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1070/767bd227bd4259f6635d6b3c.json"
+  }
+}

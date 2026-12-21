@@ -1,0 +1,15 @@
+id: c2959949e5b6152928eb8220-1
+source_id: c2959949e5b6152928eb8220
+declaration: SimpleGraph.union_eq_univ_of_forall_ncard_le
+path: Mathlib/Combinatorics/SimpleGraph/Hall.lean
+line: 82
+local_name: union_eq_univ_of_forall_ncard_le
+signature: lemma union_eq_univ_of_forall_ncard_le (h₁ : G.IsBipartiteWith p₁ p₂)
+    (h₂ : ∀ s : Set V, s.ncard ≤ (⋃ x ∈ s, G.neighborSet x).ncard) : p₁ ∪ p₂ = Set.univ
+revision (source): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h₂', '∀ s : Set V, s.ncard ≤ (⋃ x ∈ s, G.neighborSet x).ncard']
+target_fragment: (h₁ : G.IsBipartiteWith p₁ p₂) : p₁ ∪ p₂ = Set.univ
+
+Disposition: BROKEN. Counterexample: V = ULift Unit, G = the empty graph (locally finite), p1 = p2 = empty. IsBipartiteWith p1 p2 holds because there are no edges, but p1 union p2 is empty, not univ. The deleted Hall hypothesis fails for s = univ: ncard univ = 1 but the neighbourhood union is empty. IsBipartiteWith only constrains edges, not vertex coverage.

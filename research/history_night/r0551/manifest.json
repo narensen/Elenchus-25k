@@ -1,0 +1,44 @@
+{
+  "a1e7787fbead979a2067b5cc": {
+    "path": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L78",
+    "name": "seymour_second_neighborhood_conjecture.variants.tournament",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a1e7787fbead979a2067b5cc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "source_sha256": "532680585710e49802d7c830365a7e7338bde1c9eb0e000fcb019a9243a96d47",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0551/a1e7787fbead979a2067b5cc.json"
+  },
+  "8808403898ccdfeed7e4aa21": {
+    "path": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L92",
+    "name": "seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8808403898ccdfeed7e4aa21",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "source_sha256": "532680585710e49802d7c830365a7e7338bde1c9eb0e000fcb019a9243a96d47",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0551/8808403898ccdfeed7e4aa21.json"
+  },
+  "159c865d3f31183b8a825876": {
+    "path": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean#L107",
+    "name": "seymour_second_neighborhood_conjecture.variants.chen_shen_yuster",
+    "category": "solved",
+    "proof_links": [],
+    "id": "159c865d3f31183b8a825876",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+    "source_sha256": "532680585710e49802d7c830365a7e7338bde1c9eb0e000fcb019a9243a96d47",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0551/159c865d3f31183b8a825876.json"
+  }
+}

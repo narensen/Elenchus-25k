@@ -1,0 +1,15 @@
+Source: Mathlib/Algebra/Order/Interval/Set/SuccPred.lean:83
+  (Set.insert_Ioc_right_eq_Ioc_add_one_of_not_isMax)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: drop hypothesis hb : ¬ IsMax b.
+
+Local checks:
+- SuccOrder fields read in Mathlib/Order/SuccPred/Basic.lean (le_succ, max_of_succ_le, succ_le_of_lt);
+  SuccAddOrder is in Mathlib/Algebra/Order/SuccPred.lean.
+- Witness: alpha = ULift.{u_1} NNInf (NNInf = WithTop Nat, which has SuccAddOrder in
+  Mathlib/Order/SuccPred/ENat.lean), a = b = ULift.up top.
+- At a maximal b, le_add_one gives b <= b + 1 and maximality gives b + 1 <= b, so b + 1 = b.
+  With a = b: insert (b+1) (Ioc a b) = {b} but Ioc a (b+1) = empty.
+- The SuccAddOrder instance on the ULift was constructed locally field by field; all
+  other instances are the global ULift ones.
+- Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

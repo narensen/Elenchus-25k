@@ -1,0 +1,15 @@
+Source: Mathlib/Combinatorics/Enumerative/Pentagonal/Ring.lean:145 (Pentagonal.tprod_one_sub_pow)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- tprod_one_sub_pow statement and proof (Ring.lean:145-164).
+- tprod_one_sub_pow_eq_powMulProdOneSubPow (Ring.lean:114): the finite identity
+  prod = partial sum + (-1)^(j+1) x^((j+1)(3j+4)/2) * A_j.
+- tsum_powMulProdOneSubPow (Ring.lean:71): A_k = 1 - x^(2k+3) - x^(3k+5) A_(k+1).
+- Pentagonal.pentagonal (Basic.lean:33): pentagonal k = (k * (3k-1)/2).toNat, so all exponents are natural.
+Elaboration note:
+- The manifest target elides the binder type in `Summable fun k => ...`, which makes `k` infer as an integer exponent and asks for HPow R ℤ R (unavailable for CommRing R). The explicit target restores `fun k : ℕ =>`.
+Analysis:
+- htail is used at the very end of the proof: after rewriting with the finite identity, the goal is exactly that the remainder (-1)^(k+1) x^c_k A_k tends to 0.
+- It is not derivable by the attempted route: x^c_k tends to 0 by topological nilpotence, but A_k = tsum of x^((k+1)n) times partial products cannot be bounded from hsum/hlhs/hrhs alone; a Lean attempt applying Pentagonal.tprod_one_sub_pow left exactly that unprovable tail goal.
+- No model ring where htail fails was constructed within the budget, so the verdict is UNSOLVED rather than BROKEN.

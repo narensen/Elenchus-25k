@@ -1,0 +1,34 @@
+{
+  "c866221250c40d782368ec54": {
+    "path": "FormalConjectures/GreensOpenProblems/94.lean",
+    "line": 43,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/94.lean#L43",
+    "name": "green_94_outer_measure",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/153d79d6c82c76fe1bee860742af800840c974d9/FormalConjectures/GreensOpenProblems/94.lean#L174"
+    ],
+    "id": "c866221250c40d782368ec54",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/94.lean",
+    "source_sha256": "deeedab73af943c277398aaf954ed8e0135b0be72af5fabc25b6e70d7e235ea3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0643/c866221250c40d782368ec54.json"
+  },
+  "9e4e7c9193c36c2099ab3107": {
+    "path": "FormalConjectures/GreensOpenProblems/94.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/94.lean#L58",
+    "name": "green_94",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/MeasureTheory/DyadicAvoidance/Main.lean#L103"
+    ],
+    "id": "9e4e7c9193c36c2099ab3107",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/94.lean",
+    "source_sha256": "deeedab73af943c277398aaf954ed8e0135b0be72af5fabc25b6e70d7e235ea3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0643/9e4e7c9193c36c2099ab3107.json"
+  }
+}

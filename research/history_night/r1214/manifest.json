@@ -1,0 +1,18 @@
+{
+  "ce7dbfc7f1c8c6f254a0c5e9": {
+    "path": "FormalConjectures/OEIS/289411.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/289411.lean#L77",
+    "name": "a_symm",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/289411.wip.lean#L167"
+    ],
+    "id": "ce7dbfc7f1c8c6f254a0c5e9",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/289411.lean",
+    "source_sha256": "e37c50b2638e1ae286f38b2a9ff52cb79131cef9561a1c95030fff8ca4a81c7a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1214/ce7dbfc7f1c8c6f254a0c5e9.json"
+  }
+}

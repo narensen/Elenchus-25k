@@ -1,0 +1,50 @@
+{
+  "08fa930946be5cf4fd9a6cf2": {
+    "path": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "line": 188,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L188",
+    "name": "infinite_colossallyAbundant",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056"
+    ],
+    "id": "08fa930946be5cf4fd9a6cf2",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "source_sha256": "c4fdd49b3a62b3e79226d9f2de8e11149805ba00c34641b53ddb301ee140e1c1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0257/08fa930946be5cf4fd9a6cf2.json"
+  },
+  "678796b7576c33115dfef730": {
+    "path": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "line": 201,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L201",
+    "name": "alaoglu_erdos_prime_or_semiprime_ratio",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056"
+    ],
+    "id": "678796b7576c33115dfef730",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "source_sha256": "c4fdd49b3a62b3e79226d9f2de8e11149805ba00c34641b53ddb301ee140e1c1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0257/678796b7576c33115dfef730.json"
+  },
+  "825328a601f6c26b7a858487": {
+    "path": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "line": 211,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L211",
+    "name": "encard_colossallyAbundant_maximizers_le_four",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056"
+    ],
+    "id": "825328a601f6c26b7a858487",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean",
+    "source_sha256": "c4fdd49b3a62b3e79226d9f2de8e11149805ba00c34641b53ddb301ee140e1c1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0257/825328a601f6c26b7a858487.json"
+  }
+}

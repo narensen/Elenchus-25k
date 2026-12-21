@@ -1,0 +1,6 @@
+ID: 3fbd31e524ac893c3609dceb-0
+Declaration: _private.Mathlib.LinearAlgebra.Transvection.Generation.0.LinearEquiv.exists_dual_of_fixedReduce_ne_smul
+Source: Mathlib/LinearAlgebra/Transvection/Generation.lean:303 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: he
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'he' was not completed and verified in this run. No unverified record is submitted.

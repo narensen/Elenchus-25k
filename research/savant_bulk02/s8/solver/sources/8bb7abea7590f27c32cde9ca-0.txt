@@ -1,0 +1,27 @@
+ID: 8bb7abea7590f27c32cde9ca-0
+Source: Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean:644
+Declaration: groupCohomology.map_one_of_isMulCocycle₁
+Signature:
+  theorem map_one_of_isMulCocycle₁ {f : G → M} (hf : IsMulCocycle₁ f) : f 1 = 1
+Context:
+  variable {G M : Type*} [Monoid G] [CommGroup M] [MulAction G M]
+  def IsMulCocycle₁ (f : G → M) : Prop := ∀ g h : G, f (g * h) = g • f h * f g
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: premise deletion of hf : IsMulCocycle₁ f.
+Retained binders: {G : Type u_1} {M : Type u_2} [Monoid G] [CommGroup M] [MulAction G M] {f : G → M}.
+Universe names: the source uses u_1 for G and u_2 for M; the claim reuses them.
+
+Why the deletion is not innocuous:
+- At (1,1) the cocycle identity is f 1 = 1 • f 1 * f 1 = f 1 * f 1, hence f 1 = 1 in a group.
+- Without hf, f is arbitrary; the source proof `simpa only [mul_one, one_smul, left_eq_mul] using hf 1 1`
+  shows the hypothesis is the only input.
+
+Counterexample (verified in Lean):
+  G = PUnit.{u_1+1} : Type u_1 with its Monoid structure,
+  M = ULift.{u_2} (Multiplicative ℤ) : Type u_2 with ULift.commGroup,
+  MulAction G M the trivial action (smul := fun _ x => x, proved by rfl),
+  f = fun _ => m with m = ULift.up (Multiplicative.ofAdd 1).
+  f 1 = m ≠ 1 and ¬ IsMulCocycle₁ f (evaluate at (1,1) and cancel).
+Note: the action is a genuine MulAction; the cocycle failure comes only from the constant
+function, so the witness is independent of the chosen action.

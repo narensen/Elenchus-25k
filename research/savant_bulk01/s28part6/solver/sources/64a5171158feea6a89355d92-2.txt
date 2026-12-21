@@ -1,0 +1,14 @@
+ID: 64a5171158feea6a89355d92-2
+Source declaration: _private.Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions.0.analyticAt_harmonicAt_log_normSq (private)
+Public name: InnerProductSpace.AnalyticAt.harmonicAt_log_norm
+Path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Harmonic/Constructions.lean
+Line: 76 (private lemma), line 113 (public harmonicAt_log_norm)
+Revision recorded in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Related declarations inspected: Complex.analyticAt_clog
+  (~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Complex/Analytic.lean:31),
+  InnerProductSpace.HarmonicAt (Mathlib/Analysis/InnerProductSpace/Harmonic/Basic.lean:44),
+  Complex.normSq, Real.log_sqrt.
+Mutation: dropped h3g : g z in Complex.slitPlane.
+Verdict: PROVEN - log(normSq(g x)) = 2 log ||g x|| and AnalyticAt.harmonicAt_log_norm needs no slit-plane hypothesis.

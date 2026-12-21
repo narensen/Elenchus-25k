@@ -1,0 +1,15 @@
+ID f7aa7954547ba036d035728b-1
+Source Filter.EventuallyConst.comp_tendsto
+Path Mathlib/Order/Filter/EventuallyConst.lean:145
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise hf : Tendsto f l lb.
+Inspected the declaration, Filter.EventuallyConst (defined as (map f l).Subsingleton), Filter.Subsingleton
+  (defined as ∃ s ∈ l, s.Subsingleton), and the lemmas eventually_map, mem_map, eventually_atTop,
+  tendsto_pure, map_map.
+Local counterexample: α = β = γ = ULift ℕ, l = map up atTop, lb = pure (up 0), f = g = up ∘ down.
+  hg holds: the singleton {up 0} lies in pure (up 0) and is a subsingleton.
+  ¬ EventuallyConst (g ∘ f) l: a subsingleton set s in map (up ∘ down) (map up atTop) = map up atTop would
+  make {y : ℕ | up y ∈ s} cofinite in ℕ yet have at most one element; two consecutive large indices contradict this.
+  ¬ Tendsto f l lb: tendsto to a point filter gives up y = up 0 eventually, impossible at two consecutive large y.
+Universe note: claim is stated in the same universes u_1 u_2 u_3 using ULift ℕ in each, so no specialization.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained premise, ¬ conclusion, ¬ dropped premise).

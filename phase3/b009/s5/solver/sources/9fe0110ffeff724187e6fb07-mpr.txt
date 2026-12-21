@@ -1,0 +1,13 @@
+Source locator for 9fe0110ffeff724187e6fb07-mpr
+- Manifest source_id: 9fe0110ffeff724187e6fb07
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean:
+    def IsSymmSndFDerivWithinAt (installed lines 82-86),
+    isSymmSndFDerivWithinAt_iff_iteratedFDerivWithin (lines 164-171)
+  - Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.lean:
+    iteratedFDerivWithin_two_apply (line 525)
+  - Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean / Curry.lean:
+    ContinuousMultilinearMap.domDomCongr_apply
+- Independent proof uses domDomCongr_apply and iteratedFDerivWithin_two_apply; no call to the original iff or aliases.

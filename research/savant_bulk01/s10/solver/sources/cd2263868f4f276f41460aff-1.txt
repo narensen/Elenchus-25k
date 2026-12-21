@@ -1,0 +1,8 @@
+ID: cd2263868f4f276f41460aff-1
+Source: Mathlib/Algebra/Polynomial/Coeff.lean:184
+Decl: Polynomial.support_trinomial
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hmn : m < n (premise deletion)
+Target fragment: {k m n : Nat} (hkm : k < m) {x y z : R} (hx : x ≠ 0) (hy : y ≠ 0) (hz : z ≠ 0) : support (C x * X ^ k + C y * X ^ m + C z * X ^ n) = {k, m, n}
+Inspection: Coeff.lean:184 in section Fewnomials, variable [Semiring R]. support_trinomial_subset does not use the ordering. Counterexample m = n, y + z = 0: R = ULift Int, k = 0, m = n = 1, x = y = 1, z = -1 gives polynomial 1 with support {0} ≠ {0,1}. Replay OK.
+Disposition: BROKEN, record cd2263868f4f276f41460aff-1.json.

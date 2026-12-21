@@ -1,0 +1,60 @@
+{
+  "0833acc6e346b45c3fc130cf": {
+    "path": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L75",
+    "name": "bollobas_eldridge_catlin_conjecture.variants.sauer_spencer",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000010"
+    ],
+    "id": "0833acc6e346b45c3fc130cf",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0513/0833acc6e346b45c3fc130cf.json"
+  },
+  "585f5dd1de81bb9f4445e57f": {
+    "path": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L90",
+    "name": "bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "585f5dd1de81bb9f4445e57f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0513/585f5dd1de81bb9f4445e57f.json"
+  },
+  "6875942566445fc1bfcc165f": {
+    "path": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L106",
+    "name": "bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6875942566445fc1bfcc165f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0513/6875942566445fc1bfcc165f.json"
+  },
+  "df298a2c869963d88c84bb94": {
+    "path": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "line": 130,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L130",
+    "name": "bollobas_eldridge_catlin_conjecture.variants.edgeless",
+    "category": "solved",
+    "proof_links": [],
+    "id": "df298a2c869963d88c84bb94",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+    "source_sha256": "84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0513/df298a2c869963d88c84bb94.json"
+  }
+}

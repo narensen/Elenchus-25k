@@ -1,0 +1,25 @@
+ID: 26beac4f8a1606417714b7f8-0
+Mutation: premise deletion, drop ["h", "x ∈ u"]
+Source: Mathlib/SetTheory/ZFC/PSet.lean:248
+  declaration: PSet.nonempty_of_mem
+  signature: theorem nonempty_of_mem {x u : PSet} (h : x ∈ u) : u.Nonempty
+  revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Original: ∀ {x u : PSet.{u_1}}, x ∈ u → u.Nonempty
+Target:   ∀ {x : PSet.{u_1}} {u : PSet.{u_1}}, u.Nonempty
+
+Definitions inspected in the pinned checkout:
+- PSet.Nonempty (PSet.lean:245): protected def Nonempty (u : PSet) : Prop := u.toSet.Nonempty,
+  with PSet.nonempty_def (u) : u.Nonempty ↔ ∃ x, x ∈ u (PSet.lean:250).
+- PSet.nonempty_of_mem (PSet.lean:248) is the source lemma itself: ⟨x, h⟩.
+- PSet.not_nonempty_empty (PSet.lean:298): ¬ PSet.Nonempty ∅.
+- Membership in the empty pre-set is discharged by simp (no members).
+
+Witness used: x = ∅, u = ∅ (both at PSet.{u_1}).
+  - retained premises: none (only the implicit types).
+  - conclusion fails: ¬ (∅ : PSet.{u_1}).Nonempty from PSet.not_nonempty_empty.
+  - deleted premise fails: ¬ (∅ : PSet.{u_1}) ∈ ∅ by simp.
+
+Local verification: claim and joint compile under leanprover/lean4:v4.37.1 with
+flock /tmp/elen-lean-1 lake env lean; #print axioms reports only
+propext, Quot.sound; replay_mathlib and prompt_replay pass in a private copy of
+the shard.

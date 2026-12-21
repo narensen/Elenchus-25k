@@ -1,0 +1,17 @@
+ID: bcc6cebc7b92bc9286fba76a-1
+Source: Mathlib/LinearAlgebra/Matrix/PosDef.lean:266 (protected lemma Matrix.posSemidef_add)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Signature:
+protected lemma posSemidef_add [AddLeftMono R]
+    {A : Matrix m m R} {B : Matrix m m R}
+    (hA : A.PosSemidef) (hB : B.PosDef) : (A + B).PosDef
+Definitions inspected (same file):
+- Matrix.PosSemidef, line 66
+- Matrix.PosDef, line 180
+- Matrix.PosSemidef.zero, in PosSemidef namespace (zero matrix is semidefinite)
+Deleted premise: hB : B.PosDef
+Counterexample: m = Fin 1, R = ℝ, A = 0, B = 0.
+  A is positive semidefinite; A + B = 0 is not positive definite since the
+  nonzero vector (1) gives xᴴ 0 x = 0, not 0 < 0; B = 0 is not positive definite either.
+Disposition: BROKEN. Claim and joint witness are in solver/bcc6cebc7b92bc9286fba76a-1.json.

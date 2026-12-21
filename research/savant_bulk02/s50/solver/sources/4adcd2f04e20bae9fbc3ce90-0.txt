@@ -1,0 +1,20 @@
+ID 4adcd2f04e20bae9fbc3ce90-0
+Source: Mathlib/Combinatorics/SimpleGraph/DeleteEdges.lean line 146 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+Declaration: SimpleGraph.induce_deleteIncidenceSet_of_notMem
+  theorem induce_deleteIncidenceSet_of_notMem (G : SimpleGraph V) {s : Set V} {x : V} (h : x ∉ s) :
+      (G.deleteIncidenceSet x).induce s = G.induce s
+Dropped hypothesis: h : x ∉ s
+
+Locators inspected in installed Mathlib:
+- Mathlib/Combinatorics/SimpleGraph/DeleteEdges.lean: def deleteIncidenceSet G x = G.deleteEdges (G.incidenceSet x);
+  deleteIncidenceSet_adj : (G.deleteIncidenceSet x).Adj v1 v2 ↔ G.Adj v1 v2 ∧ v1 ≠ x ∧ v2 ≠ x;
+  support_deleteIncidenceSet_subset; card_edgeFinset_induce_compl_singleton.
+- Mathlib/Combinatorics/SimpleGraph/Maps.lean: induce_adj : (G.induce s).Adj u v ↔ G.Adj u v (for u v : s).
+- Mathlib/Combinatorics/SimpleGraph/Basic.lean: top_adj : ⊤.Adj v w ↔ v ≠ w.
+
+Verdict reasoning: take the complete graph on two vertices V = ULift.{u_1} (Fin 2), s = univ and x = up 0.
+The vertices up 0 and up 1 are adjacent in G.induce s. If the induced graphs were equal,
+adjacency would transfer to (G.deleteIncidenceSet x).induce s, but deleteIncidenceSet_adj at
+v1 = up 0 requires v1 ≠ x, which fails. So the mutation is false (BROKEN): the induced subgraph
+does see the deleted edges exactly when x lies in s. The witness keeps universe u_1 generic.

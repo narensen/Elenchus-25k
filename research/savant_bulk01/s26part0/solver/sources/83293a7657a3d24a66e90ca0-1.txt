@@ -1,0 +1,6 @@
+Source: Mathlib/GroupTheory/Order/Min.lean:47 (Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1)
+Declaration: Monoid.minOrder_le_orderOf
+Signature: lemma minOrder_le_orderOf (ha : a ≠ 1) (ha' : IsOfFinOrder a) : minOrder α ≤ orderOf a
+Dropped premise: ha' : IsOfFinOrder a
+Definitions inspected: Monoid.minOrder := ⨅ᵢ (a : α) (_ha : a ≠ 1) (_ha' : IsOfFinOrder a), orderOf a; Monoid.le_minOrder; orderOf_eq_zero; IsOfFinOrder.orderOf_pos.
+Counterexample witness: α = ULift ℤ (multiplicative monoid), a = ULift.up 2; ULift.up 2 ≠ 1, ¬ IsOfFinOrder, and 1 ≤ minOrder but orderOf = 0.

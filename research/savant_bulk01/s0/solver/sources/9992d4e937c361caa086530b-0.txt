@@ -1,0 +1,9 @@
+ID 9992d4e937c361caa086530b-0
+Source MeasureTheory.piContent_tendsto_zero
+Path Mathlib/Probability/ProductMeasure.lean:268
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise A_mem : ∀ n, A n ∈ measurableCylinders X.
+Inspected piContent = projectiveFamilyContent, projectiveFamilyFun (value 0 off cylinders),
+piContent_cylinder, piContent_eq_measure_pi, infinitePi_cylinder.
+Analysis: the deletion looks redundant (squeeze by Measure.pi + continuity from above), so I could
+not justify BROKEN. Full Lean proof not completed within budget -> UNSOLVED.

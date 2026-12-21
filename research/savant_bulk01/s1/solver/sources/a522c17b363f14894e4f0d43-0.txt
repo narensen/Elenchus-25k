@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/Order/BigOperators/Expect.lean:162
+Declaration: Finset.exists_le_of_le_expect
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: s.Nonempty
+
+Disposition: UNSOLVED. Not solved within the item budget: the empty-set counterexample (a = 0, s = empty) is clear, but IsOrderedCancelAddMonoid (ULift Q) is not an instance in the pinned Mathlib and the universe-polymorphic witness needs it.

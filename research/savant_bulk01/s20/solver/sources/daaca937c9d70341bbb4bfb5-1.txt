@@ -1,0 +1,3 @@
+source: Mathlib/Analysis/Normed/Unbundled/GelfandRadiusNorm.lean:278 eq_zero_of_gelfandRadiusNorm_eq_zero
+dropped: hx0; gelfandRadiusNorm K L x = 0
+disposition: UNSOLVED. gelfandRadiusNorm counterexample at two rigid universes; showing the radius of a nonzero integral element is nonzero exceeded budget.

@@ -1,0 +1,14 @@
+ID: c6fb2d15d82ea34e3a50aa4d-0
+Source declaration: Set.sInter_prod_sInter
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+Source file: Mathlib/Data/Set/Lattice/Image.lean, line 480
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators inspected:
+- Mathlib/Data/Set/Lattice/Image.lean:480 (theorem sInter_prod_sInter with hS : S.Nonempty retained)
+- Mathlib/Data/Set/Lattice/Image.lean (prod and sInter notation)
+- Mathlib/Order/SetNotation or Set/Basic for sInter_empty : ⋂₀ ∅ = univ, sInter_singleton : ⋂₀ {s} = s
+
+Counterexample (checked in Lean): alpha = ULift Unit, beta = ULift Unit, S = empty, T = {empty}.
+Then T is nonempty, ⋂₀ S ×ˢ ⋂₀ T = univ × ∅ = ∅ while ⋂ r ∈ S ×ˢ T, r.1 ×ˢ r.2 = univ, and S is empty
+so the dropped hypothesis S.Nonempty fails. Mutation: drop hS. Verdict: BROKEN.

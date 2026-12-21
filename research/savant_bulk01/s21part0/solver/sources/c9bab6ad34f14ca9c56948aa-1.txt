@@ -1,0 +1,17 @@
+ID c9bab6ad34f14ca9c56948aa-1
+Source Submonoid.LocalizationMap.map_prime
+Path Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean:28
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise nu : ¬ IsUnit (f m).
+Inspected Submonoid.LocalizationMap (fields map_units, surj, exists_of_eq; map_eq_zero_iff), Prime
+  (p ≠ 0 ∧ ¬ IsUnit p ∧ ∀ a b, p ∣ a * b → p ∣ a ∨ p ∣ b), Nat.prime_two, Nat.Prime.prime,
+  MulEquiv.prime_iff, IsLocalizationMap.mulEquiv_comp, LocalizationMap.ofMulEquivOfLocalizations,
+  Localization.isLocalization.
+Local counterexample, stated in the target's universes:
+  M = ULift.{u_1} ℕ, S = (Submonoid.powers 2).comap downHom, N = ULift.{u_2} (Localization (Submonoid.powers 2)),
+  m = ULift.up 2, f = the pulled-back localization map postcomposed with the lifting equivalence.
+  Prime m: transported from Prime 2 along ULift.ringEquiv (MulEquiv.prime_iff).
+  f m ≠ 0: otherwise s * 2 = 0 for some s ∈ powers 2, contradicting positivity.
+  IsUnit (f m): 2 ∈ S, so map_units applies; hence ¬ Prime (f m) since Prime requires ¬ IsUnit.
+Universe note: no specialization; M and N are ULift'ed into u_1 and u_2 respectively.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with retained premises, ¬ conclusion, IsUnit).

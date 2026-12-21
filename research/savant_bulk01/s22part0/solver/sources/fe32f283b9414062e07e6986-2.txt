@@ -1,0 +1,18 @@
+Source: Mathlib/CategoryTheory/Limits/Types/Pullbacks.lean:198
+  (declaration CategoryTheory.Limits.Types.ext_of_isPullback)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: lemma ext_of_isPullback (h : IsPullback t l r b) {x₁ y₁ : X₁}
+    (h₁ : t x₁ = t y₁) (h₂ : l x₁ = l y₁) : x₁ = y₁
+Dropped hypothesis: h₂, l x₁ = l y₁
+Target (mutation): ∀ {X₁ X₂ X₃ X₄ : Type u} {t : X₁ ⟶ X₂} {r : X₂ ⟶ X₄} {l : X₁ ⟶ X₃} {b : X₃ ⟶ X₄},
+  CategoryTheory.IsPullback t l r b →
+    ∀ {x₁ y₁ : X₁}, (CategoryTheory.ConcreteCategory.hom t) x₁ = (CategoryTheory.ConcreteCategory.hom t) y₁ → x₁ = y₁
+Relevant installed lemma: CategoryTheory.Limits.Types.isPullback_iff
+  (Mathlib/CategoryTheory/Limits/Types/Pullbacks.lean:216).
+Verdict: BROKEN. Counterexample: X₁ = X₃ = ULift.{u} Bool, X₂ = X₄ = PUnit.{u+1},
+t = r = b = constant, l = id. The square is a pullback (X₁ ≅ X₂ × X₃), but
+x₁ = ULift.up true and y₁ = ULift.up false have equal t-images and are distinct;
+l x₁ ≠ l y₁ as well.
+Local check: claim and joint compiled in a fresh Lean process; #print axioms reports
+only propext, Classical.choice, Quot.sound.

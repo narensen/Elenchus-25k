@@ -1,0 +1,7 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/AlgebraicTopology/SimplicialNerve.lean, structure Path (lines ~66-76): fields I : Set J, left, right, left_le, le_right; @[ext] on Path.
+- Mathlib/AlgebraicTopology/SimplicialNerve.lean, lemma hom_ext (line ~100): source of the mutation (h : ∀ t, t ∈ x.I ↔ t ∈ y.I).
+- Mathlib/AlgebraicTopology/SimplicialNerve.lean, CategoryStruct instance (line ~84): Hom i j := Path i.as j.as.
+- Lean core order instance for ULift: ULift.instLinearOrder = Function.Injective.linearOrder ULift.down (checked via #print in the pinned toolchain leanprover/lean4:v4.37.1).
+- Mathlib/Order/Basic.lean instLinearOrder for PUnit (line ~1073) checked while surveying universe-polymorphic witnesses.
+Local check: `example : ULift.up (0:ℕ) ≤ ULift.up 2 := by decide` compiles in ~/ElenchusPilot.

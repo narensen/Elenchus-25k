@@ -1,0 +1,44 @@
+{
+  "8965b5eaa4538493eb78307c": {
+    "path": "FormalConjectures/ErdosProblems/709.lean",
+    "line": 184,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/709.lean#L184",
+    "name": "erdos_709.variants.ersu_lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8965b5eaa4538493eb78307c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/709.lean",
+    "source_sha256": "b7ed0b949f08f0e32ae12cb27ddd4fc2b9a6440e1e8b7b1cc04b9328c4f9849c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0860/8965b5eaa4538493eb78307c.json"
+  },
+  "7e2a7884effabd4786f82d0c": {
+    "path": "FormalConjectures/ErdosProblems/709.lean",
+    "line": 196,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/709.lean#L196",
+    "name": "erdos_709.variants.ersu_upper",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7e2a7884effabd4786f82d0c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/709.lean",
+    "source_sha256": "b7ed0b949f08f0e32ae12cb27ddd4fc2b9a6440e1e8b7b1cc04b9328c4f9849c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0860/7e2a7884effabd4786f82d0c.json"
+  },
+  "1b54fb8985dae29262f5ea02": {
+    "path": "FormalConjectures/ErdosProblems/709.lean",
+    "line": 205,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/709.lean#L205",
+    "name": "erdos_709.variants.van_doorn_lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1b54fb8985dae29262f5ea02",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/709.lean",
+    "source_sha256": "b7ed0b949f08f0e32ae12cb27ddd4fc2b9a6440e1e8b7b1cc04b9328c4f9849c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0860/1b54fb8985dae29262f5ea02.json"
+  }
+}

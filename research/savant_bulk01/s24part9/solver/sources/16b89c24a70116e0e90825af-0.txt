@@ -1,0 +1,9 @@
+source_id: 16b89c24a70116e0e90825af
+manifest path: Mathlib/Analysis/Normed/Ring/Units.lean:214 (Ideal.eq_top_of_norm_lt_one)
+pinned mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+inspected:
+  - the source theorem and its proof via Units.oneSub (1 - x) hx and Ideal.eq_top_iff_one
+  - Units.oneSub and Ideal.mul_mem_left
+  - HasSummableGeomSeries class and the ULift instances for NormedRing / HasSummableGeomSeries
+counterexample: R = ULift Real, I = bottom, x = 1; ‖1 - 1‖ = 0 < 1, bottom ≠ top since 1 ∉ bottom, and x ∉ bottom.

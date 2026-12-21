@@ -1,0 +1,18 @@
+ID: 05509a3c6562cc113fcdadcd-1
+Source: CategoryTheory.PreGaloisCategory.has_non_trivial_subobject_of_not_isConnected_of_not_initial
+File: Mathlib/CategoryTheory/Galois/Basic.lean, line 207
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: PreGaloisCategory.has_non_trivial_subobject_of_not_isConnected_of_not_initial
+
+Relevant definitions inspected (same file):
+- class IsConnected (X : C) : Prop where
+    notInitial : IsInitial X → False
+    noTrivialComponent (Y : C) (i : Y ⟶ X) [Mono i] : (IsInitial Y → False) → IsIso i
+  (Galois/Basic.lean:102, Lenstra 3.12)
+- The source proof is `contrapose! hc; exact ⟨hi, fun Y i hm hni ↦ hc Y i hni hm⟩`; it does not
+  use the PreGaloisCategory structure, so the statement is pure category theory.
+
+Counterexample used in the draft: the one-object category on PUnit.{u₁+1} with hom type
+PUnit.{u₂+1}. Its unique object X is initial, hence ¬ IsConnected X; but the only object is X
+itself, which is initial, and every morphism is an identity, so no witness
+(IsInitial Y → False) ∧ Mono v ∧ ¬ IsIso v exists.

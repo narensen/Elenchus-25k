@@ -1,0 +1,66 @@
+{
+  "668810790436ce3b74ff1545": {
+    "path": "FormalConjectures/ErdosProblems/1102.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1102.lean#L51",
+    "name": "erdos_1102.density_zero_of_P",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Woett/Lean-files/blob/1e075c4f6e8a907b924647fa88238f978e941742/ErdosProblem1102PropertyP.lean"
+    ],
+    "id": "668810790436ce3b74ff1545",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1102.lean",
+    "source_sha256": "187a2661166c3312b233d849b459114799457e5bed4a5bfdffbe69b69fec5d22",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1264/668810790436ce3b74ff1545.json"
+  },
+  "d46973a8e7ba3aa2292f5ca0": {
+    "path": "FormalConjectures/ErdosProblems/1102.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1102.lean#L66",
+    "name": "erdos_1102.exists_sequence_with_P",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Woett/Lean-files/blob/1e075c4f6e8a907b924647fa88238f978e941742/ErdosProblem1102PropertyP.lean"
+    ],
+    "id": "d46973a8e7ba3aa2292f5ca0",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1102.lean",
+    "source_sha256": "187a2661166c3312b233d849b459114799457e5bed4a5bfdffbe69b69fec5d22",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1264/d46973a8e7ba3aa2292f5ca0.json"
+  },
+  "b74c4da45d1b206d9e15285e": {
+    "path": "FormalConjectures/ErdosProblems/1102.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1102.lean#L80",
+    "name": "erdos_1102.upper_density_Q",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Woett/Lean-files/blob/1e075c4f6e8a907b924647fa88238f978e941742/ErdosProblem1102PropertyQDensity.lean"
+    ],
+    "id": "b74c4da45d1b206d9e15285e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1102.lean",
+    "source_sha256": "187a2661166c3312b233d849b459114799457e5bed4a5bfdffbe69b69fec5d22",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1264/b74c4da45d1b206d9e15285e.json"
+  },
+  "f2428d7fdc772a25fbc55c89": {
+    "path": "FormalConjectures/ErdosProblems/1102.lean",
+    "line": 95,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1102.lean#L95",
+    "name": "erdos_1102.lower_density_Q_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Woett/Lean-files/blob/1e075c4f6e8a907b924647fa88238f978e941742/ErdosProblem1102PropertyQDensity.lean"
+    ],
+    "id": "f2428d7fdc772a25fbc55c89",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1102.lean",
+    "source_sha256": "187a2661166c3312b233d849b459114799457e5bed4a5bfdffbe69b69fec5d22",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1264/f2428d7fdc772a25fbc55c89.json"
+  }
+}

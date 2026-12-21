@@ -1,0 +1,43 @@
+ID: 949e1c5546cf8d476c45f473-0
+Mutation: premise deletion, drop ["hn", "exponent K L ≤ n"]
+Source declaration: _private.Mathlib.FieldTheory.PurelyInseparable.Exponent.0.IsPurelyInseparable.algebraMap_iterateFrobeniusAux
+  (private theorem algebraMap_iterateFrobeniusAux, shown as IsPurelyInseparable.iterateFrobeniusAux✝ in the target)
+Source locator: Mathlib/FieldTheory/PurelyInseparable/Exponent.lean:250 (checked out in ~/ElenchusPilot/.lake/packages/mathlib)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Domain: FieldTheory
+
+Definitions and lemmas inspected at the installed revision:
+- IsPurelyInseparable.iterateFrobeniusAux (private noncomputable def, same file ~line 242):
+  fun a => elemReduct K a ^ p ^ (n - elemExponent K a)
+- IsPurelyInseparable.elemExponent / elemReduct / minpoly_eq / algebraMap_elemReduct_eq'
+  (same file, lines ~112-190): a ^ p ^ elemExponent K a = algebraMap K L (elemReduct K a).
+- IsPurelyInseparable.elemExponent_le_exponent (line ~200): elemExponent K a ≤ exponent K L.
+- IsPurelyInseparable.elemExponent_le_of_pow_mem' and elemExponent_min' (lines ~185-195).
+- RatFunc.num / denom / num_denom_mul / num_ne_zero / denom_ne_zero / isCoprime_num_denom:
+  Mathlib/FieldTheory/RatFunc/Basic.lean lines 857-1011.
+- Polynomial.natDegree_mul, natDegree_X: parity argument for X not being a square in RatFunc (ZMod 2).
+
+Authoritative background for the mathematical facts used (no network lookup needed, standard):
+- Purely inseparable extensions: Stacks Project tag 030H (Section 030H, purely inseparable);
+  the exponent e satisfies a^(p^e) ∈ K for every a, and elemExponent is minimal.
+- Frobenius is a ring endomorphism in characteristic p, giving the algebra structure
+  ULift R -> ULift R, y ↦ y^2, used as the counterexample's Algebra instance.
+
+Counterexample summary (details in views and in the verified Lean code):
+- K = L = ULift R with R = RatFunc (ZMod 2), Algebra K L = Frobenius.toAlgebra.
+- HasExponent K L holds with e = 1 since a^2 = frobenius a.
+- a = ULift.up RatFunc.X, n = 0. elemExponent K a = 1 because X is not a square
+  (num/denom degree parity) while X^2 is.
+- Without hn: iterateFrobeniusAux 0 a = elemReduct a, algebraMap (elemReduct a) = a^2,
+  but a^(2^0) = a, and a^2 ≠ a. Also exponent K L ≤ 0 fails.
+
+Local checks performed:
+- flock /tmp/elen-lean-2 lake env lean on the full record code: 0 errors.
+- #print axioms claim and #print axioms joint: only propext, Classical.choice, Quot.sound.
+- scripts/replay_mathlib.py on a one-row temp shard copy: ok=true (claim type isDefEq to the
+  source mutation with hn removed).
+- scripts/prompt_replay.py on the same temp shard: ok=true for explicit_target.
+- Universe polymorphism preserved: the claim is quantified over u_2 and u_3 and the witness is
+  ULift.{u_2}/{u_3}, so no Type u is specialized to Type.

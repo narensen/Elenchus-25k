@@ -1,0 +1,1 @@
+{"id": "05308cc68497c7f14ca4623d-3", "verdict": "UNSOLVED", "reason": "Dropped hmu_t : mu t != infinity. The conditional expectation integral is bounded by mu t, so the inequality can fail when t has infinite measure, but a formal witness needs the conditional expectation API and was not built within budget."}

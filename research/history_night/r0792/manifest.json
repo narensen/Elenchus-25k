@@ -1,0 +1,44 @@
+{
+  "68c1aae0ddbdd41d12acbfb1": {
+    "path": "FormalConjectures/ErdosProblems/989.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/989.lean#L64",
+    "name": "erdos_989",
+    "category": "solved",
+    "proof_links": [],
+    "id": "68c1aae0ddbdd41d12acbfb1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/989.lean",
+    "source_sha256": "8d0dbfa3b5ac18e8fad7c9e543791968a04d3753121b83ca0dfe539e6a313988",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0792/68c1aae0ddbdd41d12acbfb1.json"
+  },
+  "568d23717dbe2579c9fc65ef": {
+    "path": "FormalConjectures/ErdosProblems/989.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/989.lean#L74",
+    "name": "erdos_989.variants.lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "568d23717dbe2579c9fc65ef",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/989.lean",
+    "source_sha256": "8d0dbfa3b5ac18e8fad7c9e543791968a04d3753121b83ca0dfe539e6a313988",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0792/568d23717dbe2579c9fc65ef.json"
+  },
+  "7a2f133f6bc75820d283bdf5": {
+    "path": "FormalConjectures/ErdosProblems/989.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/989.lean#L86",
+    "name": "erdos_989.variants.upper",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7a2f133f6bc75820d283bdf5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/989.lean",
+    "source_sha256": "8d0dbfa3b5ac18e8fad7c9e543791968a04d3753121b83ca0dfe539e6a313988",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0792/7a2f133f6bc75820d283bdf5.json"
+  }
+}

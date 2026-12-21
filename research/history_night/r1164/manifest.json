@@ -1,0 +1,16 @@
+{
+  "911ed0cf1aa3831b56d959f4": {
+    "path": "FormalConjectures/ErdosProblems/335.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/335.lean#L124",
+    "name": "AckelsbergRichterTheorem14",
+    "category": "solved",
+    "proof_links": [],
+    "id": "911ed0cf1aa3831b56d959f4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/335.lean",
+    "source_sha256": "f99ef05d057efe82cb23e7f2a1f55075d184c77d1754b82e9e383bb193721630",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1164/911ed0cf1aa3831b56d959f4.json"
+  }
+}

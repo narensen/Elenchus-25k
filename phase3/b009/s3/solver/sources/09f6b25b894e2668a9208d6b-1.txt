@@ -1,0 +1,11 @@
+Source: Mathlib/MeasureTheory/Group/Measure.lean, pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest lists line 659; local pinned file has the declaration at line 662)
+Declaration: MeasureTheory.measure_lt_top_of_isCompact_of_isMulLeftInvariant'
+Statement inspected:
+theorem measure_lt_top_of_isCompact_of_isMulLeftInvariant' {U : Set G}
+    (hU : (interior U).Nonempty) (h : μ U ≠ ∞) {K : Set G} (hK : IsCompact K) : μ K < ∞
+
+Definitions/instances inspected: Measure.count, count_apply_infinite (MeasureTheory/Measure/Count.lean), count IsMulLeftInvariant instance (MeasureTheory/Group/Measure.lean line 428), AddCircle compact/infinite instances, ULift transfer instances.
+
+Mutation: delete hypothesis h : μ U ≠ ∞. Target keeps (interior U).Nonempty and IsCompact K and concludes μ K < ⊤.
+
+Counterexample: G = ULift.{u_1} (Multiplicative (AddCircle (1 : ℝ))), μ = Measure.count, U = Set.univ, K = Set.univ. G is an infinite compact group, count is left-invariant, interior U is univ and nonempty, K is compact, but μ K = count univ = ⊤, so μ K < ⊤ fails. The dropped premise μ U ≠ ⊤ is false because μ U = ⊤.

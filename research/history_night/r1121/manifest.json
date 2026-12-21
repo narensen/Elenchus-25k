@@ -1,0 +1,30 @@
+{
+  "e7c6bf1a3e323723fba141be": {
+    "path": "FormalConjectures/Paper/DisjointNPPairs.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DisjointNPPairs.lean#L133",
+    "name": "no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e7c6bf1a3e323723fba141be",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DisjointNPPairs.lean",
+    "source_sha256": "a23f400098eadf88943e882268a254c9753768989a5e520af71e076418102dde",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1121/e7c6bf1a3e323723fba141be.json"
+  },
+  "8cf1be6587ae01f3dfbdbe6c": {
+    "path": "FormalConjectures/Paper/DisjointNPPairs.lean",
+    "line": 141,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DisjointNPPairs.lean#L141",
+    "name": "no_complete_disjoint_NP_pair.variants.NP_ne_coNP",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8cf1be6587ae01f3dfbdbe6c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DisjointNPPairs.lean",
+    "source_sha256": "a23f400098eadf88943e882268a254c9753768989a5e520af71e076418102dde",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1121/8cf1be6587ae01f3dfbdbe6c.json"
+  }
+}

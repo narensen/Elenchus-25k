@@ -1,0 +1,6 @@
+Shard s3 source locators, record 1a9a733a79c40bcfee2d1efa-1 (premise deletion: z ∈ x)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+- Mathlib/SetTheory/ZFC/Basic.lean:468 theorem mem_sUnion_of_mem (source of the mutation; manifest cites line 465 from source revision 3b556f81)
+- Mathlib/SetTheory/ZFC/Basic.lean:443 theorem mem_sUnion (y ∈ ⋃₀ x ↔ ∃ z ∈ x, y ∈ z)
+- Mathlib/SetTheory/ZFC/Basic.lean:476 lemma for sUnion of a singleton
+Checked in ~/ElenchusPilot/.lake/packages/mathlib at the installed revision.

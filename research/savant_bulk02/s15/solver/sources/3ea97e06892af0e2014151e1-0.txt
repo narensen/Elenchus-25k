@@ -1,0 +1,13 @@
+Source locators for 3ea97e06892af0e2014151e1-0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+- Original inventory revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- File: Mathlib/GroupTheory/QuotientGroup/Basic.lean, around line 405
+- Declaration: QuotientGroup.subgroup_eq_top_of_subsingleton
+  theorem subgroup_eq_top_of_subsingleton (H : Subgroup G) (h : Subsingleton (G ⧸ H)) : H = ⊤
+  proof: QuotientGroup.subsingleton_iff.mp h
+- Related:
+  - QuotientGroup.subsingleton_iff : Subsingleton (G ⧸ N) ↔ N = ⊤  (Mathlib/GroupTheory/QuotientGroup/Defs.lean:54)
+  - QuotientGroup.quotientBot : G ⧸ (⊥ : Subgroup G) ≃* G  (Mathlib/GroupTheory/QuotientGroup/Basic.lean:153)
+  - Subgroup.mem_bot : x ∈ (⊥ : Subgroup G) ↔ x = 1
+- Mutation: delete h : Subsingleton (G ⧸ H); target H = ⊤.
+- Counterexample: G = ULift.{u} (Multiplicative ℤ), H = ⊥. ⊥ ≠ ⊤ because ofAdd 1 ≠ 1, and G ⧸ ⊥ ≃* G is not a subsingleton.

@@ -1,0 +1,32 @@
+{
+  "4fe678a32599cc3714ad9742": {
+    "path": "FormalConjectures/Paper/BurningNumberConjecture.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BurningNumberConjecture.lean#L84",
+    "name": "burning_number_conjecture.variants.path",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055"
+    ],
+    "id": "4fe678a32599cc3714ad9742",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BurningNumberConjecture.lean",
+    "source_sha256": "cb956e1d7e0eb4df9506e7204d0b96dfbe7b52c6c522bd94030b72748f2fc142",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0204/4fe678a32599cc3714ad9742.json"
+  },
+  "52bde163d458fe0f776189a4": {
+    "path": "FormalConjectures/Paper/BurningNumberConjecture.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BurningNumberConjecture.lean#L99",
+    "name": "burning_number_conjecture.variants.norin_turcotte",
+    "category": "solved",
+    "proof_links": [],
+    "id": "52bde163d458fe0f776189a4",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/BurningNumberConjecture.lean",
+    "source_sha256": "cb956e1d7e0eb4df9506e7204d0b96dfbe7b52c6c522bd94030b72748f2fc142",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0204/52bde163d458fe0f776189a4.json"
+  }
+}

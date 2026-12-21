@@ -1,0 +1,1 @@
+{"id": "f4546e8ad4c5537136c0db2b-1", "verdict": "UNSOLVED", "target": "∀ {m n : ℕ}, m.Coprime n → 1 < m → FrobeniusNumber (m * n - m - n) {m, n}", "reason": "Budget expired. At n = 1 the pair {m,1} has no nonrepresentable numbers while m*1-m-1 = -1, so the statement is false; establishing the FrobeniusNumber predicate for {m,1} needs the full API and was not completed."}

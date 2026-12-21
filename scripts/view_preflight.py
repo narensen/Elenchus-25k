@@ -23,6 +23,21 @@ def issues(record):
             continue
         if any(ord(c) < 32 and c != '\n' for c in text):
             errors.append(f"{key}: control character")
+        # Inspect decoded math, preserving row breaks in arrays and aligned equations.
+        for span in re.findall(r'(\$\$?)(.*?)\1', text, re.S):
+            math = span[1]
+            depth = 0
+            for char in re.sub(r'\\.', '', math, flags=re.S):
+                depth += (char == '{') - (char == '}')
+                if depth < 0:
+                    break
+            if depth:
+                errors.append(f"{key}: unbalanced LaTeX braces")
+                break
+            if (r'\begin{' not in math and
+                    re.search(r'(?<!\\)\\\\[A-Za-z]+', math)):
+                errors.append(f"{key}: doubled LaTeX command backslash")
+                break
         if text.count('$') % 2:
             errors.append(f"{key}: check math delimiters")
         if key == "conjecture" and not text.startswith("Formulate a precise conjecture for investigation.\n"):

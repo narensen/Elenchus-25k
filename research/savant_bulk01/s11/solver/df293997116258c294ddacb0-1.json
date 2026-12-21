@@ -1,0 +1,1 @@
+{"id": "df293997116258c294ddacb0-1", "verdict": "UNSOLVED", "reason": "At x = 1 the formula claims derivative -(1/√0) = 0 for arccos, which is false (the derivative is unbounded). A machine-checked proof of ¬ HasDerivAt arccos 0 1 via the chain rule with cos was not completed within the item budget."}

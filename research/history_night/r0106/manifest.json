@@ -1,0 +1,72 @@
+{
+  "abe0378870f92b56e7e92a6d": {
+    "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L74",
+    "name": "supportDim_add_supportDim_le_ringKrullDim",
+    "category": "solved",
+    "proof_links": [],
+    "id": "abe0378870f92b56e7e92a6d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0106/abe0378870f92b56e7e92a6d.json"
+  },
+  "36ea5785a78b768e14588a3b": {
+    "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L84",
+    "name": "intersectionMultiplicity_nonneg",
+    "category": "solved",
+    "proof_links": [],
+    "id": "36ea5785a78b768e14588a3b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0106/36ea5785a78b768e14588a3b.json"
+  },
+  "9b03ad75efcb612229c707ff": {
+    "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "line": 95,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L95",
+    "name": "intersectionMultiplicity_eq_zero_of_lt",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9b03ad75efcb612229c707ff",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0106/9b03ad75efcb612229c707ff.json"
+  },
+  "e640e8b06dabf24772d2a59b": {
+    "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L131",
+    "name": "intersectionMultiplicity_pos_of_equalCharacteristic",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e640e8b06dabf24772d2a59b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0106/e640e8b06dabf24772d2a59b.json"
+  },
+  "e0b097877bb8fc12d6340f02": {
+    "path": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "line": 144,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L144",
+    "name": "intersectionMultiplicity_pos_of_unramified",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e0b097877bb8fc12d6340f02",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean",
+    "source_sha256": "821633b00443b85927eeb6223139a294f0b2bf89685c3a9e3cb106e5d418d6b1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0106/e0b097877bb8fc12d6340f02.json"
+  }
+}

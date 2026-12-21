@@ -1,0 +1,1 @@
+{"id": "0742bdc95f06e0ed6e20525b-1", "verdict": "UNSOLVED", "reason": "Needs a concrete κ-cardinal-filtered category whose colimit has a family indexed by a set of cardinality at least κ; constructing one with the CategoryTheory.Limits API exceeded the per-item budget."}

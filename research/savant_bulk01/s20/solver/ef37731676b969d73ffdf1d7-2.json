@@ -1,0 +1,1 @@
+{"id": "ef37731676b969d73ffdf1d7-2", "verdict": "UNSOLVED", "reason": "No counterexample found: for b < 0 the rpow cos-factors cancel in norm and the remaining cases look true. A sign-sensitive case analysis proving the mutation was not completed within budget after one attempt."}

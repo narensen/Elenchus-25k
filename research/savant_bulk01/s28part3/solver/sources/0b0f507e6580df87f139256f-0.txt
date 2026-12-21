@@ -1,0 +1,25 @@
+ID: 0b0f507e6580df87f139256f-0
+Source: Mathlib.Data.Multiset.rel_of_forall
+File: Mathlib/Data/Multiset/ZeroCons.lean, line 577
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Multiset.rel_of_forall
+
+Statement (with both hypotheses):
+theorem rel_of_forall {m1 m2 : Multiset α} {r : α → α → Prop}
+    (h : ∀ a b, a ∈ m1 → b ∈ m2 → r a b) (hc : card m1 = card m2) : m1.Rel r m2
+
+Relevant definitions and lemmas inspected (same file):
+- inductive Rel (r : α → β → Prop) : Multiset α → Multiset β → Prop
+  | zero : Rel r 0 0
+  | cons {a b as bs} : r a b → Rel r as bs → Rel r (a ::ₘ as) (b ::ₘ bs)   (line 497)
+- theorem exists_mem_of_rel_of_mem {r : α → β → Prop} {s : Multiset α} {t : Multiset β}
+    (h : Rel r s t) : ∀ {a : α}, a ∈ s → ∃ b ∈ t, r a b
+- theorem rel_cons_right ... and rel_zero_right, used by the source proof
+- The source proof inducts on m2 and uses h to match an element of m1 with an element of m2.
+
+Counterexample used in the draft (works at any universe via ULift):
+α = ULift Bool, m1 = {true}, m2 = {false}, r = fun _ _ => False.
+- retained premise: card {true} = card {false} is 1 = 1.
+- conclusion fails: Rel r {true} {false} would give an element b ∈ {false} with r true b, i.e. False,
+  by exists_mem_of_rel_of_mem.
+- deleted premise fails: true ∈ {true}, false ∈ {false}, but r true false = False.

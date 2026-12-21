@@ -1,0 +1,5 @@
+∀ {α : Type u_1} {S : Set (Set α)} {motive : (s : Set α) → s ∈ FiniteInter.finiteInterClosure S → Prop},
+  motive Set.univ (FiniteInter.finiteInterClosure_finiteInter S).univ_mem →
+    (∀ (s t : Set α) (hs : s ∈ FiniteInter.finiteInterClosure S) (ht : t ∈ FiniteInter.finiteInterClosure S),
+        motive s hs → motive t ht → motive (s ∩ t) ((FiniteInter.finiteInterClosure_finiteInter S).inter_mem hs ht)) →
+      ∀ {s : Set α} (hs : s ∈ FiniteInter.finiteInterClosure S), motive s hs

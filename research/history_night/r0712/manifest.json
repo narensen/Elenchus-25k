@@ -1,0 +1,30 @@
+{
+  "319757c916bf6973080c2757": {
+    "path": "FormalConjectures/ErdosProblems/971.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/971.lean#L54",
+    "name": "erdos_971.variants.infinite_sequence",
+    "category": "solved",
+    "proof_links": [],
+    "id": "319757c916bf6973080c2757",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/971.lean",
+    "source_sha256": "ab0c44079e8b2e027f12a3266360b3c5ed054da10a1721cb5ffbe87ddb53d392",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0712/319757c916bf6973080c2757.json"
+  },
+  "cd40d90653d1159d64bf9b94": {
+    "path": "FormalConjectures/ErdosProblems/971.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/971.lean#L69",
+    "name": "erdos_971.variants.many_small",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cd40d90653d1159d64bf9b94",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/971.lean",
+    "source_sha256": "ab0c44079e8b2e027f12a3266360b3c5ed054da10a1721cb5ffbe87ddb53d392",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0712/cd40d90653d1159d64bf9b94.json"
+  }
+}

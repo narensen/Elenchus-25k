@@ -1,0 +1,30 @@
+{
+  "7f3aa0394570b22c9b87f1c3": {
+    "path": "FormalConjectures/Wikipedia/NiemenmaaConjecture.lean",
+    "line": 208,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L208",
+    "name": "niemenmaa_finite_nilpotent_inner_mapping",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7f3aa0394570b22c9b87f1c3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NiemenmaaConjecture.lean",
+    "source_sha256": "a6946b5aec8056abcc962c5bcb8178a858a2657698ceef49d9a01a8b0706699a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0821/7f3aa0394570b22c9b87f1c3.json"
+  },
+  "2f9af3f7af55774a6533002e": {
+    "path": "FormalConjectures/Wikipedia/NiemenmaaConjecture.lean",
+    "line": 219,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NiemenmaaConjecture.lean#L219",
+    "name": "csorgo_abelian_inner_mapping_class_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2f9af3f7af55774a6533002e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NiemenmaaConjecture.lean",
+    "source_sha256": "a6946b5aec8056abcc962c5bcb8178a858a2657698ceef49d9a01a8b0706699a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0821/2f9af3f7af55774a6533002e.json"
+  }
+}

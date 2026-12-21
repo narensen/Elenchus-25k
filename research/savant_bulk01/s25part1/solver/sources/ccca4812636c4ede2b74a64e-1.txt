@@ -1,0 +1,10 @@
+source: Mathlib/Data/Finsupp/NeLocus.lean:84
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Finsupp.zipWith_neLocus_eq_left
+signature: theorem zipWith_neLocus_eq_left [DecidableEq N] [Zero M] [DecidableEq P] [Zero P] [Zero N]
+    {F : M → N → P} (F0 : F 0 0 = 0) (f : α →₀ M) (g₁ g₂ : α →₀ N)
+    (hF : ∀ f, Function.Injective fun g => F f g) :
+    (zipWith F F0 f g₁).neLocus (zipWith F F0 f g₂) = g₁.neLocus g₂
+mutation: drop hF (∀ f, Function.Injective fun g => F f g)
+notes: neLocus is defined at Mathlib/Data/Finsupp/NeLocus.lean:39; mem_neLocus; zipWith_apply (Defs.lean:489); source proof is ext; simpa only [mem_neLocus] using! (hF _).ne_iff.
+witness: α = Unit, M = N = P = ℕ, F x y = 0, F0 = rfl, f = 0, g₁ = single () 1, g₂ = 0; both zipWith terms are 0, so LHS neLocus = ∅ while g₁.neLocus g₂ = support (single () 1) = {()}; hF fails since g ↦ F 0 g is constant and 0 ≠ 1 in ℕ.

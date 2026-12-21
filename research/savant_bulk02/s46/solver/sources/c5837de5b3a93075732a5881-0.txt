@@ -1,0 +1,45 @@
+c5837de5b3a93075732a5881-0  (shard s46, solver, draft only)
+
+SOURCE
+- Declaration: NonarchimedeanGroup.exists_openSubgroup_separating
+- File: Mathlib/Topology/Algebra/Nonarchimedean/TotallyDisconnected.lean:41
+- Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Signature: lemma exists_openSubgroup_separating {a b : G} (h : a ≠ b) :
+    ∃ V : OpenSubgroup G, Disjoint (a • (V : Set G)) (b • V)
+  with variable context {G : Type*} [TopologicalSpace G] [Group G]
+  [NonarchimedeanGroup G] [T2Space G]
+- Dropped premise: h : a ≠ b
+
+DEFINITIONS INSPECTED
+- NonarchimedeanGroup G: extends IsTopologicalGroup G; is_nonarchimedean says every
+  neighbourhood U of 1 contains an OpenSubgroup V with (V : Set G) ⊆ U
+  (Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean:43).
+- OpenSubgroup G: subgroup of G whose carrier is open; contains 1.
+- mem_leftCoset_iff: s ∈ a • (V : Set G) ↔ a⁻¹ * s ∈ V.
+- The source proof: t2_separation gives disjoint open u ∋ a, v ∋ b; v is a
+  neighbourhood of b, so b⁻¹ v is a neighbourhood of 1; nonarchimedeanness yields
+  V ⊆ b⁻¹ v; then aV and bV are disjoint.
+
+WHY THE MUTATION IS FALSE
+- For any subgroup V, 1 ∈ V, so a ∈ aV and b ∈ bV.
+- If a = b then aV = bV and both contain a, so the intersection is nonempty.
+- Hence the target without h is false for every group carrying the instances.
+
+COUNTEREXAMPLE USED IN CODE
+- G = ULift.{u_1} (Multiplicative ℤ) with the discrete topology (⊥), a = b = 1.
+- Discrete topology is Hausdorff; ⊥ is an open subgroup, giving the
+  NonarchimedeanGroup structure (every neighbourhood of 1 contains the trivial
+  subgroup).
+- V : OpenSubgroup G arbitrary, 1 ∈ V, hence 1 ∈ 1 • V ∩ 1 • V, contradicting
+  hV.inter_eq.
+
+LOCAL CHECKS
+- File compiled in ~/ElenchusPilot under Lean 4.37.1 + Mathlib pinned revision,
+  lean lock 2.
+- claim type checked against the installed declaration with the replay_mathlib
+  meta check (drop binder h, isDefEq with mkNot expected): passed.
+- #print axioms claim / joint: [propext, Classical.choice, Quot.sound].
+- joint: ∃ (G) (TopologicalSpace G) (Group G) (NonarchimedeanGroup G) (T2Space G) (a b : G),
+  ¬(a ≠ b) ∧ ¬∃ V : OpenSubgroup G, Disjoint (a • V) (b • V), with the same witness.
+- Verdict: BROKEN.

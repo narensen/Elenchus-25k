@@ -1,0 +1,10 @@
+ID a7611ca6f3a2452eb3a8e8d4-1
+Source aeSeq.prop_of_mem_aeSeqSet
+Path Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean:67 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hx : x ∈ aeSeqSet hf p.
+Inspected aeSeqSet, aeSeq, aeSeq.prop_of_mem_aeSeqSet and Set.toMeasurable.
+Local counterexample (universe-generic): ι = PUnit, α = ULift Unit, β = ULift Unit,
+  f constant, μ = 0, p = fun _ _ => False, x = ULift.up (). The retained hypothesis hf holds
+  trivially, the conclusion is False, and the deleted membership fails: x ∈ aeSeqSet hf p
+  would let the source theorem derive False.

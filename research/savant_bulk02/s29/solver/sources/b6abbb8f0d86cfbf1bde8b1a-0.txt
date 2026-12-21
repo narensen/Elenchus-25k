@@ -1,0 +1,14 @@
+Source locator for b6abbb8f0d86cfbf1bde8b1a-0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+path: Mathlib/Computability/TuringMachine/Config.lean
+line: 276
+declaration: Turing.ToPartrec.Code.exists_code
+local_name: exists_code
+signature: theorem exists_code {n} {f : List.Vector ℕ n →. ℕ} (hf : Nat.Partrec' f) : ∃ c : Code, ∀ v : List.Vector ℕ n, c.eval v.val = pure <$> f v
+mutation: premise deletion of hf
+notes:
+- hf is dropped; the target claims every f is computed by some code.
+- False: Code is Denumerable (Nat.Partrec.Code.instDenumerable, encodeCode injective), while List.Vector Nat 1 ->. Nat is uncountable (contains all functions Nat -> Nat; Cardinal.mk_arrow, Cardinal.cantor).
+- Related available results: Nat.Partrec.Code.eval, halting_problem (Computability/Halting.lean), PartrecBasis.Partrec'.
+- No ready-made theorem that a specific function is not Partrec'; the needed diagonalization plus halting reduction exceeded the item budget.

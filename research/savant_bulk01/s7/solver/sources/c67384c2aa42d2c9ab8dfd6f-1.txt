@@ -1,0 +1,6 @@
+ID: c67384c2aa42d2c9ab8dfd6f-1
+Declaration: Hindman.exists_FP_of_large
+Source: Mathlib/Combinatorics/Hindman.lean:152 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: sU : s₀ ∈ U
+Verdict: UNSOLVED
+Reason: Mutation drops sU : s₀ ∈ U from exists_FP_of_large. The ultrafilter idempotency alone does not force every set to contain an FP set (take s₀ = ∅), but the Hindman FP API and the choice of a counterexample witness a were not worked out within the per-item budget.

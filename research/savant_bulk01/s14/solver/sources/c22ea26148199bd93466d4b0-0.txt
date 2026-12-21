@@ -1,0 +1,9 @@
+Source: Mathlib/Topology/Algebra/ClopenNhdofOne.lean:31 (local_name exist_openNormalSubgroup_sub_clopen_nhds_of_one)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem exist_openNormalSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]
+    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :
+    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ W
+Mutation: drop ['WClopen', 'IsClopen W'].
+Why unresolved: the deleted clopenness of W is used to see that W is an open normal subgroup and to shrink it into the given neighbourhood; an arbitrary open neighbourhood need not be a subgroup.
+Decision: UNSOLVED.

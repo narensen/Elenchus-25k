@@ -1,0 +1,19 @@
+ID: 025bb6d436e962cae56c5618-1
+Source: Mathlib/Order/CountableSupClosed.lean:296
+Local name: sup_mem_countableSupClosure
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hb : b ∈ s
+Retained hypothesis: ha : a ∈ s
+
+Definitions inspected: countableSupClosure s = ⋂₀ {t | s ⊆ t ∧ CountableSupClosed t};
+CountableSupClosed is closed under countable suprema; supClosed_countableSupClosure holds in a
+semilattice; countableSupClosure_singleton : countableSupClosure {x} = {x}.
+
+Verdict: BROKEN
+Witness: α = ULift ℕ, s = {ULift.up 0}, a = ULift.up 0, b = ULift.up 1.
+  - a ∈ s holds.
+  - a ⊔ b = ULift.up 1 ∉ countableSupClosure {ULift.up 0} = {ULift.up 0}.
+  - b ∉ s.
+Lean check: /tmp/opencode/s17/r1.lean compiled with core Lean 4.37.1 + Mathlib.

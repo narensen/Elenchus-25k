@@ -1,0 +1,9 @@
+Source: Mathlib/Algebra/Order/GroupWithZero/Canonical.lean:454 (WithZero.exists_ne_zero_and_le_and_le)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- Proof (Canonical.lean:454-456): witness x ⊓ y, nonzero because x ≠ 0 and y ≠ 0.
+- WithZero order instances in the same file (instLinearOrder, bot = 0).
+Counterexample checked in Lean:
+- α = ℕ, x = 0, y = 1 in WithZero ℕ.
+- y ≠ 0 holds; no nonzero z has z ≤ 0 (0 is bottom); deleted x ≠ 0 is false at x = 0.

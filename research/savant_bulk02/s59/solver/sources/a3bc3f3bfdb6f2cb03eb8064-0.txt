@@ -1,0 +1,13 @@
+ID a3bc3f3bfdb6f2cb03eb8064-0
+Source PartialOrder.mem_nerve_degenerate_of_eq
+Path Mathlib/AlgebraicTopology/SimplicialSet/NerveNondegenerate.lean:54
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hi : s.obj i.castSucc = s.obj i.succ
+Inspected mem_range_nerve_σ_iff (line 34), mem_nerve_nonDegenerate_iff_strictMono (line 60),
+mem_nerve_nonDegenerate_iff_injective (line 72), SSet.mem_degenerate_iff_notMem_nonDegenerate
+(AlgebraicTopology/SimplicialSet/Degenerate.lean:66), nerve_obj and ComposableArrows.mk₁
+(Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean).
+Verdict BROKEN
+Witness X = ULift.{u_1} Nat, n = 0, i = 0, s the 1-simplex 0 -> 1. Then s.obj 0 != s.obj 1
+and s is nondegenerate (its vertex map is strict mono / injective). Counterexample verified by
+Lean with #print axioms restricted to propext, Classical.choice, Quot.sound.

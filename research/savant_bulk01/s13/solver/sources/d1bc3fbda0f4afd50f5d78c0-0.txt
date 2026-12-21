@@ -1,0 +1,24 @@
+ID: d1bc3fbda0f4afd50f5d78c0-0
+Source: Mathlib/Algebra/Notation/Lemmas.lean
+Declaration: dite_lt_one
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem dite_lt_one {α : Type*} [One α] {p : Prop} [Decidable p] {a : p → α} {b : ¬p → α}
+    [LT α] (ha : ∀ h, a h < 1) (hb : ∀ h, b h < 1) : dite p a b < 1
+
+Dropped premise: ha : ∀ h, a h < 1
+
+Locators consulted:
+- Mathlib/Algebra/Notation/Lemmas.lean: dite_lt_one
+- dite_eq_left (when p holds, dite p a b = a h)
+
+Counterexample:
+α = ULift ℕ, p = True, a = fun _ => 1, b = fun h => (h trivial).elim.
+- The retained hypothesis ∀ h : ¬True, b h < 1 is vacuous.
+- dite True a b = a trivial = 1, and 1 < 1 fails.
+- The deleted premise fails: a trivial = 1 is not < 1.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives [propext].

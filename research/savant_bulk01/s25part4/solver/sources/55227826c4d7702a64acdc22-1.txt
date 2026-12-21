@@ -1,0 +1,19 @@
+ID: 55227826c4d7702a64acdc22-1
+Source declaration: locallyFinite_Ioo_of_tendsto
+Source file: Mathlib/Topology/Order/AtTopBotIxx.lean:179-183 (Mathlib source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed checkout: ~/ElenchusPilot/.lake/packages/mathlib, revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped hypothesis: hu : Tendsto u atBot atBot
+Retained hypothesis: hl : Tendsto l atTop atTop
+
+Definitions inspected:
+- LocallyFinite: Mathlib/Topology/LocallyFinite.lean:34, ∀ x, ∃ t ∈ 𝓝 x, {i | (f i ∩ t).Nonempty}.Finite
+- nhds_basis_Ioo: Mathlib/Topology/Order/Basic.lean:520 (basis of open intervals in order topologies with no max/min)
+- atBot/atTop: Mathlib/Order/Filter/AtTopBot/Defs.lean; eventually_lt_atBot, Iic_mem_atBot
+- ULift order: Mathlib/Order/ULift.lean (up_le, up_lt are simp); ULift topology: Mathlib/Topology/Constructions.lean:71 (t.induced ULift.down)
+- LocallyFiniteOrder.ofIcc: Mathlib/Order/Interval/Finset/Defs.lean:195
+- tendsto_intCast_atTop_atTop: Mathlib/Topology/Algebra/Order/... (used as reference for n ↦ (n : ℚ) tending to atTop)
+
+Counterexample: X = ℚ, α = ℤ (ULift ℚ / ULift ℤ in the claim), l n = n, u n = 0.
+l tends to atTop, but the family Ioo (n) 0 is not locally finite at 0: every neighborhood
+of 0 contains some Ioo a b with a < 0 < b, and for every n < 0 the set Ioo n 0 meets Ioo a b.
+Also u ≡ 0 does not tend to atBot.

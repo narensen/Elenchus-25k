@@ -1,0 +1,152 @@
+{
+  "89bf9ddcbbc78e4d175bd5d4": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L76",
+    "name": "erdos_436.parts.i",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "89bf9ddcbbc78e4d175bd5d4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/89bf9ddcbbc78e4d175bd5d4.json"
+  },
+  "baabdcf3917cee5ea4b6398b": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L92",
+    "name": "erdos_436.variants.two_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "baabdcf3917cee5ea4b6398b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/baabdcf3917cee5ea4b6398b.json"
+  },
+  "993a358d26d9c2ba385ee274": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L98",
+    "name": "erdos_436.variants.three_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "993a358d26d9c2ba385ee274",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/993a358d26d9c2ba385ee274.json"
+  },
+  "f488f8028b05fd615d8b9fe7": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L104",
+    "name": "erdos_436.variants.four_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f488f8028b05fd615d8b9fe7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/f488f8028b05fd615d8b9fe7.json"
+  },
+  "628e62b229648e391a17bcaa": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L109",
+    "name": "erdos_436.variants.five_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "628e62b229648e391a17bcaa",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/628e62b229648e391a17bcaa.json"
+  },
+  "9913e1012262e19421c79c34": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L114",
+    "name": "erdos_436.variants.six_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9913e1012262e19421c79c34",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/9913e1012262e19421c79c34.json"
+  },
+  "54ed0310856396b59e1bab5f": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L119",
+    "name": "erdos_436.variants.seven_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "54ed0310856396b59e1bab5f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/54ed0310856396b59e1bab5f.json"
+  },
+  "1fb2fa378db662f374356e91": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L124",
+    "name": "erdos_436.variants.three_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1fb2fa378db662f374356e91",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/1fb2fa378db662f374356e91.json"
+  },
+  "4f0bfa4a2d52045b9a61b256": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 129,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L129",
+    "name": "erdos_436.variants.even_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "4f0bfa4a2d52045b9a61b256",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/4f0bfa4a2d52045b9a61b256.json"
+  },
+  "c37108dc667641b227663ef0": {
+    "path": "FormalConjectures/ErdosProblems/436.lean",
+    "line": 135,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L135",
+    "name": "erdos_436.variants.ge_four",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "c37108dc667641b227663ef0",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/436.lean",
+    "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1112/c37108dc667641b227663ef0.json"
+  }
+}

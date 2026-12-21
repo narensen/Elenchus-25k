@@ -1,0 +1,10 @@
+ID: a0d4a09cbf3fdad69e76ac1d-mp
+Source: Mathlib/Algebra/Group/AddChar.lean, line 503 (revision 3b556f8), local name mulShift_unit_eq_one_iff
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (declaration AddChar.mulShift_unit_eq_one_iff, line 506)
+Facts used: AddChar.mulShift (def mulShift ψ r := ψ.compAddMonoidHom (AddMonoidHom.mulLeft r));
+  AddChar.mulShift_apply : mulShift ψ r x = ψ (r * x) (line ~78);
+  IsUnit.mul_val_inv : u * ↑hu.unit⁻¹ = 1; mul_assoc; one_mul.
+Scope: iff_direction, direction mp. Target: IsUnit u → ψ.mulShift u = 1 → ψ = 1.
+Proof: ext y; y = u * (u⁻¹ * y); apply h at u⁻¹ * y; simpa.
+Independence: does not invoke AddChar.mulShift_unit_eq_one_iff or any alias.
+Non-unit counterexample: u = 0 gives mulShift ψ 0 = 1 for all ψ (AddChar.mulShift_zero), so unit is needed.

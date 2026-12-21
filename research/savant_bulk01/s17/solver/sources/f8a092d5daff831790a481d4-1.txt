@@ -1,0 +1,16 @@
+ID: f8a092d5daff831790a481d4-1
+Source: Mathlib/RingTheory/Trace/Basic.lean:215
+Local name: trace_eq_sum_embeddings_gen
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hfx : IsSeparable K pb.gen
+Retained hypotheses: (pb : PowerBasis K L), hE : ((minpoly K pb.gen).map (algebraMap K E)).Splits
+
+Analysis: in characteristic p an inseparable generator has a repeated minimal polynomial, so the
+number of K-embeddings L -> E is smaller than [L : K], while the trace can differ from the sum.
+Planned counterexample: K = F_2(t), L = K[x]/(x^2 - t), E = L, pb.gen = x.
+  trace_{L/K}(x) = 0 (multiplication by x has matrix [[0,t],[1,0]]),
+  the only K-embedding is the identity, so sum = x != 0,
+  minpoly(x) = X^2 - t = (X - x)^2 splits in L.
+No Lean certificate produced within budget. Verdict: UNSOLVED.

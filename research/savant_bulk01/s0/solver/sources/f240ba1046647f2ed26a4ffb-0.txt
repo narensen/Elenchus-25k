@@ -1,0 +1,7 @@
+ID f240ba1046647f2ed26a4ffb-0
+Source Ultrafilter.eq_pure_of_finite_mem
+Path Mathlib/Order/Filter/Ultrafilter/Basic.lean:51
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : s.Finite
+Verdict BROKEN
+Verified Lean witness in solver/f240ba1046647f2ed26a4ffb-0.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

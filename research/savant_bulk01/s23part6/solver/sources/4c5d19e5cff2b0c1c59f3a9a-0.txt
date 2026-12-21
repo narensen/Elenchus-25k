@@ -1,0 +1,7 @@
+Source: Mathlib/RingTheory/Ideal/Lattice.lean:45 Ideal.eq_top_of_unit_mem
+Pinned revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Signature: theorem eq_top_of_unit_mem (x y : alpha) (hx : x in I) (h : y * x = 1) : I = top
+Dropped hypotheses: hx : x in I
+Key definitions consulted: Ideal.eq_top_iff_one (RingTheory/Ideal/Lattice.lean), Ideal.ne_top_iff_one,
+  Ideal.mul_mem_left, Ideal.zero_mem
+Counterexample: I = bottom in ULift Z, x = y = 1; y*x = 1 but bottom != top.

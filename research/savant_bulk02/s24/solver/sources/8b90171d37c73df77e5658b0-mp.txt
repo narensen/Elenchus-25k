@@ -1,0 +1,18 @@
+id: 8b90171d37c73df77e5658b0-mp
+mutation: iff_direction, direction mp
+source: Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean, line 58
+declaration: CochainComplex.HomComplex.mem_coboundaries_iff
+signature: lemma mem_coboundaries_iff (α : Cocycle K L n) (m : ℤ) (hm : m + 1 = n) :
+    α ∈ coboundaries K L n ↔ ∃ (β : Cochain K L m), δ m n β = α
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+universes: {v, u} (C : Type u, Category.{v, u} C)
+target: ∀ {C : Type u} [inst : CategoryTheory.Category.{v, u} C] [inst_1 : CategoryTheory.Preadditive C]
+  {K L : CochainComplex C ℤ} {n : ℤ} (α : CochainComplex.HomComplex.Cocycle K L n) (m : ℤ),
+  m + 1 = n → α ∈ CochainComplex.HomComplex.coboundaries K L n → ∃ β, CochainComplex.HomComplex.δ m n β = ↑α
+coboundaries carrier: Set.ofPred (fun α => ∃ (m : ℤ) (hm : m + 1 = n) (β : Cochain K L m), δ m n β = α)
+notes: mp unfolds the carrier existential, identifies its degree m' with the requested m
+  from m' + 1 = n = m + 1 (omega), and returns the same witness. Independent of the source
+  iff: only the definition of coboundaries is used. The direction is true (PROVEN).
+  The manifest target prints the witness as `∃ β`; the standalone prompt needs the
+  explicit binder type `(β : Cochain K L m)`, supplied as explicit_target.

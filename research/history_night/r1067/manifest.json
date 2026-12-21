@@ -1,0 +1,96 @@
+{
+  "99ec1b3aa1563aaed6046958": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L77",
+    "name": "erdos_263.parts.ii",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000015"
+    ],
+    "id": "99ec1b3aa1563aaed6046958",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/99ec1b3aa1563aaed6046958.json"
+  },
+  "ae50f20fd56688c509a61961": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L90",
+    "name": "erdos_263.variants.folklore",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos263_erdos_263_variants_folklore.lean#L399"
+    ],
+    "id": "ae50f20fd56688c509a61961",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/ae50f20fd56688c509a61961.json"
+  },
+  "9134535d98a744dfe03641c3": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L104",
+    "name": "erdos_263.variants.sub_doubly_exponential",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001"
+    ],
+    "id": "9134535d98a744dfe03641c3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/9134535d98a744dfe03641c3.json"
+  },
+  "8f59dd461c344dd5ce82a486": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L119",
+    "name": "erdos_263.variants.super_doubly_exponential",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/arex1337/erdos-263-lean/blob/95de79a5cd49050df80e95be6cfc161580830799/Erdos263/Folklore.lean#L700"
+    ],
+    "id": "8f59dd461c344dd5ce82a486",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/8f59dd461c344dd5ce82a486.json"
+  },
+  "8994df1c1f7cd24499e8168a": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 137,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L137",
+    "name": "erdos_263.variants.super_doubly_exponential_eventual",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos263_erdos_263_variants_super_doubly_exponential_eventual.lean#L515"
+    ],
+    "id": "8994df1c1f7cd24499e8168a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/8994df1c1f7cd24499e8168a.json"
+  },
+  "6195cbbe7e1a89d14260bec3": {
+    "path": "FormalConjectures/ErdosProblems/263.lean",
+    "line": 155,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/263.lean#L155",
+    "name": "erdos_263.variants.doubly_exponential_all_but_countable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6195cbbe7e1a89d14260bec3",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/263.lean",
+    "source_sha256": "4dda66e4f5df7d2613f1f4c05897514700c26aa1c4a02e2140b49136804d98ea",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1067/6195cbbe7e1a89d14260bec3.json"
+  }
+}

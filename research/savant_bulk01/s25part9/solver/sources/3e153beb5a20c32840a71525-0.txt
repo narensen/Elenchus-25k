@@ -1,0 +1,7 @@
+id: 3e153beb5a20c32840a71525-0
+source: Mathlib/Analysis/Complex/Conformal.lean:300
+declaration: complexOfReal_hasDerivAt
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+mutation: dropped ['h₁', 'DifferentiableAt ℝ f x']
+notes: source is in namespace CauchyRiemann in Mathlib/Analysis/Complex/Conformal.lean; it follows from hasFDerivAt_of_restrictScalars. fderiv default value is fderiv_zero_of_not_differentiableAt (Mathlib/Analysis/Calculus/FDeriv/Basic.lean) and HasDerivAt.continuousAt is in Mathlib/Analysis/Calculus/Deriv/Basic.lean. Counterexample is the indicator of {0} on C with codomain ULift C.

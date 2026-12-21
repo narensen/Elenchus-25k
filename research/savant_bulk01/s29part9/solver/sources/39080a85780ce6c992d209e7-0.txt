@@ -1,0 +1,34 @@
+Source locator
+==============
+ID: 39080a85780ce6c992d209e7-0
+Family: 93f07aa2e53cb9c23ed2aa90763b774fb13f7deb373bfbc8f84c513d62be3f08
+Declared source: Mathlib/Analysis/BoxIntegral/Partition/Filter.lean:392
+  (BoxIntegral.IntegrationParams.biUnionTagged_memBaseSet)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Inspected definitions and nearby lemmas
+--------------------------------------
+- Mathlib/Analysis/BoxIntegral/Partition/Filter.lean:395 theorem biUnionTagged_memBaseSet
+  (h : ∀ J ∈ π, l.MemBaseSet J c r (πi J)) (hp : ∀ J ∈ π, (πi J).IsPartition)
+  (hc : l.bDistortion → π.compl.distortion ≤ c) : l.MemBaseSet I c r (π.biUnionTagged πi)
+- Mathlib/Analysis/BoxIntegral/Partition/Filter.lean:281 structure MemBaseSet:
+  isSubordinate, isHenstock (if bHenstock), distortion_le (if bDistortion),
+  exists_compl (if bDistortion).
+- Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean:224 def IsSubordinate:
+  ∀ J ∈ π, Box.Icc J ⊆ closedBall (π.tag J) (r (π.tag J)).
+- Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean:232 isSubordinate_biUnionTagged.
+- Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean:261 TaggedPrepartition.single:
+  tag must lie in Box.Icc I.
+- Mathlib/Analysis/BoxIntegral/Partition/Basic.lean:108 Prepartition.single,
+  :134 OrderTop (Prepartition I) with ⊤ = single I I le_rfl.
+
+Counterexample used
+-------------------
+ι = ULift.{u_1} Unit, I = [0,1] (unit box), c = 0,
+r = constant ⟨1/2, _⟩, l = ⟨false, false, false⟩ (all conditions vacuous),
+π = ⊤ (single-box prepartition), πi J = single J J le_rfl J.upper J.upper_mem_Icc.
+- Retained premises: each πi J is a partition; distortion hypothesis vacuous.
+- Conclusion fails: πi I = ⊤.biUnionTagged πi is not subordinate to r because
+  0 ∈ Box.Icc I has distance 1 from the tag 1 > 1/2.
+- Deleted premise fails: ¬ l.MemBaseSet I c r (πi I) for the same reason.
+Verdict: BROKEN. No source locator beyond Mathlib needed.

@@ -1,0 +1,1 @@
+{"id": "cb06a4e24a46e19d76e7773c-1", "verdict": "UNSOLVED", "reason": "Whether the induction hypothesis alone forces the big-O bound without eventual positivity of g is unclear, and a Lean counterexample would need a careful choice of f and g with a zero of g at arbitrarily large n while satisfying the recursive hypothesis. Not completed within the item budget."}

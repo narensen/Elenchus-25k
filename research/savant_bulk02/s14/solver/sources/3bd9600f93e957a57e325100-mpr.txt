@@ -1,0 +1,29 @@
+ID: 3bd9600f93e957a57e325100-mpr
+Mutation: iff_direction, direction mpr (entries unitary and A A* = c 1 -> IsHadamard)
+Source declaration: Matrix.isHadamard_iff_mul_conjTranspose
+Source locator: Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean:230 (checked out in ~/ElenchusPilot/.lake/packages/mathlib)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Domain: LinearAlgebra
+Verdict: PROVEN
+
+Relevant definitions and lemmas inspected at the installed revision:
+- Matrix.IsHadamard structure (HadamardMatrix.lean:53): fields apply_mem, mul_conjTranspose, conjTranspose_mul.
+- Matrix.IsHadamard.of_mul_conjTranspose (HadamardMatrix.lean:218): the source proof of this direction.
+- Matrix.IsHadamard.det_mul_star_det / star_det_mul_det / det_ne_zero / isRegular_det (lines 190-215).
+- Matrix.det_mul, det_conjTranspose, det_smul, det_one (Mathlib/LinearAlgebra/Matrix/Determinant/*).
+- IsRegular, IsLeftRegular, IsRegular.of_mul_left, IsRegular.pow: Mathlib/Algebra/Regular/Basic.lean.
+- Matrix.isRegular_of_isLeftRegular_det: Mathlib/LinearAlgebra/Matrix/Adjugate.lean:425.
+- Unitary group: Mathlib/Algebra/Group/Units/... / Matrix unitary.
+
+Notes:
+- The raw target text "↑(Fintype.card n) • 1" re-elaborates standalone with the Nat-smul instance
+  (HSMul at Nat) rather than the R-smul used by IsHadamard, so explicit_target writes
+  (Fintype.card n : R) explicitly. The translation view ends with explicit_target.
+- The proof is the standard determinant/cancellation argument, written directly rather than by
+  calling IsHadamard.of_mul_conjTranspose (the source direction lemma).
+- Local check: flock /tmp/elen-lean-2 lake env lean on the claim compiled with zero errors
+  (only unused-variable linter warnings for the instance binders).
+- scripts/replay_mathlib.py and scripts/prompt_replay.py on a one-row temp shard: see
+  /tmp/opencode/s14/pshard5.

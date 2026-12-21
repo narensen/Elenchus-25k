@@ -1,0 +1,11 @@
+ID: 89e4778428d3c901849645bd-1
+Source: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean:245 (tendsto_log_nhdsWithin_im_nonneg_of_re_neg_of_im_zero)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: him : z.im = 0
+Inspected definitions:
+  - Complex.slitPlane (Mathlib/Analysis/Complex/Basic.lean:630): {z | 0 < z.re or z.im != 0}
+  - continuousAt_clog (Mathlib/Analysis/SpecialFunctions/Complex/Log.lean:272): x in slitPlane -> ContinuousAt log x
+  - Complex.exp_log (line 44): x != 0 -> exp (log x) = x
+  - Complex.exp_pi_mul_I (Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean:1230): exp (pi * I) = -1
+  - nhdsWithin_eq_nhds (Mathlib/Topology/NhdsWithin.lean:205): nhdsWithin a s = nhds a <-> s in nhds a
+Counterexample: z = -1 + I (re = -1 < 0, im = 1 != 0); limit within upper half-plane is log z with arg = 3*pi/4, not pi.

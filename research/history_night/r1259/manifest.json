@@ -1,0 +1,18 @@
+{
+  "1af76f1e28a84ce0b65a1bd5": {
+    "path": "FormalConjectures/OEIS/282779.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/282779.lean#L71",
+    "name": "periodOfPowerMod_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/282779.wip.lean#L104"
+    ],
+    "id": "1af76f1e28a84ce0b65a1bd5",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/282779.lean",
+    "source_sha256": "fbb96501b9340315c0334013798fafda4fb15165319e0ae275f08ef4c6ea57b2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1259/1af76f1e28a84ce0b65a1bd5.json"
+  }
+}

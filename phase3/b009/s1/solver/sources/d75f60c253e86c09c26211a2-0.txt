@@ -1,0 +1,6 @@
+Source: Mathlib/SetTheory/Cardinal/Continuum.lean:175
+Declaration: Cardinal.power_aleph0_of_le_continuum
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem power_aleph0_of_le_continuum {x : Cardinal} (h₁ : 2 ≤ x) (h₂ : x ≤ 𝔠) : x ^ ℵ₀ = 𝔠
+Mutation: drop h₁ : 2 ≤ x
+Witness: x = 1 in any universe u_1. Retained h₂ = 1 ≤ 𝔠 from nat_lt_continuum 1. Conclusion false: 1 ^ ℵ₀ = 1 ≠ 𝔠 via one_power and nat_lt_continuum 1. Dropped premise false: ¬(2 ≤ 1) by norm_num.

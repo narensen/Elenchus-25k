@@ -1,0 +1,24 @@
+ID: fda098588db76f9f2cf7a74f-0
+Source: Mathlib/Tactic/CategoryTheory/Coherence.lean:227
+  (local_name insert_id_rhs)
+Declaration: Mathlib.Tactic.Coherence.insert_id_rhs
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: premise deletion of w : f = g ≫ 𝟙 _ from
+  ∀ {C} [Category C] {X Y} (f g : X ⟶ Y), f = g ≫ 𝟙 Y → f = g
+leaving
+  ∀ {C} [Category C] {X Y} (f g : X ⟶ Y), f = g.
+
+Disposition: BROKEN. To witness the negation at the exact universes u_1 (objects) and v_1
+(morphisms), take the single-object category on ULift.{u_1, 0} Unit whose endomorphism
+monoid is ULift.{v_1, 0} (ZMod 2) under addition (defined locally as twoCat), and the two
+endomorphisms f = 0 and g = 1. Then f ≠ g, so the conclusion fails; and g ≫ 𝟙 Y = g + 0 = g,
+so the removed premise f = g ≫ 𝟙 Y also fails. This is a genuine witness, not an inference
+from the source proof.
+Local compilation under flock /tmp/elen-lean-2 with Lean 4.37.1 passed for
+  theorem claim : ¬ (∀ {C : Type u_1} [Category.{v_1, u_1} C] {X Y : C} (f g : X ⟶ Y), f = g)
+  theorem joint : ∃ (C : Type u_1) (_ : Category.{v_1, u_1} C) (X Y : C) (f g : X ⟶ Y),
+    ¬ (f = g) ∧ ¬ (f = g ≫ 𝟙 Y)
+and #print axioms gave [propext, Classical.choice, Quot.sound] for both.
+
+Standalone target elaboration: raw target elaborates unchanged (with universe u_1 v_1 declared).

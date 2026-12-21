@@ -1,0 +1,12 @@
+ID: 6cc6bafc4228987739d7cf01-1
+Source: Mathlib/Topology/Order/ScottTopology.lean:151 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: isClosed_of_isUpperSet
+Signature: theorem isClosed_of_isUpperSet (hDL : IsLowerSet D) (h : IsUpperSet s) : IsClosed s
+Dropped premise: h : IsUpperSet s
+Retained premise: hDL : IsLowerSet D
+Locator checked: read lines 80-160 of installed ScottTopology.lean; IsScottHausdorff is a class stating topology = scottHausdorff alpha D.
+Counterexample: alpha = Bool with trivial preorder (a <= b for all), D = {d | exists x, d subset {x}}, topology = scottHausdorff Bool D.
+  IsLowerSet D holds. The topology is indiscrete (any nonempty open set is univ), so s = {true} is not closed.
+  Dropped premise also fails: true <= false and true in {true} but false not in {true}.
+Standalone universe note: all instances are quantified parameters, so the witness chooses them; the trivial preorder is supplied locally.

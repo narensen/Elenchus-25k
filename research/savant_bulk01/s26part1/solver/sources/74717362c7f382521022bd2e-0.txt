@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/GroupAction/Blocks.lean:659
+Declaration: MulAction.IsBlock.ncard_block_mul_ncard_orbit_eq
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Inspected: MulAction.IsBlock (Blocks.lean:174), IsBlock.isBlock_iff_smul_eq_smul_of_nonempty, orbit_eq_univ (Basic.lean:73), ncard_block_mul_ncard_orbit_eq and neighbours (Blocks.lean:630-730).
+Dropped premise: hB : IsBlock G B. Retained: [MulAction.IsPretransitive G X], hB_ne : B.Nonempty.
+Counterexample: X = Fin 3, G = Equiv.Perm (Fin 3), B = {0,1}. B is nonempty; swap 1 2 maps B to {0,2}, which overlaps but differs from B, so B is not a block. ncard B = 2 and Nat.card X = 3, so 2 * ncard (orbit G B) is even and cannot equal 3.
+Verdict: BROKEN. Certificate compiled in ~/ElenchusPilot; axioms propext, Classical.choice, Quot.sound only.

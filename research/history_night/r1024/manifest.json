@@ -1,0 +1,108 @@
+{
+  "6fa3432d1781fef1a7bda00d": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 213,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L213",
+    "name": "isMovingSofa_gerversSofa",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/dawidmtrela-dotcom/GerverSofaLean/releases/tag/v1.1.0",
+      "https://github.com/RuifengCao/sofa-formal/blob/838baca722560f30ea8e60b8c711b20147626175/SofaSubmission/Solution.lean#L20",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/16653ae81e0e4f52a362bafae2ad3440100ad065/Solution.lean#L161-L168",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/0addd87e5a0a4550ab8a60019180f012167fa24f/Solution.lean#L120-L121"
+    ],
+    "id": "6fa3432d1781fef1a7bda00d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/6fa3432d1781fef1a7bda00d.json"
+  },
+  "16fb5ad42dfdb48e192b97d1": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 239,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L239",
+    "name": "sofaConstant_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/deancureton/MovingSofa/blob/a0753860f1d2b4424e059c35e64ad611be71a415/MovingSofaSubmission/Solution.lean#L20",
+      "https://github.com/RuifengCao/sofa-formal/blob/838baca722560f30ea8e60b8c711b20147626175/SofaSubmission/Solution.lean#L26",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/16653ae81e0e4f52a362bafae2ad3440100ad065/Solution.lean#L171-L173",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/0addd87e5a0a4550ab8a60019180f012167fa24f/Solution.lean#L124-L125"
+    ],
+    "id": "16fb5ad42dfdb48e192b97d1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/16fb5ad42dfdb48e192b97d1.json"
+  },
+  "6078bf49d0e7a075b6d66a51": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 249,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L249",
+    "name": "sofaConstant_eq_volume_gerversSofa",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/deancureton/MovingSofa/blob/a0753860f1d2b4424e059c35e64ad611be71a415/MovingSofaSubmission/Solution.lean#L20",
+      "https://github.com/RuifengCao/sofa-formal/blob/838baca722560f30ea8e60b8c711b20147626175/SofaSubmission/Solution.lean#L30",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/16653ae81e0e4f52a362bafae2ad3440100ad065/Solution.lean#L171-L173",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/0addd87e5a0a4550ab8a60019180f012167fa24f/Solution.lean#L124-L125"
+    ],
+    "id": "6078bf49d0e7a075b6d66a51",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/6078bf49d0e7a075b6d66a51.json"
+  },
+  "cd1f8f9d9c931161c440f7dc": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 265,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L265",
+    "name": "volume_eq_sofaConstant_iff_congruent_gerversSofa",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/vltanh/lean4-moving-sofa/blob/16653ae81e0e4f52a362bafae2ad3440100ad065/Solution.lean#L176-L190",
+      "https://github.com/vltanh/lean4-moving-sofa/blob/0addd87e5a0a4550ab8a60019180f012167fa24f/Solution.lean#L128-L131"
+    ],
+    "id": "cd1f8f9d9c931161c440f7dc",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/cd1f8f9d9c931161c440f7dc.json"
+  },
+  "479d504517fa00d0ccf9e605": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 401,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L401",
+    "name": "romiksSofa_area_le_ambidextrousSofaConstant",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-13-000003"
+    ],
+    "id": "479d504517fa00d0ccf9e605",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/479d504517fa00d0ccf9e605.json"
+  },
+  "2a79c4c6fd8fc9b2ebe31c0a": {
+    "path": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "line": 411,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MovingSofa.lean#L411",
+    "name": "ambidextrousSofaConstant_eq_romiksSofa_area",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-13-000003"
+    ],
+    "id": "2a79c4c6fd8fc9b2ebe31c0a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MovingSofa.lean",
+    "source_sha256": "67c4c66cfde264ee623c158bc014297fd574fedd59ead32a3726ea67ddb102a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1024/2a79c4c6fd8fc9b2ebe31c0a.json"
+  }
+}

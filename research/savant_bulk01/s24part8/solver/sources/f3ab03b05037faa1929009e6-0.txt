@@ -1,0 +1,15 @@
+id: f3ab03b05037faa1929009e6-0
+source: Mathlib/Analysis/Distribution/TemperedDistribution.lean:268 (TemperedDistribution.smulLeftCLM_compL_smulLeftCLM)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hg₁ : g₁.HasTemperateGrowth
+status: UNSOLVED (repair backlog)
+diagnostics:
+- Candidate counterexample: E = ULift ℝ, F = ULift ℂ, g₁ = fun x => if x.down = 0 then 0 else (x.down)⁻¹,
+  g₂ = fun x => (x.down)^2, so g₁ * g₂ = fun x => x.down.
+- SchwartzMap.smulLeftCLM is `if hg : g.HasTemperateGrowth then ... else 0`
+  (Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean:745), so the left side vanishes for non-temperate g₁.
+- Blocking lemmas: Function.HasTemperateGrowth (fun x : ULift ℝ => (x.down : ℂ)) (fun_prop finds no ULift.down
+  rule), and map_zero of PointwiseConvergenceCLM.precomp.
+- Next recovery action: prove HasTemperateGrowth of the lifted linear projection via HasTemperateGrowth.of_fderiv
+  with the constant fderiv, then assemble the junk-value argument.

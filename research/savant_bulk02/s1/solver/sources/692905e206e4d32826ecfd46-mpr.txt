@@ -1,0 +1,4 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/Order/SetDissipate.lean, lemma exists_dissipate_eq_empty_iff_of_directed (line ~97): source of the iff_direction mutation.
+- Mathlib/Order/SetDissipate.lean, dissipate_def (line ~30) and lemmas dissipate_subset (line ~40), dissipate_succ (line ~80), exists_subset_dissipate_of_directed (line ~88): dissipate s n = ⋂ k ≤ n, s k, hence dissipate s n ⊆ s n; directedness is only needed for the converse direction.
+Lineage: direction mpr is proved directly from dissipate_subset, not from the source equivalence.

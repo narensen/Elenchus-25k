@@ -1,0 +1,9 @@
+id: c06ceda26e5dc0fce3fc9ee4-1
+source_id: c06ceda26e5dc0fce3fc9ee4
+declaration: congr
+source: Mathlib/Basic/FunLike/Basic.lean:231
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h₂ : x = y
+verdict: UNSOLVED
+reason: Universe-dependent truth: at u_2 >= 1 (e.g. alpha = Bool, F = ULift Unit with the constant coe, f = g, x = true, y = false) the mutated statement is false; at u_2 = 0 we have alpha : Prop, so x = y by proof irrelevance and f = g gives f x = g y, making it true. Since the target is quantified over an arbitrary universe parameter u_2 and replay requires the claim to be universe-polymorphic, neither the target nor its negation can be proven uniformly. No PROVEN/BROKEN certificate exists; explicit_target at Type is not accepted by the universe-preserving replay check.

@@ -1,0 +1,142 @@
+{
+  "4cceae5c46366f843e02ab53": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L60",
+    "name": "complete_for_alpha_in_Ioo_one_to_goldenRatio",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4cceae5c46366f843e02ab53",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/4cceae5c46366f843e02ab53.json"
+  },
+  "2384e0f9edd72b9c6907d42c": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L70",
+    "name": "exists_t_for_k_disjoint_segments",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2384e0f9edd72b9c6907d42c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/2384e0f9edd72b9c6907d42c.json"
+  },
+  "47d3b47ddc4f982814148e17": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L101",
+    "name": "alpha_gt_two_not_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/23c629bc2347864782ce88f957a64d6567b978a1/FormalConjectures/ErdosProblems/349.lean#L87"
+    ],
+    "id": "47d3b47ddc4f982814148e17",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/47d3b47ddc4f982814148e17.json"
+  },
+  "a7b0786c68f5b1604c4cb9dd": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 113,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L113",
+    "name": "alpha_le_one_not_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/19e39e33be27d46713a423263d38312fe40c9e78/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "a7b0786c68f5b1604c4cb9dd",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/a7b0786c68f5b1604c4cb9dd.json"
+  },
+  "11e020c8049a6f85f91bfb1d": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L134",
+    "name": "one_two_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/19e39e33be27d46713a423263d38312fe40c9e78/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "11e020c8049a6f85f91bfb1d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/11e020c8049a6f85f91bfb1d.json"
+  },
+  "14bab7a9c912a84018a6467a": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 145,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L145",
+    "name": "dyadic_two_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/19e39e33be27d46713a423263d38312fe40c9e78/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "14bab7a9c912a84018a6467a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/14bab7a9c912a84018a6467a.json"
+  },
+  "845d748efe33c416a748e7f5": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L157",
+    "name": "int_coeff_ge_two_not_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/19e39e33be27d46713a423263d38312fe40c9e78/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "845d748efe33c416a748e7f5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/845d748efe33c416a748e7f5.json"
+  },
+  "4b25173918846e48b2668979": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L170",
+    "name": "integer_isGoodPair_iff",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/19e39e33be27d46713a423263d38312fe40c9e78/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "4b25173918846e48b2668979",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/4b25173918846e48b2668979.json"
+  },
+  "7451b4717f8c64aa29a8d5e6": {
+    "path": "FormalConjectures/ErdosProblems/349.lean",
+    "line": 186,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/349.lean#L186",
+    "name": "three_halves_two_not_isGoodPair",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/cepadugato/formal-conjectures/blob/erdos-349-three-halves-fiber-proof/FormalConjectures/ErdosProblems/349.lean"
+    ],
+    "id": "7451b4717f8c64aa29a8d5e6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/349.lean",
+    "source_sha256": "e6a2faed351bba8f8f6d48eb7567782d3c40e88b5f459d1e08975abdf1da14c0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0554/7451b4717f8c64aa29a8d5e6.json"
+  }
+}

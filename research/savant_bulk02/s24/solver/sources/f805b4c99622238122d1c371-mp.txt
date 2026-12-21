@@ -1,0 +1,20 @@
+id: f805b4c99622238122d1c371-mp
+mutation: iff_direction, direction mp
+source: Mathlib/RingTheory/MvPolynomial/Tower.lean, line 64
+declaration: MvPolynomial.aeval_algebraMap_eq_zero_iff_of_injective
+signature: theorem aeval_algebraMap_eq_zero_iff_of_injective {x : σ → A} {p : MvPolynomial σ R}
+    (h : Function.Injective (algebraMap A B)) :
+    aeval (algebraMap A B ∘ x) p = 0 ↔ aeval x p = 0
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+universes: {u_1, u_2, u_3, u_4} for R, A, B, σ
+target: ∀ {R : Type u_1} {A : Type u_2} (B : Type u_3) {σ : Type u_4} [inst : CommSemiring R] [inst_1 : CommSemiring A]
+  [inst_2 : CommSemiring B] [inst_3 : Algebra R A] [inst_4 : Algebra A B] [inst_5 : Algebra R B] [IsScalarTower R A B]
+  {x : σ → A} {p : MvPolynomial σ R},
+  Function.Injective ⇑(algebraMap A B) →
+    (MvPolynomial.aeval (⇑(algebraMap A B) ∘ x)) p = 0 → (MvPolynomial.aeval x) p = 0
+notes: mp runs from aeval (algebraMap A B ∘ x) p = 0 to aeval x p = 0. Key ingredient is
+  aeval_algebraMap_apply (declared earlier in the same file, so it cannot depend on the source):
+  aeval (algebraMap A B ∘ x) p = algebraMap A B (aeval x p). Injectivity then cancels the map
+  using map_zero. Neither the source iff nor its torsion-free alias aeval_algebraMap_eq_zero_iff
+  is used. The direction is true (PROVEN).

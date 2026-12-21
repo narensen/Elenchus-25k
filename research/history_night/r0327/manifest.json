@@ -1,0 +1,16 @@
+{
+  "2735ed6bccd5bec415f565db": {
+    "path": "FormalConjectures/Wikipedia/PrimesAndPerfectSquares.lean",
+    "line": 46,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PrimesAndPerfectSquares.lean#L46",
+    "name": "infinite_sq_add_one_almost_prime",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2735ed6bccd5bec415f565db",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PrimesAndPerfectSquares.lean",
+    "source_sha256": "85b5e941a6135296d2d7f83b85178977c43ab25b6b231332b008961af6712c71",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0327/2735ed6bccd5bec415f565db.json"
+  }
+}

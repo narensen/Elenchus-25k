@@ -1,0 +1,16 @@
+{
+  "9ff88c6e46cccfa6b900ba40": {
+    "path": "FormalConjectures/Wikipedia/Mahler32.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Mahler32.lean#L75",
+    "name": "mahler_conjecture.variants.flatto_lagarias_pollington",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9ff88c6e46cccfa6b900ba40",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Mahler32.lean",
+    "source_sha256": "39ae78a966a3e03d97a243e4906b9bd323db64ce58b11d0f9975414830fe544e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0283/9ff88c6e46cccfa6b900ba40.json"
+  }
+}

@@ -1,0 +1,23 @@
+Source locators for 438b10e4ff957843d68cdac4-0 (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+- Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean:365
+  lemma volume_closedBall_of_dim_even {k : ℕ} (hk : finrank ℝ E = 2 * k) (x : E) (r : ℝ) :
+    volume (closedBall x r) = ofReal r ^ finrank ℝ E * ofReal (π ^ k / (k : ℕ)!)
+  (source statement; the manifest deletes hk : finrank ℝ E = 2 * k)
+
+- Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean:354
+  theorem InnerProductSpace.volume_closedBall (x : E) (r : ℝ) :
+    volume (closedBall x r) = ofReal r ^ finrank ℝ E *
+      ofReal (√π ^ finrank ℝ E / Gamma (finrank ℝ E / 2 + 1))
+
+- Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean:324
+  theorem EuclideanSpace.volume_closedBall (x : EuclideanSpace ℝ ι) (r : ℝ) :
+    volume (closedBall x r) = ofReal r ^ card ι * ofReal (√π ^ card ι / Gamma (card ι / 2 + 1))
+
+- Mathlib/Analysis/InnerProductSpace/PiL2.lean:226
+  theorem finrank_euclideanSpace : finrank 𝕜 (EuclideanSpace 𝕜 ι) = Fintype.card ι
+
+- Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean:327 Real.Gamma_two : Gamma 2 = 1
+- Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean:157 Real.pi_pos
+- Mathlib/Analysis/Real/Pi/Bounds.lean:155 Real.pi_gt_three : 3 < π
+- Mathlib/Basic/ENNReal/Real.lean:167 ENNReal.ofReal_eq_ofReal_iff

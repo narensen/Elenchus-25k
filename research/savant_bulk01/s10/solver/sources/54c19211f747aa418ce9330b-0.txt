@@ -1,0 +1,8 @@
+ID: 54c19211f747aa418ce9330b-0
+Source: Mathlib/Algebra/Order/Group/Unbundled/Int.lean:84
+Decl: Int.eq_zero_of_abs_lt_dvd
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h1 : m ∣ x (premise deletion)
+Target fragment: {m x : ℤ} (h2 : |x| < m) : x = 0
+Verdict: BROKEN
+Record: solver/54c19211f747aa418ce9330b-0.json (replay-gated locally before sealing)

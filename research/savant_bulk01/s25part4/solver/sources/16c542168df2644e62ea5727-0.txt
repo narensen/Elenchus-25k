@@ -1,0 +1,15 @@
+ID: 16c542168df2644e62ea5727-0
+Source declaration: Polynomial.finiteMultiplicity_of_degree_pos_of_monic
+Source file: Mathlib/Algebra/Polynomial/Div.lean:61-65 (Mathlib source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed checkout: ~/ElenchusPilot/.lake/packages/mathlib, revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped hypothesis: hp : (0 : WithBot ℕ) < degree p
+Retained hypotheses: hmp : Monic p, hq : q ≠ 0
+
+Definitions inspected:
+- FiniteMultiplicity: Mathlib/RingTheory/Multiplicity.lean:41-43, abbrev FiniteMultiplicity [Monoid α] (a b : α) : Prop := ∃ n : ℕ, ¬ a ^ (n + 1) ∣ b
+- Polynomial.degree, Polynomial.Monic, Polynomial.natDegree: Mathlib/Algebra/Polynomial/Degree/Defs.lean
+- monic_one: Mathlib/Algebra/Polynomial/Degree/Defs.lean:449
+
+Counterexample: p = 1, q = 1 over ℕ[X] (lifted to ULift.{u} ℕ in the claim).
+1 is monic, 1 ≠ 0, 0 < degree 1 fails (degree 1 = 0), and ¬ FiniteMultiplicity 1 1 because
+1 ^ (n+1) = 1 divides 1 for every n.

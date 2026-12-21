@@ -1,0 +1,11 @@
+Source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean:896 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Real.Angle.toReal_add_of_sign_pos_sign_neg
+Installed statement:
+  lemma toReal_add_of_sign_pos_sign_neg {θ ψ : Angle}
+      (hθ : θ.sign = 1) (hψ : ψ.sign = -1) : (θ + ψ).toReal = θ.toReal + ψ.toReal
+Definitions inspected: sign (line ~725) is SignType.sign (sin θ); toReal (line ~432) is the representative in Ioc (-π) π via toIocMod; angle addition is addition of reals modulo 2π (coe_add).
+Mutation: deletion of hθ : θ.sign = 1.
+Counterexample: θ = ψ = ((-π/2 : ℝ) : Real.Angle). Real.Angle.sign_coe_neg_pi_div_two gives θ.sign = ψ.sign = -1, so the retained premise holds and the dropped premise θ.sign = 1 is false. Real.Angle.two_nsmul_neg_pi_div_two gives θ + ψ = 2 • ((-π/2 : ℝ) : Real.Angle) = (π : Real.Angle), hence (θ + ψ).toReal = π by Real.Angle.toReal_pi. Meanwhile Real.Angle.toReal_neg_pi_div_two gives θ.toReal + ψ.toReal = -π/2 + -π/2 = -π. Since π ≠ -π (π > 0), the conclusion fails.
+joint theorem packages ∃ θ ψ, ψ.sign = -1 ∧ (θ+ψ).toReal ≠ θ.toReal+ψ.toReal ∧ ¬ θ.sign = 1 for this θ, ψ.
+Axioms: [propext, Classical.choice, Quot.sound].
+Standalone prompt: raw target elaborates with implicit θ ψ; translation ends with exact raw target.

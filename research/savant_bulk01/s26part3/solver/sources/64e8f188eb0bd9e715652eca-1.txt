@@ -1,0 +1,18 @@
+ID: 64e8f188eb0bd9e715652eca-1
+Source: Mathlib/Order/MinMax.lean:112 (theorem max_lt_max)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h2 : b < d
+Target retained: h1 : a < c
+
+Definitions inspected:
+- LinearOrder, max and its monotonicity lemmas
+- max_lt_max (MinMax.lean:112): a < c -> b < d -> max a b < max c d
+
+Counterexample checked in Lean:
+- alpha = ULift Nat (works at every universe u); a = up 0, b = up 5, c = up 1, d = up 0
+- a < c holds; max a b = up 5 and max c d = up 1, so the conclusion fails
+- b < d fails too, so the deleted premise is false at the same witness
+- claim : negation of the mutated target; joint : existential witness with a < c,
+  failed conclusion and failed deleted premise
+- #print axioms claim/joint: propext, Classical.choice, Quot.sound only

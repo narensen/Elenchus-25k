@@ -1,0 +1,14 @@
+id: 440866ad0b85e26251eaa6d2-0
+source id: 440866ad0b85e26251eaa6d2
+Mathlib path: Mathlib/Condensed/Basic.lean line 56 declaration hom_ext
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain leanprover/lean4:v4.37.1
+installed file: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Condensed/Basic.lean
+installed signature: lemma hom_ext {X Y : Condensed.{u} C} (f g : X ⟶ Y) (h : ∀ S, f.hom.app S = g.hom.app S) :     f = g
+mutation: premise deletion  drop=['h', '∀ S, f.hom.app S = g.hom.app S']
+deleted premise: h : ∀ S, f.hom.app S = g.hom.app S
+verdict analysis: without h the claim is universe-dependent. A representable sheaf Hom(-,S)
+has values in Type u, so a C-valued witness needs C : Type w able to host Type u values,
+i.e. w >= u+1. At (u,v,w) = (0,0,1) with C = Set the deletion is refuted (two-point S has four
+endomorphisms). For w <= u no uniform small-valued counterexample was completed in budget.
+No certificate is claimed; submitted UNSOLVED.

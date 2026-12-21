@@ -1,0 +1,15 @@
+ID: 3644a5bd4a56bb83f486e64f-2
+Source declaration: mem_convexHull_of_exists_fintype
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+Source file: Mathlib/Analysis/Convex/Combination.lean, line 363
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators inspected:
+- Mathlib/Analysis/Convex/Combination.lean:363 (lemma mem_convexHull_of_exists_fintype with
+  hz : ∀ i, z i ∈ s retained)
+- Mathlib/Analysis/Convex/Combination.lean (convexHull definition; convexHull_empty)
+
+Counterexample (checked in Lean): take R = ULift R, E = ULift R, iota = ULift Unit (all lifted to the
+target universes), w = z = 1, x = 1 and s = empty. Then 0 <= w, sum w = 1 and sum w * z = 1 = x, but
+x is not in convexHull R empty = empty, and the dropped hypothesis (forall i, z i in empty) fails.
+Mutation: drop hz. Verdict: BROKEN.

@@ -1,0 +1,30 @@
+ID 9cdc6a0e7e90edca31d0f301-0
+Source: Mathlib/FieldTheory/FinTrdeg.lean line 67 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+Declaration: finite_of_isTranscendenceBasis
+  theorem finite_of_isTranscendenceBasis [FinTrdeg K L] {ι : Type*} {x : ι → L}
+      (hx : IsTranscendenceBasis K x) : Finite ι
+Dropped hypothesis: hx : IsTranscendenceBasis K x
+
+Locators inspected in installed Mathlib:
+- Mathlib/FieldTheory/FinTrdeg.lean: class FinTrdeg K L (exists_fg_isAlgebraic);
+  instance [Algebra.IsAlgebraic K L] : FinTrdeg K L; finTrdeg_iff_trdeg;
+  trdeg_lt_aleph0; finite_of_isTranscendenceBasis (via hx.lift_cardinalMk_eq_trdeg and
+  Cardinal.lift_lt_aleph0).
+- Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean: IsTranscendenceBasis and
+  lift_cardinalMk_eq_trdeg; AlgebraicIndependent.isTranscendenceBasis_iff.
+- Mathlib/RingTheory/AlgebraicIndependent/Defs.lean: AlgebraicIndependent.injective [Nontrivial R].
+- Mathlib/RingTheory/Algebraic/Integral.lean: isIntegral_algebraMap,
+  instance Algebra.IsAlgebraic.of_finite.
+- Mathlib/Algebra/Ring/ULift.lean: ULift.ringEquiv; Mathlib/Algebra/Field/ULift.lean: ULift.field;
+  Mathlib/Algebra/Algebra/Defs.lean: RingHom.algebraMap_toAlgebra.
+- Mathlib/Basic/Finite/Defs.lean: Infinite.not_finite, instance Infinite (ULift α).
+
+Verdict reasoning: the dropped hypothesis is the only link between the index type ι and the field
+extension. Take K = ULift.{u_1} ℚ and L = ULift.{u_2} ℚ with the algebra whose map is the bijective
+ring hom ULift ℚ → ℚ → ULift ℚ. FinTrdeg K L holds because the algebra map is surjective, so every
+element is algebraMap of something and hence integral, giving Algebra.IsAlgebraic and the FinTrdeg
+instance. With ι = ULift.{u_3} ℕ (infinite) and x the constant family 0, the conclusion Finite ι
+fails. For the joint, ¬ IsTranscendenceBasis K x holds because x is not injective (up 0 and up 1 have
+the same image) while any transcendence basis is algebraically independent, and algebraic
+independence over a nontrivial ring implies injectivity. Hence BROKEN.

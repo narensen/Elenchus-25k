@@ -1,0 +1,16 @@
+Source: Mathlib/RingTheory/DedekindDomain/AdicValuation/Valuation.lean:371 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: IsDedekindDomain.HeightOneSpectrum.valuation_div_le_one_iff
+Installed statement:
+  theorem valuation_div_le_one_iff (a : R) {b : R} (hb : b ≠ 0)
+      (h : b ∈ v.asIdeal → a ∉ v.asIdeal) :
+      v.valuation K (a / b) ≤ 1 ↔ b ∉ v.asIdeal
+Note: a / b in the source is parsed with `open scoped algebraMap` and denotes algebraMap R K a / algebraMap R K b.
+Task direction: mpr only (b ∉ v.asIdeal -> v.valuation K (a/b) ≤ 1).
+Independent proof route:
+- Valuation.map_div for the field valuation gives v(a/b) = v(a) / v(b).
+- valuation_of_algebraMap identifies v(a) and v(b) with v.intValuation a and v.intValuation b.
+- intValuation_eq_one_iff.mpr hbnot gives v.intValuation b = 1, then div_one reduces the quotient to v.intValuation a.
+- intValuation_le_one v a gives v.intValuation a ≤ 1.
+The hypotheses hb : b ≠ 0 and h : b ∈ v.asIdeal -> a ∉ v.asIdeal are introduced but not needed for this mpr direction.
+No use of valuation_div_le_one_iff or aliases. Dependencies: Valuation.map_div, HeightOneSpectrum.valuation_of_algebraMap, HeightOneSpectrum.intValuation_eq_one_iff, div_one, HeightOneSpectrum.intValuation_le_one. Axioms: [propext, Classical.choice, Quot.sound].
+Standalone prompt: requires `open scoped algebraMap` preamble for ↑a and ↑b; code provides it and translation ends with exact raw target.

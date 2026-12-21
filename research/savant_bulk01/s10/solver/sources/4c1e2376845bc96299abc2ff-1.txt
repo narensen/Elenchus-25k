@@ -1,0 +1,8 @@
+ID: 4c1e2376845bc96299abc2ff-1
+Source: Mathlib/Data/WSeq/Relation.lean:457
+Decl: Stream'.WSeq.liftRel_bind
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h2 : ∀ {a b}, R a b → LiftRel S (f1 a) (f2 b) (premise deletion)
+Target fragment: {δ} (R : α → β → Prop) (S : γ → δ → Prop) {s1 : WSeq α} {s2 : WSeq β} {f1 : α → WSeq γ} {f2 : β → WSeq δ} (h1 : LiftRel R s1 s2) : LiftRel S (bind s1 f1) (bind s2 f2)
+Verdict: BROKEN
+Record: solver/4c1e2376845bc96299abc2ff-1.json (replay-gated locally before sealing)

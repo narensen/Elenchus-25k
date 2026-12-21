@@ -1,0 +1,18 @@
+{
+  "cfeb5da130f0cfcc2b30ec94": {
+    "path": "FormalConjectures/Wikipedia/RegularPrimes.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RegularPrimes.lean#L69",
+    "name": "infinitude_of_irregularprimes",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000075"
+    ],
+    "id": "cfeb5da130f0cfcc2b30ec94",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/RegularPrimes.lean",
+    "source_sha256": "495c5602f8a5ddf32592098b7b4afd20e94ea6f764f7429268de9726bf734d7e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0893/cfeb5da130f0cfcc2b30ec94.json"
+  }
+}

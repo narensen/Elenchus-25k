@@ -1,0 +1,13 @@
+ID: 6ada306e311a919e1048bcfc-0
+Source: Mathlib/Probability/Kernel/Composition/RadonNikodym.lean:115 (ProbabilityTheory.rnDeriv_compProd)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: h_ac : mu compProd kappa << mu compProd eta
+Definitions inspected:
+- Measure.rnDeriv, Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean:83 (density of the absolutely continuous part from the Lebesgue decomposition)
+- Measure.rnDeriv_mul_rnDeriv, Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean:404 (requires the absolute continuity hypothesis)
+- Measure.rnDeriv_mul_rnDeriv', RadonNikodym.lean:412 (requires nu << kappa)
+- rnDeriv_measure_compProd_left, Probability/Kernel/Composition/RadonNikodym.lean:97 (unconditional)
+- rnDeriv_eq_zero_of_mutuallySingular, Decomposition/RadonNikodym.lean:185
+Attempt: remove h_ac from the source proof. The proof is rnDeriv_mul_rnDeriv h_ac followed by rnDeriv_measure_compProd_left; the first step has no unconditional replacement.
+Blocker: the remaining case is when mu compProd kappa is not absolutely continuous w.r.t. mu compProd eta; a support argument suggests the identity still holds but the needed singular-part argument is not covered by an existing lemma and was not completed.
+Verdict: UNSOLVED. No proof or refutation verified.

@@ -1,0 +1,6 @@
+ID: ebe158cd962913e1b8570422-1
+Declaration: Algebra.Presentation.relation_comp_localizationAway_inl
+Source: Mathlib/RingTheory/Extension/Presentation/Basic.lean:482 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h0 : P.σ 0 = 0
+Verdict: UNSOLVED
+Reason: Mutation drops h0 : P.σ 0 = 0 from relation_comp_localizationAway_inl. The presentation normalisation is used to identify the relation complex; a counterexample without it was not worked out within budget.

@@ -1,0 +1,14 @@
+ID: ddb91c56be7f1fca05c72a9f-2
+Source: Mathlib/Analysis/Convex/Radon.lean:217
+Declaration: Convex.helly_theorem_compact
+Repository: leanprover-community/mathlib4 (https://github.com/leanprover-community/mathlib4)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Checked against: local pinned Mathlib copy in ~/ElenchusPilot/.lake/packages/mathlib
+Definitions inspected: Convex, IsCompact, finrank, ENat.card, helly_theorem_compact' (same file),
+  Metric.isCompact_iff_isClosed_bounded, Metric.isBounded_iff_subset_closedBall.
+Drop checked: h_compact : ∀ i, IsCompact (F i).
+Counterexample checked locally with Lean 4.37.1: iota = ℕ, k = E = ℝ, F i = Set.Ici (i : ℝ).
+  h_card holds (2 ≤ ENat.card ℕ = top), F is convex, every 2-element intersection is nonempty
+  (contains sup I), the full intersection is empty (exists_nat_gt), and Ici 0 is not compact
+  (unbounded).

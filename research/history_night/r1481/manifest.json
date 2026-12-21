@@ -1,0 +1,16 @@
+{
+  "cb2aaa87af27067db64f3724": {
+    "path": "FormalConjectures/Wikipedia/TightClosure.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TightClosure.lean#L133",
+    "name": "brenner_monsky_tight_closure_localization",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cb2aaa87af27067db64f3724",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TightClosure.lean",
+    "source_sha256": "cea652d12fed6d05240595a6bfae60f6c96ca99eb739366bd248f72dd8cc9313",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1481/cb2aaa87af27067db64f3724.json"
+  }
+}

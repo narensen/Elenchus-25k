@@ -1,0 +1,14 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/Data/Subtype.lean
+Source line: 62, declaration Subtype.heq_iff_coe_heq
+Signature:
+lemma heq_iff_coe_heq {α β : Sort _} {p : α → Prop} {q : β → Prop} {a : {x // p x}}
+    {b : {y // q y}} (h : α = β) (h' : p ≍ q) : a ≍ b ↔ (a : α) ≍ (b : β)
+Direction: mpr (right-to-left). Manifest target: α = β → p ≍ q → ↑a ≍ ↑b → a ≍ b.
+Proof provenance: intro; cases h; cases eq_of_heq h'; use Subtype.ext with eq_of_heq
+on the explicit base-type coercion equality, then heq_of_eq. Uses only Eq/HEq/Subtype
+transport and no reference to heq_iff_coe_heq, its aliases, or derived iff lemmas.
+Note: standalone raw target needs explicit coercion annotations ((a : α) ≍ (b : β)) because
+unannotated ↑a ≍ ↑b elaborates to the subtype equality; explicit_target records this.
+Local #print axioms claim: no axioms.

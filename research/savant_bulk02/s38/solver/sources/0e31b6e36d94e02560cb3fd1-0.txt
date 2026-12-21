@@ -1,0 +1,6 @@
+id: 0e31b6e36d94e02560cb3fd1-0
+source: Mathlib/NumberTheory/NumberField/Completion/InfinitePlace.lean line 287 (InfinitePlace.Completion.subfield_ne_real_of_isComplex)
+pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+related: surjective_extensionEmbeddingOfIsReal (line 326), extensionEmbeddingOfIsReal_apply (line 271),
+ringEquivRealOfIsReal (line 338), IsReal/IsComplex (InfinitePlace/Basic.lean:188,191), not_isComplex_iff_isReal (line 228),
+Rat.infinitePlace and Rat.isReal_infinitePlace (InfinitePlace/Basic.lean:551,568).

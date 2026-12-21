@@ -1,0 +1,8 @@
+source: Mathlib/Data/Seq/Basic.lean:784
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Stream'.Seq.take_all
+signature: theorem take_all {s : Seq α} {p : α → Prop} (h_all : ∀ x ∈ s, p x) {n : ℕ} {x : α}
+    (hx : x ∈ s.take n) : p x
+mutation: drop hx (x ∈ s.take n)
+notes: take_succ_cons and mem_cons_iff locate x in the prefix; take_nil/take_zero show the prefix is empty for the empty sequence.
+witness: α = ℕ, s = nil, p x := x = 0, n = 0, x = 1; h_all vacuous, p 1 false, and 1 ∉ nil.take 0 = [].

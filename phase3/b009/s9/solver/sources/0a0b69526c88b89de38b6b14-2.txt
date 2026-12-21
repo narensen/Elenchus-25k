@@ -1,0 +1,11 @@
+Source: Mathlib/Order/Interval/Set/OrdConnectedComponent.lean:142 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Set.eq_of_mem_ordConnectedSection_of_uIcc_subset
+Installed statement:
+  theorem eq_of_mem_ordConnectedSection_of_uIcc_subset (hx : x ∈ ordConnectedSection s)
+      (hy : y ∈ ordConnectedSection s) (h : [[x, y]] ⊆ s) : x = y
+Definitions inspected: ordConnectedComponent s x = {y | uIcc x y ⊆ s} (line 28); ordConnectedSection s = range (ordConnectedProj s) (line 127); ordConnectedProj_mem_ordConnectedComponent and ordConnectedSection_subset, self_mem_ordConnectedComponent.
+Mutation: deletion of h : [[x,y]] ⊆ s.
+Counterexample for arbitrary universe u: α = ULift.{u,0} ℕ, s = {ULift.up 0, ULift.up 2}. The components in s of 0 and 2 are singletons {0} and {2}: any z in the component lies in s, and if z = 2 then uIcc 0 2 contains up 1 which is not in s (similarly for 2 vs 0 using uIcc_comm). Hence ordConnectedProj s ⟨0,h0⟩ = 0 and ordConnectedProj s ⟨2,h2⟩ = 2, so both 0 and 2 lie in ordConnectedSection s (as range), and they are distinct. The deleted premise fails because 1 ∈ uIcc 0 2 but 1 ∉ s.
+joint theorem packages ∃ α LinearOrder s x y, x ∈ ordConnectedSection s ∧ y ∈ ordConnectedSection s ∧ x ≠ y ∧ ¬ uIcc x y ⊆ s with this witness (using explicit Set.uIcc notation).
+Axioms: [propext, Classical.choice, Quot.sound].
+Standalone prompt: raw target elaborates; translation ends with exact raw target.

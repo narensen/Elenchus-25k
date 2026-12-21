@@ -1,0 +1,15 @@
+ID 7c652cc0ef640464a00a589d-0  (source_id 7c652cc0ef640464a00a589d)
+Source: Mathlib/SetTheory/Lists.lean:167, Lists'.ofList_subset
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 ; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped premise: h : l1 subset l2 (List subset)
+Mutation target: forall {alpha : Type u_1} {l1 l2 : List (Lists alpha)},
+  Lists'.ofList l1 subset Lists'.ofList l2
+
+Definitions and lemmas inspected (installed Mathlib):
+- Mathlib/SetTheory/Lists.lean:104  Lists'.to_ofList : toList (ofList l) = l
+- Mathlib/SetTheory/Lists.lean:152  Lists'.mem_def : a in l <-> exists a' in l.toList, a ~ a'
+- Mathlib/SetTheory/Lists.lean:179  Lists'.subset_nil : l subset nil -> l = nil
+- Mathlib/SetTheory/Lists.lean:195  Lists'.subset_def : l1 subset l2 <-> forall a in l1.toList, a in l2
+
+Argument: take l1 = [nil] and l2 = []. If ofList [nil] were a ZFA subset of nil, subset_nil would give ofList [nil] = nil, and applying toList with to_ofList would give [nil] = [], a contradiction. The dropped List subset [nil] subset [] also fails. Works over ULift Unit to preserve universe u_1.
+Self-check: replay_mathlib.py on a copy of the shard returned ok=true (claim type defeq to the negation of the mutated source type; axioms [propext]).

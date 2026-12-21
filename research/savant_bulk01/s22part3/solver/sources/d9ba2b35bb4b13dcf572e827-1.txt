@@ -1,0 +1,8 @@
+id: d9ba2b35bb4b13dcf572e827-1
+source: Mathlib/Data/List/Sym.lean:76 (List.mk_mem_sym2)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped hypothesis: hb : b in xs
+definitions inspected: List.sym2, List.mk_mem_sym2_iff, List.left_mem_of_mk_mem_sym2, List.right_mem_of_mk_mem_sym2, Sym2
+verdict: BROKEN; counterexample alpha = ULift Bool, xs = [up true], a = up true, b = up false

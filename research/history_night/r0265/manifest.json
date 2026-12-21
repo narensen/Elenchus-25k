@@ -1,0 +1,18 @@
+{
+  "05dafa5d9b2569ba9b0db721": {
+    "path": "FormalConjectures/ErdosProblems/1049.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1049.lean#L51",
+    "name": "erdos_1049.variants.geq_2_integer",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/wcook04/plectis-erdos-lean/blob/c4eab2571b4692ee9c08d3ec138176f7fbfa09a9/verification/FCMergedIntegerAdapters/research/adapters/FormalConjecturesAdapter.lean#L96-L107"
+    ],
+    "id": "05dafa5d9b2569ba9b0db721",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1049.lean",
+    "source_sha256": "084e1b002c6c7c1ff45262f6e18643190998b6473d1c60ab6eb3d226dd90c139",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0265/05dafa5d9b2569ba9b0db721.json"
+  }
+}

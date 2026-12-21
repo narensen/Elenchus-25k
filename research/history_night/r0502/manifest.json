@@ -1,0 +1,30 @@
+{
+  "b0ae24a369ef2770144dc5ca": {
+    "path": "FormalConjectures/Wikipedia/BrauerKBConjecture.lean",
+    "line": 194,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L194",
+    "name": "brauer_feit_quadratic_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b0ae24a369ef2770144dc5ca",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BrauerKBConjecture.lean",
+    "source_sha256": "f3b2d8d8030b0f2ac260bdfc4a3e14e6133d52e197ef23771edfa163a03f33d5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0502/b0ae24a369ef2770144dc5ca.json"
+  },
+  "1d894243f5d3e7e86a281024": {
+    "path": "FormalConjectures/Wikipedia/BrauerKBConjecture.lean",
+    "line": 205,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BrauerKBConjecture.lean#L205",
+    "name": "k_gv_theorem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1d894243f5d3e7e86a281024",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BrauerKBConjecture.lean",
+    "source_sha256": "f3b2d8d8030b0f2ac260bdfc4a3e14e6133d52e197ef23771edfa163a03f33d5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0502/1d894243f5d3e7e86a281024.json"
+  }
+}

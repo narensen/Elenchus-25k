@@ -1,0 +1,14 @@
+Source: Mathlib/Analysis/SpecialFunctions/JapaneseBracket.lean:60
+Declaration: le_rpow_one_add_norm_iff_norm_le
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem le_rpow_one_add_norm_iff_norm_le {r t : ℝ} (hr : 0 < r) (ht : 0 < t) (x : E) :
+    t ≤ (1 + ‖x‖) ^ (-r) ↔ ‖x‖ ≤ t ^ (-r⁻¹) - 1
+Direction: mp (t ≤ (1 + ‖x‖) ^ (-r) → ‖x‖ ≤ t ^ (-r⁻¹) - 1)
+Independent facts used: Real.le_rpow_inv_iff_of_neg (Analysis/SpecialFunctions/Pow/Real.lean:595),
+neg_inv, linarith.
+Dependency audit: le_rpow_inv_iff_of_neg is the general real power equivalence
+x ≤ y ^ z⁻¹ ↔ y ≤ x ^ z for x, y > 0 and z < 0, proved from monotonicity of real rpow; it is
+stated in an earlier file (JapaneseBracket.lean uses it at line 63) and does not mention the
+norm expression of the source. neg_inv is the elementary identity (-a)⁻¹ = -a⁻¹ and linarith is
+linear arithmetic. None of these uses le_rpow_one_add_norm_iff_norm_le or an alias.

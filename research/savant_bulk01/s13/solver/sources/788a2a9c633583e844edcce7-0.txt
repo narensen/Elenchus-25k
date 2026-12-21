@@ -1,0 +1,27 @@
+ID: 788a2a9c633583e844edcce7-0
+Source: Mathlib/Algebra/BigOperators/Group/Multiset/Defs.lean
+Declaration: Multiset.prod_hom_rel
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem prod_hom_rel {ι M N : Type*} [CommMonoid M] [CommMonoid N] (s : Multiset ι)
+    {r : M → N → Prop} {f : ι → M} {g : ι → N} (h₁ : r 1 1)
+    (h₂ : ∀ ⦃a b c⦄, r b c → r (f a * b) (g a * c)) :
+    r (s.map f).prod (s.map g).prod
+
+Dropped premise: h₁ : r 1 1
+
+Locators consulted:
+- Mathlib/Algebra/BigOperators/Group/Multiset/Defs.lean: prod_hom_rel
+- Multiset.prod_zero (empty product is 1)
+
+Counterexample:
+ι = ULift PUnit, M = N = ULift (Multiplicative N), s = 0, r = fun _ _ => False,
+f = g = fun _ => 1.
+- The step hypothesis is vacuous because r b c is always False.
+- (map f 0).prod = 1 and (map g 0).prod = 1, so the conclusion is r 1 1 = False.
+- The deleted premise r 1 1 also fails.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives [propext, Quot.sound].

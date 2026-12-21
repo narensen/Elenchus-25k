@@ -1,0 +1,7 @@
+source: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean:185 (InnerProductGeometry.sin_angle_add)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: cd83e26a2a03693cc8b8d7ab0e26a9a582e0e7858c5463200f156dcd879a68d7 split: sft
+drop: ['hy', 'x + y ≠ 0']
+verdict: BROKEN
+counterexample: V = EuclideanSpace R (ULift (Fin 1)), x = single 0 1, y = -x; then x+y = 0 and the RHS is 0/0 = 0 while sin(angle x 0) = sin(pi/2) = 1.
+key Mathlib facts: angle_zero_right, Real.sin_pi_div_two, add_neg_cancel.

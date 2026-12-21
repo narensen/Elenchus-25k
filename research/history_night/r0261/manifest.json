@@ -1,0 +1,44 @@
+{
+  "95fb85cd3a3b9293a963d90c": {
+    "path": "FormalConjectures/ErdosProblems/606.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/606.lean#L67",
+    "name": "erdos_606",
+    "category": "solved",
+    "proof_links": [],
+    "id": "95fb85cd3a3b9293a963d90c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/606.lean",
+    "source_sha256": "4fa0fa4ee19f33dcf03d1df8557ede3987ffffc4cb745ff0aef26c77e12f1a1f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0261/95fb85cd3a3b9293a963d90c.json"
+  },
+  "8948bfc5fdcd837b503348c1": {
+    "path": "FormalConjectures/ErdosProblems/606.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/606.lean#L74",
+    "name": "erdos_606.variants.lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8948bfc5fdcd837b503348c1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/606.lean",
+    "source_sha256": "4fa0fa4ee19f33dcf03d1df8557ede3987ffffc4cb745ff0aef26c77e12f1a1f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0261/8948bfc5fdcd837b503348c1.json"
+  },
+  "4a866189bfaad6cfaa4b5ac5": {
+    "path": "FormalConjectures/ErdosProblems/606.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/606.lean#L84",
+    "name": "erdos_606.variants.interval",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4a866189bfaad6cfaa4b5ac5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/606.lean",
+    "source_sha256": "4fa0fa4ee19f33dcf03d1df8557ede3987ffffc4cb745ff0aef26c77e12f1a1f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0261/4a866189bfaad6cfaa4b5ac5.json"
+  }
+}

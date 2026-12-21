@@ -1,0 +1,22 @@
+id: 09591cf0058ff8af02e01066-1
+source_id: 09591cf0058ff8af02e01066
+declaration: Mathlib.Tactic.LinearCombination.smul_const_le
+mathlib_path: Mathlib/Tactic/LinearCombination/Lemmas.lean
+source_line: 109 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed_line: 112 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: theorem smul_const_le [Semiring K] [PartialOrder K] [AddCommMonoid α]
+    [PartialOrder α] [Module K α] [PosSMulMono K α] (p : b ≤ c) {s : K} (hs : 0 ≤ s) :
+    s • b ≤ s • c
+dropped_hypothesis: hs : 0 ≤ s
+pinned_definitions:
+- PosSMulMono (Mathlib/Algebra/Order/Module/Defs.lean:156) : class with field
+  smul_le_smul_of_nonneg_left : 0 ≤ a → b₁ ≤ b₂ → a • b₁ ≤ a • b₂
+- smul_le_smul_of_nonneg_left (Defs.lean:351)
+- PosMulMono.toPosSMulMono (Defs.lean:272)
+- Mathlib.Tactic.LinearCombination.smul_const_le (Lemmas.lean:112)
+solver_model: opencode-go/subq-savant-1.4-free
+notes: Counterexample at arbitrary universes: alpha = K = ULift Int, b = 0,
+c = 1, s = -1. PosSMulMono for the lifted integers is supplied locally (it is
+not a global instance) and is proved from integer multiplication by
+nonnegative factors. The conclusion is 0 ≤ -1.

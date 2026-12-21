@@ -1,0 +1,28 @@
+ID: 5aff8d55ac2eac52c05482c5-0
+Mutation: premise deletion, drop ["hf", "IsExponential f"]
+Source: Mathlib/RingTheory/PowerSeries/ExponentialModule.lean:253
+  declaration: PowerSeries.IsExponential.isUnit
+  signature: protected theorem isUnit {f : R⟦X⟧} (hf : IsExponential f) : IsUnit f
+  revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Original: ∀ {R : Type u_2} [inst : CommRing R] {f : PowerSeries R}, f.IsExponential → IsUnit f
+Target:   ∀ {R : Type u_2} [inst : CommRing R] {f : PowerSeries R}, IsUnit f
+
+Definitions inspected in the pinned checkout:
+- PowerSeries.IsExponential (ExponentialModule.lean:61) is a Prop structure with fields
+  subst_add_eq_mul : ∀ p q, (p + q).choose p * coeff (p + q) f = coeff p f * coeff q f
+  constantCoeff : constantCoeff f = 1
+- PowerSeries.constantCoeff_zero (PowerSeries/Basic.lean:339): constantCoeff (0) = 0.
+- not_isUnit_zero (Algebra/GroupWithZero/Units/Basic.lean:74): ¬ IsUnit (0 : M₀) in any
+  nontrivial monoid with zero.
+- PowerSeries.isUnit_iff_constantCoeff (PowerSeries/Inverse.lean:92) is the sharp statement
+  used in the extension view: IsUnit φ ↔ IsUnit (constantCoeff φ).
+
+Witness used: R = ULift.{u_2} ℤ (preserves the universe binder), f = 0.
+  - retained premise: CommRing (ULift.{u_2} ℤ) holds by instance.
+  - conclusion fails: ¬ IsUnit (0 : PowerSeries (ULift.{u_2} ℤ)) from not_isUnit_zero.
+  - deleted premise fails: ¬ IsExponential (0) because constantCoeff 0 = 0 ≠ 1.
+
+Local verification: claim and joint compile under leanprover/lean4:v4.37.1 with
+flock /tmp/elen-lean-1 lake env lean; #print axioms reports only
+propext, Classical.choice, Quot.sound; replay_mathlib and prompt_replay pass in a
+private copy of the shard.

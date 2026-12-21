@@ -1,0 +1,11 @@
+id: d7d8eeaec1bd8f6f6532b420-mpr
+source_id: d7d8eeaec1bd8f6f6532b420
+declaration: Int.isUnit_add_isUnit_eq_isUnit_add_isUnit
+path: Mathlib/Algebra/Group/Int/Units.lean
+line: 86
+local_name: isUnit_add_isUnit_eq_isUnit_add_isUnit
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/Algebra/Group/Int/Units.lean:86 (isUnit_add_isUnit_eq_isUnit_add_isUnit)
+notes: Pinned Int Units source checked: isUnit_add_isUnit_eq_isUnit_add_isUnit was proved by reducing units to +-1 and lia. Direction mpr is purely equality substitution/commutativity and does not need the unit hypotheses.

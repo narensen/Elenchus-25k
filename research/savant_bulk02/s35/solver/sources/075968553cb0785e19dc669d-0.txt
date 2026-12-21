@@ -1,0 +1,13 @@
+ID: 075968553cb0785e19dc669d-0
+Source: Mathlib/Algebra/Category/ModuleCat/ExteriorPower.lean:72 (lemma ModuleCat.exteriorPower.hom_ext)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: ModuleCat.exteriorPower.hom_ext
+Mutation: delete hypothesis h : mk.postcomp f = mk.postcomp g
+Supporting definitions inspected: ModuleCat.exteriorPower, ModuleCat.exteriorPower.mk,
+ModuleCat.exteriorPower.desc, desc_mk, ModuleCat.AlternatingMap.postcomp_apply,
+AlternatingMap.constOfIsEmpty (Mathlib/LinearAlgebra/Alternating/Basic.lean).
+Counterexample: R = ULift Q, M = ULift Q, N = ULift (ULift Q); n = 0; f = desc (constOfIsEmpty 1),
+g = desc (constOfIsEmpty 0). Evaluate at mk x for x : Fin 0 → M via desc_mk.
+Joint witness: f ≠ g and mk.postcomp f ≠ mk.postcomp g.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound only.

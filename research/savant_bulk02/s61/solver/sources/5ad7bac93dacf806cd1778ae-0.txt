@@ -1,0 +1,5 @@
+ID: 5ad7bac93dacf806cd1778ae-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesSubcomplex.lean, line 138, SSet.Subcomplex.existsN (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1).
+Pinned definitions inspected: SSet.Subcomplex.N (structure of nondegenerate simplices not in A, file lines 26-40), N.notMem, SSet.N, SimplexCategory notation.
+Verdict: BROKEN. Counterexample X = constant simplicial set on ULift.{u} PUnit, n = 0, s = ULift.up unit, A = top. A.N is empty because every simplex lies in top, so no x : A.N exists; and s is in A, so the dropped hypothesis s notin A.obj also fails.
+Local check: compiled with flock /tmp/elen-lean-1 lake env lean (exit 0).

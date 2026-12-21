@@ -1,0 +1,28 @@
+Source locators for 48012dabb063ad26d14e79e3-0 (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+- Mathlib/LinearAlgebra/TensorProduct/Decomposition.lean:135
+  theorem IsInternal.baseChange (hm : IsInternal ℳ) :
+    IsInternal fun i ↦ (ℳ i).baseChange S
+  (the source statement; the manifest deletes hm : IsInternal ℳ)
+
+- Mathlib/Algebra/DirectSum/Basic.lean:448
+  def IsInternal {M S : Type*} [DecidableEq ι] [AddCommMonoid M] [SetLike S M]
+    [AddSubmonoidClass S M] (A : ι → S) : Prop := Function.Bijective (DirectSum.coeAddMonoidHom A)
+
+- Mathlib/Algebra/DirectSum/Module.lean:454
+  theorem IsInternal.submodule_iSup_eq_top (h : IsInternal A) : iSup A = ⊤
+
+- Mathlib/LinearAlgebra/TensorProduct/Tower.lean:848
+  def Submodule.baseChange : Submodule A (A ⊗[R] M)
+  and :878 lemma baseChange_bot : (⊥ : Submodule R M).baseChange A = ⊥
+  and :881 lemma baseChange_top : (⊤ : Submodule R M).baseChange A = ⊤
+
+- Mathlib/LinearAlgebra/TensorProduct/Basis.lean:39
+  Module.Basis.tensorProduct (b : Basis ι S M) (c : Basis κ R N) :
+    Basis (ι × κ) S (M ⊗[R] N), with tensorProduct_apply b c i j = b i ⊗ₜ c j
+
+- Mathlib/LinearAlgebra/FreeModule/Basic.lean:161 instance Module.Free.self
+  and Mathlib/LinearAlgebra/Basis/VectorSpace.lean:161
+  instance Module.Free.of_divisionRing (every module over a division ring is free)
+
+- Mathlib/LinearAlgebra/Basis/Basic.lean:96 Basis.ne_zero [Nontrivial R] (i) : b i ≠ 0

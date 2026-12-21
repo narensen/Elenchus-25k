@@ -1,0 +1,17 @@
+ID: 055d978eeabf6a8d26784661-0
+Source: Mathlib/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean:126
+Declaration: MeasureTheory.tendsto_of_lintegral_tendsto_of_monotone_aux
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hf_meas : ∀ n, AEMeasurable (f n) μ
+Retained: hF_meas : AEMeasurable F μ; hf_tendsto; hf_mono; h_bound; h_int_finite
+
+Relevant declarations inspected:
+- DominatedConvergence.lean:126 tendsto_of_lintegral_tendsto_of_monotone_aux (the aux version, with hf_meas)
+- DominatedConvergence.lean:170 tendsto_of_lintegral_tendsto_of_monotone (the same statement without hf_meas)
+- exists_measurable_le_lintegral_eq
+- lintegral_tendsto_of_tendsto_of_monotone
+- ae_eq_of_ae_le_of_lintegral_le
+- tendsto_of_tendsto_of_tendsto_of_le_of_le
+
+Mathematical note: the lintegral is an inner integral, so for each n one can choose a measurable g n ≤ f n with the same lintegral.  A monotone measurable envelope g' n is built from these minorants.  The measurable auxiliary statement applied to g' yields a.e. convergence of g' to F, and monotonicity plus f n ≤ F sandwiches f n between g' n and F.  Hence measurability of f n itself is not needed; the hF_meas hypothesis is retained by the target.

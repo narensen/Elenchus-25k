@@ -1,0 +1,3 @@
+source: Mathlib/LinearAlgebra/DFinsupp.lean:242 DFinsupp.mapRange_smul
+dropped: hf'; ∀ i x, f i (r • x) = r • f i x
+disposition: UNSOLVED. The natural counterexample is an additive but non-R-linear map (conjugation over ℤ[i]); building it as a DFinsupp family at the rigid universes exceeded budget.

@@ -1,0 +1,6 @@
+Source locator for 155a7d56a3ecd0d10da8f734-0
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1.
+- Mathlib/Logic/Godel/GodelBetaFunction.lean:52 lemma coprime_mul_succ (source declaration; ha dropped).
+- Mathlib/Data/Nat/GCD/... Nat.Coprime and gcd basics; the counterexample only needs gcd 2 4 = 2.
+Counterexample: n = 1, m = 3, a = 1 gives n*a+1 = 2 and m*a+1 = 4, gcd 2, not coprime; the deleted premise m - n ∣ a fails since 2 does not divide 1.
+Mechanism of the deleted hypothesis: a common divisor d of n*a+1 and m*a+1 divides (m-n)*a and is coprime to a, hence divides m-n; if m-n ∣ a then d divides a, so d = 1.

@@ -1,0 +1,34 @@
+ID: 2c5babf5a65c81a3ef458557-3
+Source: Mathlib/RingTheory/Ideal/Maps.lean (manifest line as registered)
+Declaration: RingHom.eq_liftOfRightInverse
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem eq_liftOfRightInverse (hf : Function.RightInverse f_inv f)
+    (hg : f.ker ≤ g.ker) (hh : h.comp f = g) :
+    h = (f.liftOfRightInverse f_inv hf) ⟨g, hg⟩
+
+Dropped premise: hh : h.comp f = g
+
+Locators consulted:
+- Mathlib/RingTheory/Ideal/Maps.lean:1176 liftOfRightInverseAux,
+  :1194 liftOfRightInverseAux_comp_apply, :1218 liftOfRightInverse,
+  :1236 liftOfRightInverse_comp_apply, :1241 liftOfRightInverse_comp
+- RingHom.injective_iff_ker_eq_bot
+
+Counterexample:
+A = ULift.{u_1} (Z x Z), B = ULift.{u_2} (Z x Z), C = ULift.{u_3} (Z x Z),
+eA, eB, eC the ULift ring equivalences, f = eA.trans eB.symm,
+f_inv = eB.trans eA.symm, g = eA.trans eC.symm, and h the ring hom
+b |-> eC.symm (swap (eB b)) where swap (a, b) = (b, a).
+- hf holds since f and f_inv are inverse equivalences.
+- hg holds since both kernels are bottom (both maps are injective).
+- h differs from the lift: at eB.symm (1, 0) the lift takes the value
+  eC.symm (1, 0) while h takes eC.symm (0, 1).
+- The dropped premise fails: h.comp f at eA.symm (1, 0) is eC.symm (0,1)
+  while g gives eC.symm (1, 0).
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

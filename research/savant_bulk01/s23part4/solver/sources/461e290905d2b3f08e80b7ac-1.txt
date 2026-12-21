@@ -1,0 +1,11 @@
+id: 461e290905d2b3f08e80b7ac-1
+declaration: RingHom.lift_injective_of_ker_le_ideal
+manifest source: Mathlib/RingTheory/Ideal/Quotient/Operations.lean:49 @ revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed source: Mathlib/RingTheory/Ideal/Quotient/Operations.lean:52 @ revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+installed path: /home/naren/ElenchusPilot/.lake/packages/mathlib/Mathlib/RingTheory/Ideal/Quotient/Operations.lean
+signature: theorem lift_injective_of_ker_le_ideal (I : Ideal R) [I.IsTwoSided] {f : R →+* S} (H : ∀ a : R, a ∈ I → f a = 0) (hI : ker f ≤ I) : Function.Injective (Ideal.Quotient.lift I f H)
+dropped premise: hI : ker f ≤ I
+definitions checked: Ideal.Quotient.lift (Mathlib/RingTheory/Ideal/Quotient/Defs.lean:149); Ideal.Quotient.lift_mk (Defs.lean:155); Ideal.Quotient.mk_eq_mk_iff_sub_mem (Defs.lean:119); RingHom.mem_ker
+toolchain: leanprover/lean4:v4.37.1
+lean check: flock /tmp/elen-lean-2 lake env lean (run in ~/ElenchusPilot)
+disposition: BROKEN. Counterexample R = ULift ℤ, S = ULift (ZMod 2), I = ⊥, f = (Int.castRingHom S) ∘ ULift.ringEquiv: the quotient classes of up 0 and up 2 are distinct but both map to 0, and up 2 ∈ ker f ∖ ⊥. Local replay_mathlib and prompt_replay both pass.

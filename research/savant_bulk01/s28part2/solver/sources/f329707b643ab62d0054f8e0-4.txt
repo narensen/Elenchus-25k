@@ -1,0 +1,24 @@
+ID: f329707b643ab62d0054f8e0-4
+Source: Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean:102
+Local name: MeasureTheory.ext_of_integral_char_eq
+Source revision (catalog): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : ∀ w, ∫ v, char he hL w v ∂P = ∫ v, char he hL w v ∂P'
+
+Definitions and lemmas inspected in the pinned checkout:
+- BoundedContinuousFunction.char (Analysis/Fourier/BoundedContinuousFunctionChar.lean:54),
+    char he hL w v = e (L v w), with char_apply and char_zero_eq_one.
+- AddChar map_zero_eq_one: e 0 = 1
+- Real.probChar, Real.continuous_probChar, Real.probChar_ne_one (Analysis/Complex/Circle.lean)
+- integral_zero, integral_dirac, Measure.dirac, measure_univ for probability measures
+
+Deletion check:
+Witness V = ULift ℝ, W = ULift ℝ, e = Real.probChar, L(v,w) = v.down * w.down,
+P = 0, P' = Dirac 0. L is continuous and nondegenerate in the first variable
+(L v ≠ 0 for v ≠ 0 because (L v) v = v.down^2). Both measures are finite and
+P ≠ P' (univ has mass 0 versus 1). The dropped premise fails at w = 0:
+the integral against 0 is 0, the integral against Dirac 0 is e 0 = 1.
+The raw target needs the lambda annotation p : V × W to elaborate standalone,
+so the record supplies explicit_target and the translation copies it exactly.
+Formal counterexample: theorem claim and theorem joint; axiom check clean.

@@ -1,0 +1,10 @@
+Source: Mathlib/Basic/ExistsUnique.lean:85 (declaration existsUnique_of_exists_of_unique)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem existsUnique_of_exists_of_unique {p : α → Prop}
+    (hex : ∃ x, p x) (hunique : ∀ y₁ y₂ : α, p y₁ → p y₂ → y₁ = y₂) : ∃! x, p x
+Dropped hypothesis: hex, ∃ x, p x
+Target (mutation): ∀ {α : Sort u_1} {p : α → Prop}, (∀ (y₁ y₂ : α), p y₁ → p y₂ → y₁ = y₂) → ∃! x, p x
+Verdict: BROKEN. Counterexample: α = PUnit.{u}, p = fun _ => False. Uniqueness holds
+vacuously; there is no witness, so ∃! x, p x fails.
+Local check: claim and joint compiled in a fresh Lean process; #print axioms reports no axioms.

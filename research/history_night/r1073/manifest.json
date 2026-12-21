@@ -1,0 +1,16 @@
+{
+  "40333f7410d96124947bfd80": {
+    "path": "FormalConjectures/Kourovka/1_74.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/1_74.lean#L82",
+    "name": "kourovka_1_74.variants.tarski_monster",
+    "category": "solved",
+    "proof_links": [],
+    "id": "40333f7410d96124947bfd80",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/1_74.lean",
+    "source_sha256": "62f95ccfbd16b8f17b5e548b3156918f23df564aaff719a47097b26305f0b967",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1073/40333f7410d96124947bfd80.json"
+  }
+}

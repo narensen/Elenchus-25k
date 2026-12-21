@@ -1,0 +1,10 @@
+ID: f5682ff57df299f5757d4cfd-0
+Source: Mathlib/Logic/Equiv/Fin/Rotate.lean:108 (coe_finRotate_symm_of_ne_zero)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: hi : i != 0
+Definitions inspected:
+- finRotate, Mathlib/Logic/Equiv/Fin/Rotate.lean:31; finRotate_apply (i : Fin n) : finRotate n i = i + 1, line 72; finRotate_symm_apply, line 101
+- Fin.val_sub_one_of_ne_zero (used in the source proof; Fin subtraction in the wrap-around case)
+Witness: n = 2, i = 0. (finRotate 2).symm 0 = 1 in Fin 2, while the natural-number RHS is 0 - 1 = 0 (truncated subtraction). Evaluated by decide.
+Note: the elaborated type of the original declaration has RHS Nat subtraction: HSub Nat Nat Nat instSubNat (Fin.val i) 1 (checked with #check and pp.all). The raw target string is ambiguous standalone, so explicit_target spells out the Nat coercions.
+Verdict: BROKEN (claim refuted, joint witness included in code).

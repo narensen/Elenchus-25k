@@ -1,0 +1,34 @@
+{
+  "fdfd80638ffd5f41a947db11": {
+    "path": "FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L54",
+    "name": "independentDominationEven",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000013"
+    ],
+    "id": "fdfd80638ffd5f41a947db11",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean",
+    "source_sha256": "280906d2734c18d1aa0085ae9dcd06dae43ff2ef4be6bfbe2463fa7b830566c7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0158/fdfd80638ffd5f41a947db11.json"
+  },
+  "1be2ca34d5f4423830ddc0cc": {
+    "path": "FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean#L71",
+    "name": "independentDominationOdd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000013"
+    ],
+    "id": "1be2ca34d5f4423830ddc0cc",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean",
+    "source_sha256": "280906d2734c18d1aa0085ae9dcd06dae43ff2ef4be6bfbe2463fa7b830566c7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0158/1be2ca34d5f4423830ddc0cc.json"
+  }
+}

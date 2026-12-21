@@ -1,0 +1,1 @@
+{"id": "d1cebb26965e350c24404282-0", "verdict": "UNSOLVED", "reason": "Dropping Integrable f should break additivity because withDensityᵥ of a non-integrable density is zero by definition, while the other side can retain an integrable g. The WithDensity API details and a concrete non-integrable f with nonzero integrable g were not completed within budget."}

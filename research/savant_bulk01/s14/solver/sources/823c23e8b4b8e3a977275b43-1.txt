@@ -1,0 +1,10 @@
+Source: Mathlib/NumberTheory/LSeries/Basic.lean:139 (local_name LSeries.term_pos)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma term_pos {a : ℕ → ℂ} {n : ℕ} (hn : n ≠ 0) (h : 0 < a n) (x : ℝ) : 0 < term a x n
+Mutation: delete h (0 < a n).
+Decision: BROKEN. Witness a ≡ -1, n = 1, x = 0.
+  term a 0 1 = a 1 / 1^0 = -1, and 0 < -1 fails in the complex order (real part negative);
+  deleted premise fails: ¬ 0 < a 1.
+Lean check: claim and joint compile under flock /tmp/elen-lean-2 with `open scoped ComplexOrder`;
+#print axioms shows only propext, Classical.choice, Quot.sound.

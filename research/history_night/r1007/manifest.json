@@ -1,0 +1,30 @@
+{
+  "30d30b13ba1fdfb3946c00c1": {
+    "path": "FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean#L59",
+    "name": "zeroOne_irrational",
+    "category": "solved",
+    "proof_links": [],
+    "id": "30d30b13ba1fdfb3946c00c1",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean",
+    "source_sha256": "3f5d6e6b6068c61751ac8c686fdc8c582e65203d6d43f3c32a76c22f3952678a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1007/30d30b13ba1fdfb3946c00c1.json"
+  },
+  "15c6983fd3fd38d1208e4758": {
+    "path": "FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean#L73",
+    "name": "zeroOne_rational",
+    "category": "solved",
+    "proof_links": [],
+    "id": "15c6983fd3fd38d1208e4758",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean",
+    "source_sha256": "3f5d6e6b6068c61751ac8c686fdc8c582e65203d6d43f3c32a76c22f3952678a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1007/15c6983fd3fd38d1208e4758.json"
+  }
+}

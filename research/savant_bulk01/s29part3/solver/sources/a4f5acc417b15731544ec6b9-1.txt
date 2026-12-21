@@ -1,0 +1,13 @@
+Source locators for a4f5acc417b15731544ec6b9-1
+==============================================
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1
+- Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean:407  integral_eq_of_hasDerivAt_off_countable (mutated declaration)
+- Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean:374  integral_eq_of_hasDerivAt_off_countable_of_le (ordered-interval version with Hd)
+- Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean  integral_divergence_of_hasFDerivAt_off_countable_of_equiv (proof engine)
+- Mathlib/MeasureTheory/Integral/IntervalIntegral.lean  intervalIntegral.integral_const
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean  HasDerivAt.unique, hasDerivAt_const
+- Mathlib/Analysis/Normed/Module/Basic.lean:143  ULift.normedSpace (needed to inhabit Type u)
+- Mathlib/Topology/UniformSpace/UniformEmbedding.lean:332  ULift.instCompleteSpace
+Counterexample checked independently: E = ULift u R, f = 0, f' = 1, a = 0, b = 1, s = empty.
+The deleted premise Hd fails at x = 1/2 (derivative of the constant 0 function is 0, not 1).
+No necessity is inferred from proof use; the refutation is explicit.

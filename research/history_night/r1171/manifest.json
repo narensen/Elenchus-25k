@@ -1,0 +1,18 @@
+{
+  "f23eeff8244fd4b1b992b06b": {
+    "path": "FormalConjectures/OEIS/6697.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/6697.lean#L124",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AxiomMath/gdm-formal-conjectures/blob/main/OeisA6697/solution.lean"
+    ],
+    "id": "f23eeff8244fd4b1b992b06b",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/6697.lean",
+    "source_sha256": "036fde34dad74ba69a5c5a734c7b0d7d413a4e8e94b9e4e06dcab82de1fd9d49",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1171/f23eeff8244fd4b1b992b06b.json"
+  }
+}

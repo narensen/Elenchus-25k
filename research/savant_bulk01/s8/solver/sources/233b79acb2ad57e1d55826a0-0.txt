@@ -1,0 +1,9 @@
+id: 233b79acb2ad57e1d55826a0-0
+source: Mathlib/RingTheory/Algebraic/StronglyTranscendental.lean:125
+declaration: isStronglyTranscendental_mk_of_mem_minimalPrimes
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hx', 'IsStronglyTranscendental R x']
+disposition: UNSOLVED. isStronglyTranscendental_mk_of_mem_minimalPrimes drops hx, the minimal-prime membership that supplies strong transcendence. Without it the claim is unproven. No proof or witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,8 @@
+source: Mathlib/Data/List/Cycle.lean:261
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: List.nextOr_getLast_of_notMem_dropLast
+signature: theorem nextOr_getLast_of_notMem_dropLast {l : List α} (hl : l ≠ []) (h : l.getLast hl ∉ l.dropLast)
+    (d : α) : l.nextOr (l.getLast hl) d = d
+mutation: drop h (l.getLast hl ∉ l.dropLast)
+notes: nextOr is defined at Mathlib/Data/List/Cycle.lean:39 by scanning from the left; nextOr_self_cons_cons returns the element after the first occurrence. nextOr_concat handles the case x ∉ xs.
+witness: l = [1, 2, 1], d = 0 over ℕ; getLast = 1 ∈ dropLast = [1, 2], nextOr [1,2,1] 1 0 = 2 ≠ 0.

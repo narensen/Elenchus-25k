@@ -1,0 +1,7 @@
+Declaration: mul_mem_lowerBounds_mul
+Pinned Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean:41 (source declaration)
+- Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean:137 (MulLeftMono is CovariantClass M M (.*.) LE)
+- Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean:40 (Nat.instMulLeftMono)
+- Mathlib/Algebra/Group/Pointwise/Set/Basic.lean:303 (Set.mul, scoped instance in Pointwise)
+Counterexample: M = ULift N, s = {0}, t = {1}, a = 1, b = 1; b is a lower bound of t, but a*b = 1 is not a lower bound of s*t = {0}, and a = 1 is not a lower bound of s.

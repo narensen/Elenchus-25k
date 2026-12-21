@@ -1,0 +1,7 @@
+ID: 4f756cd2ea38760a403e97c5-1
+UNSOLVED
+Source: Mathlib/Analysis/Normed/Module/RCLike/Basic.lean:47
+Declaration: norm_smul_inv_norm'
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Locator: Mathlib.Analysis.Normed.Module.RCLike.Basic (norm_smul_inv_norm')
+Obstacle: RCLike has instances only for the real and complex numbers, both in Type 0, while the target is universe-polymorphic in the field.

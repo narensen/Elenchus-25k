@@ -1,0 +1,16 @@
+{
+  "e793a25c8edecab48b9eac51": {
+    "path": "FormalConjectures/Kourovka/8_8.lean",
+    "line": 43,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/8_8.lean#L43",
+    "name": "kourovka_8_8a",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e793a25c8edecab48b9eac51",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/8_8.lean",
+    "source_sha256": "04fe133cb4be453ae661d96e29563735d1c007acf56a195a9c00ad12f07ce000",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1213/e793a25c8edecab48b9eac51.json"
+  }
+}

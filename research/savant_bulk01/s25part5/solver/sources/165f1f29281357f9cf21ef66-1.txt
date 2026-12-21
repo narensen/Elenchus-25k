@@ -1,0 +1,11 @@
+ID: 165f1f29281357f9cf21ef66-1
+Source: Mathlib/Algebra/Order/Ring/Ordering/Basic.lean:63 (local name Subsemiring.IsPreordering.mem_of_isSquare / mul_mem_support_of_right)
+Signature: theorem mul_mem_support_of_right (hP : P.IsPreordering) (h : IsUnit (2 : R))
+    (x : R) {a : R} (ha : a ∈ P.support) : x * a ∈ P.support
+Proof uses: rcases h.exists_right_inv with ⟨half, h2⟩; the identity x = y^2 - z^2 with y = (1+x)*half, z = (1-x)*half.
+Related definitions: Subsemiring.IsPreordering (Mathlib/Algebra/Order/Ring/Ordering/Defs.lean:63, fields mem_of_isSquare and -1 ∉ S),
+  RingPreordering.HasIdealSupport (Defs.lean:238), Subsemiring.supportIdeal (Mathlib/Algebra/Ring/Subsemiring/Support.lean:47, requires IsSpanning).
+Instances for HasIdealSupport: [HasMemOrNegMem P] (Defs.lean:251), [Fact (IsUnit (2 : R))] (Basic.lean:230), field (Basic.lean:252).
+Outcome: UNSOLVED. No IsUnit-free proof found; no counterexample found. Not asserting necessity from proof use.
+Pinned toolchain: leanprover/lean4:v4.37.1; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Locator checked in ~/ElenchusPilot/.lake/packages/mathlib on 2026-12-21.

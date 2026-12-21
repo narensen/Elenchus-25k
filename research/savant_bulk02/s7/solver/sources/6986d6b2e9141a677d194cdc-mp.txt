@@ -1,0 +1,18 @@
+Source: Mathlib/Order/UpperLower/Fibration.lean:37 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Relation.fibration_iff_image_Iic
+Signature: lemma fibration_iff_image_Iic [Preorder α] [Preorder β] (hf : Monotone f) :
+    Fibration (· ≤ ·) (· ≤ ·) f ↔ ∀ x, f '' Iic x = Iic (f x)
+
+Direction: mp (Fibration f -> forall x, f '' Iic x = Iic (f x)), with hf retained.
+
+Notes:
+- Read the definition of `Relation.Fibration` in Mathlib/Order/UpperLower/Basic.lean:
+  Fibration r s f := forall {a b}, s b (f a) -> exists a', r a' a and f a' = b.
+- The direction was proved independently: both inclusions by hand, using `hf` for
+  f '' Iic x <= Iic (f x) and the fibration property for the reverse inclusion. The
+  source equivalence `fibration_iff_image_Iic`, its alias, and the isLowerSet lemmas
+  used inside the source proof were not invoked.
+- Universe polymorphism: source declaration has universe params u_1 (alpha) and u_2 (beta);
+  the claim names them identically and keeps Preorder instances on both types.
+- Verified in Lean: target isDefEq to the mp statement built from the source type and
+  #print axioms claim reports only propext, Classical.choice, Quot.sound.

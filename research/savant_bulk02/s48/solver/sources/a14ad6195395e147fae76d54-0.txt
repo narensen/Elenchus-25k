@@ -1,0 +1,11 @@
+Source locator for a14ad6195395e147fae76d54-0
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1.
+- Mathlib/RepresentationTheory/Homological/FiniteCyclic.lean:104 lemma range_norm_eq_ker_applyAsHom_sub (source declaration; hg : forall x, x in Subgroup.zpowers g dropped).
+- Mathlib/RepresentationTheory/Basic.lean:286 Representation.norm (sum over g of rho g); :527 leftRegular_norm_apply; :535 leftRegular_norm_eq_zero_iff; :546 ker_leftRegular_norm_eq.
+- Mathlib/RepresentationTheory/Rep/Basic.lean:881 Rep.norm; :307 applyAsHom.
+Counterexample analysis (no Lean certificate within the 5 minute budget):
+Take k = Q, G = Multiplicative (ZMod 2 x ZMod 2), g = (1, 0).
+The norm element is N = sum over x in G of x. Its range is span{N}, one-dimensional.
+The right side ker(applyAsHom g - id) is the fixed space of left multiplication by g, which is two-dimensional, spanned by 1 + g and h + g h.
+The element h + g h lies in the kernel but not in span{N}: its coefficient at 1 is 0, while N has coefficient 1 at every group element, so h + g h = c N forces c = 0 and then h + g h = 0, impossible.
+Hence the equality fails without hg. A certificate needs a MonoidAlgebra coefficient computation, which was not completed in budget.

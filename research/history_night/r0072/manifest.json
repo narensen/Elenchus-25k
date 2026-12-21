@@ -1,0 +1,50 @@
+{
+  "dd91811242282f682ac01199": {
+    "path": "FormalConjectures/ErdosProblems/664.lean",
+    "line": 53,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/664.lean#L53",
+    "name": "erdos_664",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos664.lean#L214"
+    ],
+    "id": "dd91811242282f682ac01199",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/664.lean",
+    "source_sha256": "a10308879d1d9962fad99b24850dc5cebe19451f16385a03ee0c33e2e6ac6dac",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0072/dd91811242282f682ac01199.json"
+  },
+  "ad72cb950e5c54dadb6940c8": {
+    "path": "FormalConjectures/ErdosProblems/664.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/664.lean#L64",
+    "name": "erdos_664.variants.two_fifths",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos664.lean#L214"
+    ],
+    "id": "ad72cb950e5c54dadb6940c8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/664.lean",
+    "source_sha256": "a10308879d1d9962fad99b24850dc5cebe19451f16385a03ee0c33e2e6ac6dac",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0072/ad72cb950e5c54dadb6940c8.json"
+  },
+  "655dd11fc10c6c40c75e5fc4": {
+    "path": "FormalConjectures/ErdosProblems/664.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/664.lean#L79",
+    "name": "erdos_664.variants.block_design",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000060&version=1"
+    ],
+    "id": "655dd11fc10c6c40c75e5fc4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/664.lean",
+    "source_sha256": "a10308879d1d9962fad99b24850dc5cebe19451f16385a03ee0c33e2e6ac6dac",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0072/655dd11fc10c6c40c75e5fc4.json"
+  }
+}

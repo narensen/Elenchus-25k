@@ -1,0 +1,18 @@
+{
+  "0b5f87ab7c9d6cc0684261f8": {
+    "path": "FormalConjectures/OEIS/382590.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/382590.lean#L112",
+    "name": "kthPrimeFactor_periodic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A382590.lean#L201"
+    ],
+    "id": "0b5f87ab7c9d6cc0684261f8",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/382590.lean",
+    "source_sha256": "6485d3b88b4e7cce6145eb2c5a70b7473337eda1ceb1d33ea6bc1de0b08a74f0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1202/0b5f87ab7c9d6cc0684261f8.json"
+  }
+}

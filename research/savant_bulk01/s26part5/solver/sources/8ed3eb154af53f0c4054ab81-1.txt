@@ -1,0 +1,7 @@
+ID 8ed3eb154af53f0c4054ab81-1
+Source Complex.arg_of_im_nonneg_of_ne_zero
+Path Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean:352 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h2 : z != 0.
+Inspected arg_of_im_nonneg_of_ne_zero, cos_arg, arg_zero and Real.arccos_zero.
+Counterexample z = 0: 0 <= im 0, arg 0 = 0, and arccos (0 / ||0||) = arccos 0 = pi/2.

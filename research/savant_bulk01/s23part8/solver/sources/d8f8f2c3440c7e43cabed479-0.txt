@@ -1,0 +1,12 @@
+ID d8f8f2c3440c7e43cabed479-0
+Source Int.mul_lt_floor (local name mul_lt_floor)
+Path Mathlib/Algebra/Order/Floor/Ring.lean:815
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Toolchain leanprover/lean4:v4.37.1
+Dropped premise hb0 : 0 < b
+Inspected mul_lt_floor: hb0 with hb : b < 1 gives 0 < 1 - b and is needed for
+div_le_iff0' and the ceiling/floor adjunctions. Counterexample: k = ULift Q, a = 0, b = 0.
+b < 1 and ceil(0/(1-0)) = 0 <= 0 hold, but b*a = 0 and floor 0 = 0, so 0 < 0 fails;
+0 < 0 fails as the dropped premise. Also b = -1, a = 0 breaks it with b != 0.
+Verified: claim and joint compile, #print axioms only propext, Classical.choice, Quot.sound,
+and claim.type is defeq to the negation of the target with hb0 removed.

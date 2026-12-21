@@ -1,0 +1,9 @@
+id: 7ff638bed1f1e67ba4f141e4-1
+source: Mathlib/CategoryTheory/ObjectProperty/Kernels.lean:125
+declaration: prop_of_isColimit_cokernelCofork
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hX', 'P X']
+disposition: UNSOLVED. The deleted hypothesis hX : P X is one of the two object-property inputs of the closure field cokernels_le; the retained hY : P Y alone only gives P on a quotient of Y if P is closed under quotients, which IsClosedUnderCokernels does not state. Whether the conclusion P k.pt follows from hY alone for every ObjectProperty closed under cokernels of P-to-P morphisms was not settled: no proof nor a small verified counterexample was completed within the 5 minute budget, so the item is submitted UNSOLVED.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,30 @@
+ID: 6b1a8179f71d3259ddb4de5b-0
+Source: AlgebraicGeometry.EffectiveEpiConstruction.exists_openCover_exists (private lemma)
+File: Mathlib/AlgebraicGeometry/EffectiveEpi.lean, line 83
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: _private.Mathlib.AlgebraicGeometry.EffectiveEpi.0.AlgebraicGeometry.EffectiveEpiConstruction.exists_openCover_exists
+Mutation: premise deletion, dropped hf : pullback.fst pi pi >> f = pullback.snd pi pi >> f
+Target: forall {X Y S : Scheme} [IsAffine X] [IsAffine Y] (pi : X ⟶ Y) [Surjective pi] [Flat pi]
+  (f : X ⟶ S), exists U : OpenCover Y, forall i : U.I0, exists u : U.X i ⟶ S,
+    pullback.fst pi (U.f i) >> f = pullback.snd pi (U.f i) >> u
+
+Relevant definitions inspected:
+- AlgebraicGeometry.Scheme.forgetToTop : Scheme ⥤ TopCat (Scheme.lean:303).
+- AlgebraicGeometry.IsOpenImmersion.isIso_of_isOpenImmersion_of_opensRange_eq_top (OpenImmersion.lean:808).
+- AlgebraicGeometry.Scheme.OpenCover (Cover/Open.lean:43): Cover (precoverage IsOpenImmersion).
+- CategoryTheory.Limits.pullback.fst/snd and pullback.condition.
+- AlgebraicGeometry.Scheme.Spec : CommRingCatᵒᵖ ⥤ Scheme; points of Spec R are PrimeSpectrum R.
+
+Verdict: UNSOLVED.
+Mathematical status: the mutated statement is false. Counterexample: X = S = Spec Q[t], Y = Spec Q,
+  pi = Spec.map (algebraMap Q Q[t]), f = id_X. For each cover member V meeting Y, V is an open
+  subscheme of the one-point space Spec Q and hence isomorphic to Y; the required u : V ⟶ X would
+  satisfy fst = snd >> u, and since fst is an isomorphism this forces id_X = pi >> u (up to the
+  member isomorphism). The right-hand side is constant on underlying points because Y is a point,
+  while id_X is not: Spec Q[t] has the distinct points (0) and (t). Hence no u exists for that
+  member, so the existential conclusion fails.
+Why UNSOLVED: a verified certificate needs (a) the cover-member isomorphism for an arbitrary
+  OpenCover of Spec Q, (b) surjectivity of pullback.fst on underlying points, and (c) two distinct
+  points of Spec Q[t], all with the Scheme point API. This could not be completed within the item
+  budget; no partial or unverified certificate is claimed.
+Axioms: none claimed (no certificate).

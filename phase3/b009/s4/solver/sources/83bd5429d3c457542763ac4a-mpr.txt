@@ -1,0 +1,5 @@
+Source: Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean, line 77 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: UpperHalfPlane.gl_smul_eq_self_iff_dist_eq
+Mutation: iff_direction mpr (distance equality -> g • z = z).
+Checked definitions in installed source: Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean line 43 `gl_smul_eq_iff_num_eq : g • z = w ↔ num g z = σ g w * denom g z`; lines 43-46 `num`, `denom`, `σ`; source theorem proof also uses squared-distance characterization but our proof does not invoke gl_smul_eq_self_iff_dist_eq or gl_smul_eq_self_iff_dist_sq_eq.
+Dependency provenance: our proof uses only UpperHalfPlane.gl_smul_eq_iff_num_eq, UpperHalfPlane.σ, num, denom, Matrix.GeneralLinearGroup.val_det_apply, Matrix.det_fin_two, Complex normSq/division lemmas and real arithmetic. It derives the normSq identity from the distance hypothesis, converts to a real polynomial identity, compares real and imaginary parts of the entry equation using trace zero and det < 0 / c ≠ 0. No circular or alias dependency. Axioms: propext, Classical.choice, Quot.sound.

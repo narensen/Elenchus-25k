@@ -1,0 +1,6 @@
+Source: Mathlib/LinearAlgebra/FiniteDimensional/Basic.lean, line 617 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: surjective_of_ne_zero_of_finrank_eq_one
+Mutation: premise deletion of h : finrank K W = 1.
+Checked source proof: uses h with `finrank_eq_one_iff_of_ne_zero'` to express every vector as scalar multiple of a nonzero value f v, then surjectivity; uses DFunLike.ne_iff to pick v with f v ≠ 0.
+Definitions checked: Mathlib/Algebra/Module/LinearMap/Defs.lean lines 348-355 CompatibleSMul.map_smul; Mathlib/LinearAlgebra/Dimension/Constructions.lean Module.finrank_prod and finrank_ulift; Mathlib/LinearAlgebra/FreeModule/Basic.lean Module.Free.self; Module.Finite.self.
+Counterexample witness checked in Lean: K=A=ℚ lifted to universes u,u_2; V=ULift ℚ in v; W=ULift (ℚ×ℚ) in u_1; CompatibleSMul instance proved via transferred rational scalar action; f(x)=(x,0) proved LinearMap, nonzero by first coordinate at 1, not surjective by second coordinate of (0,1); finrank K W = 2 via explicit LinearEquiv W ≃ K×K and Module.finrank_prod/finrank_self, hence not =1. Axioms: propext, Classical.choice, Quot.sound.

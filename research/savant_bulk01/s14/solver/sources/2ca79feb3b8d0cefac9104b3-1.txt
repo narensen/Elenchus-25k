@@ -1,0 +1,8 @@
+Source: Mathlib/Algebra/Module/Injective.lean:397 (local_name extension_property_addMonoidHom)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem extension_property_addMonoidHom (h : Module.Baer ℤ Q)
+    (f : M →+ N) (hf : Function.Injective f) (g : M →+ Q) : ∃ h : N →+ Q, h.comp f = g
+Mutation: drop ['hf', 'Function.Injective f'].
+Why unresolved: the deleted injectivity of f is used to pull the extension property back from the image; without it a non-injective map can collapse distinct elements.
+Decision: UNSOLVED.

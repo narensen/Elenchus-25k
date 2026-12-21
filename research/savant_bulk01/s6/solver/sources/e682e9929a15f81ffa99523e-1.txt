@@ -1,0 +1,4 @@
+Source: Mathlib/Combinatorics/Additive/CauchyDavenport.lean:117, cauchy_davenport_minOrder_mul (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Combinatorics/Additive/CauchyDavenport.lean
+Used: Monoid.minOrder (GroupTheory/Order/Min.lean:41), Monoid.le_minOrder (line 46), Finset.card_pair
+Witness: α = Multiplicative (ULift.{u_2} ℤ), s = {1, ofAdd (up 1)}, t = ∅. #s=2, #t=0, s*t=∅, minOrder α ≥ 2 (torsion-free), so LHS = 1 > 0 = RHS.

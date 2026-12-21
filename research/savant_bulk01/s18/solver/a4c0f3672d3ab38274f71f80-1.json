@@ -1,0 +1,1 @@
+{"id": "a4c0f3672d3ab38274f71f80-1", "verdict": "UNSOLVED", "reason": "Dropped h_equal : Algebra Q R -> P. Case analysis over characteristic needs a concrete domain with no Q-algebra and a false P while mixed characteristics are absent; not settled within budget."}

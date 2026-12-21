@@ -1,0 +1,20 @@
+{
+  "7465f121c1be886fd5527011": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture2.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture2.lean#L58",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/AICollaborator/Graphs/GraphConjecture2.lean#L704",
+      "https://github.com/kingcharlezz/formal-conjectures/blob/7d88e8b7946791ff53c322651f73de8d4df0ba53/FormalConjectures/WrittenOnTheWallII/Proofs/GraphConjecture2.lean#L622",
+      "https://github.com/KitaKen1/wowii-graph-conjecture-2-lean/blob/fc6cc1f5b857e9c3f9693b98587660eb09606abc/lean/GraphConjecture2.lean#L673"
+    ],
+    "id": "7465f121c1be886fd5527011",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture2.lean",
+    "source_sha256": "ac4c2ff707e51c19dc1da8cd15fd30534593f4263506a450e61fbc3c23767b21",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1501/7465f121c1be886fd5527011.json"
+  }
+}

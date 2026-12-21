@@ -1,0 +1,11 @@
+ID: db423b89bc272ad535038f75-0
+Source: Mathlib/Algebra/Polynomial/Lifts.lean (Polynomial.lifts_and_natDegree_eq_and_monic)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hlifts : p ∈ lifts f.
+Verdict: BROKEN.
+Witness: R = ULift ℕ, S = ULift ℤ, f x = ⟨(x.down : ℤ)⟩, p = X - C 1 (monic).
+If map f q = p then down of the constant coefficient is a nat cast equal to -1, impossible.
+p ∉ lifts f since mem_lifts would give such a q.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

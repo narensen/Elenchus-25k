@@ -1,0 +1,4 @@
+Source: Mathlib/MeasureTheory/Measure/Interval.lean:87, Ioo_ae_eq_Icc' (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Interval.lean
+Used: MeasureTheory.ae_eq_set (OuterMeasure/AE.lean:247), MeasureTheory.measure_mono, Measure.dirac
+Witness: α = ULift ℝ, μ = dirac (up 1), a = up 0, b = up 1. μ{a}=0; Icc\Ioo = {up 0, up 1} has μ = 1 so not a.e. equal; μ{b} = 1 ≠ 0.

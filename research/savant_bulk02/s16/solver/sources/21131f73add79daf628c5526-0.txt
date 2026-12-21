@@ -1,0 +1,26 @@
+ID: 21131f73add79daf628c5526-0
+Declaration: StrongDual.toLp_of_not_memLp (Mathlib.Probability.Moments.CovarianceBilinDual)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Probability/Moments/CovarianceBilinDual.lean
+Manifest source line: 163
+Installed line: 166
+Signature (installed): lemma toLp_of_not_memLp [Fact (1 ≤ p)] (h_Lp : ¬ MemLp id p μ) (L : StrongDual 𝕜 E) :
+  L.toLp μ p = 0
+Dropped premise: h_Lp : ¬ MemLp id p μ
+Target: ∀ {E : Type u_1} [inst : NormedAddCommGroup E] {mE : MeasurableSpace E} {μ : MeasureTheory.Measure E} {p : ENNReal}
+  {𝕜 : Type u_2} [inst_1 : RCLike 𝕜] [inst_2 : NormedSpace 𝕜 E] [inst_3 : OpensMeasurableSpace E]
+  [inst_4 : Fact (1 ≤ p)] (L : StrongDual 𝕜 E), (StrongDual.toLp μ p) L = 0
+
+Locators / notes:
+- Read `StrongDual.toLp` and `toLp_apply` at the installed lines: toLp is the continuous
+  linear map built from StrongDual.toLpₗ, equal to MemLp.toLp L (h_Lp.continuousLinearMap_comp L)
+  when MemLp id p μ holds, and to 0 otherwise.
+- At 𝕜 = ℝ, E = ℝ, μ = Measure.dirac 1, p = 1, L = evaluation at 1, id is MemLp and the
+  Lp representative of L is the class of x ↦ x, i.e. the nonzero constant 1. So the target is
+  false at universe level 0.
+- The target keeps 𝕜 : Type u_2 for a rigid universe parameter. Pinned Mathlib has RCLike
+  instances only for ℝ and ℂ, both in Type 0, and no NormedField/RCLike instance for ULift
+  (checked: `RCLike (ULift ℝ)` and `NormedField (ULift ℝ)` both fail). Hence the forall over
+  {𝕜 : Type u_2} cannot be instantiated at a positive level, and neither the target nor its
+  negation is provable uniformly in u_2. No certificate; universe polymorphism not specialized.

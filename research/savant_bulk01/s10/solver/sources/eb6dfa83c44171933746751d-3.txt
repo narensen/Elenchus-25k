@@ -1,0 +1,8 @@
+ID: eb6dfa83c44171933746751d-3
+Source: Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean:217
+Decl: _private.Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula.0.ModularForm.eq_zero_of_pow_eq_smul
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hp6_1 : p6.coeff 1 = -504 (premise deletion)
+Target fragment: {p p4 p6 : PowerSeries ℂ} {c4 c6 : ℂ} (hp4_0 : p4.coeff 0 = 1) (hp6_0 : p6.coeff 0 = 1) (hp4_1 : p4.coeff 1 = 240) (hqc4 : c4 • p4 = p ^ 2) (hqc6 : c6 • p6 = p ^ 3) : p = 0
+Verdict: BROKEN
+Record: solver/eb6dfa83c44171933746751d-3.json (replay-gated locally before sealing)

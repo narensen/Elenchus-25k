@@ -1,0 +1,1 @@
+{"id": "5440b213bbb678820d19941f-1", "verdict": "UNSOLVED", "reason": "Without the successful lucasCheck assertion the remaining hypotheses only assert primality of factorization entries and do not force p to be prime (e.g. p = 4 with an empty factorization). Evaluating lucasCheck on a concrete witness to refute the deleted premise was not completed within the item budget."}

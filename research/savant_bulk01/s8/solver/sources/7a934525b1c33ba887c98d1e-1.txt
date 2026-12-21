@@ -1,0 +1,9 @@
+id: 7a934525b1c33ba887c98d1e-1
+source: Mathlib/Topology/MetricSpace/CoveringNumbers.lean:301
+declaration: encard_le_of_isSeparated
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h_sep', 'IsSeparated ε C']
+disposition: UNSOLVED. encard_le_of_isSeparated drops h_sep : IsSeparated ε C. The ε-separatedness is exactly what bounds an ε-covering number by the encard of C; without it no cardinality bound holds. No complete proof or explicit failure was verified within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

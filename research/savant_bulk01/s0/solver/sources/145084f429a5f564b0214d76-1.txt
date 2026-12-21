@@ -1,0 +1,7 @@
+ID 145084f429a5f564b0214d76-1
+Source Nat.prime_of_fac_equiv_neg_one
+Path Mathlib/NumberTheory/Wilson.lean:116
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h1 : n ≠ 1
+Verdict BROKEN
+Verified Lean witness in solver/145084f429a5f564b0214d76-1.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

@@ -1,0 +1,18 @@
+{
+  "c217b7f9c7fea929970b15af": {
+    "path": "FormalConjectures/Wikipedia/Brennanconjecture.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Brennanconjecture.lean#L86",
+    "name": "brennan_universalSpectrum",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/IntegralMeans/Main.lean#L10"
+    ],
+    "id": "c217b7f9c7fea929970b15af",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Brennanconjecture.lean",
+    "source_sha256": "3a7244248bb5e377720b4c5e119ca984e3e8a82deb204a168a0080f93c6c1ff2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0598/c217b7f9c7fea929970b15af.json"
+  }
+}

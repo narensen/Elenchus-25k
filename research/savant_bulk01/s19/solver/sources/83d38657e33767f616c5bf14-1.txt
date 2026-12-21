@@ -1,0 +1,7 @@
+source: Mathlib/MeasureTheory/Measure/Map.lean:251 (MeasureTheory.ae_of_ae_map)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: ad95f80476f01b5c8fdafc1038c44a499550a96cbb4a65a57ea7f6b7cb8974fc split: sft
+drop: ['h', '∀ᵐ y ∂μ.map f, p y']
+verdict: BROKEN
+counterexample: α = β = Unit (lifted for universes), μ = dirac (), f = id, p = fun _ => False.
+key Mathlib facts: aemeasurable_id, ae_dirac.

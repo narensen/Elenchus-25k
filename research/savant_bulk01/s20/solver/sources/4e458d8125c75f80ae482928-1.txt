@@ -1,0 +1,3 @@
+source: Mathlib/Analysis/LocallyConvex/StrongTopology.lean:46 UniformConvergenceCLM.locallyConvexSpace
+dropped: h𝔖₂; DirectedOn (· ⊆ ·) 𝔖
+disposition: UNSOLVED. The mutation may be true (local convexity does not need directedness), but a proof requires a different seminorm basis argument than the directed one in Mathlib; not completed within budget.

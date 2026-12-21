@@ -1,0 +1,19 @@
+ID 1614295ce8a67270cdb5f2b4-0
+Source Mathlib.NumberField.IsCMField.isConj_eq_isConj
+Path Mathlib/NumberTheory/NumberField/CMField.lean:120 (installed file, matches manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hφ : NumberField.ComplexEmbedding.IsConj φ σ
+Retained hypotheses K field, CharZero K, NumberField.IsCMField K, φ ψ : K →+* ℂ, σ τ : Gal(K/↥(maximalRealSubfield K)), hψ : IsConj ψ τ
+Verdict UNSOLVED
+Reason The statement is false in principle (σ is unconstrained once hφ is deleted, and Gal(K/K⁺) has two
+  elements), but a universe-u_1 counterexample requires a CM field K : Type u_1.
+  - IsCMField is defined at Mathlib/NumberTheory/NumberField/CMField.lean:66; maximalRealSubfield at
+    Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean:149; IsTotallyComplex at line 219.
+  - The installed Mathlib contains no IsCMField instance outside CMField.lean itself.
+  - For K = ULift.{u_1} ℂ, instance search fails already for CharZero, then IsTotallyComplex
+    (recorded in solver/attempts/1614295ce8a67270cdb5f2b4-0.lean). maximalRealSubfield ℂ is not ℝ because
+    automorphisms of ℂ can move π (π and π+i are both transcendental and ℚ(π) ≃ ℚ(π+i)), so the quadratic
+    extension half cannot hold for ℂ either.
+  - For a genuine CM number field (Type 0), transporting IsCMField, the Galois group and IsConj along
+    ULift.ringEquiv would need several transport lemmas that do not exist in the installed library.
+  Budget exhausted without a compiled counterexample; no claim is made.

@@ -1,0 +1,9 @@
+Source: Mathlib/RingTheory/HahnSeries/Summable.lean:813 (manifest source revision; installed revision line 813)
+Declaration: HahnSeries.isUnit_of_isUnit_leadingCoeff_AddUnitOrder
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem isUnit_of_isUnit_leadingCoeff_AddUnitOrder {x : R⟦Γ⟧} (hx : IsUnit x.leadingCoeff) (hxo : IsAddUnit x.order) : IsUnit x
+Mutation: drop hxo : IsAddUnit x.order
+Witness: Γ = ULift.{u_1} ℕ, R = ULift.{u_3} ℤ, x = HahnSeries.single (up 1) (up 1). Retained hx holds: leadingCoeff_of_single gives up 1 = 1, isUnit_one. Conclusion false: if x * y = 1 then coeff 0 of the product is a sum over antidiagonal {1} (support y) 0, which is empty because 1 + j = 0 is impossible in ℕ; but coeff_one at 0 is 1. Dropped premise false: order_single gives x.order = up 1, and IsAddUnit (up 1) would give a unit u with ↑u = up 1 and ↑u + ↑(-u) = 0, so 1 + n = 0 in ℕ after ULift.down, impossible.
+Definitions inspected: HahnSeries.leadingCoeff, leadingCoeff_of_single, HahnSeries.order, order_single, HahnSeries.coeff_mul, Finset.mem_antidiagonal, HahnSeries.coeff_one, HahnSeries.support_single_of_ne, IsAddUnit (exists AddUnits), AddUnits.val_neg, isUnit_iff (AddCommGroup Γ case).
+Custom instances: IsOrderedAddMonoid and IsOrderedCancelAddMonoid on ULift.{u_1} ℕ transferred from ℕ (ULift already has AddCommMonoid and LinearOrder instances).
+Result: BROKEN.

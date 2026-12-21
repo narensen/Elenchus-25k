@@ -1,0 +1,33 @@
+{
+  "6448945b7ff54d8e1ec8ab8b": {
+    "path": "FormalConjectures/ErdosProblems/730.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/730.lean#L50",
+    "name": "erdos_730",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/williamjblair/lean-proofs/blob/03729c9cbb0b602f5a828bb850c85e84c5a6d460/ErdosProblems/Erdos730/FullDensityTheorem.lean#L40",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-22-000001"
+    ],
+    "id": "6448945b7ff54d8e1ec8ab8b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/730.lean",
+    "source_sha256": "4d6ce386e278aaa68b42b6053897e3ba97843b74b76a568a52fca65141c61388",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0629/6448945b7ff54d8e1ec8ab8b.json"
+  },
+  "645355bf5e54c07604457424": {
+    "path": "FormalConjectures/ErdosProblems/730.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/730.lean#L73",
+    "name": "erdos_730.variants.delta_ne_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "645355bf5e54c07604457424",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/730.lean",
+    "source_sha256": "4d6ce386e278aaa68b42b6053897e3ba97843b74b76a568a52fca65141c61388",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0629/645355bf5e54c07604457424.json"
+  }
+}

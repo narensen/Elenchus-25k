@@ -1,0 +1,44 @@
+{
+  "7a87b91847fdc0102b6ab42a": {
+    "path": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L80",
+    "name": "chowla_liouville_conjecture.variants.averaged_two_point",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7a87b91847fdc0102b6ab42a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "source_sha256": "3a33274abc56422874440f65314c8c34fb4142b0189c41f59120af2cf2180ca3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0862/7a87b91847fdc0102b6ab42a.json"
+  },
+  "61ad40ae05e63f117c262e12": {
+    "path": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L93",
+    "name": "chowla_liouville_conjecture.variants.averaged_two_point_uniform",
+    "category": "solved",
+    "proof_links": [],
+    "id": "61ad40ae05e63f117c262e12",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "source_sha256": "3a33274abc56422874440f65314c8c34fb4142b0189c41f59120af2cf2180ca3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0862/61ad40ae05e63f117c262e12.json"
+  },
+  "ea7d865a1b4b90f7f0b3f2d7": {
+    "path": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L108",
+    "name": "chowla_liouville_conjecture.variants.logarithmic_two_point",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ea7d865a1b4b90f7f0b3f2d7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+    "source_sha256": "3a33274abc56422874440f65314c8c34fb4142b0189c41f59120af2cf2180ca3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0862/ea7d865a1b4b90f7f0b3f2d7.json"
+  }
+}

@@ -1,0 +1,8 @@
+Source Module.End.pos_finrank_genEigenspace_of_hasEigenvalue
+Path Mathlib/LinearAlgebra/Eigenspace/Basic.lean:835
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hk : 0 < k
+Verdict BROKEN
+Reason Take k = 0. Then genEigenspace μ 0 = ⊥ and finrank K ⊥ = 0. With V a nontrivial
+space, f = 0 and μ = 0, the retained hypothesis f.HasEigenvalue μ holds because the
+eigenspace is ⊤. Hence 0 < 0 fails. The dropped premise 0 < k is false for this witness.

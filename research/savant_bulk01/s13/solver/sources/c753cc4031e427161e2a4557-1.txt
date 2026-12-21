@@ -1,0 +1,24 @@
+ID: c753cc4031e427161e2a4557-1
+Source: Mathlib/Basic/Sign/Basic.lean:55
+Declaration: SignType.zpow_even
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma zpow_even (s : SignType) {z : ℤ} (hz : Even z) (hs : s ≠ 0) : s ^ z = 1
+
+Dropped premise: hs : s ≠ 0
+
+Locators consulted:
+- Mathlib/Basic/Sign/Basic.lean: SignType is the type {0, 1, -1}; nonzero elements form the group {±1}.
+- Mathlib/Algebra/GroupPower/... : integer powers (zpow) in a monoid with zero.
+
+Counterexample:
+s = 0, z = 2. Even 2 holds, but 0 ^ 2 = 0 ≠ 1 in SignType, and the deleted
+premise 0 ≠ 0 is false. The retained hypothesis is satisfied, the conclusion
+fails, and the dropped premise fails with the same witness.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].
+- norm_num evaluates 0 ^ (2 : ℤ) = 0 and Even 2.

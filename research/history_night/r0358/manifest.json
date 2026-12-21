@@ -1,0 +1,48 @@
+{
+  "1f09cad494a684fd5d9f7333": {
+    "path": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "line": 562,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/13.lean#L562",
+    "name": "mutuallyUnbiasedBases_dim2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1f09cad494a684fd5d9f7333",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "source_sha256": "26c676a7f46f6b074df2a8fb6646634c6e8f608695da0473216f287715548228",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0358/1f09cad494a684fd5d9f7333.json"
+  },
+  "8dd9b3041cf0ca8412ffbde4": {
+    "path": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "line": 569,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/13.lean#L569",
+    "name": "mutuallyUnbiasedBases_dim6_bounds",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/XC0R/formal-conjectures/blob/c8733543568e8011288a9fa7ef33375f5e5907d3/FormalConjectures/OpenQuantumProblems/13.lean#L1168"
+    ],
+    "id": "8dd9b3041cf0ca8412ffbde4",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "source_sha256": "26c676a7f46f6b074df2a8fb6646634c6e8f608695da0473216f287715548228",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0358/8dd9b3041cf0ca8412ffbde4.json"
+  },
+  "9fc9f2b9a829efe4beedd408": {
+    "path": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "line": 580,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/13.lean#L580",
+    "name": "mutuallyUnbiasedBases_dim6_bounds.variants.upper_five",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/MutuallyUnbiased/Main.lean#L22"
+    ],
+    "id": "9fc9f2b9a829efe4beedd408",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "source_sha256": "26c676a7f46f6b074df2a8fb6646634c6e8f608695da0473216f287715548228",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0358/9fc9f2b9a829efe4beedd408.json"
+  }
+}

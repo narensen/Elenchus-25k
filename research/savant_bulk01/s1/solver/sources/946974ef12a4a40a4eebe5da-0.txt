@@ -1,0 +1,8 @@
+Source: Mathlib/LinearAlgebra/ExteriorPower/HodgeStar.lean:63
+Declaration: exteriorPower.hodgeStar_basis_exteriorPower
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: ∀ i, B (c i) = b.dualBasis i
+
+Disposition: UNSOLVED. Not solved within the item budget: c is an arbitrary basis, so c = b with a non-orthonormal basis should refute the identity, but a full exterior-power/hodge-star computation in a finite-dimensional space exceeds the budget.

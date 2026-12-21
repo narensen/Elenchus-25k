@@ -1,0 +1,15 @@
+ID 3e10a47903eb5a68f0c09b28-1
+Source iSup_iInf_eq_top_of_commute
+Path Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean:121 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Dropped premise(s) ['h', 'Pairwise (Commute on T)']
+Dropped premise h : Pairwise (Commute on T).
+Inspected LinearMap.IsSymmetric.iSup_iInf_eq_top_of_commute in
+Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean and the eigenspace API
+(Module.End.eigenspace, Module.End.mem_eigenspace_iff).
+Counterexample shape: two symmetric non-commuting operators on a 2-dimensional Euclidean
+space have trivial joint eigenspaces. Refutation at arbitrary universes needs RCLike k at u_1
+and an inner product space at u_2. RCLike (ULift R) and InnerProductSpace (ULift R) (ULift E0)
+were built and checked locally (see failures/3e10a47903eb5a68f0c09b28-1.lean) but the operator
+and commutator-kernel formalization was not completed within the per-item budget.

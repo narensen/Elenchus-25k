@@ -1,0 +1,92 @@
+{
+  "95f4a469fa620237a7c1e6d3": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L72",
+    "name": "green_40.sanity_f_one",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Green40_green_40_sanity_f_one.lean#L216"
+    ],
+    "id": "95f4a469fa620237a7c1e6d3",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/95f4a469fa620237a7c1e6d3.json"
+  },
+  "4cc232dd76167c86be77d095": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L78",
+    "name": "green_40.upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Green40_green_40_upper_bound.lean#L245"
+    ],
+    "id": "4cc232dd76167c86be77d095",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/4cc232dd76167c86be77d095.json"
+  },
+  "e29810ea4e383d32078e87a8": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L91",
+    "name": "green_40.f_two_eq_one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000029"
+    ],
+    "id": "e29810ea4e383d32078e87a8",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/e29810ea4e383d32078e87a8.json"
+  },
+  "703c09d552123e3b90f76575": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L97",
+    "name": "green_40.upper_bound_f_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "703c09d552123e3b90f76575",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/703c09d552123e3b90f76575.json"
+  },
+  "48f1f12821456d04ea0be39d": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L124",
+    "name": "green_40.variants.arbitrary_subsets_sanity_f_tilde_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "48f1f12821456d04ea0be39d",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/48f1f12821456d04ea0be39d.json"
+  },
+  "7c33603fe21dd592625acada": {
+    "path": "FormalConjectures/GreensOpenProblems/40.lean",
+    "line": 129,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/40.lean#L129",
+    "name": "green_40.f_tilde_le_f",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7c33603fe21dd592625acada",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/40.lean",
+    "source_sha256": "0d2acf332656196097b81ab44bca0ea6a4ed0d172901c308ad3708849e43fce4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0140/7c33603fe21dd592625acada.json"
+  }
+}

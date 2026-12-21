@@ -1,0 +1,29 @@
+ID: 9bf3a84a6b71f38c033436f6-0
+Source: Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Hypotheses.lean:35
+Declaration: Inclusion.IntervalDyadicReal.Iic_mem_of_lt
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem Iic_mem_of_lt {x y : ℝ} {I : Interval Dyadic} (hxy : x < y) (hy : y ∈ I) :
+    x ∈ Interval.Iic I.ub
+
+Dropped premise: hxy : x < y
+
+Locators consulted:
+- Mathlib/Tactic/Inclusion/Extension/Interval/Basic.lean:40: structure Interval with lb : WithBot α, ub : WithTop α
+- Mathlib/Tactic/Inclusion/Extension/Interval/Basic.lean:110: Interval.Iic ub = ⟨⊥, ub⟩
+- Mathlib/Tactic/Inclusion/Extension/Interval/Basic.lean:132: Interval.mem_Iic_of_lt
+- Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Basic.lean:36: mem_mk_coe
+- Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Basic.lean:41: mem_Iic_coe
+
+Counterexample:
+x = 1, y = 0, I = ⟨↑0, ↑0⟩ (the degenerate dyadic interval at 0).
+- y = 0 ∈ I, since 0 ≤ 0 ≤ 0.
+- x = 1 ∉ Iic I.ub = Iic ↑0, since this means 1 ≤ 0, which is false.
+- the deleted premise fails: ¬ (1 < 0).
+All retained hypotheses hold.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

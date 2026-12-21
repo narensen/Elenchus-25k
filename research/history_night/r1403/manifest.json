@@ -1,0 +1,190 @@
+{
+  "4f8878fc4812b5e96ed54f5a": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 139,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L139",
+    "name": "borsuk_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/Borsuk/Main.lean#L117"
+    ],
+    "id": "4f8878fc4812b5e96ed54f5a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/4f8878fc4812b5e96ed54f5a.json"
+  },
+  "1ce3c4fab9ca88b5a049f330": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 154,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L154",
+    "name": "borsuk_conjecture.four.nine_parts",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000057"
+    ],
+    "id": "1ce3c4fab9ca88b5a049f330",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/1ce3c4fab9ca88b5a049f330.json"
+  },
+  "94e1ad50d6490680cf787346": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 166,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L166",
+    "name": "borsuk_conjecture.four.eight_parts",
+    "category": "solved",
+    "proof_links": [],
+    "id": "94e1ad50d6490680cf787346",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/94e1ad50d6490680cf787346.json"
+  },
+  "5dd052549bd7b43963d50dc1": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 179,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L179",
+    "name": "borsuk_conjecture.eight.eighty_six_parts",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000012&version=1"
+    ],
+    "id": "5dd052549bd7b43963d50dc1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/5dd052549bd7b43963d50dc1.json"
+  },
+  "76a22ce39922b0b779264418": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 202,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L202",
+    "name": "borsuk_conjecture.two",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L131"
+    ],
+    "id": "76a22ce39922b0b779264418",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/76a22ce39922b0b779264418.json"
+  },
+  "40378abe49654b0bd80f58de": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 210,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L210",
+    "name": "borsuk_conjecture.three",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L136"
+    ],
+    "id": "40378abe49654b0bd80f58de",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/40378abe49654b0bd80f58de.json"
+  },
+  "ca3cd5f957703bb19485600b": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 221,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L221",
+    "name": "borsuk_conjecture.not_forall",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L144"
+    ],
+    "id": "ca3cd5f957703bb19485600b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/ca3cd5f957703bb19485600b.json"
+  },
+  "c12b898d1accc19f858dcc76": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 229,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L229",
+    "name": "borsuk_conjecture.not_sixty_five",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L149"
+    ],
+    "id": "c12b898d1accc19f858dcc76",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/c12b898d1accc19f858dcc76.json"
+  },
+  "659d71049dc31d939358dc04": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 240,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L240",
+    "name": "borsuk_conjecture.not_sixty_four",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L157"
+    ],
+    "id": "659d71049dc31d939358dc04",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/659d71049dc31d939358dc04.json"
+  },
+  "aaee70dfa67ca6c073e1ee08": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 252,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L252",
+    "name": "borsuk_conjecture.not_sixty_three",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/07a6d25f07ba0e16a916be14e9830c36cfcb9777/FormalConjectures/Wikipedia/BorsukConjecture.lean#L166"
+    ],
+    "id": "aaee70dfa67ca6c073e1ee08",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/aaee70dfa67ca6c073e1ee08.json"
+  },
+  "64aef2ed0e33f15c1d2fa4aa": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 267,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L267",
+    "name": "borsuk_conjecture.not_nine",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/Borsuk/Main.lean#L117"
+    ],
+    "id": "64aef2ed0e33f15c1d2fa4aa",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/64aef2ed0e33f15c1d2fa4aa.json"
+  },
+  "a51398dd71d5d24e0e182f25": {
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "line": 275,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L275",
+    "name": "borsuk_conjecture.not_of_nine_le",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a51398dd71d5d24e0e182f25",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1403/a51398dd71d5d24e0e182f25.json"
+  }
+}

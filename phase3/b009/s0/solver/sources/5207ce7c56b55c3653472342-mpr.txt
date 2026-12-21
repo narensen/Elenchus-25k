@@ -1,0 +1,12 @@
+Source: Mathlib/Algebra/Notation/Support.lean:231
+Declaration: Pi.mulSupport_mulSingle_disjoint
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma mulSupport_mulSingle_disjoint (ha : a ≠ 1) (hb : b ≠ 1) :
+    Disjoint (mulSupport (mulSingle i a)) (mulSupport (mulSingle j b)) ↔ i ≠ j
+Direction: mpr (a ≠ 1 → b ≠ 1 → i ≠ j → Disjoint ...)
+Independent facts used: Pi.mulSupport_mulSingle_of_ne (Support.lean:209),
+Set.disjoint_singleton.
+Dependency audit: mulSupport_mulSingle_of_ne identifies mulSupport (mulSingle i a) with {i}
+when a ≠ 1 and is proved by grind from mulSingle/support definitions, before the source
+equivalence; Set.disjoint_singleton is the elementary singleton disjointness lemma. Neither uses
+Pi.mulSupport_mulSingle_disjoint or its to_additive alias. Source iff not invoked.

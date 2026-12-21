@@ -1,0 +1,242 @@
+{
+  "90f68bf4f94a3a1ce8f6b014": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L70",
+    "name": "sidorenko_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Sidorenko/RandomHost.lean#L319"
+    ],
+    "id": "90f68bf4f94a3a1ce8f6b014",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/90f68bf4f94a3a1ce8f6b014.json"
+  },
+  "ad5aeb9e0a1a8184f7f6ce2f": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 92,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L92",
+    "name": "sidorenko_conjecture_graphon",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ad5aeb9e0a1a8184f7f6ce2f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/ad5aeb9e0a1a8184f7f6ce2f.json"
+  },
+  "aa2fd2b9c59ccd054a197b0d": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L107",
+    "name": "sidorenko_tree_graphon",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "aa2fd2b9c59ccd054a197b0d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/aa2fd2b9c59ccd054a197b0d.json"
+  },
+  "bfe0ea2039b20a78e24dbe23": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L120",
+    "name": "sidorenko_even_cycle_graphon",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "bfe0ea2039b20a78e24dbe23",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/bfe0ea2039b20a78e24dbe23.json"
+  },
+  "fe5ce292650056190adedfec": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L134",
+    "name": "sidorenko_completeBipartiteGraph_graphon",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "fe5ce292650056190adedfec",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/fe5ce292650056190adedfec.json"
+  },
+  "a158145dea88ed7decc81462": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L191",
+    "name": "tournament_anti_sidorenko_single_even_degree_tree",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a158145dea88ed7decc81462",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/a158145dea88ed7decc81462.json"
+  },
+  "5085b5d55b8d454e3ad7168f": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 228,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L228",
+    "name": "tournament_anti_sidorenko_spider234",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5085b5d55b8d454e3ad7168f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/5085b5d55b8d454e3ad7168f.json"
+  },
+  "03162eafab10e027a9a4faca": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 251,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L251",
+    "name": "sidorenko_K2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "03162eafab10e027a9a4faca",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/03162eafab10e027a9a4faca.json"
+  },
+  "a1fcca00a1b6ac9ecca71bd3": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 537,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L537",
+    "name": "sidorenko_K22",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a1fcca00a1b6ac9ecca71bd3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/a1fcca00a1b6ac9ecca71bd3.json"
+  },
+  "b0e977c1e179f8a13c0054e5": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 706,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L706",
+    "name": "sidorenko_tree_subsingleton",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b0e977c1e179f8a13c0054e5",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/b0e977c1e179f8a13c0054e5.json"
+  },
+  "05cbec1e2872f101a0829e8a": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 733,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L733",
+    "name": "sidorenko_tree",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "05cbec1e2872f101a0829e8a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/05cbec1e2872f101a0829e8a.json"
+  },
+  "1e3d26fabd6966fbdf46e699": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 754,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L754",
+    "name": "sidorenko_conjecture.variants.complete_bipartite",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "1e3d26fabd6966fbdf46e699",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/1e3d26fabd6966fbdf46e699.json"
+  },
+  "68589ff04c8eeb47b9e2c0c0": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 774,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L774",
+    "name": "sidorenko_conjecture.variants.even_cycle",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "68589ff04c8eeb47b9e2c0c0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/68589ff04c8eeb47b9e2c0c0.json"
+  },
+  "99016d9ca7ec8d8551cfa477": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 794,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L794",
+    "name": "sidorenko_conjecture.variants.path_blakley_roy",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000065"
+    ],
+    "id": "99016d9ca7ec8d8551cfa477",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/99016d9ca7ec8d8551cfa477.json"
+  },
+  "92760f742c97b32db939e7b7": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 914,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L914",
+    "name": "sidorenko_conjecture.variants.star",
+    "category": "solved",
+    "proof_links": [],
+    "id": "92760f742c97b32db939e7b7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/92760f742c97b32db939e7b7.json"
+  },
+  "bf065f5d5cb9fa47e1eebe10": {
+    "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "line": 973,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L973",
+    "name": "sidorenko_conjecture.variants.non_bipartite_necessary",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bf065f5d5cb9fa47e1eebe10",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+    "source_sha256": "37a190114f60ff8bcaf0af16c2336123f44a240a3dadf5de5ca93826ab7ecf37",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0187/bf065f5d5cb9fa47e1eebe10.json"
+  }
+}

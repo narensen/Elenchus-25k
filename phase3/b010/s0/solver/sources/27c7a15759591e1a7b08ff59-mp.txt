@@ -1,0 +1,7 @@
+Source: Mathlib/RingTheory/TwoSidedIdeal/Operations.lean:175
+Declaration: TwoSidedIdeal.mem_span_iff_mem_addSubgroup_closure_absorbing
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma mem_span_iff_mem_addSubgroup_closure_absorbing {s : Set R} (h_left : ∀ x y, y ∈ s → x * y ∈ s) (h_right : ∀ y x, y ∈ s → y * x ∈ s) {z : R} : z ∈ span s ↔ z ∈ closure s
+Direction: mp (z ∈ span s → z ∈ AddSubgroup.closure s)
+Independent proof: build the two-sided ideal I with carrier AddSubgroup.closure s via TwoSidedIdeal.mk', using AddSubgroup.map_closure and AddSubgroup.closure_mono for left and right absorption; then s ⊆ I by subset_closure, span_le gives span s ≤ I, and mem_mk' identifies z ∈ I with z ∈ closure s.
+Dependency audit: the proof does not reference mem_span_iff_mem_addSubgroup_closure_absorbing or any alias. It uses span_le (Operations.lean:105), the mk'/mem_mk' constructor, and generic AddSubgroup and AddMonoidHom closure lemmas. #print axioms reports only propext, Classical.choice and Quot.sound.

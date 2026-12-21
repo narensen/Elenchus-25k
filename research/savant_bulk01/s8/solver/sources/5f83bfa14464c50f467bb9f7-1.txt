@@ -1,0 +1,18 @@
+id: 5f83bfa14464c50f467bb9f7-1
+source: Mathlib/Analysis/SumIntegralComparisons.lean:196
+declaration: integral_le_sum_mul_Ico_of_antitone_monotone
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators (installed file):
+- integral_le_sum_Ico_of_le, line 79 (core comparison used by the original proof)
+- sum_mul_Ico_le_integral_of_monotone_antitone, line 179 (mirrored companion)
+- integral_le_sum_mul_Ico_of_antitone_monotone, line 196
+- intervalIntegral.integral_id: Mathlib/Analysis/SpecialFunctions/Integrals/Basic.lean:203
+- monotoneOn_const: Mathlib/Order/Monotone/Defs.lean:335
+mutation: multiple (premise deletion), dropped hf : AntitoneOn f (Icc a b)
+disposition: BROKEN. Witness a = 0, b = 1, g = 1, f = id.
+  Retained: 0 ≤ 1; g constant hence monotone on [-1,0]; f 1 = 1 ≥ 0; g (-1) = 1 ≥ 0.
+  Conclusion false: ∫_0^1 x dx = 1/2 > 0 = f 0 * g 0 = Σ_{i∈Ico 0 1} f i * g i.
+  Dropped premise false: id is not antitone on [0,1] (0 < 1 but f 0 < f 1).
+local verification: flock /tmp/elen-lean-0 lake env lean on the record code; exit 0.

@@ -1,0 +1,10 @@
+ID: 34670aa892aeb32614667360-0
+Source: Mathlib/LinearAlgebra/Unimodular.lean:102, Module.IsUnimodular.exists_basis_zero_eq (revision 3b556f81..., installed 58f6e1ab...).
+Dropped premise: hM : Module.finrank R M = 2.
+Target keeps {v : M}, hv : Module.IsUnimodular R v and the conclusion exists e, e 0 = v (e : Module.Basis (Fin 2) R M).
+Inspected definitions: Module.IsUnimodular (LinearAlgebra/Unimodular.lean:50, def IsUnimodular (v : M) : Prop := exists f : M ->l[R] R, f v = 1),
+Module.finrank, Module.Free (LinearAlgebra/FreeModule/Basic.lean; instance shrink, instance self, instance ulift),
+Shrink.linearEquiv (Algebra/Module/Shrink.lean:30), Logic.Small (small_zero, small_ulift).
+Counterexample: R = ULift Z, M = Shrink (ULift Z) (free, rank 1), v = e.symm 1 for e : M =~ R.
+Library support: CommSemiring.finrank_self, Module.finrank_eq_card_basis, LinearEquiv.finrank_eq.
+Note: raw target does not elaborate standalone because the type of e is implicit; explicit_target supplies Module.Basis (Fin 2) R M.

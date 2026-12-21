@@ -1,0 +1,18 @@
+{
+  "b45eb68b693b1ae0ea818074": {
+    "path": "FormalConjectures/OEIS/363347.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/363347.lean#L98",
+    "name": "exists_a_eq_prime",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/363347.wip.lean#L825"
+    ],
+    "id": "b45eb68b693b1ae0ea818074",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/363347.lean",
+    "source_sha256": "03fa2d7d49a26fdcac89cd98fce9afb73d7a15bee956136794a491f25c25a5c7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1308/b45eb68b693b1ae0ea818074.json"
+  }
+}

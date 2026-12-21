@@ -1,0 +1,16 @@
+{
+  "d254ebef4cd79a2a8bc3f8a9": {
+    "path": "FormalConjectures/Paper/AcyclicEdgeColoringConjecture.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/AcyclicEdgeColoringConjecture.lean#L71",
+    "name": "acyclic_edge_coloring_conjecture.variants.maxDegree_le_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d254ebef4cd79a2a8bc3f8a9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/AcyclicEdgeColoringConjecture.lean",
+    "source_sha256": "689b21d4b151d406785d7bd0d553e134d04a976b21c08c7e0d92a78e395189f4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0567/d254ebef4cd79a2a8bc3f8a9.json"
+  }
+}

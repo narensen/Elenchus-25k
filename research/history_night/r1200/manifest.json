@@ -1,0 +1,16 @@
+{
+  "18155e7b91d63f813054d7ac": {
+    "path": "FormalConjectures/Arxiv/2608.12783/ArithmeticInvariants.lean",
+    "line": 56,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2608.12783/ArithmeticInvariants.lean#L56",
+    "name": "shi_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "18155e7b91d63f813054d7ac",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2608.12783/ArithmeticInvariants.lean",
+    "source_sha256": "60686b847f6f146eddcafaf1c192f9968340ea7df294523ffb86be788ec4456b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1200/18155e7b91d63f813054d7ac.json"
+  }
+}

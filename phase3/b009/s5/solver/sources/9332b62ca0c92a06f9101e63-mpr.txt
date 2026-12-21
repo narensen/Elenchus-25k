@@ -1,0 +1,8 @@
+Source locator for 9332b62ca0c92a06f9101e63-mpr
+- Manifest source_id: 9332b62ca0c92a06f9101e63
+- Collection revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Declarations inspected in ~/ElenchusPilot/.lake/packages/mathlib:
+  - Mathlib/Data/Int/Lemmas.lean line 59: natAbs_inj_of_nonpos_of_nonneg
+  - Int.natAbs_neg in Mathlib/Data/Int/Basic or core
+- Independent proof uses Int.natAbs_neg (more generally Int.natAbs_neg) and does not invoke the original iff or aliases.

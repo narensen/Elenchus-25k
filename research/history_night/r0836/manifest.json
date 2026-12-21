@@ -1,0 +1,18 @@
+{
+  "cda915cb62eeb613d79dacd2": {
+    "path": "FormalConjectures/ErdosProblems/952.lean",
+    "line": 43,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/952.lean#L43",
+    "name": "erdos_952",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/GaussianMoat/Main.lean#L102"
+    ],
+    "id": "cda915cb62eeb613d79dacd2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/952.lean",
+    "source_sha256": "f65dedc76ad53fbe4a7afa507726e41eab27236584ef34f3edfc7120d75f7423",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0836/cda915cb62eeb613d79dacd2.json"
+  }
+}

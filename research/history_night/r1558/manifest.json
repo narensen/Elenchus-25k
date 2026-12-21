@@ -1,0 +1,16 @@
+{
+  "650b738d6aabec2432d1c321": {
+    "path": "FormalConjectures/Wikipedia/NakaiConjecture.lean",
+    "line": 135,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/NakaiConjecture.lean#L135",
+    "name": "mount_villamayor_curve_theorem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "650b738d6aabec2432d1c321",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/NakaiConjecture.lean",
+    "source_sha256": "8cdd2bb1b038738229cde1db94502de6f2fb8663f53f41ce0ecc14f4ce3adc39",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1558/650b738d6aabec2432d1c321.json"
+  }
+}

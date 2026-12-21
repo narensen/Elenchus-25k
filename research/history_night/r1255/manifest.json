@@ -1,0 +1,19 @@
+{
+  "64519bad60666481067b408f": {
+    "path": "FormalConjectures/Paper/Chvatal.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/Chvatal.lean#L50",
+    "name": "exists_maximal_star",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/boonsuan/chvatal/blob/c19ed3aaac9e42d446f963a862d39d8a09eddbf9/Solution.lean#L22-L33",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004"
+    ],
+    "id": "64519bad60666481067b408f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/Chvatal.lean",
+    "source_sha256": "bd09e9db7731b48c9dced0cd6ccd1893819f37867be33b839da1269721c2c5a6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1255/64519bad60666481067b408f.json"
+  }
+}

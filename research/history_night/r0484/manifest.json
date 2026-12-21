@@ -1,0 +1,16 @@
+{
+  "5c37c5051170cfe3e3cf71b7": {
+    "path": "FormalConjectures/ErdosProblems/1107.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1107.lean#L50",
+    "name": "erdos_1107.variants.two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5c37c5051170cfe3e3cf71b7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1107.lean",
+    "source_sha256": "d592e52fbc905db0ab827bd1f5dd96b2f0730d8ca696e1bf6db5f26ca08835b4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0484/5c37c5051170cfe3e3cf71b7.json"
+  }
+}

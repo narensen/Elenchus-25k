@@ -1,0 +1,5 @@
+source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/ChebyshevGauss.lean:39 (Polynomial.Chebyshev.exp_sub_one_ne_zero)
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, lean 4.37.1
+mutation: drop hk : ¬ (2 * n : ℤ) ∣ k
+finding: BROKEN. n = 1, k = 2: exp(2 * π * I) = 1 and (2 * 1 : ℤ) ∣ 2. claim and joint compile, axioms [propext, Classical.choice, Quot.sound].

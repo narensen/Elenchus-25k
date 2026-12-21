@@ -1,0 +1,7 @@
+ID: 46be2d4b1075c319c97c036f-0
+Source: Mathlib/CategoryTheory/Functor/Category.lean (manifest line 61)
+Installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed locator: line 64, theorem NatTrans.ext' {α β : F ⟶ G} (w : α.app = β.app) : α = β
+Proof of the original: NatTrans.ext w (extensionality of natural transformations).
+Definitions consulted: CategoryTheory.NatTrans (fields app, naturality), NatTrans.ext, Functor.const (constant functor; F.map f is the identity of the constant object).
+Counterexample check: one-object category with endomorphisms ULift Nat under addition; F = G = constant functor at the unique object; alpha = id F (component 0), beta with constant component 1. Both natural, alpha != beta, and alpha.app != beta.app since 0 != 1 after ULift.down.

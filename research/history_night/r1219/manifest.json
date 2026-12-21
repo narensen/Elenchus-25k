@@ -1,0 +1,16 @@
+{
+  "b309368e06f81247e72c7303": {
+    "path": "FormalConjectures/Paper/Gourevitch.lean",
+    "line": 39,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/Gourevitch.lean#L39",
+    "name": "gourevitch_series_identity",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b309368e06f81247e72c7303",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/Gourevitch.lean",
+    "source_sha256": "6a34c63b8423eb19a735654fd1e57d0ec4c5e98cb4be39b24d0bc7594e89c609",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1219/b309368e06f81247e72c7303.json"
+  }
+}

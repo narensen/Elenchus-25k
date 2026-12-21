@@ -1,0 +1,30 @@
+{
+  "56b6518a785d8b853980fa4d": {
+    "path": "FormalConjectures/OpenQuantumProblems/14.lean",
+    "line": 239,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/14.lean#L239",
+    "name": "tough_error_models.variants.upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "56b6518a785d8b853980fa4d",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/14.lean",
+    "source_sha256": "7c3bec2773750a83078d818e62450594d42d5ece14dc7fbea29984096732a622",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0342/56b6518a785d8b853980fa4d.json"
+  },
+  "508ca1b2f48eba769594824e": {
+    "path": "FormalConjectures/OpenQuantumProblems/14.lean",
+    "line": 250,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/14.lean#L250",
+    "name": "tough_error_models.variants.lower_bound_of_one_mem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "508ca1b2f48eba769594824e",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/14.lean",
+    "source_sha256": "7c3bec2773750a83078d818e62450594d42d5ece14dc7fbea29984096732a622",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0342/508ca1b2f48eba769594824e.json"
+  }
+}

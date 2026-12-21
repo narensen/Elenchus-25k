@@ -1,0 +1,13 @@
+id: d64f53d89c1f4903b27cc079-0
+source_id: d64f53d89c1f4903b27cc079
+declaration: Mathlib.Basic.Real.Embedding.num_smul_one_lt_den_smul_add
+source: Mathlib/Basic/Real/Embedding.lean:40
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hu : u.num • 1 < u.den • x
+target: ∀ {M : Type u_1} [AddCommGroup M] [LinearOrder M] [IsOrderedAddMonoid M] [One M] {u v : ℚ} {x y : M}, v.num • 1 < v.den • y → (u + v).num • 1 < (u + v).den • (x + y)
+verdict: BROKEN
+witness: M = ULift.{u_1} ℤ (claim, universe-preserving); M = ℤ (joint); u=-2, v=0, x=-10, y=1
+checks: retained premise 0 < 1 true; conclusion -2 < -9 false; deleted premise -2 < -10 false
+local_lean: claim and joint compile; #print axioms only propext, Classical.choice, Quot.sound

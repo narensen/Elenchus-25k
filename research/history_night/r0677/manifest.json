@@ -1,0 +1,30 @@
+{
+  "acf818003a65e3e8f53a548d": {
+    "path": "FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L114",
+    "name": "lawton_multivariable_mahler_measure_limit",
+    "category": "solved",
+    "proof_links": [],
+    "id": "acf818003a65e3e8f53a548d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean",
+    "source_sha256": "935956ceb6fd25e37d415065eff322b3b31a344b1a652136ba0b71eb88879971",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0677/acf818003a65e3e8f53a548d.json"
+  },
+  "27959800d6fbcc7a252da585": {
+    "path": "FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean",
+    "line": 123,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L123",
+    "name": "smyth_three_variable_linear_mahler_measure",
+    "category": "solved",
+    "proof_links": [],
+    "id": "27959800d6fbcc7a252da585",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean",
+    "source_sha256": "935956ceb6fd25e37d415065eff322b3b31a344b1a652136ba0b71eb88879971",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0677/27959800d6fbcc7a252da585.json"
+  }
+}

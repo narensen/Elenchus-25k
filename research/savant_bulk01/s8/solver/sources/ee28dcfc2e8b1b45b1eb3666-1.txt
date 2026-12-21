@@ -1,0 +1,9 @@
+id: ee28dcfc2e8b1b45b1eb3666-1
+source: Mathlib/CategoryTheory/Sites/Sieves/Presieve.lean:114
+declaration: bind_comp
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₂', 'R h₁ g']
+disposition: UNSOLVED. bind_comp drops h₂ : R h₁ g, the closure of R under composition with an R-related map. The conclusion needs that composite, so the hypothesis is essential. No proof or explicit failure was verified within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

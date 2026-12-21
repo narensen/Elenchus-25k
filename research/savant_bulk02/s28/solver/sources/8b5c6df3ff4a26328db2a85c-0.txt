@@ -1,0 +1,16 @@
+ID: 8b5c6df3ff4a26328db2a85c-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/Path.lean:244
+Declaration: SSet.Path.ext₀
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/AlgebraicTopology/SimplicialSet/Path.lean:244
+Signature: lemma ext₀ {f g : Path X 0} (h : f.vertex 0 = g.vertex 0) : f = g
+Dropped premise: h : f.vertex 0 = g.vertex 0
+Target after deletion: ∀ {X : _root_.SSet} {f g : X.Path 0}, f = g
+Disposition: BROKEN
+Witness: X = constant simplicial set on ULift Bool; f = X.spine 0 (ULift.up true),
+    g = X.spine 0 (ULift.up false); then f.vertex 0 = up true ≠ up false = g.vertex 0,
+    hence f ≠ g. This falsifies the conclusion and violates the removed premise.
+Notes: Path X 0 is determined by its single vertex (no arrows), so ext₀ is exactly the
+missing vertex identification. Without it X_0 would have to be a subsingleton.

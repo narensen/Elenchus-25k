@@ -1,0 +1,3 @@
+source: Mathlib/Data/Set/PowersetCard.lean:85 (Set.powersetCard.exists_mem_notMem)
+mutation: drop hab : a ≠ b
+finding: BROKEN. n=1, α=ULift (Fin 2), a=b=up 0: cardinality hyps hold but no s contains and omits the same point.

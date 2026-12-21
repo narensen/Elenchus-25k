@@ -1,0 +1,76 @@
+{
+  "586f0ae9d3d764b97f55f69b": {
+    "path": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "line": 124,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L124",
+    "name": "snake_small_dimensions",
+    "category": "solved",
+    "proof_links": [],
+    "id": "586f0ae9d3d764b97f55f69b",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1019/586f0ae9d3d764b97f55f69b.json"
+  },
+  "8c8ff8179a34b248b197ab16": {
+    "path": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L133",
+    "name": "coil_small_dimensions",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8c8ff8179a34b248b197ab16",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1019/8c8ff8179a34b248b197ab16.json"
+  },
+  "4e2ccc177e330c7f58cc0bf7": {
+    "path": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "line": 151,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L151",
+    "name": "snake_dim_nine_lower_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000085"
+    ],
+    "id": "4e2ccc177e330c7f58cc0bf7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1019/4e2ccc177e330c7f58cc0bf7.json"
+  },
+  "9e0923fdfc4322816d0383c7": {
+    "path": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "line": 162,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L162",
+    "name": "snake_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    ],
+    "id": "9e0923fdfc4322816d0383c7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1019/9e0923fdfc4322816d0383c7.json"
+  },
+  "f96b754d6587472948ce4f61": {
+    "path": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "line": 174,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L174",
+    "name": "coil_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f96b754d6587472948ce4f61",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SnakeInTheBox.lean",
+    "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1019/f96b754d6587472948ce4f61.json"
+  }
+}

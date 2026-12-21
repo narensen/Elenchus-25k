@@ -1,0 +1,9 @@
+Source: Mathlib/Topology/OpenPartialHomeomorph/Composition.lean:156 (local_name restr_symm_trans)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem restr_symm_trans {e' : OpenPartialHomeomorph X Y}
+    (hs : IsOpen s) (hs' : IsOpen (e '' s)) (hs'' : s ⊆ e.source) :
+    (e.restr s).symm.trans e' ≈ (e.symm.trans e').restr (e '' s)
+Mutation: drop ["hs''", 's ⊆ e.source'].
+Why unresolved: the deleted inclusion s ⊆ e.source is needed for e.restr s to agree with e on s and hence for the two compositions to be equivalent; without it the restricted partial homeomorphism may be undefined on s.
+Decision: UNSOLVED.

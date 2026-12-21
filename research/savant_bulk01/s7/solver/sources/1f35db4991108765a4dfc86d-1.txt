@@ -1,0 +1,8 @@
+ID: 1f35db4991108765a4dfc86d-1
+Declaration: Finsupp.single_of_embDomain_single
+Source: Mathlib/Data/Finsupp/Single.lean:419 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h : l.embDomain f = single a b
+Inspected: Finsupp.single, Finsupp.embDomain, Finsupp.embDomain_zero
+  (Mathlib/Data/Finsupp/Defs.lean:429), Finsupp.single_ne_zero
+  ((single a b ≠ 0) ↔ b ≠ 0).
+Counterexample: l = 0, b ≠ 0, any a, f, α, β; then single x b ≠ 0 for all x.

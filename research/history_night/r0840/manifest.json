@@ -1,0 +1,30 @@
+{
+  "be2488c46f93004fec896b9b": {
+    "path": "FormalConjectures/ErdosProblems/151.lean",
+    "line": 69,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/151.lean#L69",
+    "name": "erdos_151.variants.cliqueFree_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "be2488c46f93004fec896b9b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/151.lean",
+    "source_sha256": "0a4ab4edfe859fa1b344cb23bd15a4d17a72cc837b032497e0948b61d0a9c108",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0840/be2488c46f93004fec896b9b.json"
+  },
+  "71fc94b91d693c95c060cd9d": {
+    "path": "FormalConjectures/ErdosProblems/151.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/151.lean#L78",
+    "name": "erdos_151.variants.sqrt_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "71fc94b91d693c95c060cd9d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/151.lean",
+    "source_sha256": "0a4ab4edfe859fa1b344cb23bd15a4d17a72cc837b032497e0948b61d0a9c108",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0840/71fc94b91d693c95c060cd9d.json"
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "52fc135d8ac0987618d9a349-0", "verdict": "UNSOLVED", "reason": "Likely counterexample with I = ⊥ and M = R, but DedekindDomain and Module instances on ULift types at two universes were not assembled within budget."}

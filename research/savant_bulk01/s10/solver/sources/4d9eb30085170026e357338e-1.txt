@@ -1,0 +1,8 @@
+ID: 4d9eb30085170026e357338e-1
+Source: Mathlib/MeasureTheory/Function/SpecialFunctions/RCLike.lean:61
+Decl: measurable_of_re_im
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop him : Measurable fun x => RCLike.im (f x) (premise deletion)
+Target fragment: (hre : Measurable fun x => RCLike.re (f x)) : Measurable f
+Verdict: UNSOLVED
+Reason: A refutation would need an RCLike type at the rigid universe u_2; RCLike has no ULift instance, so no witness type is available.

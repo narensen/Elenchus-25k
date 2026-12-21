@@ -1,0 +1,8 @@
+ID: dc6de9117d80078b7c232b40-0
+Source: Mathlib/Analysis/... ae_differentiableWithinAt (manifest records local path)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h : LocallyBoundedVariationOn f s
+Retained hypothesis: hs : MeasurableSet s
+Analysis: BV functions are a.e. differentiable; arbitrary functions (indicator of ℚ) are nowhere
+differentiable. No Lean certificate within budget. Verdict: UNSOLVED.

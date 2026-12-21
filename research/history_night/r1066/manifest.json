@@ -1,0 +1,16 @@
+{
+  "e1318815835f0a2743bbf513": {
+    "path": "FormalConjectures/Wikipedia/JacobianConjecture.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/JacobianConjecture.lean#L104",
+    "name": "jacobian_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e1318815835f0a2743bbf513",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/JacobianConjecture.lean",
+    "source_sha256": "c4e293b3c6e508a473b815d0c735b0805ff3734b945a21bd3905e622114487cb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1066/e1318815835f0a2743bbf513.json"
+  }
+}

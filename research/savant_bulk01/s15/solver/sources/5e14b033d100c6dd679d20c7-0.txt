@@ -1,0 +1,8 @@
+id: 5e14b033d100c6dd679d20c7-0
+source: Mathlib/AlgebraicGeometry/Morphisms/Separated.lean:288 (ext_of_isDominant_of_isSeparated)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h', 'f ≫ s = g ≫ s']
+
+Disposition: UNSOLVED. Without h : f ≫ s = g ≫ s the equalizer of f and g is only a locally closed subscheme (pullback of the diagonal Y → Y × Y), so a dominant iota agreeing with both does not force f = g; expected counterexample uses the affine line with doubled origin, Y = Z with s = 1_Y (IsSeparated), X = A1 reduced, W = A1 minus origin dominant, f and g the two inclusions. Constructing and verifying that scheme witness in Lean exceeds the item budget; no partial Lean artifact retained. Checked Mathlib/AlgebraicGeometry/Morphisms/Separated.lean:275-305.

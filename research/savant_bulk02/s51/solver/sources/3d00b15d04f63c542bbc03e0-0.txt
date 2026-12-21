@@ -1,0 +1,17 @@
+ID: 3d00b15d04f63c542bbc03e0-0
+Source: Mathlib/Order/Hom/CompleteLattice.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Locators:
+- line 660: `def rightAdj [SupSet α] [LE β] (f : α → β) : β → α := (sSup {a | f a ≤ ·})`
+- line 663: `theorem rightAdj_apply ... : rightAdj f b = sSup {a | f a ≤ b}`
+- line 669: `theorem le_rightAdj_apply [CompleteLattice α] [LE β] {f : α → β} {a : α} {b : β} (h : f a ≤ b) : a ≤ rightAdj f b := le_sSup h`
+- line 678: `theorem rightAdj_gc (f : F) : GaloisConnection f (rightAdj f)` for `f : sSupHom α β`
+- line 686: `GaloisConnection.rightAdj_l_eq_u`
+
+Deleted premise: `h : f a ≤ b`.
+Counterexample:
+- α = Set (ULift.{u_8} Unit), β = Set (ULift.{u_9} Unit)
+- f := fun _ => Set.univ (constant top)
+- a := Set.univ, b := ∅
+- rightAdj f ∅ = sSup {a | Set.univ ≤ ∅} = sSup ∅ = ∅, so `a ≤ rightAdj f b` fails.
+- The deleted premise `f a ≤ b` is `Set.univ ≤ ∅`, also false.
+Why it works: the constant-top map preserves nonempty suprema but sends the empty supremum ⊥ to ⊤, so it is not a left adjoint; rightAdj is only a right adjoint when f preserves suprema.

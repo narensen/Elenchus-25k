@@ -1,0 +1,8 @@
+Source: Mathlib/Topology/ContinuousMap/Ideals.lean:169 (local_name exists_mul_le_one_eqOn_ge)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem exists_mul_le_one_eqOn_ge (f : C(X, ℝ≥0)) {c : ℝ≥0} (hc : 0 < c) :
+    ∃ g : C(X, ℝ≥0), (∀ x : X, (g * f) x ≤ 1) ∧ {x : X | c ≤ f x}.EqOn (g * f) 1
+Mutation: drop ['hc', '0 < c'].
+Why unresolved: the deleted positivity of c is the scale factor in the estimate; with c ≤ 0 the multiplicative bound can fail or become trivial.
+Decision: UNSOLVED.

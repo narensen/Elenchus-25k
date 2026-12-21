@@ -1,0 +1,18 @@
+{
+  "75fc17d2a64e894bd1a31f4e": {
+    "path": "FormalConjectures/Paper/LagariasOdlyzko.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/LagariasOdlyzko.lean#L114",
+    "name": "almost_no_above_critical_density",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000077"
+    ],
+    "id": "75fc17d2a64e894bd1a31f4e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/LagariasOdlyzko.lean",
+    "source_sha256": "dfc3040c81900b9d9787d651a5198090f33e306984127f4e3506ea6fa94fbfe3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0268/75fc17d2a64e894bd1a31f4e.json"
+  }
+}

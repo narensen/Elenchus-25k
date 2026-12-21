@@ -1,0 +1,14 @@
+id: 7f1508cbfd662fbd74534bba-0
+source: Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean:191 exists_maximal_linearIndepOn_extension'
+manifest revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean:191 (exists_maximal_linearIndepOn_extension')
+- Mathlib/LinearAlgebra/LinearIndependent/Defs.lean:164 (LinearIndepOn.ne_zero)
+- Mathlib/LinearAlgebra/LinearIndependent/Defs.lean:180 (linearIndepOn_zero_iff)
+- Mathlib/LinearAlgebra/LinearIndependent/Defs.lean:194 (linearIndepOn_empty)
+- Mathlib/LinearAlgebra/LinearIndependent/Defs.lean:212 (LinearIndepOn.mono)
+- Mathlib/Order/Defs/Unbundled.lean:241 (Maximal)
+notes: deleted premise hs : LinearIndepOn R v s (tier multiple). Counterexample: iota = PUnit, v = 0,
+s = t = univ; any maximal independent b cannot contain the zero vector, yet s ⊆ b forces it.

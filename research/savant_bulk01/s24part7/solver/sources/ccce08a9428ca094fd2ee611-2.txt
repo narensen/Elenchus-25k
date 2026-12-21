@@ -1,0 +1,16 @@
+source: Mathlib/Analysis/Complex/JensenFormula.lean:84
+declaration: _private.Mathlib.Analysis.Complex.JensenFormula.0.norm_herglotzLogIntegrand_circleMap_le
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: delete hro : 0 < ro
+status: PROVEN (checked by Lean)
+locators:
+- herglotzLogIntegrand (private def): Mathlib/Analysis/Complex/JensenFormula.lean:50
+- const_mul_norm_sub_circleMap_le_norm_sub_circleMap (private): JensenFormula.lean:71
+- norm_herglotzLogIntegrand_circleMap_le (private): JensenFormula.lean:84
+- herglotzRieszKernel: Mathlib/Analysis/Complex/Poisson.lean:39
+notes: the dropped hypothesis is implied by the retained hw : norm w < ro and
+norm_nonneg w. Private names are inaccessible outside JensenFormula, so the explicit
+target writes out the body of herglotzLogIntegrand:
+((Complex.re o herglotzRieszKernel 0 w) • (Real.log (fun z => norm (z - rho)))).
+The proof repeats the private estimate with ro > 0 derived from hw.

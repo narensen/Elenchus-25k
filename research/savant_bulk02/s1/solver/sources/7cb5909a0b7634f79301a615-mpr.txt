@@ -1,0 +1,6 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/ModelTheory/ElementaryMaps.lean, theorem Embedding.isElementary_of_exists (line ~244): source of the iff_direction mutation (Tarski-Vaught test).
+- Mathlib/ModelTheory/Basic.lean: BoundedFormula.Realize, realize_all, realize_not, realize_imp, realize_relabel_sumInr, relabel.
+- Mathlib/ModelTheory/Basic.lean: Language.HomClass.realize_term (term realization commutes with the embedding) and Language.Embedding.map_rel (relation reflection).
+- Mathlib/Logic/Basic.lean: Fin.comp_snoc and Unique.eq_default (used to align the default assignment on Empty).
+Lineage: the direction mpr is the forward transport of realization from M to N under an embedding satisfying the Tarski-Vaught witness property; it is proved here by re-deriving the bounded-formula equivalence by induction, not by invoking the source equivalence.

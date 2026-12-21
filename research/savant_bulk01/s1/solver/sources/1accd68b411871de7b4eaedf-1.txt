@@ -1,0 +1,11 @@
+Source: Mathlib/Algebra/Algebra/NonUnitalSubalgebra.lean:1210
+Declaration: NonUnitalAlgebra.commute_of_mem_adjoin_of_forall_mem_commute
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1 (core Lean 4.37.1)
+Signature: lemma commute_of_mem_adjoin_of_forall_mem_commute {a b : A} {s : Set A}
+    (hb : b ∈ adjoin R s) (h : ∀ b ∈ s, Commute a b) : Commute a b
+Deleted premise: h : ∀ b ∈ s, Commute a b
+Locally inspected definitions: NonUnitalAlgebra.adjoin (NonUnitalSubalgebra.lean), subset_adjoin/mem_adjoin_of_mem (lines 577-581), the centralizer lemmas adjoin_le_centralizer_centralizer (line ~1202) and the original proof.
+
+Notes: the original proof puts a in centralizer R s using h and then applies adjoin_le_centralizer_centralizer. Without h there is no relation between a and s. Counterexample checked in Lean with A = ULift (Matrix (Fin 2) (Fin 2) Nat), R = ULift Nat, a = E11, b = E12, s = {b}: b ∈ adjoin R s holds by subset_adjoin, while E11*E12 = E12 != 0 = E12*E11. ULift carries CommSemiring/NonUnitalSemiring/Module/IsScalarTower/SMulCommClass so the retained assumptions hold in every universe. No authoritative external source needed: elementary matrix computation, confirmed by kernel check.

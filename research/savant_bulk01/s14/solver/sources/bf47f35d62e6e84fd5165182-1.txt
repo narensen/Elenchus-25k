@@ -1,0 +1,9 @@
+Source: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean:216 (local_name linearly_dependent_of_isLocalExtrOn)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem linearly_dependent_of_isLocalExtrOn (hT : IsSelfAdjoint T) {x₀ : F}
+    (hextr : IsLocalExtrOn T.reApplyInnerSelf (sphere (0 : F) ‖x₀‖) x₀) :
+    ∃ a b : ℝ, (a, b) ≠ 0 ∧ a • x₀ + b • T x₀ = 0
+Mutation: drop ['hextr', 'IsLocalExtrOn T.reApplyInnerSelf (sphere (0 : F) ‖x₀‖) x₀'].
+Why unresolved: the deleted local extremum hypothesis is the analytic input that forces the derivative vector to be orthogonal to the sphere, hence the linear dependence; without it the conclusion has no basis.
+Decision: UNSOLVED.

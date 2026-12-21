@@ -1,0 +1,16 @@
+{
+  "d29569586bf23522adf9ca28": {
+    "path": "FormalConjectures/ErdosProblems/336.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/336.lean#L94",
+    "name": "erdos_336.variants.known_bounds",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d29569586bf23522adf9ca28",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/336.lean",
+    "source_sha256": "975c190af4ce5212b8ef593904b8318e03fab73f840aaf9a225627f1cdf291d8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0552/d29569586bf23522adf9ca28.json"
+  }
+}

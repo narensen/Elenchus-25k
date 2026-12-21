@@ -1,0 +1,9 @@
+ID 7268ec2f496bba6adb8197ca-1
+Source SignType.map_cast'
+Path Mathlib/Algebra/Order/SignType.lean? (declaration in pinned Mathlib; #check location)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₂ : f 0 = 0.
+Inspected SignType and SignType.coe_zero/coe_one; ULift numeral instances are rfl.
+Local counterexample (universe-generic): α = ULift ℤ, β = ULift ℤ,
+f x = if x.down = 0 then up 1 else up x.down. h₁ and h₃ hold; s = 0 gives f ↑0 = up 1 ≠ up 0 = ↑0;
+f 0 = up 1 ≠ 0.

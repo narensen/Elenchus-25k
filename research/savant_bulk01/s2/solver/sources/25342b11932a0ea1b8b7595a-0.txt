@@ -1,0 +1,15 @@
+Source notes for 25342b11932a0ea1b8b7595a-0 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: mem_closure_of_mem_closure_union
+  Mathlib/Topology/ClusterPt.lean:358
+  signature: {x : X} {s₁ s₂ : Set X} (h : x ∈ closure (s₁ ∪ s₂)) (h₁ : s₁ᶜ ∈ 𝓝 x) :
+    x ∈ closure s₂
+
+Definitions inspected:
+- closure, nhds, mem_closure_iff_nhds
+- closure_union: closure (s ∪ t) = closure s ∪ closure t
+- interior: x ∈ interior s ↔ s ∈ 𝓝 x
+
+Counterexample: X = ULift.{u} ℝ, x = lift 0, s₁ = s₂ = ∅. Then s₁ᶜ = univ ∈ 𝓝 x,
+x ∉ closure ∅ = ∅, and x ∉ closure (∅ ∪ ∅). Verdict: BROKEN.

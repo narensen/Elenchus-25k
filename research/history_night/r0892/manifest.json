@@ -1,0 +1,34 @@
+{
+  "a401e68fd681270e3cf0d8a6": {
+    "path": "FormalConjectures/ErdosProblems/995.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/995.lean#L61",
+    "name": "erdos_995",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1"
+    ],
+    "id": "a401e68fd681270e3cf0d8a6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/995.lean",
+    "source_sha256": "3ed12b7266c4ad6d34c66cb768341938767e2b88a3d374ffea79d10ec792bb5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0892/a401e68fd681270e3cf0d8a6.json"
+  },
+  "e9c472dff495afee6b57c1c8": {
+    "path": "FormalConjectures/ErdosProblems/995.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/995.lean#L78",
+    "name": "erdos_995.variants.erdos_lower_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1"
+    ],
+    "id": "e9c472dff495afee6b57c1c8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/995.lean",
+    "source_sha256": "3ed12b7266c4ad6d34c66cb768341938767e2b88a3d374ffea79d10ec792bb5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0892/e9c472dff495afee6b57c1c8.json"
+  }
+}

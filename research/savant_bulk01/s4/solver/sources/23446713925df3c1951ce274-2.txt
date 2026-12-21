@@ -1,0 +1,9 @@
+id: 23446713925df3c1951ce274-2
+source_id: 23446713925df3c1951ce274
+declaration: norm_eqOn_of_isPreconnected_of_isMaxOn
+source: Mathlib/Geometry/Manifold/Complex.lean:88
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ho : IsOpen U
+verdict: UNSOLVED
+reason: The mutation is false: take f = id on a complex manifold and U a preconnected non-open set (e.g. a closed ball) with c a boundary point where the norm attains its maximum; then norm o f is not constant on U. However the target quantifies over four independent universe parameters and requires ChartedSpace H M for H and M in different universes; the standard ULift instances give ChartedSpace only when H and M share a universe, and constructing a charted space across universes is not feasible within the item budget.

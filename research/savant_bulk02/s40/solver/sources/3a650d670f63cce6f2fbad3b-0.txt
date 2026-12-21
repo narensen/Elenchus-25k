@@ -1,0 +1,2 @@
+Mathlib/GroupTheory/OreLocalization/Cardinality.lean:89 OreLocalization.cardinalMk_le_lift_cardinalMk_of_commute (installed 58f6e1ab). File TODO explicitly asks to prove or disprove the statement with the Commute assumption removed. oreDiv_eq_iff: r1/s1 = r2/s2 iff exists u : S, v : R, u • r2 = v • r1 and u*s2 = v*s1.
+Attempt outcome: UNSOLVED. Open Mathlib TODO. Partial: S subset of units gives OreLocalization S X ≃ X via (x,s) ↦ s⁻¹ • x; Ore condition makes all denominators equivalent.

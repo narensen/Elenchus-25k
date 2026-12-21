@@ -1,0 +1,27 @@
+Source locators for d4062e684acb1c016f9095e0-mp (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+- Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean:109
+  theorem isTotallyNonneg_smul_iff {R} [CommRing R] [LinearOrder R] [IsStrictOrderedRing R]
+    {M : Matrix ι ι R} {c : R} (hc : 0 < c) :
+    (c • M).IsTotallyNonneg ↔ M.IsTotallyNonneg
+  (source iff; this record drafts the mp direction)
+
+- Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean:51
+  def IsTotallyNonneg (M : Matrix ι ι R) : Prop :=
+    ∀ ⦃n : ℕ⦄ ⦃rows cols : Fin n → ι⦄, StrictMono rows → StrictMono cols →
+      0 ≤ (M.submatrix rows cols).det
+
+- Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean:104 (approx.)
+  lemma IsTotallyNonneg.smul (hM : M.IsTotallyNonneg) (hc : 0 ≤ c) : (c • M).IsTotallyNonneg
+  (the converse direction, not used here)
+
+- Mathlib/LinearAlgebra/Matrix/Defs.lean:505
+  theorem submatrix_smul (r : R) (A : Matrix m n α) :
+    ((r • A).submatrix : (l → m) → (o → n) → Matrix l o α) = r • A.submatrix
+
+- Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean:279
+  theorem det_smul (A : Matrix n n R) (c : R) :
+    det (c • A) = c ^ Fintype.card n * det A
+
+- Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean:343 nonneg_of_mul_nonneg_left
+  and :360 mul_nonneg_iff_of_pos_left (h : 0 < c) : 0 ≤ c * b ↔ 0 ≤ b

@@ -1,0 +1,12 @@
+ID c24c477cd01712629fc86282-1
+Source Mathlib.NumberTheory.SmoothNumbers.pow_mul_mem_factoredNumbers
+Path Mathlib/NumberTheory/SmoothNumbers.lean:166 (installed file, line 166 matches manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hn : n ∈ factoredNumbers s
+Retained hypothesis hp : p.Prime
+Verdict BROKEN
+Reason Counterexample s = ∅, p = 2, n = 3, e = 0: 2^0 * 3 = 3 and 3 ∉ factoredNumbers {2}.
+  factoredNumbers s = {m | m ≠ 0 ∧ ∀ p ∈ primeFactorsList m, p ∈ s} (SmoothNumbers.lean:48);
+  mem_factoredNumbers' (SmoothNumbers.lean:78) gives m ∈ factoredNumbers s ↔ ∀ q, q.Prime → q ∣ m → q ∈ s.
+  factoredNumbers_empty : factoredNumbers ∅ = {1} (SmoothNumbers.lean:115).
+  Witness in joint: 3 ∉ factoredNumbers ∅ and 3 ∉ factoredNumbers {2}.

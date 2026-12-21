@@ -1,0 +1,23 @@
+ID: 6aecb05403a3788be7ae8a1e-0
+Source: Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean:72
+Declaration: MeasureTheory.FinMeasAdditive.of_eq_top_imp_eq_top
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Definitions inspected:
+- MeasureTheory.FinMeasAdditive (Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean:56):
+  ∀ s t, MeasurableSet s → MeasurableSet t → μ s ≠ ∞ → μ t ≠ ∞ → Disjoint s t →
+    T (s ∪ t) = T s + T t
+- MeasureTheory.Measure.count (Mathlib/MeasureTheory/Measure/Count.lean):
+  count_apply, count_apply_infinite, count_apply_lt_top'
+- Set.ncard / Nat.card (Mathlib/Data/Set/Card.lean, Mathlib/SetTheory/Cardinal/Finite.lean):
+  ncard_union_eq, ncard_univ, ncard_singleton, Nat.card_eq_zero_of_infinite
+
+Counterexample used:
+- α = ULift ℕ (claim; Type 0 in joint), μ = counting measure, μ' = zero measure,
+  β = ULift ℕ (ℕ in joint), T s = s.ncard.
+- μ-finite sets are exactly the finite sets, where ncard is additive on disjoint pairs.
+- Under μ' every set is finite; for s = {x}, t = univ \ {x}, ncard univ = 0 but
+  ncard {x} = 1, so T(s ∪ t) ≠ T s + T t.
+- Deleted hypothesis fails: μ univ = ∞ while μ' univ = 0.
+No external source needed beyond the pinned Mathlib definitions above.

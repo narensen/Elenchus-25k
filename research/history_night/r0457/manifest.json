@@ -1,0 +1,16 @@
+{
+  "297980b1565510c455939d7c": {
+    "path": "FormalConjectures/Arxiv/2504.17644/Margulis.lean",
+    "line": 96,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2504.17644/Margulis.lean#L96",
+    "name": "huang_shi_theorem_1_2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "297980b1565510c455939d7c",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2504.17644/Margulis.lean",
+    "source_sha256": "f351cfd487bd7dd797b2539100342d0843a1174b3f73d0cbb2988e4a112ea01b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0457/297980b1565510c455939d7c.json"
+  }
+}

@@ -1,0 +1,7 @@
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+- Mathlib/Topology/FiberBundle/Trivialization.lean:647  Bundle.Trivialization.continuousAt_of_comp_left
+- Mathlib/Topology/FiberBundle/Trivialization.lean:379  structure Trivialization (extends OpenPartialHomeomorph; source_eq, target_eq, proj_toFun)
+- Mathlib/Topology/FiberBundle/Trivialization.lean:439  Trivialization.mem_source
+- Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean:186  OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_left
+- Homeomorph.ulift (Topology/Homeomorph/Lemmas.lean:278), ULift.topologicalSpace (Topology/Constructions.lean:71)
+Mutation: drop hf_proj : ContinuousAt (proj o f) x. Counterexample: B = F = Z = ULift R with discrete topology, X = ULift R with its usual topology, e(z) = (lift (max z 1), unit) with inverse w -> lift w.1, f(t) = lift 1 at t = 0 and lift 0 otherwise. Then e o f is constant but f and proj o f are discontinuous at lift 0. ULift keeps the exact Type u polymorphism.

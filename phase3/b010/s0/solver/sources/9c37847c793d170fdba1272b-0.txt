@@ -1,0 +1,8 @@
+Source: Mathlib/Order/SuccPred/LinearLocallyFinite.lean:116
+Declaration: LinearLocallyFiniteOrder.isGLB_Ioc_of_isGLB_Ioi
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem isGLB_Ioc_of_isGLB_Ioi {i j k : ι} (hij_lt : i < j) (h : IsGLB (Set.Ioi i) k) : IsGLB (Set.Ioc i j) k
+Mutation: premise deletion of `hij_lt : i < j`
+Witness: ι = ULift ℤ, i = ULift.up 1, j = ULift.up 0, k = ULift.up 2
+Independent facts used: the definition IsGLB s a = IsGreatest (lowerBounds s) with lowerBounds s = {b | ∀ a ∈ s, b ≤ a}; ULift.up_le and ULift.up_lt for the order on ULift ℤ; integer arithmetic (omega).
+Dependency audit: the proof uses no declaration from LinearLocallyFinite.lean and never invokes the source theorem or an alias. It unfolds IsGLB and uses only the ULift order instances and integer arithmetic. #print axioms reports only propext, Classical.choice and Quot.sound for both claim and joint.

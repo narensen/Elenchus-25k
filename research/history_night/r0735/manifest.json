@@ -1,0 +1,35 @@
+{
+  "0b31ecad4c4ed71d7fc802c3": {
+    "path": "FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean#L103",
+    "name": "butson_prime_divisibility",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000020",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053"
+    ],
+    "id": "0b31ecad4c4ed71d7fc802c3",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean",
+    "source_sha256": "69c1f24a4b55c26b76a126d2af0b07b4d234f18ff28add07d8ad2a19c5e8ac87",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0735/0b31ecad4c4ed71d7fc802c3.json"
+  },
+  "e31562b577569e05568aca21": {
+    "path": "FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean#L119",
+    "name": "not_forall_odd_prime_mul_exists",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000032"
+    ],
+    "id": "e31562b577569e05568aca21",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean",
+    "source_sha256": "69c1f24a4b55c26b76a126d2af0b07b4d234f18ff28add07d8ad2a19c5e8ac87",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0735/e31562b577569e05568aca21.json"
+  }
+}

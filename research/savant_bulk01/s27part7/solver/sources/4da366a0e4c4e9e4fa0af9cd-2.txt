@@ -1,0 +1,10 @@
+ID: 4da366a0e4c4e9e4fa0af9cd-2
+Split: sft
+Source declaration: Finset.prod_add_prod_eq
+Pinned Mathlib path: Mathlib/Algebra/BigOperators/Ring/Finset.lean
+Pinned line: 115
+Source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped hypotheses: h2, ∀ j ∈ s, j ≠ i → g j = f j
+Notes: Inspected the pinned statement: the proof splits the products at i with prod_eq_mul_prod_sdiff_singleton_of_mem, rewrites by h1 and right_distrib, and closes the two side products with prod_congr and h2/h3. The counterexample uses s = {0,1}, i = 0, g ≡ 1, h ≡ 0, f = if j = 0 then 1 else 0.

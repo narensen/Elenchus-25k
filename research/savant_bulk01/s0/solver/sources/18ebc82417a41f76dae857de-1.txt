@@ -1,0 +1,7 @@
+ID 18ebc82417a41f76dae857de-1
+Source ProperCone.smul_mem
+Path Mathlib/Analysis/Convex/Cone/Basic.lean:101
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hr : 0 ≤ r
+Verdict BROKEN
+Verified Lean witness in solver/18ebc82417a41f76dae857de-1.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

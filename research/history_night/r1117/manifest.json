@@ -1,0 +1,30 @@
+{
+  "fc54247e525765da2e255b1d": {
+    "path": "FormalConjectures/ErdosProblems/1164.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1164.lean#L110",
+    "name": "erdos_1164",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fc54247e525765da2e255b1d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1164.lean",
+    "source_sha256": "27fcb26e18f2fd1a2a0df7e990e6bb40f4f39df73b01d8964a43ed89de779e25",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1117/fc54247e525765da2e255b1d.json"
+  },
+  "aff7eab493aade4e04de8973": {
+    "path": "FormalConjectures/ErdosProblems/1164.lean",
+    "line": 129,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1164.lean#L129",
+    "name": "erdos_1164.variants.dembo_peres_rosen_zeitouni",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aff7eab493aade4e04de8973",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1164.lean",
+    "source_sha256": "27fcb26e18f2fd1a2a0df7e990e6bb40f4f39df73b01d8964a43ed89de779e25",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1117/aff7eab493aade4e04de8973.json"
+  }
+}

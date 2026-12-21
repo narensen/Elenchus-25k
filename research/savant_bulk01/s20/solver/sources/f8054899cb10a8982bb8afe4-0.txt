@@ -1,0 +1,3 @@
+source: Mathlib/CategoryTheory/Generator/Basic.lean:500 CategoryTheory.Subobject.eq_of_isDetecting
+dropped: h𝒢; 𝒢.IsDetecting
+disposition: UNSOLVED. The vacuous-detecting-property counterexample needs a nontrivial subobject in a category living exactly in Type u₁ with HasPullbacks; no such concrete category was constructed within budget.

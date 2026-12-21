@@ -1,0 +1,16 @@
+ID: 89901487ecaa25c634a0e885-0
+Source: Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean:233
+Local name: Real.negMulLog_lt_one_sub_self
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h0 : 0 ≤ x
+Retained hypothesis: h1 : x ≠ 1
+Definitions inspected: Real.negMulLog x = -x * Real.log x; Real.log_abs : log |x| = log x;
+Real.log_exp : log (exp x) = x.
+Verdict: BROKEN
+Witness: x = -exp 2.
+  - x ≠ 1 (x is negative).
+  - log x = log |x| = log (exp 2) = 2, so x.negMulLog = 2 * exp 2.
+  - 1 - x = 1 + exp 2 < 2 * exp 2 since exp 2 > 1.
+  - 0 ≤ x fails.
+Lean check: /tmp/opencode/s17/r47.lean compiled with core Lean 4.37.1 + Mathlib.

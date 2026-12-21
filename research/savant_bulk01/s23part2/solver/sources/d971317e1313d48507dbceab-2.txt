@@ -1,0 +1,18 @@
+ID d971317e1313d48507dbceab-2
+Source apply_mem_range_root_of_cartanMatrixEq
+Path Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean line 342 (installed checkout)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise he : ∀ i j, b₂.cartanMatrix (e i) (e j) = b.cartanMatrix i j.
+Inspected RootPairing.Base.apply_mem_range_root_of_cartanMatrixEq, its use in
+  equivOfCartanMatrixEq, and the proof step (P.reflection k).trans f = f.trans (P₂.reflection (e k)),
+  which is derived exactly from `he` via congr(algebraMap ℤ R $(he j k)).
+Mathematical status: the target is false. Take R = ℚ (CharZero, IsDomain), M = M₂ = ℚ²,
+  P = the A₂ root pairing with base α₁, α₂, P₂ = the A₁ × A₁ root pairing with base γ₁, γ₂,
+  e the bijection of the two supports, and f the linear isomorphism α₁ ↦ γ₁, α₂ ↦ γ₂.
+  Then hf holds by construction. The A₂ Cartan matrix is [[2,-1],[-1,2]] while that of
+  A₁ × A₁ is [[2,0],[0,2]], so he fails for i ≠ j. The highest root α₁ + α₂ lies in
+  range P.root but f(α₁ + α₂) = γ₁ + γ₂ is not a root of A₁ × A₁ (whose roots are
+  ±γ₁, ±γ₂), so the conclusion fails as well.
+Blocked on: constructing the RootPairing structures for A₂ and A₁ × A₁ with
+  IsRootSystem/IsCrystallographic/IsReduced instances at the assigned universes; not completed
+  within the item budget.

@@ -1,0 +1,29 @@
+ID: 9dedd750877d7a7eb944a030-1
+Source: Mathlib/Order/RelSeries.lean:73 (manifest line 70)
+Declaration: RelSeries.ext
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma ext {x y : RelSeries r} (length_eq : x.length = y.length)
+    (toFun_eq : x.toFun = y.toFun ∘ Fin.cast (by rw [length_eq])) : x = y
+
+Dropped premise: toFun_eq
+
+Locators consulted:
+- Mathlib/Order/RelSeries.lean:40: structure RelSeries (length, toFun, step)
+- Mathlib/Order/RelSeries.lean:56: singleton, with @[simps!] lemmas singleton_length, singleton_toFun
+- Mathlib/Order/RelSeries.lean:73: the ext lemma
+
+Counterexample:
+α = ULift Bool, r = univ, x = singleton r (up true), y = singleton r (up false).
+- x.length = 0 = y.length.
+- x ≠ y since x 0 = up true ≠ up false = y 0.
+- The deleted premise fails: x.toFun is constantly up true while
+  y.toFun ∘ Fin.cast ... is constantly up false.
+A relation series is determined by its length and its underlying function, so
+length alone cannot determine it.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Quot.sound].

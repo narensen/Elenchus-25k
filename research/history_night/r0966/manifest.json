@@ -1,0 +1,82 @@
+{
+  "1757a7bb33b252a83d64e430": {
+    "path": "FormalConjectures/ErdosProblems/121.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L67",
+    "name": "erdos_121",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos121.lean#L87"
+    ],
+    "id": "1757a7bb33b252a83d64e430",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/121.lean",
+    "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0966/1757a7bb33b252a83d64e430.json"
+  },
+  "5122a6b227c41528501b58ad": {
+    "path": "FormalConjectures/ErdosProblems/121.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L75",
+    "name": "erdos_121.variants.odd",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos121.lean#L87"
+    ],
+    "id": "5122a6b227c41528501b58ad",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/121.lean",
+    "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0966/5122a6b227c41528501b58ad.json"
+  },
+  "0259bfcf8f4502fd26206d9d": {
+    "path": "FormalConjectures/ErdosProblems/121.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L84",
+    "name": "erdos_121.variants.tao",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos121.lean#L87"
+    ],
+    "id": "0259bfcf8f4502fd26206d9d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/121.lean",
+    "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0966/0259bfcf8f4502fd26206d9d.json"
+  },
+  "8f2ab1412f08b1b143eeb983": {
+    "path": "FormalConjectures/ErdosProblems/121.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L91",
+    "name": "erdos_121.variants.three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000071"
+    ],
+    "id": "8f2ab1412f08b1b143eeb983",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/121.lean",
+    "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0966/8f2ab1412f08b1b143eeb983.json"
+  },
+  "3a7fd7995b62d02bf84b5d54": {
+    "path": "FormalConjectures/ErdosProblems/121.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L97",
+    "name": "erdos_121.variants.two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000013"
+    ],
+    "id": "3a7fd7995b62d02bf84b5d54",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/121.lean",
+    "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0966/3a7fd7995b62d02bf84b5d54.json"
+  }
+}

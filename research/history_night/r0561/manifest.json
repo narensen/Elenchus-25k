@@ -1,0 +1,18 @@
+{
+  "5b337b575508ad6a1661db38": {
+    "path": "FormalConjectures/OpenQuantumProblems/15.lean",
+    "line": 206,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/15.lean#L206",
+    "name": "separability_from_spectrum.variants.purity",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000017&version=1"
+    ],
+    "id": "5b337b575508ad6a1661db38",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/15.lean",
+    "source_sha256": "f25280f66e9ec7e3160fb4575b2eec5ba531ce174a57192509fb6e4785637ba1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0561/5b337b575508ad6a1661db38.json"
+  }
+}

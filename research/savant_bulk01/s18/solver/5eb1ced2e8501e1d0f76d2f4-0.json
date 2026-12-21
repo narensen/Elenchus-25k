@@ -1,0 +1,1 @@
+{"id": "5eb1ced2e8501e1d0f76d2f4-0", "verdict": "UNSOLVED", "reason": "Dropped ha : a != 0. With a = 0, c = 1, b = 1, d = 0 we have rankOne 0 1 = 0 = rankOne 1 0, b != 0, yet 0 = alpha * 1 forces alpha = 0, contradicting alpha != 0; the rankOne API proof was not completed within budget."}

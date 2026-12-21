@@ -1,0 +1,14 @@
+ID cb93c9b9d687b201882f6b44-0  (source_id cb93c9b9d687b201882f6b44)
+Source: Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean:191, groupCohomology_induction_on
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 ; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped premise: h : forall x : cocycles A n, C (pi A n x)
+Mutation target: forall {k G : Type u} [CommRing k] [Group G] {A : Rep.{u, u, u} k G} {n : Nat}
+  {C : groupCohomology A n -> Prop} (x : groupCohomology A n), C x
+
+Definitions and lemmas inspected (installed Mathlib):
+- Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean:181  def groupCohomology [Group G] (A : Rep k G) (n : Nat) : ModuleCat k
+- Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean:186  abbrev groupCohomology.pi : cocycles A n --> groupCohomology A n
+- Mathlib/RepresentationTheory/Rep/Basic.lean:287  abbrev Rep.trivial (V) [AddCommGroup V] [Module k V] : Rep k G
+
+Argument: the conclusion is an arbitrary predicate C at an arbitrary class x. Take C constantly false and x = 0; the conclusion is false. The dropped hypothesis is the induction step over the surjective projection pi (ModuleCat.epi_iff_surjective), so it is also false at this witness (pi 0 is a class and C is false there). Formal witness at k = ULift Q, G = ULift Unit, A = Rep.trivial k G k, n = 0, to keep the universe parameter u.
+Self-check: replay_mathlib.py on a copy of the shard returned ok=true (claim type defeq to the negation of the mutated source type; axioms [propext, Classical.choice, Quot.sound]).

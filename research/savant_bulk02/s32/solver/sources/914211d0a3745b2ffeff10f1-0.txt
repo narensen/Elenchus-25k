@@ -1,0 +1,20 @@
+ID: 914211d0a3745b2ffeff10f1-0
+Mutation: premise deletion, drop ["h", "r > 0"]
+Source path: Mathlib/NumberTheory/Rayleigh.lean
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: _private.Mathlib.NumberTheory.Rayleigh.0.Beatty.hit_or_miss'
+Line: 105
+Local name: hit_or_miss'
+Signature: private theorem hit_or_miss' (h : r > 0) :
+    j ∈ {beattySeq' r k | k} ∨ ∃ k : ℤ, k ≤ j / r ∧ (j + 1) / r < k + 1
+Original type: ∀ {r : ℝ} {j : ℤ}, r > 0 → j ∈ {x | ∃ k, beattySeq' r k = x} ∨ ∃ k, ↑k ≤ ↑j / r ∧ (↑j + 1) / r < ↑k + 1
+Mutated target: ∀ {r : ℝ} {j : ℤ}, j ∈ {x | ∃ k, beattySeq' r k = x} ∨ ∃ k, ↑k ≤ ↑j / r ∧ (↑j + 1) / r < ↑k + 1
+Verdict: PROVEN (the statement remains true without r > 0).
+  r < 0: k = floor(j/r) satisfies k <= j/r and (j+1)/r < j/r < k+1.
+  r = 0: k = 0, both divisions are 0, 0 <= 0 and 0 < 1.
+  r > 0: standard argument with k = floor((j+1)/r); no private source name used,
+  the argument is reproduced locally (beattySeq' = ceil(k*r) - 1).
+Audit: h : r > 0 not restored in the target; only used in the r > 0 branch as an
+  internal case hypothesis.
+Toolchain: leanprover/lean4:v4.37.1

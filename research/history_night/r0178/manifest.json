@@ -1,0 +1,46 @@
+{
+  "ba83c386cb34e6fbfbfaec11": {
+    "path": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "line": 128,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CramerConjecture.lean#L128",
+    "name": "cramer_conjecture.variants.conditional_rh",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052"
+    ],
+    "id": "ba83c386cb34e6fbfbfaec11",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "source_sha256": "a29bd8a0403ea4434e75b84c96660cf39bc05c5084b2c5b172b7acaee74da1a0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0178/ba83c386cb34e6fbfbfaec11.json"
+  },
+  "59fe1c243764b821d456be10": {
+    "path": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "line": 137,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CramerConjecture.lean#L137",
+    "name": "cramer_conjecture.variants.westzynthius",
+    "category": "solved",
+    "proof_links": [],
+    "id": "59fe1c243764b821d456be10",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "source_sha256": "a29bd8a0403ea4434e75b84c96660cf39bc05c5084b2c5b172b7acaee74da1a0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0178/59fe1c243764b821d456be10.json"
+  },
+  "cdbb01bbef6166fd0c267208": {
+    "path": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "line": 144,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CramerConjecture.lean#L144",
+    "name": "cramer_conjecture.variants.baker_harman_pintz",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cdbb01bbef6166fd0c267208",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+    "source_sha256": "a29bd8a0403ea4434e75b84c96660cf39bc05c5084b2c5b172b7acaee74da1a0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0178/cdbb01bbef6166fd0c267208.json"
+  }
+}

@@ -1,0 +1,10 @@
+ID: 3181ab85a14b54c551cfd4d2-1
+Source: Mathlib/LinearAlgebra/SymplecticGroup.lean:258
+Local name: exists_symmetric_X_invertible_add_mul_of_ker_inter_eq_bot
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hsymm : Aᵀ * C = Cᵀ * A
+Retained hypothesis: hker : ∀ x, A • x = 0 → C • x = 0 → x = 0
+Analysis: the symmetry condition makes CᵀA - AᵀC skew and allows a symmetric correction X with
+A + X*C invertible. Without it no such X need exist. No Lean certificate within budget.
+Verdict: UNSOLVED.

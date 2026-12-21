@@ -1,0 +1,9 @@
+id: 4c0da8b8433606c715f80764-0
+source_id: 4c0da8b8433606c715f80764
+declaration: deriv_inner_apply
+source: Mathlib/Analysis/InnerProductSpace/Calculus.lean:133
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hf : DifferentiableAt ℝ f x
+verdict: UNSOLVED
+reason: Dropping DifferentiableAt f x leaves the product rule for deriv of the inner product with a non-differentiable first factor. The identity can fail: with E = R, f t = |t| + 1 and g t = t + 1 at x = 0, the left side is deriv of a function with one-sided derivatives 2 and 0 (so it is the junk value 0), while the right side is 1*1 + 0*1 = 1. Formalizing the non-differentiability and the junk-value computation at universes u_1, u_2 is a nontrivial calculus proof not completed within the item budget.

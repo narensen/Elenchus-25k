@@ -1,0 +1,8 @@
+id: a46a9c848813c9432cc42f38-1
+source: Mathlib/Topology/Category/Profinite/Nobeling/Span.lean:120 (Profinite.NobelingProof.one_sub_e_mem_of_false)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped hypothesis: hx : x.val a = false
+definitions inspected: Profinite.NobelingProof.Proj, Profinite.NobelingProof.pi, Profinite.NobelingProof.e, Profinite.NobelingProof.factors, factors_prod_eq_basis_of_eq, factors_prod_eq_basis_of_ne, e_mem_of_eq_true
+verdict: BROKEN; counterexample I = ULift Bool, C = univ, s = univ, x = y = const true, a = up true

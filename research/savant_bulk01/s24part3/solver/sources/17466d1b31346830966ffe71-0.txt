@@ -1,0 +1,17 @@
+ID: 17466d1b31346830966ffe71-0
+Source: Mathlib/RingTheory/LocalRing/RingHom/Basic.lean:127 (surjective_units_map_of_local_ringHom)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: hf : Function.Surjective f
+Inspected definitions:
+  - IsLocalHom (Mathlib/Algebra/Group/Units/Hom.lean or Mathlib/RingTheory/LocalRing/Defs.lean):
+      class IsLocalHom (f : F) : Prop where map_nonunit : forall a, IsUnit (f a) -> IsUnit a
+  - Units.map (Mathlib/Algebra/Group/Units/Hom.lean): (M ->* N) -> M^ ->* N^
+  - Prod.isUnit_iff: IsUnit (a, b) <-> IsUnit a and IsUnit b
+  - isUnit_iff_ne_zero for field-like types: IsUnit a <-> a != 0
+Counterexample: diagonal map Q -> Q x Q, x |-> (x, x); unit (1, 2) with inverse (1, 1/2) is not in the image of Units.map.
+Locator verified against pinned Mathlib in ~/ElenchusPilot/.lake/packages/mathlib at the installed revision.
+Prompt note: the raw manifest target spells the unit map as `Units.map ↑f`; standalone
+elaboration of that text fails on the RingHom-to-MonoidHom coercion (the elaborated
+declaration uses `Units.map f.toMonoidHom`). No explicit_target was included in the
+submitted record, so prompt replay falls back to the claim's own type for this ID.
+The claim itself replays OK against the exact expected target.

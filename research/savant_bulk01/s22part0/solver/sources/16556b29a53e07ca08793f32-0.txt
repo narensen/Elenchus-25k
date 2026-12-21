@@ -1,0 +1,20 @@
+Source: Mathlib/LinearAlgebra/Matrix/Block.lean:661 (declaration Matrix.det_matrixOfPolynomials)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem det_matrixOfPolynomials {n : ℕ} (p : Fin n → R[X])
+    (h_deg : ∀ i, (p i).natDegree = i) (h_monic : ∀ i, Monic <| p i) :
+    (Matrix.of (fun (i j : Fin n) => (p j).coeff i)).det = 1
+Dropped hypothesis: h_deg, ∀ i, (p i).natDegree = i
+Target (mutation): ∀ {R : Type v} [inst : CommRing R] {n : ℕ} (p : Fin n → Polynomial R),
+  (∀ (i : Fin n), (p i).Monic) → (Matrix.of fun i j => (p j).coeff ↑i).det = 1
+Note: the raw target does not elaborate standalone because the lambda binder i is
+inferred as ℕ; the explicit target below annotates i, j : Fin n and was checked to
+be definitionally equal to the installed mutation (h_deg removed from the
+declaration type, replay-style forallTelescope/isDefEq check).
+Explicit target: ∀ {R : Type v} [inst : CommRing R] {n : ℕ} (p : Fin n → Polynomial R),
+  (∀ (i : Fin n), (p i).Monic) → (Matrix.of fun (i j : Fin n) => (p j).coeff ↑i).det = 1
+Verdict: BROKEN. Counterexample: n = 2, p = fun _ => (1 : ℤ[X]) over R = ULift.{v} ℤ.
+The matrix is the all-ones 2x2 matrix, determinant 0; natDegree 1 = 0 ≠ 1 also
+violates the dropped hypothesis.
+Local check: claim and joint compiled in a fresh Lean process; #print axioms reports
+only propext, Classical.choice, Quot.sound.

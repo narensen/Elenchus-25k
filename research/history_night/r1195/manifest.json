@@ -1,0 +1,16 @@
+{
+  "485ac93ec5d858b275ba7353": {
+    "path": "FormalConjectures/ErdosProblems/1142.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1142.lean#L63",
+    "name": "erdos_1142.variants.mientka_weitzenkamp",
+    "category": "solved",
+    "proof_links": [],
+    "id": "485ac93ec5d858b275ba7353",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1142.lean",
+    "source_sha256": "8a77312d58593c4037d14affce73f579318a4179e7362b67082b76868f325bc0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1195/485ac93ec5d858b275ba7353.json"
+  }
+}

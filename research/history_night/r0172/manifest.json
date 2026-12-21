@@ -1,0 +1,50 @@
+{
+  "f2ea5000d10b96ee2e3c4d64": {
+    "path": "FormalConjectures/ErdosProblems/970.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/970.lean#L60",
+    "name": "erdos_970",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean#L13"
+    ],
+    "id": "f2ea5000d10b96ee2e3c4d64",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/970.lean",
+    "source_sha256": "6a6c4c1cc6ad7c2b22bb5f83791340d33b9e06f6965a44db1b3fa29d7cc711b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0172/f2ea5000d10b96ee2e3c4d64.json"
+  },
+  "5b686f5194b71a4b5a4c393d": {
+    "path": "FormalConjectures/ErdosProblems/970.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/970.lean#L70",
+    "name": "erdos_970.variants.iterated_log",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Jacobsthal/Conclusions/IteratedLogBound.lean#L59"
+    ],
+    "id": "5b686f5194b71a4b5a4c393d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/970.lean",
+    "source_sha256": "6a6c4c1cc6ad7c2b22bb5f83791340d33b9e06f6965a44db1b3fa29d7cc711b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0172/5b686f5194b71a4b5a4c393d.json"
+  },
+  "bae6944d166df9581470948f": {
+    "path": "FormalConjectures/ErdosProblems/970.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/970.lean#L80",
+    "name": "erdos_970.variants.logarithmic_gain",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091"
+    ],
+    "id": "bae6944d166df9581470948f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/970.lean",
+    "source_sha256": "6a6c4c1cc6ad7c2b22bb5f83791340d33b9e06f6965a44db1b3fa29d7cc711b7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0172/bae6944d166df9581470948f.json"
+  }
+}

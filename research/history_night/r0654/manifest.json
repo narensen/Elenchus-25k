@@ -1,0 +1,58 @@
+{
+  "fe209c9a026ec8a00dfc585b": {
+    "path": "FormalConjectures/ErdosProblems/961.lean",
+    "line": 42,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/961.lean#L42",
+    "name": "erdos_961.sylvester_schur",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fe209c9a026ec8a00dfc585b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/961.lean",
+    "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0654/fe209c9a026ec8a00dfc585b.json"
+  },
+  "120aeaba0dbe5d791e13714c": {
+    "path": "FormalConjectures/ErdosProblems/961.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/961.lean#L59",
+    "name": "erdos_961.variants.well_defined",
+    "category": "solved",
+    "proof_links": [],
+    "id": "120aeaba0dbe5d791e13714c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/961.lean",
+    "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0654/120aeaba0dbe5d791e13714c.json"
+  },
+  "e54380de8bf91c7e5c82da85": {
+    "path": "FormalConjectures/ErdosProblems/961.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/961.lean#L85",
+    "name": "erdos_961.variants.erdos_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e54380de8bf91c7e5c82da85",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/961.lean",
+    "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0654/e54380de8bf91c7e5c82da85.json"
+  },
+  "e61597f61d52bdca655f802e": {
+    "path": "FormalConjectures/ErdosProblems/961.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/961.lean#L94",
+    "name": "erdos_961.variants.jutila_ramachandra_shorey_upper_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e61597f61d52bdca655f802e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/961.lean",
+    "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0654/e61597f61d52bdca655f802e.json"
+  }
+}

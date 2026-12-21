@@ -1,0 +1,8 @@
+Source: Mathlib/NumberTheory/Pell.lean:530 (local_name y_le_y)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem y_le_y {a₁ : Solution₁ d} (h : IsFundamental a₁) {a : Solution₁ d} (hax : 1 < a.x)
+    (hay : 0 < a.y) : a₁.y ≤ a.y
+Mutation: drop ['h', 'IsFundamental a₁'].
+IsFundamental is a Prop with fields 1 < a.x, 0 < a.y and minimality of a.x; y_le_y uses all of them through x_le_x and d_pos.
+Decision: UNSOLVED.

@@ -1,0 +1,48 @@
+{
+  "60361d96d28921217a96e7f8": {
+    "path": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/VizingConjecture.lean#L64",
+    "name": "vizing_conjecture.variants.clark_suen",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005"
+    ],
+    "id": "60361d96d28921217a96e7f8",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "source_sha256": "4798de08daf5e3dd92e4848e4045bac285c54804a1237ec82c36b31a07a51b0b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0028/60361d96d28921217a96e7f8.json"
+  },
+  "4d02cdd1c0cf5783c65e2519": {
+    "path": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/VizingConjecture.lean#L81",
+    "name": "vizing_conjecture.variants.suen_tarr",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005"
+    ],
+    "id": "4d02cdd1c0cf5783c65e2519",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "source_sha256": "4798de08daf5e3dd92e4848e4045bac285c54804a1237ec82c36b31a07a51b0b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0028/4d02cdd1c0cf5783c65e2519.json"
+  },
+  "e5f554beabdc285a3b01bc5f": {
+    "path": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/VizingConjecture.lean#L98",
+    "name": "vizing_conjecture.variants.dominationNumber_eq_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e5f554beabdc285a3b01bc5f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/VizingConjecture.lean",
+    "source_sha256": "4798de08daf5e3dd92e4848e4045bac285c54804a1237ec82c36b31a07a51b0b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0028/e5f554beabdc285a3b01bc5f.json"
+  }
+}

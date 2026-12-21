@@ -1,0 +1,34 @@
+ID: 6ab7a85c5c72101e5363e9d0-0
+Source: Mathlib/MeasureTheory/Function/UniformIntegrable.lean:155 (manifest line 152)
+Declaration: MeasureTheory.UnifIntegrable.ae_mono
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+protected theorem ae_mono (hg : UnifIntegrable g p μ) (hf_meas : ∀ i, AEStronglyMeasurable (f i) μ)
+    (hfg : ∀ i, (‖f i ·‖ₑ) ≤ᵐ[μ] (‖g i ·‖ₑ)) : UnifIntegrable f p μ
+
+Dropped premise: hg : UnifIntegrable g p μ
+
+Locators consulted:
+- Mathlib/MeasureTheory/Function/UniformIntegrable.lean:87: def UnifIntegrable f p μ :=
+  Tendsto (fun ε => ⨆ i s (_ : μ s ≤ ε), eLpNorm (f i) p (μ.restrict s)) (𝓝 0) (𝓝 0)
+- Mathlib/MeasureTheory/Function/UniformIntegrable.lean:96: unifIntegrable_iff :
+  ∀ ε > 0, ∃ δ > 0, ∀ i s, μ s ≤ δ → eLpNorm (f i) p (μ.restrict s) ≤ ε
+- eLpNorm_one_eq_lintegral_eNorm, lintegral_const, Real.volume_Ioo
+
+Counterexample (mathematical):
+α = ULift ℝ with μ the pushforward of Lebesgue measure along ULift.up,
+β = ULift ℝ, ι = ULift ℕ, p = 1, and f i = g i = the constant function i.
+- f and g are equal, so the a.e. norm bound holds and each f i is a.e. strongly
+  measurable.
+- The family is not uniformly integrable: for the singleton-at-1 test from
+  unifIntegrable_iff, if δ > 0 is given, choose a set s with μ s ≤ δ and
+  eLpNorm (f i) 1 (μ.restrict s) = i * μ s > 1 for large i. For instance
+  s = down ⁻¹' Ioo 0 δ.toReal has μ s = ofReal δ.toReal ≤ δ, and any i with
+  i * δ.toReal > 1 contradicts the required bound ≤ 1.
+- The same argument refutes uniform integrability of g, since g = f.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

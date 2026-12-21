@@ -1,0 +1,18 @@
+{
+  "813446c51c8983fb5ba069e5": {
+    "path": "FormalConjectures/ErdosProblems/1113.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1113.lean#L67",
+    "name": "erdos_1113.variants.infinitely_many_sierpinski",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/HowieHwong/lean-erdos-proofs/blob/b8b641ba2d00dc4d1fe205a078a4159372672459/Erdos/P1113.lean#L22"
+    ],
+    "id": "813446c51c8983fb5ba069e5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1113.lean",
+    "source_sha256": "7c0611d1528f96b99232ff3ef8b1caa074adafc42b204a1bc2ed91c3922ee5d6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1445/813446c51c8983fb5ba069e5.json"
+  }
+}

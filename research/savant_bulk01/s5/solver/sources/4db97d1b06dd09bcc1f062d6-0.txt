@@ -1,0 +1,10 @@
+ID: 4db97d1b06dd09bcc1f062d6-0
+Source: Mathlib/Tactic/Ring/Common.lean (Mathlib.Tactic.Ring.lt_congr)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h1 : a = b.
+Verdict: BROKEN.
+Witness: α = ULift.{u_1} ℕ, a = ⟨5⟩, b = ⟨0⟩, c = ⟨1⟩, d = ⟨1⟩.
+b < c and d = c hold; ¬ a < d (5 < 1 false); ¬ a = b (5 ≠ 0).
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

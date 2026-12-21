@@ -1,0 +1,10 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Tactic/FieldSimp/Lemmas.lean
+Checked declarations/lines:
+- subst_sub, Lemmas.lean line 125 (mutated source)
+- subst_add, Lemmas.lean line 118 (sibling with + instead of -, same hypothesis pattern)
+Notes: verified in the pinned snapshot that subst_sub has binders {M : Type*} [Ring M]
+{M} {x₁ x₂ X₁ X₂ Y y a : M} (h₁ : x₁ = a * X₁) (h₂ : x₂ = a * X₂)
+(H_atom : X₁ - X₂ = Y) (hy : a * Y = y). The target drops h₂. Counterexample in ℤ:
+a = x₁ = X₁ = X₂ = Y = y = 0, x₂ = 5. Retained premises hold by rfl, the conclusion
+(0 - 5 = 0) fails, and h₂ fails since 5 ≠ 0 * 0.

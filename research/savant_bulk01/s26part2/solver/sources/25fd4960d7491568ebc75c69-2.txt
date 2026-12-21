@@ -1,0 +1,19 @@
+ID: 25fd4960d7491568ebc75c69-2
+Source: Mathlib/Order/SaddlePoint.lean:105 (lemma isSaddlePointOn_value)
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Signature:
+lemma isSaddlePointOn_value [CompleteLinearOrder β]
+    {a : E} (ha : a ∈ X) {b : F} (hb : b ∈ Y)
+    (h : IsSaddlePointOn X Y f a b) :
+    ⨅ x ∈ X, ⨆ y ∈ Y, f x y = f a b ∧
+      ⨆ y ∈ Y, ⨅ x ∈ X, f x y = f a b
+Definitions inspected (same file):
+- IsSaddlePointOn, line 56
+- isSaddlePointOn_iff, line 74
+- isSaddlePointOn_iff', line 91
+Deleted premise: h : IsSaddlePointOn X Y f a b
+Counterexample: E = Unit, F = Bool, β = WithTop PUnit (two-element complete linear order),
+  X = Y = univ, f _ y = if y then ⊤ else ⊥, a = (), b = false.
+  Then ⨅ x, ⨆ y, f x y = ⊤ while f a b = ⊥, and (a,b) is not a saddle point.
+Disposition: BROKEN. Claim and joint witness are in solver/25fd4960d7491568ebc75c69-2.json.

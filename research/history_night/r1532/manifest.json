@@ -1,0 +1,16 @@
+{
+  "419583ccd1aa91b708a8acf3": {
+    "path": "FormalConjectures/LittProblems/1.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/LittProblems/1.lean#L106",
+    "name": "lam_litt.variants.eisenstein",
+    "category": "solved",
+    "proof_links": [],
+    "id": "419583ccd1aa91b708a8acf3",
+    "split": "research_only",
+    "family": "FormalConjectures/LittProblems/1.lean",
+    "source_sha256": "aff759d59deae98222a95d0611d0d59df7e0b356b29c19c15c3ee89ef2b80b81",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1532/419583ccd1aa91b708a8acf3.json"
+  }
+}

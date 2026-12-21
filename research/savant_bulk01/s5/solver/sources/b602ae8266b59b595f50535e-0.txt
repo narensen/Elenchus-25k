@@ -1,0 +1,11 @@
+ID: b602ae8266b59b595f50535e-0
+Source: Mathlib/Order/SymmDiff.lean:138 (symmDiff_le)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop ha : a ≤ b ⊔ c.
+Inspected: symmDiff_le_iff at line 142: a ∆ b ≤ c ↔ a ≤ b ⊔ c ∧ b ≤ a ⊔ c.
+Verdict: BROKEN.
+Witness: α = Set (ULift.{u_2} Unit), a = {⟨()⟩}, b = c = ∅.
+b ≤ a ⊔ c holds; a ∆ b = {⟨()⟩} ⊄ ∅; a ⊄ b ⊔ c.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

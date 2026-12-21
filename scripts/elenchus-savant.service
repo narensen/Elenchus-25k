@@ -1,0 +1,17 @@
+[Unit]
+Description=Elenchus Savant draft queue
+StartLimitIntervalSec=900
+StartLimitBurst=4
+
+[Service]
+WorkingDirectory=%h/.t3/projects/elenchus
+Environment=PATH=%h/.opencode/bin:%h/.elan/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 scripts/savant_night.py
+Restart=on-failure
+RestartSec=90
+KillMode=control-group
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

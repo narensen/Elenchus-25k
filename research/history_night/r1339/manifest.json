@@ -1,0 +1,18 @@
+{
+  "061d89be7721fb4b7c7296f3": {
+    "path": "FormalConjectures/Other/SchurTruncatedExponential.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SchurTruncatedExponential.lean#L57",
+    "name": "schur_truncatedExp_galoisGroup_equiv",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/83f95df1123bfdc7937bb7358bb65f658c30d554/Proofs/T_SchurTruncatedExponential_schur_truncatedExp_galoisGroup_equiv.lean#L2204"
+    ],
+    "id": "061d89be7721fb4b7c7296f3",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SchurTruncatedExponential.lean",
+    "source_sha256": "4b6ff02c61d3c3fffe3341b344cadb6247128c79f10ece9836083542b9f5776a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1339/061d89be7721fb4b7c7296f3.json"
+  }
+}

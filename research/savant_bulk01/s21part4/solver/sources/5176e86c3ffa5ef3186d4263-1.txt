@@ -1,0 +1,17 @@
+ID: 5176e86c3ffa5ef3186d4263-1
+Source: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean:177
+Declaration: MeasureTheory.lintegral_eNorm_le_of_forall_fin_meas_integral_eq
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hf : StronglyMeasurable f
+Retained: hm : m ≤ m0; hfi : IntegrableOn f s μ; hg : StronglyMeasurable[m] g; hgi : IntegrableOn g s μ; hgf; hs : MeasurableSet[m] s; hμs : μ s ≠ ∞
+
+Relevant declarations inspected:
+- Unique.lean:148 integral_norm_le_of_forall_fin_meas_integral_eq (uses hf only to show {0 ≤ f} and {f ≤ 0} measurable)
+- Unique.lean:180 lintegral_eNorm_le_of_forall_fin_meas_integral_eq (reduces to the integral-norm statement via ofReal_integral_norm_eq_lintegral_eNorm)
+- MeasureTheory/Integral/Bochner/Basic.lean integral_congr_ae
+- MeasureTheory/Integral/Lebesgue/Basic.lean lintegral_congr_ae
+- MeasureTheory/Measure/Restrict.lean Measure.restrict_restrict, Measure.restrict_restrict_of_subset
+- MeasureTheory/Integral/Basic.lean Integrable.aestronglyMeasurable, AEStronglyMeasurable.ae_eq_mk, AEStronglyMeasurable.stronglyMeasurable_mk
+
+Mathematical note: hfi gives AEStronglyMeasurable f μ.  On μ.restrict s we may replace f by its strongly measurable representative mk f without changing any integral over a subset of s.  The retained equality hypothesis only needs to be applied to m-measurable subsets of s, and hs makes t ∩ s m-measurable for every m-measurable t.  Thus the measure-restriction reduction proves the target without hf.

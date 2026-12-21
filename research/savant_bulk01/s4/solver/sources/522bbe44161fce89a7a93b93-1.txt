@@ -1,0 +1,13 @@
+id: 522bbe44161fce89a7a93b93-1
+source_id: 522bbe44161fce89a7a93b93
+declaration: Matrix.pow_row_eq_zero_of_le
+source: Mathlib/Data/Matrix/Mul.lean:1196
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h' : k ≤ l
+target: ∀ {n : Type u_3} {R : Type u_5} [inst : Semiring R] [inst_1 : Fintype n] [inst_2 : DecidableEq n] {M : Matrix n n R}
+  {k l : ℕ} {i : n}, (M ^ k).row i = 0 → (M ^ l).row i = 0
+verdict: BROKEN
+witness: n = ULift (Fin 2), R = ULift Nat at universes u_3, u_5, M = shift matrix [[0,1],[0,0]], k = 2, l = 1, i = up 0
+checks: (M^2).row 0 = 0 by finite computation; (M^1).row 0 evaluated at up 1 is 1 != 0; deleted 2 <= 1 fails
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

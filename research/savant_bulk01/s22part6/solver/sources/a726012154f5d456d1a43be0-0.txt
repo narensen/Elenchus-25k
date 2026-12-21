@@ -1,0 +1,7 @@
+source: Mathlib/Analysis/Meromorphic/Basic.lean:497 (declaration MeromorphicOn.congr_codiscreteWithin)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (pinned Mathlib; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: theorem congr_codiscreteWithin (hf : MeromorphicOn f U) (h₁ : f =ᶠ[codiscreteWithin U] g) (h₂ : IsOpen U) : MeromorphicOn g U
+drop: hf : MeromorphicOn f U
+witness: 𝕜 = E = ℝ, f = g = expNegInvGlue, U = univ. The equality is reflexive and univ is open, but expNegInvGlue is not meromorphic at 0: if z^n * expNegInvGlue z were analytic at 0, it would vanish on a ball around 0 by analytic continuation from the left half-line, contradicting its positivity for z > 0. The same function witnesses the failure of the dropped hypothesis.
+note: the Lean witness is stated at universe level 0 (𝕜 = E = ℝ); lifting the field and normed-space structures to ULift/Shrink for an arbitrary universe was not completed in the budget.

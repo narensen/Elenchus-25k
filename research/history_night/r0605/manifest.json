@@ -1,0 +1,30 @@
+{
+  "dacede77288bae016ecc9d8e": {
+    "path": "FormalConjectures/ErdosProblems/451.lean",
+    "line": 272,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/451.lean#L272",
+    "name": "erdos_451.lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "dacede77288bae016ecc9d8e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/451.lean",
+    "source_sha256": "51bf35196b4eee1f3afeadc134ca2c47dd4ce49069aa2a1147cf8451d5c8fe33",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0605/dacede77288bae016ecc9d8e.json"
+  },
+  "c722ac67e039f4b1625b6707": {
+    "path": "FormalConjectures/ErdosProblems/451.lean",
+    "line": 292,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/451.lean#L292",
+    "name": "erdos_451.variants.van_doorn_tang",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c722ac67e039f4b1625b6707",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/451.lean",
+    "source_sha256": "51bf35196b4eee1f3afeadc134ca2c47dd4ce49069aa2a1147cf8451d5c8fe33",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0605/c722ac67e039f4b1625b6707.json"
+  }
+}

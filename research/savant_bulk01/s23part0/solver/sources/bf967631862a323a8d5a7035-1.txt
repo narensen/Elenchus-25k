@@ -1,0 +1,15 @@
+id: bf967631862a323a8d5a7035-1
+source_id: bf967631862a323a8d5a7035
+declaration: DividedPowers.IsDPMorphism.map_dpow
+path: Mathlib/RingTheory/DividedPowers/DPMorphism.lean
+line: 85
+local_name: map_dpow
+signature: theorem map_dpow {f : A →+* B} (hf : IsDPMorphism hI hJ f) {n : ℕ} {a : A} (ha : a ∈ I) :
+    f (hI.dpow n a) = hJ.dpow n (f a)
+revision (source): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['ha', 'a ∈ I']
+target_fragment: {f : A →+* B} (hf : IsDPMorphism hI hJ f) {n : ℕ} {a : A} : f (hI.dpow n a) = hJ.dpow n (f a)
+
+Disposition: BROKEN. Counterexample: A = ULift (Z x Z), B = ULift Z, f = first projection, I = J = bottom with the canonical divided powers, a = (0,1) not in I, n = 0. Then f (hI.dpow 0 a) = f 0 = 0 while hJ.dpow 0 (f a) = hJ.dpow 0 0 = 1. The deleted hypothesis ha : a in I is essential.

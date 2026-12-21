@@ -1,0 +1,12 @@
+ID: 85a288960abba7ff238beef1-mp
+mutation: iff_direction, direction mp
+source: Mathlib/NumberTheory/ModularForms/BoundedAtCusp.lean:82-85
+local_name: OnePoint.isBoundedAt_iff
+signature: lemma isBoundedAt_iff (hg : g • ∞ = c) : IsBoundedAt c f k ↔ IsBoundedAtImInfty (f ∣[k] g)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Mathlib v4.37.1)
+source_path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/NumberTheory/ModularForms/BoundedAtCusp.lean
+definition_locator: same file, OnePoint.IsBoundedAt, lines 50-53:
+  def IsBoundedAt : Prop := ∀ g : GL (Fin 2) ℝ, g • ∞ = c → IsBoundedAtImInfty (f ∣[k] g)
+related_locator: UpperHalfPlane.IsBoundedAtImInfty (Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean)
+related_locator: SlashAction.map (Mathlib/NumberTheory/ModularForms/SlashActions.lean)
+notes: mp direction is definitional: apply the universal hypothesis to g and hg.

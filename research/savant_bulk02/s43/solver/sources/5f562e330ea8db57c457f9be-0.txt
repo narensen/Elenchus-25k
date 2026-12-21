@@ -1,0 +1,21 @@
+ID: 5f562e330ea8db57c457f9be-0
+Source: Mathlib/CategoryTheory/InducedCategory.lean:73 (InducedCategory.hom_ext)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators (installed Mathlib, ~/ElenchusPilot/.lake/packages/mathlib):
+- Mathlib/CategoryTheory/InducedCategory.lean:44-78
+  structure Hom (X Y : InducedCategory D F) where hom : F X ⟶ F Y
+  instance : Category.{v} (InducedCategory D F)
+  hom_ext {X Y} {f g : X ⟶ Y} (h : f.hom = g.hom) : f = g := Hom.ext h
+- Mathlib/CategoryTheory/Category/Basic.lean:395-418 (uliftCategory, not needed in the end)
+
+Findings:
+- InducedCategory D F is a type synonym of C; morphisms are the one-field structure Hom.
+- Without h : f.hom = g.hom the claim asserts every hom type is a subsingleton, which is false.
+- Counterexample in the submitted code: D = ULift Bool with Hom X Y := ULift Bool, composition = Boolean or,
+  identity = false; F : PUnit -> D constant; f = <true>, g = <false> are parallel and distinct
+  (their hom fields are ULift.up true and ULift.up false).
+- Joint records the same witness at universe 0: f != g and f.hom != g.hom.
+- Verified with replay_mathlib.py (ok=true, axioms propext) and prompt_replay.py (ok=true, raw target).

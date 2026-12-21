@@ -1,0 +1,19 @@
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Source: Mathlib/RingTheory/FractionalIdeal/Basic.lean:383
+Declaration: FractionalIdeal.zero_of_num_eq_bot
+Mutation: delete hS (0 ∉ S).
+Counterexample: R = ULift.{u} ℚ, S = ⊤ (contains 0), P = ULift.{v} (ℚ × ℚ) with
+algebraMap r = (r, r), I = ⊤. The chosen denominator d satisfies
+d • (0,1) = (0,d) integral, which forces d = 0; hence I.num = ⊥ while I ≠ 0.
+Lemmas used (installed revision):
+- Mathlib/RingTheory/FractionalIdeal/Basic.lean:126 den
+- Mathlib/RingTheory/FractionalIdeal/Basic.lean:131 num
+- Mathlib/RingTheory/FractionalIdeal/Basic.lean:134 den_mul_self_eq_num
+- Mathlib/RingTheory/FractionalIdeal/Basic.lean:326 mem_zero_iff
+- Mathlib/Algebra/Group/Submonoid/MulAction.lean:81 Submonoid.smul (instance)
+- Mathlib/Algebra/Group/Submonoid/MulAction.lean:110 Submonoid.mk_smul
+- Mathlib/Algebra/Module/Submodule/Pointwise.lean:211 pointwise_smul_def
+- Mathlib/Algebra/Module/Submodule/Pointwise.lean:236 mem_smul_pointwise_iff_exists
+- Mathlib/Algebra/Module/Submodule/Map.lean:115 Submodule.map_zero
+- Mathlib/Algebra/Module/ULift.lean:40 ULift.smul_def
+- Submodule.map_injective_of_injective, Submodule.map_bot

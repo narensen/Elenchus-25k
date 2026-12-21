@@ -1,0 +1,15 @@
+Source: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean:40 (Profinite.exists_isClopen_of_cofiltered)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- exists_isClopen_of_cofiltered statement and proof (CofilteredLimit.lean:40-...): openness of U used for open_eq_sUnion from the clopen basis, closedness for compactness and the finite subcover.
+- TopCat.isTopologicalBasis_cofiltered_limit (used at the start of the proof).
+- CategoryTheory.Limits.constCone and isLimitConstCone (CategoryTheory/Limits/Connected.lean:53 and 68).
+- finite_of_compact_of_discrete (Topology/Compactness/Compact.lean:920).
+- discreteTopology_iff_isOpen_singleton (Topology/Order.lean:375).
+Counterexample checked in Lean (flock /tmp/elen-lean-3, ~/ElenchusPilot):
+- P := Profinite.of (ℕ → Bool), infinite because n ↦ (m ↦ decide (m = n)) is injective.
+- J := Discrete PUnit with IsCofiltered and IsConnected instances; F := constant at P; C := constCone J P; hC := isLimitConstCone.
+- U is chosen non-clopen: otherwise all singletons open, DiscreteTopology P, contradicting finite_of_compact_of_discrete and Infinite P.
+- For every j, C.π.app j = 𝟙 P, so U = ⇑(hom) ⁻¹' V forces U = V, contradicting ¬ IsClopen U.
+- #print axioms: claim and joint depend only on propext, Classical.choice, Quot.sound.

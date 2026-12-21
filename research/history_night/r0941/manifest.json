@@ -1,0 +1,30 @@
+{
+  "f0bd397e638ca8fd7423a4f4": {
+    "path": "FormalConjectures/ErdosProblems/301.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/301.lean#L90",
+    "name": "erdos_301.variants.lower_half",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f0bd397e638ca8fd7423a4f4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/301.lean",
+    "source_sha256": "e8d34e6d0d7afb23bbb32405877588cea5672bbb4e5fbba2922e4f70a52019b0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0941/f0bd397e638ca8fd7423a4f4.json"
+  },
+  "4bdac05040b1418251613451": {
+    "path": "FormalConjectures/ErdosProblems/301.lean",
+    "line": 100,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/301.lean#L100",
+    "name": "erdos_301.variants.upper_twenty_five_twenty_eighths",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4bdac05040b1418251613451",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/301.lean",
+    "source_sha256": "e8d34e6d0d7afb23bbb32405877588cea5672bbb4e5fbba2922e4f70a52019b0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0941/4bdac05040b1418251613451.json"
+  }
+}

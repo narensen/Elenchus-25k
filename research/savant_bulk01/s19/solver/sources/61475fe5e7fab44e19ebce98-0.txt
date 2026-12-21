@@ -1,0 +1,7 @@
+source: Mathlib/Data/Ordmap/Ordset.lean:613 (Ordnode.size_erase_of_mem)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 87ded5b6cfd1a4cead4d143efb6ae22a3f1090874f21f17ca5d0048ea56b58ab split: sft
+drop: ['h', "Valid' a₁ t a₂"]
+verdict: BROKEN
+counterexample: α = ULift ℕ, t = node 3 (node 1 nil 1 nil) 2 nil, x = 1; 1 ∈ t but erase 1 t = node 1 nil 2 nil has size 1 != 3 - 1 = 2.
+key Mathlib facts: Ordnode.erase, Ordnode.size, Ordnode.node.

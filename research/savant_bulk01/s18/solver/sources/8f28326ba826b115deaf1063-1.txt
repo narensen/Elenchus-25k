@@ -1,0 +1,7 @@
+ID: 8f28326ba826b115deaf1063-1
+Source: Mathlib/MeasureTheory/Measure/... declaration measure_mono_both (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise: h2 : s ⊆ t
+Retained premise: h1 : μ ≤ ν
+Counterexample: alpha = ULift R, mu = nu = dirac 0, s = univ, t = empty. mu <= nu; mu univ = 1 <= nu empty = 0 fails; s not subset t.
+Standalone universe note: witness at ULift R for the rigid universe of alpha.

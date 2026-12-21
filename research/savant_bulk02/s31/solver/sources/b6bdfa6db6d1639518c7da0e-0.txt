@@ -1,0 +1,12 @@
+ID: b6bdfa6db6d1639518c7da0e-0
+Source: Mathlib/Logic/Equiv/Set.lean (manifest line 207; declaration at line 210)
+Declaration: Equiv.image_antitone
+Signature: lemma image_antitone (hs : Antitone e) : Antitone (e.image s)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (verified in ~/ElenchusPilot/lake-manifest.json)
+Mutation: premise deletion of hs : Antitone e
+Locators inspected in installed source:
+- Mathlib/Logic/Equiv/Set.lean:193 def image (e : α ≃ β) (s : Set α) : s ≃ e '' s
+- Mathlib/Logic/Equiv/Set.lean:207 image_monotone (hs : Monotone e) : Monotone (e.image s)
+- Mathlib/Logic/Equiv/Set.lean:210 the source theorem (proof: hs.comp_monotone (Subtype.val_monotone _))
+- Mathlib/Order/ULift.lean: ULift Preorder instances (via ULift.instPreorder)
+Witness check: α = ULift.{u_3} N, β = ULift.{u_4} N, e the canonical order-isomorphism going up then down, s = Set.univ. The image equiv is order-isomorphic to the identity on N, which is not antitone, and e itself is not antitone. So both the conclusion and the deleted premise fail.

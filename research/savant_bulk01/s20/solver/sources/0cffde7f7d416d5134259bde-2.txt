@@ -1,0 +1,3 @@
+source: Mathlib/CategoryTheory/Triangulated/Opposite/Pretriangulated.lean:134 CategoryTheory.Pretriangulated.Opposite.complete_distinguished_triangle_morphism
+dropped: comm; T₁.mor₁ ≫ b = a ≫ T₂.mor₁
+disposition: UNSOLVED. Triangulated-category completion without the commutativity hypothesis; no short counterexample or proof was constructed within budget.

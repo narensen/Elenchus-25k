@@ -1,0 +1,18 @@
+{
+  "43d15fa6cf77e5daa710ee7a": {
+    "path": "FormalConjectures/Wikipedia/BeckFialaConjecture.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L70",
+    "name": "beck_fiala_theorem",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Lemmy00/beck-fiala-lean/blob/19334973121b07e428c51e15b914e9ca4921fbb9/BeckFialaProof/BeckFiala.lean#L35"
+    ],
+    "id": "43d15fa6cf77e5daa710ee7a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BeckFialaConjecture.lean",
+    "source_sha256": "64644d13318524df6e69f03b886e91c0f170773f81f571164d6ecec7883da217",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0339/43d15fa6cf77e5daa710ee7a.json"
+  }
+}

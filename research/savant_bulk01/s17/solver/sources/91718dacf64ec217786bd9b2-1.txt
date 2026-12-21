@@ -1,0 +1,21 @@
+ID: 91718dacf64ec217786bd9b2-1
+Source: Mathlib/RingTheory/Polynomial/SeparableDegree.lean:110
+Local name: contraction_degree_eq_or_insep
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hg : g.Separable
+Retained hypotheses: hq : NeZero q, CharP F q, h_expand, hg' : g'.Separable
+
+Definitions inspected: Polynomial.expand F p f = f.comp (X^p); expand_X : expand F p X = X^p;
+expand_one : expand F 1 f = f; Separable f := IsCoprime f (derivative f), equivalently
+separable_def' : f.Separable ↔ ∃ a b, a * f + b * derivative f = 1.
+
+Verdict: BROKEN
+Witness: F = ZMod 2, q = 2, g = X^2, g' = X, m = 0, m' = 1.
+  - expand (2^0) (X^2) = X^2 = expand (2^1) X.
+  - X is separable.
+  - natDegree (X^2) = 2 ≠ 1 = natDegree X.
+  - X^2 is not separable in characteristic 2: its derivative is 0, so a*X^2 = 1 would give
+    0 = 1 by evaluating at 0.
+Lean check: /tmp/opencode/s17/r31.lean compiled with core Lean 4.37.1 + Mathlib.

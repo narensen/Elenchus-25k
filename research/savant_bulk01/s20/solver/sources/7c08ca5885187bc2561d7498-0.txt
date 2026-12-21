@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/ComputeAsymptotics/Multiseries/Trimming.lean:109 Tactic.ComputeAsymptotics.MultiseriesExpansion.Multiseries.Trimmed.cons
+dropped: h_coef; coef.Trimmed
+disposition: UNSOLVED. Counterexample needs a nonzero untrimmed MultiseriesExpansion; assembling the mutual Multiseries/MultiseriesExpansion internals and proving Trimmed/IsZero of the witness exceeded the per-item budget.

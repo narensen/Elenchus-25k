@@ -1,0 +1,3 @@
+source: Mathlib/CategoryTheory/Limits/Types/CardinalFiltered.lean:32 CategoryTheory.Limits.Types.FilteredColimit.jointly_surjective_of_isColimit_of_hasCardinalLT
+dropped: hι; HasCardinalLT ι κ
+disposition: UNSOLVED. Needs a concrete κ-cardinal-filtered category whose colimit has a family indexed by a set of cardinality at least κ; constructing one with the CategoryTheory.Limits API exceeded the per-item budget.

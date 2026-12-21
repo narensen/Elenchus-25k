@@ -1,0 +1,30 @@
+{
+  "50dfac06983421706f7d340c": {
+    "path": "FormalConjectures/Wikipedia/DiophantineTuple.lean",
+    "line": 140,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DiophantineTuple.lean#L140",
+    "name": "noIntegralDiophantineFiveTuple",
+    "category": "solved",
+    "proof_links": [],
+    "id": "50dfac06983421706f7d340c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DiophantineTuple.lean",
+    "source_sha256": "aff296f297920c2b7c171b768889e21639ecb57b2acd6514839253943637d6bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1184/50dfac06983421706f7d340c.json"
+  },
+  "54d31f042b7b8c744a2a8617": {
+    "path": "FormalConjectures/Wikipedia/DiophantineTuple.lean",
+    "line": 226,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DiophantineTuple.lean#L226",
+    "name": "hasUniqueExtension_of_1_3_8",
+    "category": "solved",
+    "proof_links": [],
+    "id": "54d31f042b7b8c744a2a8617",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DiophantineTuple.lean",
+    "source_sha256": "aff296f297920c2b7c171b768889e21639ecb57b2acd6514839253943637d6bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1184/54d31f042b7b8c744a2a8617.json"
+  }
+}

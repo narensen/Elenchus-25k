@@ -1,0 +1,18 @@
+Source: Mathlib/Analysis/Convex/Star.lean:443 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: starConvex_iff_ordConnected
+Signature: theorem starConvex_iff_ordConnected [Field 𝕜] [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜]
+    {x : 𝕜} {s : Set 𝕜} (hx : x ∈ s) : StarConvex 𝕜 x s ↔ s.OrdConnected
+
+Direction: mpr (s.OrdConnected -> StarConvex 𝕜 x s), with hx retained.
+
+Notes:
+- Read `StarConvex` (Mathlib/Analysis/Convex/Star.lean:71) and `Set.OrdConnected`
+  (field out' : forall {x}, x ∈ s -> forall {y}, y ∈ s -> Set.Icc x y ⊆ s) in the pinned
+  environment. The target uses Icc (not uIcc) because the order is linear.
+- The direction was proved independently by unpacking both definitions, splitting on
+  le_total x y, and proving a•x + b•y ∈ Icc x y or Icc y x from 0 ≤ a, 0 ≤ b, a + b = 1.
+  The source equivalence `starConvex_iff_ordConnected`, its alias `StarConvex.ordConnected`
+  and the helper `Set.OrdConnected.starConvex` were not invoked.
+- Universe polymorphism: source declaration has universe param u_1 for 𝕜; the claim names
+  it identically and keeps the same three typeclass binders in the same order.
+- #print axioms claim reports only propext, Classical.choice, Quot.sound.

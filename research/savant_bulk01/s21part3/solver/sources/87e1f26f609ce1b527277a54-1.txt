@@ -1,0 +1,14 @@
+id: 87e1f26f609ce1b527277a54-1
+source: Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean:602
+local_name: HomogeneousIdeal.mem_irrelevant_of_mem
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked:
+- original signature: (hi : 0 < i) (hx : x ∈ A i) : x ∈ irrelevant A
+- proof rewrites mem_irrelevant_iff and uses decompose_of_mem plus of_eq_of_ne
+- AddMonoidAlgebra.grade.gradedAlgebra (MonoidAlgebra/Grading.lean), GradedRing.proj_apply, DirectSum.decompose_one
+attempted witness: A = AddMonoidAlgebra Z (ULift Nat) with the degree grading
+- the natural submodule family forces the universe of sigma to equal the universe of A, while the target has independent universes for sigma and A
+- no compact counterexample covering all three independent universe parameters was completed inside the item budget
+verdict: UNSOLVED

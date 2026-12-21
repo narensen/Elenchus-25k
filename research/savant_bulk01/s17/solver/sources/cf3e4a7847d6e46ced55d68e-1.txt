@@ -1,0 +1,10 @@
+ID: cf3e4a7847d6e46ced55d68e-1
+Source: Mathlib/Data/Num/ZNum.lean:514
+Local name: divMod_to_nat_aux
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₂ : (r : ℕ) < 2 * d
+Retained hypothesis: h₁ : (r : ℕ) + d * ((q : ℕ) + q) = n
+Analysis: h₂ bounds the remainder fed into divModAux. Without it the normalization invariant
+(remainder < d) can be lost. Verifying divModAux's exact behaviour on r ≥ 2d required unfolding
+binary Num arithmetic and exceeded the item budget. Verdict: UNSOLVED.

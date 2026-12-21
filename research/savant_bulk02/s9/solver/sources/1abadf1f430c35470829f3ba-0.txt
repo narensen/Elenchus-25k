@@ -1,0 +1,12 @@
+ID: 1abadf1f430c35470829f3ba-0
+Source: Mathlib/Tactic/Simproc/FinsetInterval.lean:45
+Declaration: _private.Mathlib.Tactic.Simp.Nat.Iio_succ_eq_of_Icc_zero_eq
+Signature: private lemma Iio_succ_eq_of_Icc_zero_eq (hs : Icc 0 n = s) : Iio (n + 1) = s
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Mutation: deletion of hypothesis `hs : Icc 0 n = s`
+Locators consulted:
+- Mathlib/Tactic/Simproc/FinsetInterval.lean:45 (source), and the neighbouring
+  Iic_eq_of_Icc_zero_eq and Iio_zero for the same interval family
+- Mathlib/Order/Interval/Finset/Nat.lean (Iio_eq_Ico, Ico_add_one_right_eq_Icc)
+Notes: Counterexample n = 0, s = ∅: Iio 1 = {0} while Icc 0 0 = {0}. The
+source proof rewrites Iio (n+1) to Ico 0 (n+1), then to Icc 0 n, then uses hs.

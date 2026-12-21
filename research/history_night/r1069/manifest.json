@@ -1,0 +1,30 @@
+{
+  "2993e6fa8aa4b6c5988e1cd4": {
+    "path": "FormalConjectures/HilbertProblems/17.lean",
+    "line": 42,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/HilbertProblems/17.lean#L42",
+    "name": "hilbert_17th_problem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "2993e6fa8aa4b6c5988e1cd4",
+    "split": "research_only",
+    "family": "FormalConjectures/HilbertProblems/17.lean",
+    "source_sha256": "d51938cb71ace0c9147d74b0b8252a2437685e4bbb3ec58dc7bcb114e5f96be5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1069/2993e6fa8aa4b6c5988e1cd4.json"
+  },
+  "f12642ba2cf85969c24cd643": {
+    "path": "FormalConjectures/HilbertProblems/17.lean",
+    "line": 114,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/HilbertProblems/17.lean#L114",
+    "name": "hilbert_17th_problem_poly",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f12642ba2cf85969c24cd643",
+    "split": "research_only",
+    "family": "FormalConjectures/HilbertProblems/17.lean",
+    "source_sha256": "d51938cb71ace0c9147d74b0b8252a2437685e4bbb3ec58dc7bcb114e5f96be5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1069/f12642ba2cf85969c24cd643.json"
+  }
+}

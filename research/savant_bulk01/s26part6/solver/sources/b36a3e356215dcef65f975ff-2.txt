@@ -1,0 +1,10 @@
+ID: b36a3e356215dcef65f975ff-2
+Source: Mathlib/Analysis/MeanInequalitiesPow.lean:430, theorem ENNReal.rpow_add_le_mul_rpow_add_rpow' (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0, installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+Locators inspected:
+- Mathlib/Analysis/MeanInequalitiesPow.lean:402-425: definition of ENNReal.LpAddConst p = if p ∈ Ioo 0 1 then 2^(1/p.toReal - 1) else 1, and LpAddConst_of_one_le, LpAddConst_zero, LpAddConst_lt_top, LpAddConst_ne_zero.
+- Mathlib/Analysis/MeanInequalitiesPow.lean:428-446: the source theorem, proved by cases 1 < p (using rpow_add_le_mul_rpow_add_rpow) and p ≤ 1 (using rpow_add_le_add_rpow with LpAddConst = 1).
+- Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean: namespace ENNReal, rpow definition (x^y for 0 < x < ∞ is the real power, 0^y = 0 for y > 0, 1 for y = 0, ∞ for y < 0; ∞^y = 1/0^y).
+- same file: rpow_zero, zero_rpow_of_pos, zero_rpow_of_neg, rpow_neg (x^(-y) = (x^y)⁻¹), rpow_le_rpow (a ≤ b, 0 ≤ z → a^z ≤ b^z), inv_le_inv.
+
+Reasoning locators: for p < 0, ENNReal.ofReal_eq_zero gives ofReal p = 0 (Mathlib/Data/ENNReal/Basic or the rpow file), inv_zero gives 0⁻¹ = ⊤, and LpAddConst_of_one_le le_top gives LpAddConst ⊤ = 1. The remaining inequality follows from rpow_le_rpow with exponent -p > 0 and inv_le_inv.

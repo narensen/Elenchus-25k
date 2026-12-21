@@ -1,0 +1,76 @@
+{
+  "b79614e32dfbbbe6c7354c63": {
+    "path": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "line": 111,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L111",
+    "name": "pfister_problem.variants.upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/a25a41b3e51f6987edeafcc1602e80e6d30e6f05/Proofs/T_PfisterPythagorasNumber_pfister_problem_variants_upper_bound.lean#L1006"
+    ],
+    "id": "b79614e32dfbbbe6c7354c63",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "source_sha256": "91b3a69680689843878e584c690e78de3d65dac85075e4d7e56ed2b3b6c387e7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1427/b79614e32dfbbbe6c7354c63.json"
+  },
+  "eb8cb53e7c9f93af3d0f1b6e": {
+    "path": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L121",
+    "name": "pfister_problem.variants.cassels",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/a25a41b3e51f6987edeafcc1602e80e6d30e6f05/Proofs/T_PfisterPythagorasNumber_pfister_problem_variants_cassels.lean#L434"
+    ],
+    "id": "eb8cb53e7c9f93af3d0f1b6e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "source_sha256": "91b3a69680689843878e584c690e78de3d65dac85075e4d7e56ed2b3b6c387e7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1427/eb8cb53e7c9f93af3d0f1b6e.json"
+  },
+  "76a0b909940165d7df282e8f": {
+    "path": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "line": 133,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L133",
+    "name": "pfister_problem.variants.add_one_le",
+    "category": "solved",
+    "proof_links": [],
+    "id": "76a0b909940165d7df282e8f",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "source_sha256": "91b3a69680689843878e584c690e78de3d65dac85075e4d7e56ed2b3b6c387e7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1427/76a0b909940165d7df282e8f.json"
+  },
+  "fcf71105f47b9a48c28a3b07": {
+    "path": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L148",
+    "name": "pfister_problem.variants.lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fcf71105f47b9a48c28a3b07",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "source_sha256": "91b3a69680689843878e584c690e78de3d65dac85075e4d7e56ed2b3b6c387e7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1427/fcf71105f47b9a48c28a3b07.json"
+  },
+  "90ec1a43dcb0d7ee0e29c18a": {
+    "path": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "line": 178,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L178",
+    "name": "pfister_problem.variants.two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "90ec1a43dcb0d7ee0e29c18a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/PfisterPythagorasNumber.lean",
+    "source_sha256": "91b3a69680689843878e584c690e78de3d65dac85075e4d7e56ed2b3b6c387e7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1427/90ec1a43dcb0d7ee0e29c18a.json"
+  }
+}

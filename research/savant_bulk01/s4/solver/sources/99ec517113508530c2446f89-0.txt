@@ -1,0 +1,9 @@
+id: 99ec517113508530c2446f89-0
+source_id: 99ec517113508530c2446f89
+declaration: hasSum_nat_hurwitzZetaOdd_of_mem_Icc
+source: Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean:505
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ha : a ∈ Icc 0 1
+verdict: UNSOLVED
+reason: Dropping a in Icc 0 1 leaves the Hurwitz zeta odd series identity for arbitrary real a. Deciding its truth for e.g. a = 2 requires the full analytic continuation and periodicity theory of hurwitzZetaOdd, and a formal refutation would need a concrete s with 1 < re s where the HasSum statement fails; this is deep zeta analysis not completed within the item budget.

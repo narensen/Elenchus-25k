@@ -1,0 +1,50 @@
+{
+  "7d35552fa5d5e4bdf2998a42": {
+    "path": "FormalConjectures/ErdosProblems/307.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/307.lean#L74",
+    "name": "erdos_307.variants.coprime_one_notMem",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000045"
+    ],
+    "id": "7d35552fa5d5e4bdf2998a42",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/307.lean",
+    "source_sha256": "226b9308d37e2c12bcdf89e306aeb0ede3a3ef3b201d70afdb9bc9d419a0fabf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0013/7d35552fa5d5e4bdf2998a42.json"
+  },
+  "bddd2c752c395c4d0611de97": {
+    "path": "FormalConjectures/ErdosProblems/307.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/307.lean#L91",
+    "name": "erdos_307.barrier",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/ElVec1o/erdos307/blob/76d242b024102f32d8411c714be4ad140a8b7c4b/lean/Erdos307/Closed.lean#L121"
+    ],
+    "id": "bddd2c752c395c4d0611de97",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/307.lean",
+    "source_sha256": "226b9308d37e2c12bcdf89e306aeb0ede3a3ef3b201d70afdb9bc9d419a0fabf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0013/bddd2c752c395c4d0611de97.json"
+  },
+  "d4627dfdc8c2cc745808300c": {
+    "path": "FormalConjectures/ErdosProblems/307.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/307.lean#L108",
+    "name": "erdos_307.barrier_sixty",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/ElVec1o/erdos307/blob/080164a8db2eeb20f65c362894ec93f12448609a/lean/Erdos307/Sixty.lean#L367"
+    ],
+    "id": "d4627dfdc8c2cc745808300c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/307.lean",
+    "source_sha256": "226b9308d37e2c12bcdf89e306aeb0ede3a3ef3b201d70afdb9bc9d419a0fabf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0013/d4627dfdc8c2cc745808300c.json"
+  }
+}

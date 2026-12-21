@@ -1,0 +1,11 @@
+ID: 799648d538e195175bd7fd60-3
+Declaration: strictAntiOn_of_hasDerivWithinAt_neg
+Source: Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:460 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hf'₀ : ∀ x ∈ interior D, f' x < 0
+Verdict: BROKEN
+Witness: D = univ, f = id, f' = 1.
+  - Convex univ, continuous id, derivative 1 at every interior point.
+  - StrictAntiOn id univ fails at 0 < 1.
+  - Deleted premise fails: 1 < 0 is false.
+No universe binders.
+Local check: compiled under flock /tmp/elen-lean-0.

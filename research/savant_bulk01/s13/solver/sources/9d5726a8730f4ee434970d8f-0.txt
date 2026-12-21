@@ -1,0 +1,26 @@
+ID: 9d5726a8730f4ee434970d8f-0
+Source: Mathlib/Data/Finset/Sups.lean:442 (manifest line 439)
+Declaration: Finset.disjSups_subset
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem disjSups_subset (hs : s₁ ⊆ s₂) (ht : t₁ ⊆ t₂) : s₁ ○ t₁ ⊆ s₂ ○ t₂
+
+Dropped premise: hs : s₁ ⊆ s₂
+
+Locators consulted:
+- Mathlib/Data/Finset/Sups.lean:420: def disjSups := {ab ∈ s ×ˢ t | Disjoint ab.1 ab.2}.image (ab => ab.1 ⊔ ab.2)
+- Mathlib/Data/Finset/Sups.lean:428: mem_disjSups
+- Mathlib/Data/Finset/Sups.lean:442: the theorem (image_subset_image (filter_subset_filter _ (product_subset_product hs ht)))
+
+Counterexample:
+α = ULift (Finset PUnit), a = up {unit}, s₁ = {a}, s₂ = ∅, t₁ = t₂ = {⊥}.
+- t₁ ⊆ t₂ holds.
+- a ∈ s₁ ○ t₁ since a ⊔ ⊥ = a and a is disjoint from ⊥.
+- s₂ ○ t₂ = ∅, so the inclusion fails.
+- s₁ ⊆ s₂ also fails.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

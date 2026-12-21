@@ -1,0 +1,84 @@
+{
+  "0c347969da1d45e1cbf2932a": {
+    "path": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ApproximatelyStableMatching.lean#L50",
+    "name": "stability_threshold_tight",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000033&version=1",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000064&version=1",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000018&version=2"
+    ],
+    "id": "0c347969da1d45e1cbf2932a",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "source_sha256": "a86069fb73c78300422ae0e19fc57fc72257805558bb59d2fd30ca121e66a85a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0460/0c347969da1d45e1cbf2932a.json"
+  },
+  "25df4f9c25676720bc45c1bc": {
+    "path": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ApproximatelyStableMatching.lean#L65",
+    "name": "stability_threshold_exact_ge_13",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000033&version=1"
+    ],
+    "id": "25df4f9c25676720bc45c1bc",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "source_sha256": "a86069fb73c78300422ae0e19fc57fc72257805558bb59d2fd30ca121e66a85a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0460/25df4f9c25676720bc45c1bc.json"
+  },
+  "dbd8bfa8cc0d6624cf95be24": {
+    "path": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ApproximatelyStableMatching.lean#L76",
+    "name": "stability_threshold_odd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000018&version=2"
+    ],
+    "id": "dbd8bfa8cc0d6624cf95be24",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "source_sha256": "a86069fb73c78300422ae0e19fc57fc72257805558bb59d2fd30ca121e66a85a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0460/dbd8bfa8cc0d6624cf95be24.json"
+  },
+  "3147f9dc665bfb0e83fb7b67": {
+    "path": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ApproximatelyStableMatching.lean#L88",
+    "name": "stability_threshold_exact_le_ten",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000018&version=2"
+    ],
+    "id": "3147f9dc665bfb0e83fb7b67",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "source_sha256": "a86069fb73c78300422ae0e19fc57fc72257805558bb59d2fd30ca121e66a85a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0460/3147f9dc665bfb0e83fb7b67.json"
+  },
+  "c4c2868a7a727b37be958edc": {
+    "path": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ApproximatelyStableMatching.lean#L110",
+    "name": "stability_threshold_sandwich_of_seven_le",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000018&version=2"
+    ],
+    "id": "c4c2868a7a727b37be958edc",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ApproximatelyStableMatching.lean",
+    "source_sha256": "a86069fb73c78300422ae0e19fc57fc72257805558bb59d2fd30ca121e66a85a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0460/c4c2868a7a727b37be958edc.json"
+  }
+}

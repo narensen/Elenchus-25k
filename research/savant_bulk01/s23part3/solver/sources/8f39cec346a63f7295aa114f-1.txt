@@ -1,0 +1,14 @@
+ID: 8f39cec346a63f7295aa114f-1
+source: Mathlib/Algebra/Homology/Embedding/AreComplementary.lean:222 (snd_inj)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+dropped: ["h'", "ac.Boundary i₁ i₂'"]
+
+Inspected definitions (installed revision):
+- Mathlib/Algebra/Homology/Embedding/AreComplementary.lean:41 structure AreComplementary
+  (fields disjoint, union), :208 def Boundary (c.Rel (e₁.f i₁) (e₂.f i₂)), :222 snd_inj, :218 fst_inj
+- Mathlib/Algebra/Homology/ComplexShape.lean:66 structure ComplexShape (Rel, next_eq, prev_eq)
+- Mathlib/Algebra/Homology/Embedding/Basic.lean: structure Embedding (injective_f, rel)
+Reason: Boundary i₁ i₂ fixes i₂ through next_eq and injectivity of e₂; i₂' is unconstrained without h'.
+Counterexample verified polymorphically with ULift shapes: c on ULift (Fin 3), Rel x y := x.down = 0 ∧ y.down = 1,
+discrete c₁/c₂, e₁ → 0, e₂ → 1 (false) / 2 (true).

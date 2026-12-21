@@ -1,0 +1,12 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/RingTheory/Spectrum/Prime/Topology.lean
+Source line: 182, declaration PrimeSpectrum.vanishingIdeal_strict_anti_mono_iff
+Signature:
+theorem vanishingIdeal_strict_anti_mono_iff {s t : Set (PrimeSpectrum R)} (hs : IsClosed s)
+    (ht : IsClosed t) : s ⊂ t ↔ vanishingIdeal t < vanishingIdeal s
+Direction: mp (left-to-right). Manifest target is the forward implication with hs, ht.
+Relevant support: vanishingIdeal_anti_mono_iff at line 176 (non-strict closed-set
+equivalence). Proof provenance: Set.ssubset_def, lt_iff_le_not_ge, and two explicit
+applications of vanishingIdeal_anti_mono_iff. Does not reference the strict
+equivalence, its symmetry/converse, or aliases.

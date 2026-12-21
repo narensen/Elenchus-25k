@@ -1,0 +1,11 @@
+Source locators for 3c65e4d149d9a9be8043b034-0
+- Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+- Original inventory revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- File: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean, around line 64
+- Declaration: Module.End.aeval_apply_of_mem_apply_eq_smul (local name aeval_apply_of_mem_apply_eq_smul)
+  lemma aeval_apply_of_mem_apply_eq_smul (hx : f x = μ • x) : aeval f p x = p.eval μ • x
+  proof reduces to aeval_apply_of_hasEigenvector via mem_eigenspace_iff
+- Related: Module.End.aeval_apply_of_hasEigenvector; Polynomial.aeval_X; Polynomial.eval_X
+- Mutation: delete hx : f x = μ • x.
+- Counterexample: R = ULift.{v} ℚ, M = ULift.{w} ℚ, f = 0, μ = 1, x = 1, p = X.
+  LHS = ((aeval 0) X) 1 = 0, RHS = eval 1 X • 1 = 1; also f x = 0 ≠ 1 = μ • x.

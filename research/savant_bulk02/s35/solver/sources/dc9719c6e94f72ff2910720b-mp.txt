@@ -1,0 +1,13 @@
+ID: dc9719c6e94f72ff2910720b-mp
+Source: Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean:120
+  (lemma CochainComplex.quasiIsoAt_shift_iff)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: CochainComplex.quasiIsoAt_shift_iff
+Mutation: iff_direction mp (QuasiIsoAt (φ⟦n⟧') i → QuasiIsoAt φ j, given n + i = j)
+Supporting lemmas inspected: quasiIsoAt_iff_isIso_homologyMap,
+  CategoryTheory.NatIso.isIso_map_iff (Mathlib/CategoryTheory/NatIso.lean:211),
+  ShiftSequence.shiftIso (Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean:64).
+Proof does not reference the source lemma or its aliases; it uses the shift natural
+isomorphism and the mp half of NatIso.isIso_map_iff.
+Axioms of claim: propext, Classical.choice, Quot.sound only.

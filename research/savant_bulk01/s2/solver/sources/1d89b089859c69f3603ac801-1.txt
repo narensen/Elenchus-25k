@@ -1,0 +1,13 @@
+Source notes for 1d89b089859c69f3603ac801-1 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: Valuation.closure_image_coe_ofPred_map_mul_map_lt_map
+  Mathlib/Topology/Algebra/ValuativeRel/Completion.lean:361
+  signature: {r s : K} (hr : r ≠ 0) (hs : s ≠ 0) :
+    closure ((↑) '' {x : K | v x * v r < v s}) = {x : Completion K | v.extension x * v r < v s}
+  proof: divides by v r and applies closure_image_coe_ofPred_map_lt.
+
+Analysis: for s = 0, v s = 0, and v x * v r ≥ 0 for all x because valuation values are
+nonnegative in a LinearOrderedCommGroupWithZero. Hence both sides are empty, and the
+equality holds. The hypothesis s ≠ 0 is only a side condition for the division v s / v r.
+For s ≠ 0 the original theorem applies unchanged. Verdict: PROVEN.

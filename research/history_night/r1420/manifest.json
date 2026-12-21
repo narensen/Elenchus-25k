@@ -1,0 +1,44 @@
+{
+  "86f4d45b8b3a8f8b33a1186a": {
+    "path": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LocalUniformization.lean#L134",
+    "name": "local_uniformization_of_charZero",
+    "category": "solved",
+    "proof_links": [],
+    "id": "86f4d45b8b3a8f8b33a1186a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "source_sha256": "8c26253f4b235c296de1ca73715646908091726f7d1e90f4a0563bc672e62dd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1420/86f4d45b8b3a8f8b33a1186a.json"
+  },
+  "9407410274835c2c81cc0a0a": {
+    "path": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "line": 152,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LocalUniformization.lean#L152",
+    "name": "local_uniformization_of_trdeg_le_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9407410274835c2c81cc0a0a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "source_sha256": "8c26253f4b235c296de1ca73715646908091726f7d1e90f4a0563bc672e62dd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1420/9407410274835c2c81cc0a0a.json"
+  },
+  "4868d5d5f6fb51d32b78fab4": {
+    "path": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "line": 165,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LocalUniformization.lean#L165",
+    "name": "local_uniformization_after_finite_extension",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4868d5d5f6fb51d32b78fab4",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LocalUniformization.lean",
+    "source_sha256": "8c26253f4b235c296de1ca73715646908091726f7d1e90f4a0563bc672e62dd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1420/4868d5d5f6fb51d32b78fab4.json"
+  }
+}

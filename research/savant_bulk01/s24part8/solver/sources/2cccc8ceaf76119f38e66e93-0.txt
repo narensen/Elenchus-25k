@@ -1,0 +1,14 @@
+id: 2cccc8ceaf76119f38e66e93-0
+source: Mathlib/Analysis/Normed/Group/FunctionSeries.lean:114 (continuousOn_tsum)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hf : ∀ i, ContinuousOn (f i) s
+locators:
+- Mathlib/Analysis/Normed/Group/FunctionSeries.lean:114 original theorem (Weierstrass M-test + uniform limit of continuous functions)
+- Mathlib/Analysis/SpecificLimits/Basic.lean:337 summable_geometric_two
+- Mathlib/Topology/Constructions.lean:1402 continuous_uliftDown
+- Mathlib/Topology/Constructions.lean:1406 continuous_uliftUp
+notes: Counterexample f_0 = indicator of {0}, f_n = 0 for n ≠ 0, u_n = (1/2)^n, s = univ;
+  types universe-lifted to the manifest's u_1 u_2 u_3. The tsum is the discontinuous indicator,
+  and f_0 is not continuous, so the deleted premise is false too. Verified in a fresh process
+  under flock /tmp/elen-lean-0 with the exact code exported in the JSON.

@@ -1,0 +1,9 @@
+Source: Mathlib/CategoryTheory/Sites/Grothendieck.lean:231
+Declaration: CategoryTheory.GrothendieckTopology.arrow_intersect
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision (checked here): 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Drop: hS : J.Covers S f
+Verdict: BROKEN. Counterexample: trivial topology on a one-object thin category,
+f = identity, R = top, S = bottom; then top covers but S inf R = bottom does not.
+Checked in Lean with flock /tmp/elen-lean-3 lake env lean in ~/ElenchusPilot.

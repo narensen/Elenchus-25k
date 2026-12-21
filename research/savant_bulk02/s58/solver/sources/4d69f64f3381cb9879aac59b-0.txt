@@ -1,0 +1,30 @@
+ID: 4d69f64f3381cb9879aac59b-0
+Source: Mathlib/RepresentationTheory/Intertwining.lean line 639 (pinned Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Representation.IntertwiningMap.isIntertwiningMap_of_mem_center
+Signature: theorem isIntertwiningMap_of_mem_center (g : G) (hg : g ∈ Submonoid.center G) :
+    IsIntertwiningMap ρ ρ (ρ g)
+Deleted hypothesis: hg : g ∈ Submonoid.center G
+
+Definitions inspected:
+- Representation.IsIntertwiningMap (Intertwining.lean:33): structure with field
+  isIntertwining (g : G) (v : V) : f (ρ g v) = σ g (f v), for f : V →ₗ[A] W.
+- Submonoid.center: elements g with ∀ x, g * x = x * g.
+
+Diagnosis: ρ g is A-linear for every g (Representation.map is a linear map). It
+intertwines ρ with ρ exactly when ρ g commutes with every ρ h, i.e. when
+ρ (g * h) = ρ (h * g) for all h. The deleted hypothesis gives g * h = h * g and
+hence the conclusion. Without centrality the statement fails as soon as G is
+noncommutative and ρ is faithful on the relevant products.
+
+Counterexample certificate:
+- A = ULift.{u_1,0} ℚ, G = ULift.{u_2,0} (Equiv.Perm (Fin 3)), V = ULift.{u_3,0} (Fin 3 → ℚ).
+- ρ g : f ↦ fun i => f (g.down.symm i) (permutation representation).
+- g = swap 0 1, h = swap 1 2 do not commute (verified by decide).
+- For x with (g*h) x ≠ (h*g) x, the vector v = indicator of x satisfies
+  ρ g (ρ h v) = v at x = 1 but ρ h (ρ g v) = 0, contradicting intertwining.
+
+Checks: file /tmp/opencode/s58/t1f.lean compiled under
+`flock /tmp/elen-lean-2 lake env lean` in ~/ElenchusPilot (Lean 4.37.1, Mathlib
+58f6e1ab). theorem claim : ¬ target; theorem joint : ∃ A G V instances ρ g,
+¬ ρ.IsIntertwiningMap ρ (ρ g) ∧ g ∉ Submonoid.center G. Center of
+Equiv.Perm (Fin 3) is trivial, checked by noncommutation of the two swaps.

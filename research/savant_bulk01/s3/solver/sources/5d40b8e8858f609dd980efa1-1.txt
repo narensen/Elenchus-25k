@@ -1,0 +1,10 @@
+id: 5d40b8e8858f609dd980efa1-1
+declaration: List.pairwise_disjoint_of_coe_toFinset_pairwiseDisjoint
+source: Mathlib/Data/Finset/Pairwise.lean:89
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hn', 'l.Nodup']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: SOLVED
+verdict BROKEN. Witness l = [0,0], f = const 1, α = ι = ULift ℕ. toFinset is a singleton so PairwiseDisjoint holds, but List.Pairwise requires Disjoint 1 1, i.e. 1 = ⊥. l is not Nodup.

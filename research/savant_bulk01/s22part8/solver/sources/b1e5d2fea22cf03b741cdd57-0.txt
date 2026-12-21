@@ -1,0 +1,10 @@
+ID: b1e5d2fea22cf03b741cdd57-0
+Declaration: MvPolynomial.derivation_eqOn_supported
+Source: Mathlib/Algebra/MvPolynomial/Derivation.lean:66 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: h : Set.EqOn (D₁ ∘ X) (D₂ ∘ X) s
+Original signature: theorem derivation_eqOn_supported {D₁ D₂ : Derivation R (MvPolynomial σ R) A} {s : Set σ} (h : Set.EqOn (D₁ ∘ X) (D₂ ∘ X) s) {f : MvPolynomial σ R} (hf : f ∈ supported R s) : D₁ f = D₂ f
+Definitions consulted: MvPolynomial.mem_supported (p ∈ supported R s ↔ ↑p.vars ⊆ s); MvPolynomial.vars_X; MvPolynomial.mkDerivation; MvPolynomial.mkDerivation_X; Derivation.eqOn_adjoin; Module.compHom; MvPolynomial.eval₂Hom.
+Disposition: BROKEN. Counterexample with sigma = ULift Unit, R = ULift.v Z, A = ULift.v Z with MvPolynomial-module structure through evaluation at 0, D1 = 0 and D2 = mkDerivation of the constant family 1 (the partial derivative in the unique variable followed by evaluation at 0). On f = X i, which lies in supported R {i}, D1 f = 0 while D2 f = 1, and the two derivations do not agree on X i over {i}.
+Local check: compiled with flock /tmp/elen-lean-0 lake env lean (ElenchusPilot, Mathlib v4.37.1); axioms of claim and joint are exactly propext, Classical.choice, Quot.sound.

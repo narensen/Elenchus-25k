@@ -1,0 +1,8 @@
+Source: Mathlib/LinearAlgebra/Quotient/Basic.lean:304 (local_name span_preimage_eq)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem span_preimage_eq [RingHomSurjective τ₁₂] {f : M →ₛₗ[τ₁₂] M₂} {s : Set M₂} (h₀ : s.Nonempty)
+    (h₁ : s ⊆ range f) : span R (f ⁻¹' s) = (span R₂ s).comap f
+Mutation: drop ['h₁', 's ⊆ range f'].
+Why unresolved: the deleted inclusion s ⊆ range f is what lets every element of s be written as f v so that its preimage lies in the span of the preimages of the generators; without it the equality of spans fails.
+Decision: UNSOLVED.

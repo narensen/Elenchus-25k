@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Function/LpSpace/InfiniteSum.lean:30 MeasureTheory.summable_norm_of_tsum_eLpNorm_ne_top
+dropped: hp; 1 ≤ p
+disposition: UNSOLVED. The p = 0 edge case of eLpNorm is needed for a counterexample; computing eLpNorm at p = 0 and arranging the hypothesis sum ≠ ∞ exceeded the per-item budget.

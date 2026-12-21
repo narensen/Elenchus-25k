@@ -1,0 +1,18 @@
+ID 6ead11ebbcb5efadbd9ced16-0
+Source Algebra.PreSubmersivePresentation.isUnit_jacobian_of_linearIndependent_of_span_eq_top
+Path Mathlib/RingTheory/Extension/Presentation/Submersive.lean:166 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hli : LinearIndependent S (fun j i : σ ↦ aeval P.val <| pderiv (P.map i) (P.relation j)).
+Inspected jacobiMatrix_apply, aevalDifferential_toMatrix'_eq_mapMatrix_jacobiMatrix,
+jacobian_eq_det_aevalDifferential, isUnit_jacobian_iff_aevalDifferential_bijective,
+LinearMap.toMatrix'_apply, and OrzechProperty
+(RingTheory/OrzechProperty.lean:58; every commutative ring is an instance via
+RingTheory/FiniteType.lean:620).
+Argument: P.aevalDifferential.toMatrix' is the aeval of P.jacobiMatrix. The family in
+hsp is exactly the columns of that matrix: column j is fun i ↦ aeval (jacobiMatrix i j).
+Hence hsp says the range of P.aevalDifferential on S^σ is ⊤, i.e. it is surjective.
+Since σ is finite and S is commutative, the Orzech property makes a surjective
+endomorphism of the finitely generated module S^σ injective, hence bijective, hence
+IsUnit P.jacobian by isUnit_jacobian_iff_aevalDifferential_bijective.
+Verified in Lean: theorem claim compiles as the exact target
+(solver/work/6ead.lean, no sorry, no extra axioms).

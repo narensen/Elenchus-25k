@@ -1,0 +1,18 @@
+{
+  "d23d75e4f959ebc6e19219f1": {
+    "path": "FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean#L51",
+    "name": "arxiv.id0911_2077.conjecture6_3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/logical-intelligence/proofs/blob/0dbb9215f472c532ca8af1376ed58a7ebca6dec2/LI/Conj63.lean#L8845"
+    ],
+    "id": "d23d75e4f959ebc6e19219f1",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean",
+    "source_sha256": "e04df12b2791cf7d08a61be42af6ce2a06c90dc4501f4eaae446a1829f0e90d1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0021/d23d75e4f959ebc6e19219f1.json"
+  }
+}

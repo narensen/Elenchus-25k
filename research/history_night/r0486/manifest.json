@@ -1,0 +1,44 @@
+{
+  "0add95be24ca941cdc8bfd64": {
+    "path": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TuzaConjecture.lean#L91",
+    "name": "tuza_conjecture.variants.haxell",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0add95be24ca941cdc8bfd64",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "source_sha256": "bdfc30fee2b6eee7a319b6a5a149e9a1c9ccbc5ea057226f702c5f90bf61a8bc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0486/0add95be24ca941cdc8bfd64.json"
+  },
+  "cc74b98755b9c7fc3da2b097": {
+    "path": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "line": 101,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TuzaConjecture.lean#L101",
+    "name": "tuza_conjecture.variants.wang",
+    "category": "solved",
+    "proof_links": [],
+    "id": "cc74b98755b9c7fc3da2b097",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "source_sha256": "bdfc30fee2b6eee7a319b6a5a149e9a1c9ccbc5ea057226f702c5f90bf61a8bc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0486/cc74b98755b9c7fc3da2b097.json"
+  },
+  "3d1993bcb443f947ade4ee87": {
+    "path": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/TuzaConjecture.lean#L112",
+    "name": "tuza_conjecture.variants.maxDegree_le_ten",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3d1993bcb443f947ade4ee87",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/TuzaConjecture.lean",
+    "source_sha256": "bdfc30fee2b6eee7a319b6a5a149e9a1c9ccbc5ea057226f702c5f90bf61a8bc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0486/3d1993bcb443f947ade4ee87.json"
+  }
+}

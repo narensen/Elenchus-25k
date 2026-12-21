@@ -1,0 +1,1 @@
+{"id": "820d0bbc14ff9b948701099a-1", "verdict": "UNSOLVED", "reason": "Not solved within the item budget: the counterexample n=1, m=0, f=1, g=-1 is clear, but IsOrderedRing (ULift R) is not an instance in the pinned Mathlib and constructing it exceeded the budget."}

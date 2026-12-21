@@ -1,0 +1,20 @@
+ID: e8f671b65ce413eca3fecff7-0
+Source: mem_tangentConeAt_of_frequently
+File: Mathlib/Analysis/Calculus/TangentCone/Defs.lean, line 85
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Local name: mem_tangentConeAt_of_frequently
+
+Relevant definitions inspected:
+- tangentConeAt (same file, line 61): {y | ClusterPt y ((top : Filter R) • nhds[(x + .) ⁻¹' s] 0)}
+- mem_tangentConeAt_of_seq (line 121), exists_fun_of_mem_tangentConeAt (line 140)
+- ClusterPt, nhdsWithin, Filter.smul
+
+Verdict: BROKEN. Counterexample over R = E = ULift R: s = {0,1}, x = 0, y = 1,
+l = top on PUnit, c = d = constant 1. Then x + d n = 1 in s frequently and c n • d n = 1
+tends to 1, but 0 is an isolated point of s, so nhds[s] 0 = P {0} and the scaled filter is
+P {0}; its only cluster point is 0, not 1. Equivalently exists_fun_of_mem_tangentConeAt would
+give d -> 0 with x + d n in {0,1} eventually, hence d n = 0 eventually and c n • d n -> 0,
+contradicting the limit 1. The deleted premise fails: d = constant 1 does not tend to 0.
+Replay-style check passed locally (claim type matches the kept-premise target after dropping
+hd0, joint compiles, axioms propext/Classical.choice/Quot.sound only).

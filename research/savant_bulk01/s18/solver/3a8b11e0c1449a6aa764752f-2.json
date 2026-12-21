@@ -1,0 +1,1 @@
+{"id": "3a8b11e0c1449a6aa764752f-2", "verdict": "UNSOLVED", "reason": "Dropped h : forall i in s, f i < g i. Likely refutable (singleton list, f = g = 1) but the universe-polymorphic instance plumbing for CommMonoidWithZero, PartialOrder, ZeroLEOneClass, PosMulStrictMono and NeZero on ULift Nat was not completed within budget."}

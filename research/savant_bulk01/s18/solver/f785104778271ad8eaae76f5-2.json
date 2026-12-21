@@ -1,0 +1,1 @@
+{"id": "f785104778271ad8eaae76f5-2", "verdict": "UNSOLVED", "reason": "Dropped hg0 : 0 <= g a.e. on the interval. The first mean value theorem for integrals needs a nonnegative weight; without it the sign argument for c fails, but a formal counterexample was not completed within budget."}

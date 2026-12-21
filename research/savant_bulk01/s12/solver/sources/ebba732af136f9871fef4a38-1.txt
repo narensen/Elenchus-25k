@@ -1,0 +1,6 @@
+ID: ebba732af136f9871fef4a38-1
+Declaration: IsModuleTopology.isOpenMap_of_surjectiveₛₗ
+Source: Mathlib/Topology/Algebra/Module/ModuleTopology.lean:478 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hφ
+Verdict: UNSOLVED
+Reason: Budget expired: mutation with dropped premise 'hφ' was not completed and verified in this run. No unverified record is submitted.

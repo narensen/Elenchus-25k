@@ -1,0 +1,12 @@
+ID: ec551d5b2459f5064aeea14d-1
+Source: Mathlib/Analysis/SpecialFunctions/ArithmeticGeometricMean.lean:281
+Declaration: NNReal.min_lt_agm_of_pos_of_ne
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hy : 0 < y
+Related declarations: agm_zero_left (line 234), agm_zero_right (line 243), min_le_agm,
+  agm_le_max, agm_comm
+Notes: for nonnegative reals the AGM iteration of (x, y) has infimum agm x y, and both
+agm_zero_left and agm_zero_right are simp lemmas: agm x 0 = 0. Local refutation checked in
+Lean: x = 1, y = 0. Then min 1 0 = 0 and agm 1 0 = 0, so min x y < x.agm y is false, while
+0 < x and x ≠ y hold; the deleted premise 0 < y fails at y = 0.

@@ -1,0 +1,11 @@
+ID: 3d4186eb7dbc676bdf7d7158-2
+Declaration: UniformOnFun.hasBasis_uniformity_of_covering_of_basis
+Source: Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean:690
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hex : ∀ s ∈ 𝔖, ∃ i, s ⊆ t i
+Inspected: UniformOnFun.gen (line 578), gen_mem_uniformity (line 792),
+  uniformity_eq (line 789), gen_mono (line 594), UniformOnFun.uniformSpace.
+Counterexample: α = ULift Unit, β = ULift Bool with lifted discrete uniformity,
+  𝔖 = {∅, univ}, t ≡ ∅, p ≡ True, V ≡ diagonal. Then gen 𝔖 (t i) (V i') = univ
+  for all i, but gen 𝔖 univ diag is a proper entourage of the function space
+  (it separates constant true from constant false), so the family is not a basis.

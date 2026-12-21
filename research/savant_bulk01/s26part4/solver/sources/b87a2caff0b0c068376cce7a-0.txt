@@ -1,0 +1,13 @@
+ID: b87a2caff0b0c068376cce7a-0
+Source: Mathlib/Algebra/MvPolynomial/CommRing.lean:83
+Declaration: MvPolynomial.notMem_support_sub_monomial_sub_monomial
+Repository: leanprover-community/mathlib4 (https://github.com/leanprover-community/mathlib4)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Checked against: local pinned Mathlib copy in ~/ElenchusPilot/.lake/packages/mathlib
+Definitions inspected: MvPolynomial.support, MvPolynomial.coeff, MvPolynomial.monomial,
+  MvPolynomial.mem_support_iff, support_sub_monomial_sub_monomial_subset (same file, line 88).
+Drop checked: hdd' : d ≠ d'.
+Counterexample checked locally with Lean 4.37.1: R = ℚ, σ = Unit, p = monomial 0 1, d = d' = 0,
+  c = 1. Then p.coeff d = 1 = c but monomial d c - monomial d' c = 0, so p is unchanged and
+  d = 0 lies in its support (coefficient 1). The deleted premise d ≠ d' is false.

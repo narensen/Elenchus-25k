@@ -1,0 +1,78 @@
+{
+  "4524a975ac105b6c4e103fea": {
+    "path": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L65",
+    "name": "one_two_three_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000018"
+    ],
+    "id": "4524a975ac105b6c4e103fea",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "source_sha256": "0f8e5f3458ee210fa0fbeebc37d437630ed1cbab9ffd0647034500bf0df09a01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0630/4524a975ac105b6c4e103fea.json"
+  },
+  "aa9809e1a6c1515dc8727236": {
+    "path": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L79",
+    "name": "one_two_three_conjecture.variants.one_to_five",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000017"
+    ],
+    "id": "aa9809e1a6c1515dc8727236",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "source_sha256": "0f8e5f3458ee210fa0fbeebc37d437630ed1cbab9ffd0647034500bf0df09a01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0630/aa9809e1a6c1515dc8727236.json"
+  },
+  "047ecbff39b83f8d8c8346ff": {
+    "path": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L93",
+    "name": "one_two_three_conjecture.variants.one_to_thirty",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000017"
+    ],
+    "id": "047ecbff39b83f8d8c8346ff",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "source_sha256": "0f8e5f3458ee210fa0fbeebc37d437630ed1cbab9ffd0647034500bf0df09a01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0630/047ecbff39b83f8d8c8346ff.json"
+  },
+  "eed4556d0a0ee2796a3d0d78": {
+    "path": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "line": 108,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L108",
+    "name": "one_two_three_conjecture.variants.isolated_edge_necessary",
+    "category": "solved",
+    "proof_links": [],
+    "id": "eed4556d0a0ee2796a3d0d78",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "source_sha256": "0f8e5f3458ee210fa0fbeebc37d437630ed1cbab9ffd0647034500bf0df09a01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0630/eed4556d0a0ee2796a3d0d78.json"
+  },
+  "fc5db299f03145c21545158c": {
+    "path": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L134",
+    "name": "one_two_three_conjecture.variants.two_weights_insufficient",
+    "category": "solved",
+    "proof_links": [],
+    "id": "fc5db299f03145c21545158c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/OneTwoThreeConjecture.lean",
+    "source_sha256": "0f8e5f3458ee210fa0fbeebc37d437630ed1cbab9ffd0647034500bf0df09a01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0630/fc5db299f03145c21545158c.json"
+  }
+}

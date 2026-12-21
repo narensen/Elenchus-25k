@@ -1,0 +1,11 @@
+ID: f9888be58d66230285b303b8-0
+Source: Mathlib/Data/List/AList.lean (manifest line 247)
+Installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed locators: line 242 def insert = ⟨kinsert a b s.entries, kinsert_nodupKeys a b s.nodupKeys⟩;
+line 246 entries_insert : (insert a b s).entries = Sigma.mk a b :: kerase a s.entries (rfl);
+line 250 entries_insert_of_notMem (h : a ∉ s) : (insert a b s).entries = ⟨a, b⟩ :: s.entries, proved by
+rw [entries_insert, kerase_of_notMem_keys h].
+Definitions consulted: AList (structure with entries : List (Sigma β) and nodupKeys), Membership on AList (a ∈ s iff a ∈ s.keys),
+AList.singleton (line 124), AList.keys_singleton (line 132), kerase.
+Counterexample check: beta constant at ULift Nat, a = 0, b = 1, s = singleton 0 0. Then a ∈ s and
+(insert a b s).entries has length 1 while ⟨a, b⟩ :: s.entries has length 2.

@@ -1,0 +1,30 @@
+{
+  "5e44bd491845a755be457dd3": {
+    "path": "FormalConjectures/Mathoverflow/75792.lean",
+    "line": 203,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/75792.lean#L203",
+    "name": "complexity_five_pow",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5e44bd491845a755be457dd3",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/75792.lean",
+    "source_sha256": "94eaab66b094b28eba6f4bdfa31a91c352b48b3c8e46248d9f8ab2bb09756c65",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1386/5e44bd491845a755be457dd3.json"
+  },
+  "d3f02a4bcb0421ae3020d21f": {
+    "path": "FormalConjectures/Mathoverflow/75792.lean",
+    "line": 212,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/75792.lean#L212",
+    "name": "complexity_three_pow",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d3f02a4bcb0421ae3020d21f",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/75792.lean",
+    "source_sha256": "94eaab66b094b28eba6f4bdfa31a91c352b48b3c8e46248d9f8ab2bb09756c65",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1386/d3f02a4bcb0421ae3020d21f.json"
+  }
+}

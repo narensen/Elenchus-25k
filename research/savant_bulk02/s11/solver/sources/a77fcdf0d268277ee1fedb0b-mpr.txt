@@ -1,0 +1,17 @@
+ID: a77fcdf0d268277ee1fedb0b-mpr
+Source: Mathlib/Order/Filter/CountableInter.lean:55 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: countable_bInter_mem
+Signature:
+  theorem countable_bInter_mem {ι : Type*} {S : Set ι} (hS : S.Countable) {s : ∀ i ∈ S, Set α} :
+      (⋂ i, ⋂ hi : i ∈ S, s i ‹_›) ∈ l ↔ ∀ i, ∀ hi : i ∈ S, s i ‹_› ∈ l
+Mutation: iff_direction, direction mpr (retain hS; prove (∀ i hi, s i hi ∈ l) → ⋂ i, ⋂ hi, s i hi ∈ l).
+Inspected:
+- The class CountableInterFilter (l : Filter α) with field
+  countable_sInter_mem : ∀ S : Set (Set α), S.Countable → (∀ s ∈ S, s ∈ l) → ⋂₀ S ∈ l
+  (Mathlib/Order/Filter/CountableInter.lean:41).
+- Set.biInter_eq_iInter (Mathlib/Data/Set/Lattice/Bounded.lean:75).
+- Set.Countable is Countable on the subtype (Mathlib/Data/Set/Countable.lean:51, to_subtype at :60),
+  and Set.countable_range needs [Countable ι] (Mathlib/Data/Set/Countable.lean).
+Independent proof used: biInter_eq_iInter, ← sInter_range, then the class field directly.
+Dependency provenance: the draft uses the defining field of CountableInterFilter, not
+countable_iInter_mem / countable_sInter_mem, so it does not invoke the source equivalence or an alias.

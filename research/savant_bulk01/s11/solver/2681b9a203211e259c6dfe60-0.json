@@ -1,0 +1,1 @@
+{"id": "2681b9a203211e259c6dfe60-0", "verdict": "UNSOLVED", "reason": "Without IsHermitian the rotation matrix [[0,-1],[1,0]] over ℝ has no real eigenvector although it is nonzero. Proving the absence of a real eigenvalue in Lean (via A² = -1) was not completed within the item budget."}

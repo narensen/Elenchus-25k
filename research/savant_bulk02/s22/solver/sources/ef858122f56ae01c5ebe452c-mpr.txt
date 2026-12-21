@@ -1,0 +1,7 @@
+Pinned Mathlib (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf):
+- Mathlib/Data/Int/Order/Lemmas.lean, theorem abs_le_sqrt (line 43): source of the iff_direction mutation, direction mpr.
+- Mathlib/Data/Int/Sqrt.lean: def Int.sqrt (z : ℤ) := Nat.sqrt (Int.toNat z); theorem sqrt_nonneg; theorem sqrt_natCast.
+- Mathlib/Data/Nat/Sqrt.lean: Nat.le_sqrt {m n : ℕ} : m ≤ n.sqrt ↔ m * m ≤ n.
+- Mathlib/Data/Int/Order/Lemmas.lean and Mathlib/Data/Int/Init: Int.natAbs_mul_self (↑(a.natAbs * a.natAbs) = a * a), Int.abs_eq_natAbs, Int.toNat_of_nonneg.
+
+Lineage: the mpr direction is proved directly in ℕ from Nat.le_sqrt after casting |a| to natAbs and b to toNat; the source equivalence abs_le_sqrt is not used.

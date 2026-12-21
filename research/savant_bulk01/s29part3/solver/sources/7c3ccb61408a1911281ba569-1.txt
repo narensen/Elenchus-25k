@@ -1,0 +1,13 @@
+Source locators for 7c3ccb61408a1911281ba569-1
+==============================================
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1
+- Mathlib/CategoryTheory/Subobject/Basic.lean:444  lemma Subobject.mk_lt_mk_of_comm (mutated declaration)
+- Mathlib/CategoryTheory/Subobject/Basic.lean:455  lemma Subobject.mk_lt_mk_iff_of_comm (shows mk i1 < mk i2 iff not IsIso f under fac)
+- Mathlib/CategoryTheory/Subobject/Basic.lean:~420  Subobject.isoOfMkEqMk (equality of subobjects gives isomorphism of their objects)
+- Mathlib/CategoryTheory/Category/Basic.lean:135  class CategoryStruct extends Quiver
+- Mathlib/CategoryTheory/Category/Basic.lean:335  class Mono with right_cancellation
+- Mathlib/CategoryTheory/Category/ULift.lean:112  ULiftHom.category (pattern for hand-built categories at arbitrary universes)
+- Mathlib/CategoryTheory/Category/ULift.lean:408  uliftCategory
+Definition checked: Subobject.mk is monotone in the arrow (mk_le_mk_of_comm), and strictness under fac
+is equivalent to non-invertibility of the mediating arrow. No necessity is inferred from proof use:
+the mutation was refuted directly by a one-object category witness with all homs subsingleton.

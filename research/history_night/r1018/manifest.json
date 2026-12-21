@@ -1,0 +1,80 @@
+{
+  "0ec404022ee09be2b2a5cb1f": {
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/32.lean#L91",
+    "name": "green_32.variants.sh20_general",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000017"
+    ],
+    "id": "0ec404022ee09be2b2a5cb1f",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/32.lean",
+    "source_sha256": "e70519b3a2cbce66a61d23a76ddd7fcc0a4836a0655ad92bb5f5f1ea6f6b8ea2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1018/0ec404022ee09be2b2a5cb1f.json"
+  },
+  "4f99289821dbfa1a12ae0aef": {
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "line": 106,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/32.lean#L106",
+    "name": "green_32.variants.sh20_sqrt",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000080"
+    ],
+    "id": "4f99289821dbfa1a12ae0aef",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/32.lean",
+    "source_sha256": "e70519b3a2cbce66a61d23a76ddd7fcc0a4836a0655ad92bb5f5f1ea6f6b8ea2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1018/4f99289821dbfa1a12ae0aef.json"
+  },
+  "b42632df892d12e83b0ee82c": {
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "line": 115,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/32.lean#L115",
+    "name": "green_32.variants.szemeredi_regime",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b42632df892d12e83b0ee82c",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/32.lean",
+    "source_sha256": "e70519b3a2cbce66a61d23a76ddd7fcc0a4836a0655ad92bb5f5f1ea6f6b8ea2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1018/b42632df892d12e83b0ee82c.json"
+  },
+  "398a2aaff651cc19e8fe6a40": {
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "line": 130,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/32.lean#L130",
+    "name": "green_32.variants.dirichlet_regime",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Green32_green_32_variants_dirichlet_regime.lean#L260"
+    ],
+    "id": "398a2aaff651cc19e8fe6a40",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/32.lean",
+    "source_sha256": "e70519b3a2cbce66a61d23a76ddd7fcc0a4836a0655ad92bb5f5f1ea6f6b8ea2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1018/398a2aaff651cc19e8fe6a40.json"
+  },
+  "9b2e1d32224e97322e386730": {
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "line": 162,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/32.lean#L162",
+    "name": "green_32.variants.finite_field",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000080"
+    ],
+    "id": "9b2e1d32224e97322e386730",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/32.lean",
+    "source_sha256": "e70519b3a2cbce66a61d23a76ddd7fcc0a4836a0655ad92bb5f5f1ea6f6b8ea2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1018/9b2e1d32224e97322e386730.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "aeabd250a1a1db7533377723": {
+    "path": "FormalConjectures/Paper/ConjugacyClassSizes.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ConjugacyClassSizes.lean#L148",
+    "name": "conjClassSizes_iff_sym_three_solvable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aeabd250a1a1db7533377723",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ConjugacyClassSizes.lean",
+    "source_sha256": "6f645b51d574cca660e00f497fe6ec8533c649970216aa702d14a55dbc8a16df",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1540/aeabd250a1a1db7533377723.json"
+  }
+}

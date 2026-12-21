@@ -1,0 +1,9 @@
+id: 3bd76ca7f1db0a6ed0a89ef9-1
+source_id: 3bd76ca7f1db0a6ed0a89ef9
+declaration: hom_ext
+source: Mathlib/CategoryTheory/LocallyCartesianClosed/ChosenPullbacksAlong.lean:204
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h₂ : φ₁ ≫ snd _ _ = φ₂ ≫ snd _ _
+verdict: UNSOLVED
+reason: The mutation is false: a map into a pullback is determined by both projections, so two maps with equal first projection but different second projection differ. A formal counterexample needs a concrete category with chosen pullbacks at universes u₁, v₁ (objects Y, Z, X, W, the pullback object and its projections, plus a ChosenPullbacksAlong instance) and two parallel maps differing only on the second component; constructing that category infrastructure is beyond the item budget.

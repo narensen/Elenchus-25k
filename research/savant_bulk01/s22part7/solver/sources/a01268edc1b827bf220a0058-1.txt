@@ -1,0 +1,17 @@
+Source: Mathlib/Topology/Algebra/Algebra.lean:248 (ContinuousAlgHom.ext_on)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- ContinuousAlgHom.ext_on statement and proof (Algebra.lean:248-250): ext fun x => eqOn_closure_adjoin h (hs x).
+- ContinuousAlgHom.eqOn_closure_adjoin (Algebra.lean:243): Set.EqOn.closure (AlgHom.eqOn_adjoin_iff.mpr h) f.continuous g.continuous.
+- Notation A →A[R] B := ContinuousAlgHom R A B (Algebra.lean:135).
+- ContinuousAlgHom.fst / snd : A × B →A[R] A / B (Algebra.lean:426-434).
+- Set.EqOn f₁ f₂ s := ∀ ⦃x⦄, x ∈ s → f₁ x = f₂ x (Data/Set/Operations.lean:294).
+- Algebra.adjoin_univ (Algebra/Algebra/NonUnitalSubalgebra.lean:693).
+Standalone elaboration note:
+- The raw manifest target fails standalone at Dense ↑(Algebra.adjoin R s): the coercion target is a metavariable. explicit_target only annotates it as (Algebra.adjoin R s : Set A); the proposition is unchanged.
+Counterexample checked in Lean (flock /tmp/elen-lean-3, ~/ElenchusPilot):
+- R = ℝ, A = ℝ × ℝ, B = ℝ, s = univ; adjoin ℝ univ = ⊤ is dense.
+- f = ContinuousAlgHom.fst ℝ ℝ ℝ, g = ContinuousAlgHom.snd ℝ ℝ ℝ, both continuous algebra homs.
+- f ≠ g since f (0,1) = 0 ≠ 1 = g (0,1); also ¬ Set.EqOn f g univ at (0,1) (deleted premise false).
+- #print axioms: claim and joint depend only on propext, Classical.choice, Quot.sound.

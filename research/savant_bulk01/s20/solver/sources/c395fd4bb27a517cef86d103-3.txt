@@ -1,0 +1,5 @@
+source: Mathlib/NumberTheory/FLT/Basic.lean:236 dvd_c_of_prime_of_dvd_a_of_dvd_b_of_FLT
+dropped: HF : a^n + b^n + c^n = 0
+target: Prime p -> p | a -> p | b -> p | c
+disposition: BROKEN. Witness n=1,p=2,a=2,b=2,c=1: 2 prime, divides a and b, not c; sum 5 != 0.
+checked: standalone compile + #print axioms (propext, Classical.choice, Quot.sound).

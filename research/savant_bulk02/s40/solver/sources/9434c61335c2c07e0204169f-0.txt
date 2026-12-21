@@ -1,0 +1,1 @@
+Mathlib/Data/PNat/Xgcd.lean:275 PNat.XgcdType.step_wf (installed 58f6e1ab). SizeOf XgcdType is defined as fun u => u.bp (line ~87); step sets bp := u.r - 1; r := (u.ap+1) % (u.bp+1).

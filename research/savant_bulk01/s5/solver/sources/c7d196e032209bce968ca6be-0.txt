@@ -1,0 +1,10 @@
+ID: c7d196e032209bce968ca6be-0
+Source: Mathlib/Tactic/NormNum/IsSquare.lean:36 (Mathlib.Meta.NormNum.not_isSquare_nat_of_isNat)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h : IsNat a n.
+Verdict: BROKEN.
+Witness: a = 4, n = 5, m = 2, k = 4. 2*2 = 4, Nat.blt 4 5, Nat.ble 5 8; IsSquare 4 (2*2);
+IsNat 4 5 is false.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext] / [propext, Classical.choice, Quot.sound].

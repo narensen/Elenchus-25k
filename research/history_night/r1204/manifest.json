@@ -1,0 +1,34 @@
+{
+  "e744eaa462b98252a602bf0f": {
+    "path": "FormalConjectures/ErdosProblems/64.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/64.lean#L54",
+    "name": "erdos_64.variants.minDegree_ge_four_ediam_le_three_four_or_eight",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000017"
+    ],
+    "id": "e744eaa462b98252a602bf0f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/64.lean",
+    "source_sha256": "fa12109c72f32fe8cde53eb7d17f7cb0f643c6edcc570ac70d450744d002d1d5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1204/e744eaa462b98252a602bf0f.json"
+  },
+  "4b9732c47b47b059b6c0f221": {
+    "path": "FormalConjectures/ErdosProblems/64.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/64.lean#L66",
+    "name": "erdos_64.variants.minDegree_ge_four_ediam_le_three",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000017"
+    ],
+    "id": "4b9732c47b47b059b6c0f221",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/64.lean",
+    "source_sha256": "fa12109c72f32fe8cde53eb7d17f7cb0f643c6edcc570ac70d450744d002d1d5",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1204/4b9732c47b47b059b6c0f221.json"
+  }
+}

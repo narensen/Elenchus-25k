@@ -1,0 +1,9 @@
+Source lift_rank_le_of_injective_injectiveₛ
+Path Mathlib/LinearAlgebra/Dimension/Basic.lean:195
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hc : ∀ (r : R') (m : M), j (i r • m) = r • j m
+Verdict BROKEN
+Reason Take R = Q, M = Q × Q, R' = Q[t], M' = Q[t], i an injection Q[t] → Q (both
+countable) and j(a,b) = a + b·t. Then i and j are injective, rank_Q (Q × Q) = 2 and
+rank_{Q[t]} Q[t] = 1, so the lifted inequality 2 ≤ 1 fails. The dropped semilinearity fails:
+j(i(t)·(1,0)) is the constant polynomial C i(t), while t·j(1,0) = t.

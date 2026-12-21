@@ -1,0 +1,29 @@
+ID: 53892bc3149a057ff8fc426c-0
+Source: Mathlib/Order/Quotient.lean:71 (manifest line 68)
+Declaration: Quotient.lift_monotone
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem lift_monotone {α β : Type*} [Preorder α] {s : Setoid α} [Preorder β]
+    (f : α → β) (hf : Monotone f) (H : ∀ x₁ x₂, x₁ ≈ x₂ → f x₁ = f x₂) :
+    Monotone (Quotient.lift f H)
+
+Dropped premise: hf : Monotone f
+
+Locators consulted:
+- Mathlib/Order/Quotient.lean:71 (the theorem); :68 mk_monotone
+- Quotient.lift_mk
+
+Counterexample:
+α = β = ULift Bool with the standard order false < true, s the equality
+setoid (⊥), and f = Boolean negation (lifted). Then:
+- H holds because x₁ ≈ x₂ means x₁ = x₂.
+- f is not monotone: false ≤ true but f false = true ≰ false = f true.
+- Quotient.lift f H is not monotone either: in the quotient
+  ⟦false⟧ ≤ ⟦true⟧, but the lifted values are true and false, and
+  true ≰ false.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

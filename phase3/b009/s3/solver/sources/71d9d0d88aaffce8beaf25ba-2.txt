@@ -1,0 +1,11 @@
+Source: Mathlib/Tactic/Inclusion/Extension/IntervalDyadicReal/Basic.lean, line 156 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Inclusion.IntervalDyadicReal.mem_Ioo
+Statement inspected:
+theorem mem_Ioo {a b x : ℝ} {I J K : Interval Dyadic} (ha : a ∈ I) (hx : x ∈ J) (hb : b ∈ K) :
+    (x ∈ Set.Ioo a b) ∈ (I.lt J).and (J.lt K)
+
+Definitions inspected: Interval.lt (Mathlib/Tactic/Inclusion/Extension/Interval/Basic.lean line 501), IntervalBool.and and IntervalBool.mem_false_iff (Mathlib/Tactic/Inclusion/Core/ToSet.lean), ToSet instance for Interval Dyadic (IntervalDyadicReal/Init.lean).
+
+Mutation: delete hypothesis hb : b ∈ K. Target keeps a ∈ I and x ∈ J and concludes (x ∈ Set.Ioo a b) ∈ (I.lt J).and (J.lt K).
+
+Counterexample: I = singleton (-1), J = singleton 0, K = singleton (-2), a = -1, b = 1, x = 0. Retained a ∈ I and x ∈ J hold; 0 ∈ Ioo (-1) 1 is true. I.lt J = true, J.lt K = false, so the conjunction is false and true ∉ false. The dropped premise b ∈ K is false since 1 ∉ {-2}.

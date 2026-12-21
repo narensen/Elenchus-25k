@@ -1,0 +1,9 @@
+id: 4ad19bc6945f777142ad11cb-0
+source_id: 4ad19bc6945f777142ad11cb
+declaration: eventuallyEq_zero_nhdsNE_of_eventuallyEq_zero_codiscreteWithin
+source: Mathlib/Analysis/Meromorphic/IsolatedZeros.lean:61
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hf : MeromorphicAt f x
+verdict: UNSOLVED
+reason: Without MeromorphicAt f x the function need not be meromorphic at the point, and the codiscrete-within eventual equality to zero does not imply the punctured-neighborhood eventual equality: a function can vanish on a codiscrete (dense complement of a closed discrete set) subset without tending to zero along the punctured neighborhood. Constructing a concrete counterexample needs the meromorphic and codiscrete filter APIs over two universes plus a function with the right local behavior; not completed within the item budget.

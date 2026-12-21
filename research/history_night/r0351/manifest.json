@@ -1,0 +1,16 @@
+{
+  "6cfec64b2c88cfc8dc8e9b97": {
+    "path": "FormalConjectures/ErdosProblems/1169.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1169.lean#L73",
+    "name": "hajnal_under_ch",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6cfec64b2c88cfc8dc8e9b97",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1169.lean",
+    "source_sha256": "2f87b21f49b8eeabb51ff86ede605af387c1a8dcc970c72adad1862a44f0a010",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0351/6cfec64b2c88cfc8dc8e9b97.json"
+  }
+}

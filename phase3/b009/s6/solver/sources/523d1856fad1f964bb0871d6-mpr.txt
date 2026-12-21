@@ -1,0 +1,11 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/Algebra/Group/Pi/Basic.lean
+Source line: 206, declaration Function.comp_ne_one_iff
+Signature:
+lemma comp_ne_one_iff [One β] [One γ] (f : α → β) {g : β → γ} (hg : Injective g) (hg0 : g 1 = 1) :
+    g ∘ f ≠ 1 ↔ f ≠ 1
+Direction: mpr (right-to-left). Manifest target is g injective → g 1 = 1 → f ≠ 1 → g ∘ f ≠ 1.
+Proof provenance: direct contradiction from congrFun of g ∘ f = 1, rewrite with hg0,
+apply injectivity hg, and conclude f = 1 by funext. Does not reference comp_ne_one_iff,
+comp_eq_one_iff, or comp_eq_const_iff.

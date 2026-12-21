@@ -1,0 +1,10 @@
+ID ba014500032ebc46e43acc3a-1
+Source subsingleton_of_disjoint_isClosed_iUnion_eq_univ
+Path Mathlib/Topology/Connected/Clopen.lean:168 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h_Union : ⋃ i, s i = univ.
+Inspected subsingleton_of_disjoint_isClopen and subsingleton_of_disjoint_isOpen_iUnion_eq_univ
+in the same file; h_Union is used to show each s i is open via compl_eq_univ_sdiff.
+Local counterexample (universe-generic): α = ULift ℝ, ι = ULift Bool,
+s i = {0} if i.down else {1}. Nonempty, pairwise disjoint, closed, finite index,
+but ι is not a subsingleton; the union is {0,1} ≠ univ.

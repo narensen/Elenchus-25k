@@ -1,0 +1,32 @@
+{
+  "90de740cf185107b166be416": {
+    "path": "FormalConjectures/ErdosProblems/672.lean",
+    "line": 48,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/672.lean#L48",
+    "name": "erdos_672.variants.euler",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/herakles-dev/erdos672-four-squares-lean/blob/68adec55180c6103ac5511a5c91c84b25a5044f9/Erdos672/Statement.lean#L41"
+    ],
+    "id": "90de740cf185107b166be416",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/672.lean",
+    "source_sha256": "2be5d546cc52bad9d07c0888516a9e3f1f312404da682988cc599e2a0804b3f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0318/90de740cf185107b166be416.json"
+  },
+  "4ac029262ca68ec821a78867": {
+    "path": "FormalConjectures/ErdosProblems/672.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/672.lean#L57",
+    "name": "erdos_672.variants.oblath",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4ac029262ca68ec821a78867",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/672.lean",
+    "source_sha256": "2be5d546cc52bad9d07c0888516a9e3f1f312404da682988cc599e2a0804b3f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0318/4ac029262ca68ec821a78867.json"
+  }
+}

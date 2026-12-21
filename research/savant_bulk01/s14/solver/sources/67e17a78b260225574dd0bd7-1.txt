@@ -1,0 +1,9 @@
+Source: Mathlib/Algebra/Lie/Weights/Basic.lean:140 (local_name lie_mem_maxGenEigenspace_toEnd)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+lemma lie_mem_maxGenEigenspace_toEnd
+    {χ₁ χ₂ : R} {x y : L} {m : M} (hy : y ∈ 𝕎(L, χ₁, x)) (hm : m ∈ 𝕎(M, χ₂, x)) :
+    ⁅y, m⁆ ∈ 𝕎(M, χ₁ + χ₂, x)
+Mutation: drop ['hm', 'm ∈ 𝕎(M, χ₂, x)'].
+Why unresolved: the deleted membership m ∈ W(M, χ₂, x) is what places m inside the generalized eigenspace being concluded about; the eigenspace facts about x alone say nothing about m.
+Decision: UNSOLVED.

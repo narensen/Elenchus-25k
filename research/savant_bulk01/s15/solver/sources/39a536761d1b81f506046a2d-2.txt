@@ -1,0 +1,8 @@
+id: 39a536761d1b81f506046a2d-2
+source: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean:104 (exists_continuous_nnreal_forall_closedEBall_subset)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hKU', '∀ i, K i ⊆ U i']
+
+Disposition: BROKEN. Counterexample: iota=Unit, X=Real line, K=univ closed, U=empty open, locally finite since index finite. Deleted hKU fails (univ !⊆ empty); any positive delta gives nonempty closedEBall x (delta x) meeting K, so it cannot be contained in U. Checked definition of LocallyFinite (Mathlib/Topology/LocallyFinite.lean:34) and locallyFinite_of_finite (line 37); closedEBall/closedBall bridge in Mathlib/Topology/MetricSpace/Pseudo/Defs.lean:1045-1060; NNReal notation scope in Mathlib/Basic/NNReal/Defs.lean:69. Note: standalone needs `open scoped NNReal`.

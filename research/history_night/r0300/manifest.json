@@ -1,0 +1,16 @@
+{
+  "e6c5681f6202d9f24381e857": {
+    "path": "FormalConjectures/ErdosProblems/820.lean",
+    "line": 174,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/820.lean#L174",
+    "name": "erdos_820.variants.erdos_lower",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e6c5681f6202d9f24381e857",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/820.lean",
+    "source_sha256": "769e1ea948e585cfe912951ea74ad581606c3e75c8941915a5df8bb3b820d674",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0300/e6c5681f6202d9f24381e857.json"
+  }
+}

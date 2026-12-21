@@ -1,0 +1,3 @@
+Source: Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean (Finset mul instance scoped Pointwise), Submonoid sup lemmas (Mul mem_sup)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean; Mathlib/Algebra/Group/Submonoid/Pointwise? 
+Witness: M = ULift ℤ (multiplicative), S = T = ⊥, x = up 2, y = up 1. y ∈ T; x*y = up 2 ∉ ⊥ ⊔ ⊥; x ∉ ⊥.

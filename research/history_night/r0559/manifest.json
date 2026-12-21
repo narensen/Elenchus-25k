@@ -1,0 +1,18 @@
+{
+  "4946c7ecc9700c00a85c0c01": {
+    "path": "FormalConjectures/Wikipedia/DedekindNumber.lean",
+    "line": 258,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DedekindNumber.lean#L258",
+    "name": "M_eq_kisielewiczFormula",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000019"
+    ],
+    "id": "4946c7ecc9700c00a85c0c01",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DedekindNumber.lean",
+    "source_sha256": "872ef5979d3efbd686467b983db2d271368fd7d99f26be6014d2ff740b2742cc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0559/4946c7ecc9700c00a85c0c01.json"
+  }
+}

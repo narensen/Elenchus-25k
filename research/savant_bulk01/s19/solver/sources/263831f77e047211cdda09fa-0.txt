@@ -1,0 +1,7 @@
+source: Mathlib/Data/Set/Sups.lean:317 (Set.infs_eq_inter)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: d98cacb4181c809ee4e069b929b5ad6abb630d975e5649994f657d50b6c047e3 split: sft
+drop: ['hs', 'IsLowerSet s']
+verdict: BROKEN
+counterexample: α = ℝ, s = {1}, t = Iic 0. t is a lower set, s ⊼ t = Iic 0 but s ∩ t = ∅; s is not a lower set.
+key Mathlib facts: Set.mem_infs, IsLowerSet.Iic, SetFamily scoped HasInfs.

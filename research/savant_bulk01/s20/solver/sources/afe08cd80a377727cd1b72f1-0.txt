@@ -1,0 +1,5 @@
+source: Mathlib/Algebra/Order/Group/Finset.lean:115 Finset.sup_add_sup
+dropped: hs : s.Nonempty
+target: [OrderBot M] t.Nonempty -> s.sup f + t.sup g = (s x t).sup (f .1 + g .2)
+disposition: BROKEN. M=ULift N, s=empty, t={*}, f=0, g=1: lhs=1, rhs=0.
+local instances: CanonicallyOrderedAdd, AddLeftReflectLE, OrderedSub for ULift N (proved).

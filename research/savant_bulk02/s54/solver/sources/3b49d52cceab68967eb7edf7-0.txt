@@ -1,0 +1,12 @@
+ID: 3b49d52cceab68967eb7edf7-0
+Source: Mathlib/LinearAlgebra/QuadraticForm/Prod.lean:304 (QuadraticMap.anisotropic_of_pi)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Dropped premise: h : (QuadraticMap.pi Q).Anisotropic
+Definitions inspected:
+- QuadraticMap.Anisotropic, Mathlib/LinearAlgebra/QuadraticForm/Basic.lean:1065 (Anisotropic Q := forall x, Q x = 0 -> x = 0)
+- QuadraticMap.pi and pi_apply, Mathlib/LinearAlgebra/QuadraticForm/Prod.lean (product form is the sum over coordinates)
+- ULift algebraic instances: Mathlib/Algebra/Ring/ULift.lean:112 (CommSemiring), Mathlib/Algebra/Module/ULift.lean:152,159 (Module)
+Witness: iota = Unit, R = P = M_i = Real, Q = 0, i = (), x = 1. Q 1 = 0 and 1 != 0.
+Universe handling: ULift.{u} Real keeps the statement universe-polymorphic; no binder is specialized.
+Authoritative reference: standard fact that the orthogonal sum of quadratic forms is anisotropic iff all components are and no isotropic directions cancel; the Mathlib docstring notes the converse fails (e.g. x^2 and -x^2 over Real).
+Verdict: BROKEN (claim refuted, joint witness included in code).

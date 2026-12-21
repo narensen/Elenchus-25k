@@ -1,0 +1,19 @@
+Source: Mathlib/Analysis/InnerProductSpace/Adjoint.lean, line 216 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: ContinuousLinearMap.ker_le_ker_iff_range_le_range
+Statement inspected:
+theorem ker_le_ker_iff_range_le_range [FiniteDimensional 𝕜 E] {T U : E →L[𝕜] E}
+    (hT : T.IsSymmetric) (hU : U.IsSymmetric) :
+    U.ker ≤ T.ker ↔ T.range ≤ U.range
+
+Mutation: iff_direction, direction mpr. The target keeps both symmetry hypotheses and the finite-dimensionality instance and asks for T.range ≤ U.range → U.ker ≤ T.ker.
+
+Source proof inspected (same declaration):
+  refine ⟨fun h ↦ ?_, LinearMap.ker_le_ker_of_range hT hU⟩
+The backward branch is exactly `LinearMap.ker_le_ker_of_range hT hU`; the forward branch uses `orthogonal_ker`, `clm_adjoint_eq` and `Submodule.orthogonal_le`. The submitted proof uses the backward branch only and does not invoke the source equivalence.
+
+Independent facts used:
+- LinearMap.ker_le_ker_of_range (Mathlib/Analysis/InnerProductSpace/Symmetric.lean:281), proved by the inner-product computation: for v with T v = 0, write S(S v) = T y using the range inclusion, then ⟨S v, S v⟩ = ⟨S(S v), v⟩ = ⟨T y, v⟩ = ⟨y, T v⟩ = 0, hence S v = 0 by inner_self_eq_zero.
+
+Dependency audit: ker_le_ker_of_range is stated for symmetric linear maps S, T and is proved from IsSymmetric and inner_self_eq_zero alone. It does not reference ker_le_ker_iff_range_le_range or its aliases. The symmetry hypotheses of the target are exactly the hypotheses of that lemma after coercion to linear maps. No circular dependency.
+
+Standalone elaboration: the raw target fails because the coercions (↑T), (↑U) at IsSymmetric, range and ker have no expected type. explicit_target ascribes them as E →ₗ[𝕜] E, leaving the mathematical content unchanged.

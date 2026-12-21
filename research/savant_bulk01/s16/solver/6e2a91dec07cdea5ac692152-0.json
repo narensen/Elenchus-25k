@@ -1,0 +1,1 @@
+{"id": "6e2a91dec07cdea5ac692152-0", "verdict": "UNSOLVED", "target": "∀ {x y : ℂ}, ‖y‖ = 1 → ‖x - y‖ ∈ Set.Icc (2 / Real.pi * InnerProductGeometry.angle x y) (InnerProductGeometry.angle x y)", "reason": "Budget expired. Without ‖x‖ = 1 the angle can exceed the stated range; the norm and angle-range API was not completed within budget."}

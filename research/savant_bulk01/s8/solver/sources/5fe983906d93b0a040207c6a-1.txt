@@ -1,0 +1,9 @@
+id: 5fe983906d93b0a040207c6a-1
+source: Mathlib/Algebra/Group/Pointwise/Set/Scalar.lean:262
+declaration: sdiv_mem_sdiv
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hc', 'c ∈ t']
+disposition: UNSOLVED. sdiv_mem_sdiv drops hc : c ∈ t. The conclusion b /ₛ c ∈ s /ₛ t needs c in t; for s = {b}, t = {d} with b/d not in s/t the statement fails. A universe-polymorphic Lean witness with a suitable SDiv instance was not completed within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,14 @@
+ID 9cc5198946b0175b4379ebe7-0
+Source Field.nonempty_algEquiv_of_range_minpoly_eq
+Path Mathlib/FieldTheory/Isaacs.lean:87
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : Set.range (minpoly F E) = Set.range (minpoly F K)
+Inspected AlgEquiv.isAlgebraic (RingTheory/Algebraic/Basic.lean:322),
+AdjoinRoot.eval₂_root (RingTheory/AdjoinRoot.lean:258), Fact (Irreducible f) field instance
+(AdjoinRoot.lean:624), RatFunc.transcendental_X (FieldTheory/RatFunc/AsPolynomial.lean:268),
+ULift algebra instances (Algebra/Algebra/Basic.lean:63,84).
+Verdict UNSOLVED
+The mutation is obviously false at universe 0 (E = F = Q, K = Q(i)), but the target is
+universe-polymorphic in F, E, K, and a uniform refutation needs a proper F-algebra field K at
+arbitrary universes. The AdjoinRoot (X^2+1) root-of-minus-one certificate and the RatFunc
+transcendental-X certificate were both planned but not completed within the item budget.

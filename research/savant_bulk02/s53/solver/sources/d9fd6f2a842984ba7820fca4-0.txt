@@ -1,0 +1,25 @@
+ID: d9fd6f2a842984ba7820fca4-0
+Declaration: Quiver.Path.exists_eq_comp_of_le_length (Quiver.Path)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Combinatorics/Quiver/Path/Vertices.lean
+Manifest source line: 180
+Installed line: 181 (namespace Quiver.Path, section "Path vertices decomposition")
+Signature (installed): theorem exists_eq_comp_of_le_length {n : ℕ} (hn : n ≤ p.length) :
+    ∃ (v : V) (p₁ : Path a v) (p₂ : Path v b), p = p₁.comp p₂ ∧ p₁.length = n
+Dropped premise: hn : n ≤ p.length
+Target: ∀ {V : Type u_1} [inst : Quiver V] {a b : V} (p : Quiver.Path a b) {n : ℕ},
+  ∃ v p₁ p₂, p = p₁.comp p₂ ∧ p₁.length = n
+
+Locators / notes:
+- Source declaration universes: {u_1, u_2} = (V : Type u_1, Quiver.{u_2, u_1} V).
+  The claim restates the target at exactly these universe parameters.
+- Quiver.Path.length_comp (Mathlib/Combinatorics/Quiver/Path.lean:120):
+  (p.comp q).length = p.length + q.length, hence p₁.length ≤ (p₁.comp p₂).length.
+- Counterexample: V = ULift.{u_1} (Fin 2) with Quiver hom types ULift.{u_2} PUnit
+  (a local instance), p = Path.cons Path.nil (ULift.up PUnit.unit) : up 0 ⟶ up 1,
+  length p = 1, and n = 2. Any decomposition gives p₁.length ≤ 1 < 2.
+- Joint records the same witness at the small universe ULift.{0} (Fin 2), with the
+  negated conclusion and the negated dropped premise ¬ (n ≤ p.length).
+- Claim type checked with isDefEq against the source telescope minus hn, wrapped in mkNot;
+  #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

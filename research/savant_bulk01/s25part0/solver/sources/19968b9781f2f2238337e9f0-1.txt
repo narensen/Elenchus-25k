@@ -1,0 +1,7 @@
+Source: Mathlib/GroupTheory/HNNExtension.lean (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 182: namespace HNNExtension.NormalWord
+- line 232: NormalWord extends ReducedWord with head : G and toList : List (ℤˣ × G)
+- line 235: theorem ext (h1 : w.head = w'.head) (h2 : w.toList = w'.toList) : w = w'
+- line 278: NormalWord.cons (g : G) (u : ℤˣ) (w : NormalWord d) (h1 : w.head ∈ d.set u) (h2 : ...)
+Mutated statement drops h2. Counterexample: take t ∈ d.set 1; w = ofGroup t has list [],
+w' = cons t 1 (ofGroup t) ... has head t and list [(1,t)]. Same head, different words.

@@ -1,0 +1,34 @@
+{
+  "d43f48362411d77d509bd748": {
+    "path": "FormalConjectures/Mathoverflow/34145.lean",
+    "line": 161,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/34145.lean#L161",
+    "name": "rectangles_pack_square_133_div_132",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    ],
+    "id": "d43f48362411d77d509bd748",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/34145.lean",
+    "source_sha256": "07bd83fb697438f2902f02c9d73b66a963a4850f3c804062e0009b7921d1d118",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0352/d43f48362411d77d509bd748.json"
+  },
+  "e50d0dd2bfdf4b356736daef": {
+    "path": "FormalConjectures/Mathoverflow/34145.lean",
+    "line": 173,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/34145.lean#L173",
+    "name": "rectangles_pack_square_501_div_500",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    ],
+    "id": "e50d0dd2bfdf4b356736daef",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/34145.lean",
+    "source_sha256": "07bd83fb697438f2902f02c9d73b66a963a4850f3c804062e0009b7921d1d118",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0352/e50d0dd2bfdf4b356736daef.json"
+  }
+}

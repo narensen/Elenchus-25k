@@ -1,0 +1,3 @@
+source: Mathlib/Algebra/RingQuot.lean:382 RingQuot.lift_unique
+dropped: h; g.comp (mkRingHom r) = f
+disposition: UNSOLVED. RingQuot counterexample at two universes; distinguishing two ring homs out of a product semiring on ULift types was not completed within budget.

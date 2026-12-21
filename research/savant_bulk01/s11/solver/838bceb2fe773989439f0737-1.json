@@ -1,0 +1,1 @@
+{"id": "838bceb2fe773989439f0737-1", "verdict": "UNSOLVED", "reason": "Without measurability of s the indicator is not (Riemann/Bochner) integrable while μ.real (s ∩ I) can be positive, so the HasIntegral statement should fail. The box-integral and HasIntegral API work exceeded the item budget."}

@@ -1,0 +1,10 @@
+id: fd5320ba5aa0ffe5fc0eab5b-1
+declaration: ChainCompletePartialOrder.map_mem_bot
+source: Mathlib/Order/BourbakiWitt.lean:80
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h', 'y ∈ bot x f']
+assigned_model: opencode-go/subq-savant-1.4-free
+scope: draft_only
+disposition: UNSOLVED
+reason: Dropping y ∈ bot x f in the chain-complete partial order API: no certificate within budget.

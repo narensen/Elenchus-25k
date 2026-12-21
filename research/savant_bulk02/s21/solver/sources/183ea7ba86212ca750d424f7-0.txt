@@ -1,0 +1,25 @@
+Source locators for 183ea7ba86212ca750d424f7-0
+=================================================
+Pinned project: ~/ElenchusPilot, toolchain leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source revision in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Primary declaration:
+- Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean:373
+  Dynamics.coverEntropy_eq_iSup_basis_netEntropyEntourage {ι : Sort*} {p : ι → Prop}
+    {s : ι → SetRel X X} (h : (𝓤 X).HasBasis p s) (T : X → X) (F : Set X) :
+    coverEntropy T F = ⨆ (i : ι) (_ : p i), netEntropyEntourage T F (s i)
+
+Definitions and supporting lemmas inspected:
+- Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean:440  Dynamics.coverEntropy
+- Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean:262  Dynamics.netEntropyEntourage
+- Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean:339  Dynamics.netEntropyEntourage_univ
+- Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean:352
+  Dynamics.coverEntropy_eq_iSup_netEntropyEntourage
+- Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean:341
+  Dynamics.netEntropyEntourage_nonneg
+- Mathlib/Topology/UniformSpace/Basic.lean  Filter.univ_mem, Filter.HasBasis.mem_iff
+
+No external source needed: the counterexample is the empty index family
+p := fun _ => False, for which the right side is the empty supremum ⊥ = -∞,
+while coverEntropy is bounded below by the universal-entourage entropy 0.

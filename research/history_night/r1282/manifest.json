@@ -1,0 +1,50 @@
+{
+  "f65f3f2fd296e075c2934423": {
+    "path": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GaussCircleProblem.lean#L67",
+    "name": "error_le",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072"
+    ],
+    "id": "f65f3f2fd296e075c2934423",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "source_sha256": "bc54e56d15691064f832a186c9e6430fdab028ab228879530d892589616d5a00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1282/f65f3f2fd296e075c2934423.json"
+  },
+  "acb60a7ab6bd8c0de088baca": {
+    "path": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GaussCircleProblem.lean#L78",
+    "name": "error_not_isLittleO",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072"
+    ],
+    "id": "acb60a7ab6bd8c0de088baca",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "source_sha256": "bc54e56d15691064f832a186c9e6430fdab028ab228879530d892589616d5a00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1282/acb60a7ab6bd8c0de088baca.json"
+  },
+  "488a525d642b2c4dc244576a": {
+    "path": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "line": 105,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/GaussCircleProblem.lean#L105",
+    "name": "exact_form_floor",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072"
+    ],
+    "id": "488a525d642b2c4dc244576a",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/GaussCircleProblem.lean",
+    "source_sha256": "bc54e56d15691064f832a186c9e6430fdab028ab228879530d892589616d5a00",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1282/488a525d642b2c4dc244576a.json"
+  }
+}

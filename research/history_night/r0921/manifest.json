@@ -1,0 +1,32 @@
+{
+  "d76ce334cb99e19a2b8b18d2": {
+    "path": "FormalConjectures/ErdosProblems/884.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/884.lean#L86",
+    "name": "erdos_884",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/Jayyhk/erdos-lean/blob/f8a51976fd2e66a52b4928c109fb9ae877a1a507/problems/884/Erdos884.lean"
+    ],
+    "id": "d76ce334cb99e19a2b8b18d2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/884.lean",
+    "source_sha256": "0bee1a0b72656cdd77bb9c42873cd82a120d69370cdbb23eefc75cc6780bbed0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0921/d76ce334cb99e19a2b8b18d2.json"
+  },
+  "d4117f09dba72306242011fa": {
+    "path": "FormalConjectures/ErdosProblems/884.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/884.lean#L103",
+    "name": "erdos_884_false_of_hardy_littlewood",
+    "category": "solved",
+    "proof_links": [],
+    "id": "d4117f09dba72306242011fa",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/884.lean",
+    "source_sha256": "0bee1a0b72656cdd77bb9c42873cd82a120d69370cdbb23eefc75cc6780bbed0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0921/d4117f09dba72306242011fa.json"
+  }
+}

@@ -1,0 +1,3 @@
+source: Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean:176 extDerivWithin_congr
+dropped: hs; EqOn ω₁ ω₂ s
+disposition: UNSOLVED. Three independent universes (𝕜, E, F). The concrete counterexample (s = univ, ω₁ = id, ω₂ = 0 at x = 0) lives at ℝ and cannot be instantiated at the rigid universes; transporting the differential-form API through ULift exceeded the per-item budget.

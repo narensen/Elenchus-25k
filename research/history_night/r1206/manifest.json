@@ -1,0 +1,30 @@
+{
+  "0380eee81ee991974667f715": {
+    "path": "FormalConjectures/Wikipedia/CongruentNumber.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CongruentNumber.lean#L104",
+    "name": "Tunnell_odd",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0380eee81ee991974667f715",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CongruentNumber.lean",
+    "source_sha256": "4494ffa18538847ab1db3c50944eacb0848a4c1ad0e9c13550383a83a3a2a596",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1206/0380eee81ee991974667f715.json"
+  },
+  "5f833c04e129d8b547b6b631": {
+    "path": "FormalConjectures/Wikipedia/CongruentNumber.lean",
+    "line": 110,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CongruentNumber.lean#L110",
+    "name": "Tunnell_even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5f833c04e129d8b547b6b631",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/CongruentNumber.lean",
+    "source_sha256": "4494ffa18538847ab1db3c50944eacb0848a4c1ad0e9c13550383a83a3a2a596",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1206/5f833c04e129d8b547b6b631.json"
+  }
+}

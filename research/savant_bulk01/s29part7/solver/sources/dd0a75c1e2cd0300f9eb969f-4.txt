@@ -1,0 +1,23 @@
+ID: dd0a75c1e2cd0300f9eb969f-4
+Source: ODE.contDiffOn_nat_picard_Icc
+File: Mathlib/Analysis/ODE/PicardLindelof.lean, line 516
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Local name: ODE.contDiffOn_nat_picard_Icc
+
+Relevant definitions inspected:
+- ODE.picard / ODE.picard_apply (same file, lines 105-109): picard f t0 x0 a t = x0 + integral from t0 to t of f s (a s)
+- ODE.hasDerivWithinAt_picard_Icc (line 486): derivative of picard is f t (a t), needs only continuity of a
+- contDiffOn_succ_iff_derivWithin (Mathlib/Analysis/Calculus/ContDiff/Deriv.lean:36)
+- ContDiffOn.derivWithin (same file:67)
+- uniqueDiffOn_Icc (Mathlib/Analysis/Calculus/TangentCone/Real.lean:103)
+- not_differentiableAt_abs_zero (Mathlib/Analysis/Calculus/Deriv/Abs.lean:188)
+- deriv_integral_right (Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean:743)
+
+Verdict: BROKEN. Counterexample over E = ULift.{u_1} R: f t x = x, a t = |t|, u = univ,
+t0 = 0, [tmin,tmax] = [-1,1], x0 = ULift.up 0, n = 2. Then picard t = ULift.up (integral
+from 0 to t of |s| ds), whose derivative is |t|; |t| is not differentiable at 0, so picard is
+not C^2 on [-1,1] (0 is interior). The deleted hypothesis heqon fails too: a 1 = 1 while
+picard 1 = 1/2.
+Replay-style check passed locally (claim type matches the kept-premise target after dropping
+heqon, joint compiles, axioms propext/Classical.choice/Quot.sound only).

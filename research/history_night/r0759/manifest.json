@@ -1,0 +1,34 @@
+{
+  "7b2668e0dd4ac7613a1760fb": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean#L51",
+    "name": "problem_10_5",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/bugeaud-10-5-lacunary/blob/fa5533b0229a19f2092c777cadb43ef4b0f2600b/lean/Bugeaud105/Compatibility.lean#L18-L19"
+    ],
+    "id": "7b2668e0dd4ac7613a1760fb",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean",
+    "source_sha256": "e772319ee2ff5123f2cd3c3d53425476af35399658c5722e3c6c3d61016429b4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0759/7b2668e0dd4ac7613a1760fb.json"
+  },
+  "5b0da55af17f2d680036beee": {
+    "path": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean#L80",
+    "name": "problem_10_5_moreover",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/bugeaud-10-5-lacunary/blob/fa5533b0229a19f2092c777cadb43ef4b0f2600b/lean/Bugeaud105/Compatibility.lean#L14-L16"
+    ],
+    "id": "5b0da55af17f2d680036beee",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean",
+    "source_sha256": "e772319ee2ff5123f2cd3c3d53425476af35399658c5722e3c6c3d61016429b4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0759/5b0da55af17f2d680036beee.json"
+  }
+}

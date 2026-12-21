@@ -1,0 +1,18 @@
+{
+  "5b1915e293e236d2e421caf1": {
+    "path": "FormalConjectures/ErdosProblems/1004.lean",
+    "line": 52,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1004.lean#L52",
+    "name": "erdos_1004.variants.le_of_isDistinctTotientRun",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000047"
+    ],
+    "id": "5b1915e293e236d2e421caf1",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1004.lean",
+    "source_sha256": "236587a841aee277a024ad53e0c4d40c45491ba42d2aa0540e5c6e0e418f2787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1006/5b1915e293e236d2e421caf1.json"
+  }
+}

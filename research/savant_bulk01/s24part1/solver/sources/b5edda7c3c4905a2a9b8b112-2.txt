@@ -1,0 +1,13 @@
+Source: Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean:139 (SzemerediRegularity.energy_increment)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- energy_increment statement and proof (Increment.lean:139-176).
+- le_sum_distinctPairs_edgeDensity_sq (Increment.lean:123-137): the per-pair estimate that consumes hPε.
+- edgeDensity_chunk_uniform (Chunk.lean:501) and edgeDensity_chunk_not_uniform (Chunk.lean:452): both take hPε and use it in eps_le_card_star_div / edgeDensity_star_* and average_density_near_total_density.
+- Finpartition.IsUniform (Uniform.lean:238): #(nonUniforms) <= #parts * (#parts - 1) * ε, and Finpartition.energy (Energy.lean:43): (sum of squared densities over offDiag) / #parts^2.
+Analysis:
+- hPε is not derivable from the retained hypotheses: ε = 0 satisfies 0 ≤ ε ≤ 1 and every other hypothesis while 100 ≤ 4^#parts * 0^5 is false.
+- At ε = 0 the conclusion holds trivially because energy is monotone under refinement (increment is a refinement of P), so the deletion is true in the boundary case but the general case is not decided by the source proof.
+- A plausible counterexample (complete bipartite between two parts, empty elsewhere) gives an actual energy gain of order ε^4/m^2 while the target requires ε^5/4; the gain dominates for the small ε where hPε can fail, and the constants for large ε would need a full recomputation. No counterexample was formalized within the budget.
+- Verdict UNSOLVED: neither a proof without hPε nor a formal refutation was completed.

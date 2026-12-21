@@ -1,0 +1,18 @@
+{
+  "c54da1af50629172a397fd4e": {
+    "path": "FormalConjectures/ErdosProblems/479.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/479.lean#L54",
+    "name": "erdos_479.variants.neg_two_pow",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mnn31/erdos-lean/blob/1b13018b741a8b89ec0e6ec797f1c935d6b97fd2/ErdosLean/Erdos479.lean#L336-L367"
+    ],
+    "id": "c54da1af50629172a397fd4e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/479.lean",
+    "source_sha256": "b1f657b3b5b34c62d71a0e72a66c0809735aec8faf84fde997343bdf8f020edf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0741/c54da1af50629172a397fd4e.json"
+  }
+}

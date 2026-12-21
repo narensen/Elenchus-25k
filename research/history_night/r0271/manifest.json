@@ -1,0 +1,46 @@
+{
+  "956906e0d5894088686e8414": {
+    "path": "FormalConjectures/GreensOpenProblems/22.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/22.lean#L84",
+    "name": "green_22.variants.green_sawhney_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "956906e0d5894088686e8414",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/22.lean",
+    "source_sha256": "fdebb05a092b5640ddfda68ea2a4794cc21bcdcbfa7f1314ad12a9034a58200b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0271/956906e0d5894088686e8414.json"
+  },
+  "e4ca78a7fa686c8b3268ea6f": {
+    "path": "FormalConjectures/GreensOpenProblems/22.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/22.lean#L97",
+    "name": "green_22.variants.moreira_infinite",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000026&version=1"
+    ],
+    "id": "e4ca78a7fa686c8b3268ea6f",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/22.lean",
+    "source_sha256": "fdebb05a092b5640ddfda68ea2a4794cc21bcdcbfa7f1314ad12a9034a58200b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0271/e4ca78a7fa686c8b3268ea6f.json"
+  },
+  "a5221fe277a0cc5e17f1f62f": {
+    "path": "FormalConjectures/GreensOpenProblems/22.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/22.lean#L116",
+    "name": "green_22.variants.lower_nine",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a5221fe277a0cc5e17f1f62f",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/22.lean",
+    "source_sha256": "fdebb05a092b5640ddfda68ea2a4794cc21bcdcbfa7f1314ad12a9034a58200b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0271/a5221fe277a0cc5e17f1f62f.json"
+  }
+}

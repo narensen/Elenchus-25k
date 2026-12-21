@@ -1,0 +1,7 @@
+Source: Mathlib/Topology/Order/NhdsSet.lean:124 (manifest source revision; installed revision line 127)
+Declaration: Ioo_mem_nhdsSet_Ico
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem Ioo_mem_nhdsSet_Ico (h : a < b) (h' : c ≤ d) : Ioo a d ∈ 𝓝ˢ (Ico b c)
+Mutation: drop h' : c ≤ d
+Definitions inspected: nhdsSet, mem_nhdsSet_iff_forall, mem_of_mem_nhds, Set.Ioo, Set.Ico, OrderClosedTopology, ULift order/topology
+Witness: α = ULift.{u_1,0} ℝ with inherited linear order, lifted topology, and OrderClosedTopology pulled back from closed ≤ on ℝ; a = up 0, b = up 1, c = up 2, d = up 1. Retained a < b holds; b ∈ Ico b c but b ∉ Ioo a d since b = d and 1 < 1 fails; therefore Ioo a d is not in nhdsSet (Ico b c); deleted c ≤ d is false since 2 ≤ 1 fails.

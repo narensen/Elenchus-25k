@@ -1,0 +1,32 @@
+ID: ac349f865ec781dbdd4cb996-0
+Declaration: EuclideanGeometry.hasFDerivAt_inversion (Geometry.Euclidean.Inversion.Calculus)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Geometry/Euclidean/Inversion/Calculus.lean
+Manifest source line: 92
+Installed line: 92 (theorem hasFDerivAt_inversion)
+Signature (installed): theorem hasFDerivAt_inversion (hx : x ≠ c) :
+    HasFDerivAt (inversion c R)
+      ((R / dist x c) ^ 2 • ((ℝ ∙ (x - c))ᗮ.reflection : F →L[ℝ] F)) x
+Dropped premise: hx : x ≠ c
+Target: ∀ {F : Type u_2} [inst : NormedAddCommGroup F] [inst_1 : InnerProductSpace ℝ F]
+  {c x : F} {R : ℝ},
+  HasFDerivAt (EuclideanGeometry.inversion c R)
+    ((R / dist x c) ^ 2 • ↑↑(ℝ ∙ (x - c))ᗮ.reflection) x
+
+Locators / notes:
+- Installed source has (Calculus.lean:117):
+  theorem not_continuousAt_inversion_center [Nontrivial F] (hR : R ≠ 0) :
+    ¬ ContinuousAt (inversion c R) c
+  and (Calculus.lean:125) fderiv_inversion_center : fderiv ℝ (inversion c R) c = 0,
+  the junk value at the centre.
+- Counterexample: F = EuclideanSpace ℝ (ULift.{u_2} (Fin 1)) (a nontrivial real inner
+  product space at the required universe), c = x = 0, R = 1. At x = c one has dist x c = 0,
+  and (1 / 0 : ℝ) = 0, so the proposed derivative is 0 • reflection = 0. But
+  HasFDerivAt would imply ContinuousAt, contradicting not_continuousAt_inversion_center.
+  ULift ℝ only has NormedAddCommGroup (not InnerProductSpace) in this Mathlib, hence the
+  EuclideanSpace choice.
+- Joint statement: in F = ℝ with c = x = 0, R = 1, the proposed map is not a derivative
+  and the negated dropped premise ¬ (x ≠ c) holds.
+- Claim type checked with isDefEq against the source telescope minus hx, wrapped in mkNot;
+  #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

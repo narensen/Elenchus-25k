@@ -1,0 +1,15 @@
+ID: 056a3596f802e511a07f6d3a-3
+Source: Mathlib/Topology/LocalAtTarget.lean:246
+Declaration: isEmbedding_of_iSup_eq_top_of_preimage_subset_range
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hV : ∀ i, f ⁻¹' U i ⊆ Set.range (iV i)
+Retained: h : Continuous f; hU : Set.range f ⊆ (iSup U :); hiV : ∀ i, Continuous (iV i); hV' : ∀ i, IsEmbedding (f ∘ iV i)
+
+Relevant declarations inspected:
+- LocalAtTarget.lean:246 isEmbedding_of_iSup_eq_top_of_preimage_subset_range (root namespace, five universe parameters u_4 u_5 u_6 u_7)
+- LocalAtTarget.lean:190 IsOpenCover.isEmbedding_iff_restrictPreimage (the local-at-source reduction used by the original proof)
+- Topology/Defs/Induced.lean:147 Topology.IsEmbedding (extends IsInducing with injectivity)
+- Topology/Order.lean:318 discreteTopology_bot, :326 isOpen_discrete
+
+Verdict: BROKEN. Witness X = ULift Bool with the discrete topology, Y = PUnit, f constant, iota = PUnit, U = top, V i = PUnit, iV i = ULift.up true. All retained hypotheses hold and f o iV is an embedding since PUnit is a subsingleton, but f is not inducing because a two-point discrete space does not embed into a one-point space. The deleted premise also fails: the preimage of the whole cover is all of X, not the single point in the range of iV.

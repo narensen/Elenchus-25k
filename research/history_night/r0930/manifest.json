@@ -1,0 +1,18 @@
+{
+  "91fac7d80abd044201badcf3": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture315.lean",
+    "line": 52,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture315.lean#L52",
+    "name": "conjecture315",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/9ef80e1a3709ed3eda43d9ed6ff1087681621041/FormalConjectures/WrittenOnTheWallII/GraphConjecture315.lean#L43"
+    ],
+    "id": "91fac7d80abd044201badcf3",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture315.lean",
+    "source_sha256": "4e9799cabc45cc8afd57c9a481598329307601866f842300039e71c5a9f0b80c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0930/91fac7d80abd044201badcf3.json"
+  }
+}

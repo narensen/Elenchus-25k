@@ -1,0 +1,32 @@
+{
+  "38efe31d54b72006beca1a97": {
+    "path": "FormalConjectures/ErdosProblems/889.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/889.lean#L60",
+    "name": "erdos_889.variants.v0_gt_1",
+    "category": "solved",
+    "proof_links": [],
+    "id": "38efe31d54b72006beca1a97",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/889.lean",
+    "source_sha256": "e9325f04830a85682bdba9eb950dd2df6451744f2e79554d4ae892429a289d69",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1327/38efe31d54b72006beca1a97.json"
+  },
+  "99617603b3e57c488e3a6ad6": {
+    "path": "FormalConjectures/ErdosProblems/889.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/889.lean#L121",
+    "name": "erdos_889.variants.V1_eq_1_finite",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/erdos-889-capital-v1-finite/blob/44d38dd7f618dbaa0b08fb976c0378b4897021cd/lean/Erdos889V1FiniteFC.lean#L999-L1004"
+    ],
+    "id": "99617603b3e57c488e3a6ad6",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/889.lean",
+    "source_sha256": "e9325f04830a85682bdba9eb950dd2df6451744f2e79554d4ae892429a289d69",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1327/99617603b3e57c488e3a6ad6.json"
+  }
+}

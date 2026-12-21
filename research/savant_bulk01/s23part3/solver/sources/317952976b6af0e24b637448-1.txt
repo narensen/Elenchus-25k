@@ -1,0 +1,12 @@
+ID: 317952976b6af0e24b637448-1
+source: Mathlib/LinearAlgebra/Matrix/Stochastic.lean:80 (nonneg_vecMul_of_mem_rowStochastic)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+dropped: ['hx', '∀ i : n, 0 ≤ x i']
+
+Inspected definitions (installed revision):
+- Mathlib/LinearAlgebra/Matrix/Stochastic.lean:39 def rowStochastic, :55 mem_rowStochastic,
+  :80 nonneg_vecMul_of_mem_rowStochastic (proof: Finset.sum_nonneg + mul_nonneg (hx k) (nonneg_of_mem_rowStochastic hM))
+- Mathlib/Data/Matrix/Mul.lean:764 def vecMul, :81 def dotProduct, :1061 one_mulVec
+Reason: hx supplies the sign of x in every summand; M row-stochastic only bounds the matrix entries.
+Counterexample: n = ULift PUnit, M = 1, x = -1 over ULift ℝ (local IsOrderedRing instance).

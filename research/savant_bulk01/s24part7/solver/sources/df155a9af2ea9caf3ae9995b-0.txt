@@ -1,0 +1,18 @@
+source: Mathlib/MeasureTheory/Measure/Lebesgue/Integral.lean:21
+declaration: volume_regionBetween_eq_integral'
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: delete hs : MeasurableSet s
+status: UNSOLVED
+locators:
+- volume_regionBetween_eq_lintegral: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean:525
+- volume_regionBetween_eq_lintegral': Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean:504
+- measurableSet_regionBetween: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean:454
+- Measure.prod_apply: Mathlib/MeasureTheory/Measure/Prod.lean:232
+- Measure.measure_ae_null_of_prod_null: Mathlib/MeasureTheory/Measure/Prod.lean:430
+notes: hs is used to apply Measure.prod_apply and to keep regionBetween f g s measurable.
+Expected mismatch: alpha = ULift Bool with the trivial measurable space, mu = Dirac false,
+s = {true}, f = 0, g = 1. The only measurable subsets of s are empty, so
+integral over s of (g - f) = 0, while every measurable superset of s x Ioo 0 1 is
+univ x B with Ioo 0 1 subset B, so the product measure (a trimmed outer measure) is
+volume B >= 1. Formalizing the trim computation exceeded the item budget.

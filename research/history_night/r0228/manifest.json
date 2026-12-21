@@ -1,0 +1,16 @@
+{
+  "9e8c5b725a059599cf9d0858": {
+    "path": "FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean#L75",
+    "name": "sierpinski_counterexamples_hasDensity_zero",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9e8c5b725a059599cf9d0858",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean",
+    "source_sha256": "170ebe27ce7d89acd98797df86b4c7f38436bd96c3f5597ae0843dc59d0d34d0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0228/9e8c5b725a059599cf9d0858.json"
+  }
+}

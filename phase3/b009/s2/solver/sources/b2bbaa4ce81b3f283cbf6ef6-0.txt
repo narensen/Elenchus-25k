@@ -1,0 +1,20 @@
+Pinned Mathlib source audit for b2bbaa4ce81b3f283cbf6ef6-0
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean
+Line: 161
+Declaration: WeierstrassCurve.ofJ_ne_0_ne_1728
+(manifest local_name ofJ_ne_0_ne_1728)
+Signature:
+  lemma ofJ_ne_0_ne_1728 (h0 : j ≠ 0) (h1728 : j ≠ 1728) :
+      ofJ j = ofJNe0Or1728 j
+Definitions inspected:
+- ofJ0 R = ⟨0, 0, 1, 0, 0⟩ at line 44.
+- ofJNe0Or1728 j = ⟨j - 1728, 0, 0, -36 * (j - 1728)^3, -(j - 1728)^5⟩ at line 72.
+- ofJ j at line 134 splits on j = 0 and j = 1728; ofJ_0_of_three_ne_zero at line 138 gives
+  ofJ 0 = ofJ0 F when (3 : F) ≠ 0, in particular over ℚ.
+Deleted premise: h0 : j ≠ 0. Retained premise: h1728 : j ≠ 1728.
+Witness: F = ℚ (lifted via ULift.{u_2, 0} for the claim at Type u_2), j = 0.
+Then 0 ≠ 1728 holds in characteristic zero, while ofJ 0 = ofJ0 ℚ differs from
+ofJNe0Or1728 0 already in the a₁ coefficient (0 versus -1728 ≠ 0). The dropped premise
+0 ≠ 0 fails. No external uncertain fact; checked against pinned source and Lean kernel.

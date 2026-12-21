@@ -1,0 +1,18 @@
+{
+  "2dd221c70f41ea0078bb4d47": {
+    "path": "FormalConjectures/ErdosProblems/918.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/918.lean#L87",
+    "name": "erdos_918.variants.erdos_hajnal",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/82c9238052cac467baaf930d5dbe8ae6191a574c/erdos-918/Solution.lean#L56"
+    ],
+    "id": "2dd221c70f41ea0078bb4d47",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/918.lean",
+    "source_sha256": "bb0eb2a9e1ebd6b84a961384d4d4169c5f5412a7bd747d268b416e3c68e53748",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0447/2dd221c70f41ea0078bb4d47.json"
+  }
+}

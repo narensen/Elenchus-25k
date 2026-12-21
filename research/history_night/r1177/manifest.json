@@ -1,0 +1,46 @@
+{
+  "b47ee18439f898ddd7b6b89b": {
+    "path": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "line": 40,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/EquationalTheories_677_255.lean#L40",
+    "name": "Equation255_not_implies_Equation677",
+    "category": "solved",
+    "proof_links": [],
+    "id": "b47ee18439f898ddd7b6b89b",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "source_sha256": "48dd0fa33f5d2ea5c9adf5d769db754149ca37778c34f543202ba284155740ca",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1177/b47ee18439f898ddd7b6b89b.json"
+  },
+  "243b3974acfcb9fdd1ef0b37": {
+    "path": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "line": 47,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/EquationalTheories_677_255.lean#L47",
+    "name": "Equation677_not_implies_Equation255",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000041"
+    ],
+    "id": "243b3974acfcb9fdd1ef0b37",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "source_sha256": "48dd0fa33f5d2ea5c9adf5d769db754149ca37778c34f543202ba284155740ca",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1177/243b3974acfcb9fdd1ef0b37.json"
+  },
+  "f7f1982f98905511050acc39": {
+    "path": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "line": 54,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/EquationalTheories_677_255.lean#L54",
+    "name": "Finite.Equation255_not_implies_Equation677",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f7f1982f98905511050acc39",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/EquationalTheories_677_255.lean",
+    "source_sha256": "48dd0fa33f5d2ea5c9adf5d769db754149ca37778c34f543202ba284155740ca",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1177/f7f1982f98905511050acc39.json"
+  }
+}

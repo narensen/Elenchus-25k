@@ -1,0 +1,25 @@
+Source locators for ce85c7d8e714b7e5b1ee5a0c-mp
+=================================================
+Pinned project: ~/ElenchusPilot, toolchain leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source revision in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Primary declaration (iff_direction, mp):
+- Mathlib/Order/Filter/SmallSets.lean:86
+  eventually_smallSets' {p : Set α → Prop} (hp : ∀ ⦃s t⦄, s ⊆ t → p t → p s) :
+    (∀ᶠ s in l.smallSets, p s) ↔ ∃ s ∈ l, p s
+
+Proof dependency provenance (all UPSTREAM of the source, none derived from it):
+- Mathlib/Order/Filter/SmallSets.lean:36  Filter.smallSets
+    def smallSets (l : Filter α) : Filter (Set α) := l.lift' powerset
+- Mathlib/Order/Filter/Defs.lean:492  Filter.lift'
+- Mathlib/Order/Filter/Lift.lean:229
+  Filter.eventually_lift'_iff (hh : Monotone h) {p : β → Prop} :
+    (∀ᶠ y in f.lift' h, p y) ↔ ∃ t ∈ f, ∀ y ∈ h t, p y
+- Mathlib/Order/Filter/Lift.lean:226  Filter.mem_lift'_sets
+- Mathlib/Data/Set/Basic.lean:994  monotone_powerset
+
+The proof instantiates the fundamental lift' membership lemma at the
+powerset. It does NOT invoke eventually_smallSets' or its predecessor
+eventually_smallSets. The downward-closure hypothesis is not needed in
+this direction; it is what the converse direction uses.

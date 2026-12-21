@@ -1,0 +1,8 @@
+ID: 26cd1c98e17af8829dfc3403-1
+Source: Mathlib/LinearAlgebra/BilinearForm/DualLattice.lean:140
+Decl: LinearMap.BilinForm.dualSubmodule_dualSubmodule_of_basis
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hB' : B.IsSymm (premise deletion)
+Target fragment: {ι} [Finite ι] (hB : B.Nondegenerate) (b : Basis ι S M) : B.dualSubmodule (B.dualSubmodule (Submodule.span R (Set.range b))) = Submodule.span R (Set.range b)
+Verdict: UNSOLVED
+Reason: Dropping B.IsSymm leaves the double dual of span_R (range b). The natural counterexample is B(x,y) = x^T A y with a non-symmetric invertible A, R = Z, S = Q, M = Q^2, b the standard basis: then B.dualSubmodule (span b) = 0 while the second dual is the whole space, not the lattice Z^2. Certifying it requires building the bilinear form, its nondegeneracy, the dual-submodule API and the lattice comparison across four rigid universes, which exceeds the item budget. No proof of the remaining statement exists either, since A and A^T give different duals.

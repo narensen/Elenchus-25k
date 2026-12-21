@@ -1,0 +1,46 @@
+{
+  "688b0ca64dc4fa124efcf4ac": {
+    "path": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "line": 62,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L62",
+    "name": "barker_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "688b0ca64dc4fa124efcf4ac",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "source_sha256": "1f805aedab6a841fdc874fd6f73b6c73cb5130ee9e1f8f681f9bcb344300fea0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0912/688b0ca64dc4fa124efcf4ac.json"
+  },
+  "efff33df80a81de276ef3ac9": {
+    "path": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L67",
+    "name": "barker_conjecture.variants.odd",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000015"
+    ],
+    "id": "efff33df80a81de276ef3ac9",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "source_sha256": "1f805aedab6a841fdc874fd6f73b6c73cb5130ee9e1f8f681f9bcb344300fea0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0912/efff33df80a81de276ef3ac9.json"
+  },
+  "017c456fd9b0b406634a7d61": {
+    "path": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean#L74",
+    "name": "barker_conjecture.variants.even",
+    "category": "solved",
+    "proof_links": [],
+    "id": "017c456fd9b0b406634a7d61",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean",
+    "source_sha256": "1f805aedab6a841fdc874fd6f73b6c73cb5130ee9e1f8f681f9bcb344300fea0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0912/017c456fd9b0b406634a7d61.json"
+  }
+}

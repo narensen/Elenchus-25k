@@ -1,0 +1,10 @@
+ID: 395620ae90349e58f64262a4-1
+Source: Mathlib/Topology/Instances/NNReal/Lemmas.lean:159
+Local name: hasSum_real_toNNReal_of_nonneg
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hf : Summable f L
+Retained hypothesis: hf_nonneg : ∀ n, 0 ≤ f n
+Analysis: without summability the tsum is junk; f ≡ 1 on ℕ is nonnegative and non-summable with
+tsum 0, while HasSum (fun _ => 1) 0 fails. Formalizing the SummationFilter API exceeded budget.
+Verdict: UNSOLVED.

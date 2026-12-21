@@ -1,0 +1,16 @@
+Source: Mathlib/RingTheory/Unramified/LocalStructure.lean:102 (local_name exists_hasStandardEtaleSurjectionOn_of_exists_adjoin_singleton_eq_top_aux₂)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+private theorem exists_hasStandardEtaleSurjectionOn_of_exists_adjoin_singleton_eq_top_aux₂
+    {P : Ideal R} [P.IsPrime] {Q : Ideal S} [Q.IsPrime]
+    [Q.LiesOver P] [IsUnramifiedAt R Q] (x : S) (p : R[X])
+    [Algebra (Localization.AtPrime P) (Localization.AtPrime Q)]
+    [IsScalarTower R (Localization.AtPrime P) (Localization.AtPrime Q)]
+    (hp₁ : Ideal.span {p.map (algebraMap R P.ResidueField)} =
+      RingHom.ker (aeval ((1 : P.ResidueField) ⊗ₜ[R] x)).toRingHom)
+    (hp₂ : R[x] = ⊤) :
+    ¬ minpoly P.ResidueField (algebraMap S Q.ResidueField x) ^ 2 ∣
+      p.map (algebraMap R P.ResidueField)
+Mutation: drop ['hp₂', 'R[x] = ⊤'].
+Why unresolved: the deleted condition R[x] = ⊤ is what makes the adjoined singleton generate the whole algebra, so the standard étale surjection can be restricted to the open piece; without it the restriction statement has no content.
+Decision: UNSOLVED.

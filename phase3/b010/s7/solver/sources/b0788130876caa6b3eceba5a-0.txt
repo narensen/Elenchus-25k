@@ -1,0 +1,10 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Order/Filter/Tendsto.lean
+Checked declarations/lines:
+- comap_eq_of_inverse, line 171 (sibling)
+- map_eq_of_inverse, line 177 (mutated source)
+Notes: the proof uses eq to rewrite through map_map:
+g = map id g = map (φ ∘ ψ) g = map φ (map ψ g) ≤ map φ f. The target drops eq.
+Counterexample: α = β = ℕ, f = pure 0, g = pure 0 ⊔ pure 1, φ = ψ = constant 0.
+Tendsto φ f g and Tendsto ψ g f both hold, but map φ f = pure 0 ≠ g (else pure 1 ≤ pure 0
+and {0} ∈ pure 1 would give 1 = 0). The deleted premise fails: φ ∘ ψ = constant 0 ≠ id.

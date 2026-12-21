@@ -1,0 +1,18 @@
+ID 8f39b67db5b090681a5f786a-0
+Source: Mathlib/Data/Set/Inclusion.lean line 63 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+Declaration: Set.eq_of_inclusion_surjective
+  theorem eq_of_inclusion_surjective {s t : Set α} {h : s ⊆ t}
+      (h_surj : Function.Surjective (inclusion h)) : s = t
+Dropped hypothesis: h_surj : Function.Surjective (inclusion h)
+
+Locators inspected in installed Mathlib:
+- Mathlib/Data/Set/Inclusion.lean: inclusion h : s → t is the subtype map Subtype.map id h;
+  inclusion_mk, inclusion_injective, inclusion_inj, and eq_of_inclusion_surjective
+  (h.antisymm fun x hx => by grind [h_surj ⟨x, hx⟩]).
+- Mathlib/Order/Set/... : Set.antisymm, Set.empty_subset, Set.mem_univ.
+
+Verdict reasoning: without surjectivity, h : s ⊆ t gives only one inclusion. Take α = ULift.{u_1} Bool,
+s = ∅ and t = univ: h = empty_subset, but ∅ ≠ univ because ULift.up true ∈ univ. The same witness
+also falsifies surjectivity of inclusion h : ∅ → univ, since univ contains ULift.up true while the
+domain ∅ is empty. Hence the mutation is false (BROKEN).

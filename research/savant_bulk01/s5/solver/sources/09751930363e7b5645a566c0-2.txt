@@ -1,0 +1,8 @@
+ID: 09751930363e7b5645a566c0-2
+Source: Mathlib/CategoryTheory/Filtered/Basic.lean:368 (CategoryTheory.IsFiltered.toSup_commutes)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop mf : (⟨X, Y, mX, mY, f⟩ : Σ' (X Y : C) (_ : X ∈ O) (_ : Y ∈ O), X ⟶ Y) ∈ H
+Verdict: UNSOLVED
+Reason: The mutation is false in principle: toSup O H mX is a cocone map chosen for the finite diagram (O, H), and an arbitrary f : X ⟶ Y not in H need not make the triangle commute. But toSup is a noncomputable choice (CategoryTheory.IsFiltered.sup/toSup defined from sup_exists), with no computable example and no simple lemma giving its value, so exhibiting f with f ≫ toSup mY ≠ toSup mX requires reasoning about an opaque colimit cocone. Not completed within the item budget.

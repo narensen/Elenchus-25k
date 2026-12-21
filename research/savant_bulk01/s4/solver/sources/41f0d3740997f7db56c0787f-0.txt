@@ -1,0 +1,9 @@
+id: 41f0d3740997f7db56c0787f-0
+source_id: 41f0d3740997f7db56c0787f
+declaration: prodMap
+source: Mathlib/Geometry/Manifold/SmoothEmbedding.lean:82
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hf : IsSmoothEmbedding I J n f
+verdict: UNSOLVED
+reason: The mutation is mathematically false: f is left completely unconstrained (only g is assumed a smooth embedding), and smoothness of Prod.map f g would imply smoothness of f by composing with the smooth projection, while injectivity of Prod.map f g would imply injectivity of f. However the target quantifies over 13 universe parameters and over ModelWithCorners, ChartedSpace, IsManifold and NormedSpace structures; a universe-preserving formal counterexample requires lifting every one of those structures to each parameter universe, which is not feasible within the item budget.

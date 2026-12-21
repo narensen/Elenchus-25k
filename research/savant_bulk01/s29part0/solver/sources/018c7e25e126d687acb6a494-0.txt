@@ -1,0 +1,7 @@
+ID 018c7e25e126d687acb6a494-0
+Source lt_mem_sets_of_limsSup_lt
+Path Mathlib/Order/LiminfLimsup.lean:753
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h
+Verdict UNSOLVED
+Reason Dropping h : f.IsBounded (· ≤ ·) leaves the claim that f.limsSup < b forces a < b eventually. At Type 0 this is false: on α = ℝ with f = atTop and b = 1, limsSup atTop = sInf ∅ = 0 < 1, but a < 1 does not hold eventually along atTop, and atTop is not bounded above. The target is universe-polymorphic in α : Type u_1, so the formal witness needs a ConditionallyCompleteLinearOrder on ULift ℝ (or ULift ℕ) at an arbitrary universe. ULift only carries order/lattice instances, not ConditionallyCompleteLattice: I could build it explicitly via conditionallyCompleteLatticeOfLatticeOfsSup, but the resulting local instance is opaque to reduction and the key step limsSup atTop = sInf ∅ = ⊥ depends on the undetermined value sInf ∅ (the axioms do not fix it without a top element), so the counterexample could not be closed within budget. Genuine Lean attempts made at the exact mutation; no shared edits.

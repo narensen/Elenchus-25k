@@ -1,0 +1,27 @@
+ID: a14c11b09050e74debd9cbdd-0
+Source: SimpleGraph.TripartiteFromTriangles.toTriangle_is3Clique (premise deletion of `hx : x ∈ t`)
+File: Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean, line 179
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: SimpleGraph.TripartiteFromTriangles.toTriangle_is3Clique
+
+Relevant definitions inspected (same file):
+- def TripartiteFromTriangles.graph (t : Finset (α × β × γ)) : SimpleGraph (α ⊕ β ⊕ γ)
+- [simp] lemma Graph.in₀₁_iff : (graph t).Adj (in₀ a) (in₁ b) ↔ ∃ c, (a, b, c) ∈ t
+  (and the analogous in₀₂_iff, in₁₂_iff)
+- def toTriangle : α × β × γ ↪ Finset (α ⊕ β ⊕ γ), toFun x = {in₀ x.1, in₁ x.2.1, in₂ x.2.2}
+- structure SimpleGraph.IsNClique (n : ℕ) (s : Finset α) : Prop where
+    isClique : G.IsClique s
+    card_eq : #s = n
+
+Source proof: `simp only [toTriangle_apply, is3Clique_triple_iff, in₀₁_iff, in₀₂_iff, in₁₂_iff];
+exact ⟨⟨_, hx⟩, ⟨_, hx⟩, _, hx⟩`. The hypothesis hx is used exactly as the third component
+witness for each of the three pairwise adjacency goals; the card-3 part holds without it because
+in₀ a, in₁ b, in₂ c are pairwise distinct.
+
+Counterexample for the deleted statement: α = β = γ = ULift PUnit, t = ∅, x = (up (), up (), up ()).
+Then toTriangle x = {in₀ (), in₁ (), in₂ ()} has cardinality 3, but (graph ∅).Adj (in₀ ()) (in₁ ())
+is false because there is no triangle index in ∅. Both `theorem claim : ¬ (target)` and
+`theorem joint : ∃ α β γ (_ : DecidableEq α) (_ : DecidableEq β) (_ : DecidableEq γ) (t) (x),
+¬ IsNClique 3 (toTriangle x) ∧ x ∉ t` compile and `#print axioms` reports only
+[propext, Classical.choice, Quot.sound].

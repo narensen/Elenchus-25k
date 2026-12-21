@@ -1,0 +1,46 @@
+{
+  "a7639483ab768270baec1f87": {
+    "path": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L78",
+    "name": "isSpectral_right_of_product_one_dimensional",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a7639483ab768270baec1f87",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "source_sha256": "ccfabbc2880eb718ae96972389f3bed501251e2e5c86d909aa5890212c334365",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1430/a7639483ab768270baec1f87.json"
+  },
+  "402b36834458534bac345958": {
+    "path": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L87",
+    "name": "isSpectral_right_of_product_two_dimensional",
+    "category": "solved",
+    "proof_links": [],
+    "id": "402b36834458534bac345958",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "source_sha256": "ccfabbc2880eb718ae96972389f3bed501251e2e5c86d909aa5890212c334365",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1430/402b36834458534bac345958.json"
+  },
+  "e7a10671ab5946be573b7cb0": {
+    "path": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "line": 99,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L99",
+    "name": "isSpectral_right_of_product_three_dimensional",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/klm-7-2-spectral-product-3d/blob/2874890904e117df17d8abf1dd27254eebfb2829/lean/SpectralProduct3DFC.lean#L20962-L20966"
+    ],
+    "id": "e7a10671ab5946be573b7cb0",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean",
+    "source_sha256": "ccfabbc2880eb718ae96972389f3bed501251e2e5c86d909aa5890212c334365",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1430/e7a10671ab5946be573b7cb0.json"
+  }
+}

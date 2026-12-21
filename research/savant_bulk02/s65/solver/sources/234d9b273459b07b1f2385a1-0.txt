@@ -1,0 +1,7 @@
+Source locator for 234d9b273459b07b1f2385a1-0
+- Upstream source: Mathlib/GroupTheory/PresentedGroup.lean, line 93, declaration PresentedGroup.one_of_mem.
+- Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0. Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+- Original signature: lemma one_of_mem {rels : Set (FreeGroup α)} {x : FreeGroup α} (hx : x ∈ rels) : mk rels x = 1.
+- Deleted hypothesis: hx : x ∈ rels.
+- Relevant installed definitions: PresentedGroup rels := FreeGroup α ⧸ Subgroup.normalClosure rels; PresentedGroup.mk is the quotient homomorphism; PresentedGroup.mk_eq_one_iff : mk rels x = 1 ↔ x ∈ Subgroup.normalClosure rels; PresentedGroup.toGroup is the universal property (toGroup.of : toGroup h (of x) = f x).
+- Counterexample used: α = ULift Unit, rels = ∅, x = FreeGroup.of (ULift.up ()). Normal closure of ∅ is trivial, so x survives; the universal property with f () = -1 in ℤˣ refutes mk ∅ x = 1.

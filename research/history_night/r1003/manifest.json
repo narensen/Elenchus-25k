@@ -1,0 +1,16 @@
+{
+  "7228ef7daa2cb7824288bb6b": {
+    "path": "FormalConjectures/OEIS/287616.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/287616.lean#L73",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "7228ef7daa2cb7824288bb6b",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/287616.lean",
+    "source_sha256": "0ba90245c221309a419e0b0bbba7889c715083a981a00d8894bcfefa0309c7c9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1003/7228ef7daa2cb7824288bb6b.json"
+  }
+}

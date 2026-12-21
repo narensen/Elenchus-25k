@@ -1,0 +1,26 @@
+Source locators for a477d5fb47b02878edbe6a07-mpr (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+- Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean:21
+  theorem aemeasurable_withDensity_iff {E} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    [MeasurableSpace E] [BorelSpace E] {f : α → ℝ≥0} (hf : Measurable f) {g : α → E} :
+    AEMeasurable g (μ.withDensity fun x => (f x : ℝ≥0∞)) ↔
+      AEMeasurable (fun x => (f x : ℝ) • g x) μ
+  (source iff; this record drafts the mpr direction: from the right side to the left side)
+
+- Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean:431
+  def AEMeasurable (f : α → β) (μ : Measure α) : Prop := ∃ g, Measurable g ∧ f =ᵐ[μ] g
+
+- Mathlib/MeasureTheory/Measure/WithDensity.lean:160 withDensity_absolutelyContinuous
+- Mathlib/MeasureTheory/Measure/WithDensity.lean:263 withDensity_apply_eq_zero'
+- Mathlib/MeasureTheory/Measure/WithDensity.lean:307 ae_withDensity_iff'
+- Mathlib/MeasureTheory/Measure/WithDensity.lean:314 ae_withDensity_iff
+  (∀ᵐ x ∂μ.withDensity f, p x) ↔ ∀ᵐ x ∂μ, f x ≠ 0 → p x
+
+- Mathlib/MeasureTheory/Constructions/BorelSpace/Real.lean:161 Measurable.coe_nnreal_real
+- Mathlib/MeasureTheory/Constructions/BorelSpace/Real.lean:170 measurable_coe_nnreal_ennreal
+- Mathlib/MeasureTheory/Constructions/BorelSpace/Real.lean:174 Measurable.coe_nnreal_ennreal
+
+- Mathlib/MeasureTheory/Group/Arithmetic.lean:351 Measurable.inv
+- Mathlib/MeasureTheory/Group/Arithmetic.lean:550 AEMeasurable.smul
+- Mathlib/Algebra/GroupWithZero/Action/Units.lean:64 inv_smul_smul₀
+  (a ≠ 0) (x : β) : a⁻¹ • a • x = x

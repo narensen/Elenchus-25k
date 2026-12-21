@@ -1,0 +1,32 @@
+{
+  "10adc166048fcd04458dff0c": {
+    "path": "FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L68",
+    "name": "manickam_miklos_singhi_conjecture.variants.pokrovskiy",
+    "category": "solved",
+    "proof_links": [],
+    "id": "10adc166048fcd04458dff0c",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean",
+    "source_sha256": "ad00082dad3e51519966e8f11b92cf2d0b7db3ce191e184c8f43a8129b5e2c5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1299/10adc166048fcd04458dff0c.json"
+  },
+  "d24eee3dad92912f37beeddd": {
+    "path": "FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean",
+    "line": 79,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L79",
+    "name": "manickam_miklos_singhi_conjecture.variants.quadratic",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000077"
+    ],
+    "id": "d24eee3dad92912f37beeddd",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean",
+    "source_sha256": "ad00082dad3e51519966e8f11b92cf2d0b7db3ce191e184c8f43a8129b5e2c5f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1299/d24eee3dad92912f37beeddd.json"
+  }
+}

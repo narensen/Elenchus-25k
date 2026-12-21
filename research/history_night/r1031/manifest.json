@@ -1,0 +1,34 @@
+{
+  "a17eafd89aa4671b2284504c": {
+    "path": "FormalConjectures/ErdosProblems/1089.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1089.lean#L58",
+    "name": "erdos_1089",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1089.lean#L769"
+    ],
+    "id": "a17eafd89aa4671b2284504c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1089.lean",
+    "source_sha256": "07b19708fdcc880a165fe59d1ac7efead0aaf48245d0f706dd220ad710679386",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1031/a17eafd89aa4671b2284504c.json"
+  },
+  "2b24af7c5cc41b83ca137e15": {
+    "path": "FormalConjectures/ErdosProblems/1089.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1089.lean#L70",
+    "name": "erdos_1089.variants.bounds_and_limit",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1089.lean#L769"
+    ],
+    "id": "2b24af7c5cc41b83ca137e15",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1089.lean",
+    "source_sha256": "07b19708fdcc880a165fe59d1ac7efead0aaf48245d0f706dd220ad710679386",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1031/2b24af7c5cc41b83ca137e15.json"
+  }
+}

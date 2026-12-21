@@ -1,0 +1,21 @@
+ID: aaf385699f9597214253b03f-mp
+Source: Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean:265
+Declaration: SSet.prodStdSimplex.subcomplex_eq_top_iff
+Signature:
+  lemma subcomplex_eq_top_iff (A : (Δ[p] ⊗ Δ[q] : SSet.{u}).Subcomplex)
+      {n : ℕ} (hn : p + q = n) :
+      A = ⊤ ↔ (Δ[p] ⊗ Δ[q]).nonDegenerate n ⊆ A.obj _
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (ElenchusPilot)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: iff_direction, direction mp:
+  A = ⊤ → (Δ[p] ⊗ Δ[q]).nonDegenerate n ⊆ A.obj (Opposite.op { len := n }), with hn retained.
+Universe: source file declares `universe u`; the claim reuses the level name u.
+
+Notes:
+- Source proof: `refine ⟨by rintro rfl; tauto, fun hA ↦ ?_⟩`; the mp direction is the
+  `rintro rfl; tauto` branch. Independent certificate substitutes A = ⊤ and uses
+  `Subfunctor.top_obj`: the top subcomplex is the whole simplex set in each degree.
+- The converse uses `Subcomplex.eq_top_iff_contains_nonDegenerate` and
+  `exists_nonDegenerate_max_dim`, which is where hn : p + q = n is consumed.
+- Required file-local setup for standalone elaboration: `open CategoryTheory MonoidalCategory`
+  and `open scoped Simplicial` (for `Δ[p]`); the raw manifest target elaborates with these.

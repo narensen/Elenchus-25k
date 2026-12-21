@@ -1,0 +1,23 @@
+Pinned Mathlib source audit for b8c7648cf88151a0df9cb058-mp
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/MeasureTheory/Measure/Trim.lean
+Line: 83
+Declaration: MeasureTheory.ae_map_iff_ae_trim (manifest local_name ae_map_iff_ae_trim)
+Signature:
+  lemma ae_map_iff_ae_trim {f : α → β} (hf : Measurable f)
+      {p : β → Prop} (hp : MeasurableSet { x | p x }) :
+      (∀ᵐ y ∂μ.map f, p y) ↔ ∀ᵐ x ∂(μ.trim hf.comap_le), p (f x)
+Section context: namespace MeasureTheory,
+  variable {α β : Type*} {m0 : MeasurableSpace α} {mβ : MeasurableSpace β} {μ : Measure α}.
+Direction investigated: mp, from (∀ᵐ y ∂μ.map f, p y) to (∀ᵐ x ∂μ.trim hf.comap_le, p (f x)).
+Retained hypotheses: hf : Measurable f, hp : MeasurableSet {x | p x}.
+Supporting installed lemmas (checked in pinned source): MeasureTheory.ae_iff,
+  MeasureTheory.trim_measurableSet_eq (Trim.lean line 66:
+    μ.trim hm s = μ s for MeasurableSet[m] s),
+  MeasureTheory.Measure.map_apply (μ.map f s = μ (f ⁻¹' s) for MeasurableSet s),
+  MeasurableSpace.measurableSet_comap (m.comap f sets are exactly f-preimages of m sets).
+Semantics: no extra assumptions; m0/mβ are the ambient σ-algebras, hf.comap_le : mβ.comap f ≤ m0.
+Independent proof: direct via ae_iff, trim_measurableSet_eq and map_apply; does not use the source
+equivalence, its aliases, or any theorem whose proof depends on it.
+Axioms of the standalone certificate: propext, Classical.choice, Quot.sound only.

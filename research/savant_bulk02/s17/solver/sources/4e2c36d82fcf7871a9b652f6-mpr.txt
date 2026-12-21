@@ -1,0 +1,34 @@
+ID: 4e2c36d82fcf7871a9b652f6-mpr
+Mutation: iff_direction, direction mpr (no premise deletion)
+Source: Mathlib/Topology/Algebra/Module/IsWeak.lean:120
+  declaration: LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto
+  signature:
+    theorem tendsto_iff_forall_eval_tendsto {α : Type*} {l : Filter α} {f : α → E} {x : E}
+        (hB_inj : Function.Injective B) :
+        Tendsto f l (𝓝 x) ↔ ∀ y, Tendsto (fun i ↦ B (f i) y) l (𝓝 (B x y))
+  revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Target (mpr direction):
+∀ {𝕜 : Type u_2} {E : Type u_3} {F : Type u_4} [inst : CommSemiring 𝕜] [inst_1 : TopologicalSpace 𝕜]
+  [inst_2 : AddCommMonoid E] [inst_3 : _root_.Module 𝕜 E] [inst_4 : AddCommMonoid F] [inst_5 : _root_.Module 𝕜 F]
+  [inst_6 : TopologicalSpace E] {B : E →ₗ[𝕜] F →ₗ[𝕜] 𝕜} [hB : B.IsWeak] {α : Type u_7} {l : Filter α} {f : α → E}
+  {x : E},
+  Function.Injective ⇑B →
+    (∀ (y : F), Filter.Tendsto (fun i => (B (f i)) y) l (nhds ((B x) y))) → Filter.Tendsto f l (nhds x)
+
+Definitions inspected in the pinned checkout:
+- LinearMap.IsWeak (IsWeak.lean:81) is a class with field
+    eq_induced : t = .induced (B · ·) Pi.topologicalSpace
+- LinearMap.IsWeak.isEmbedding (IsWeak.lean:104):
+    (hB_inj : Function.Injective B) → IsEmbedding (B · ·)
+- IsEmbedding.tendsto_nhds_iff: Tendsto g l (𝓝 a) ↔ Tendsto (e ∘ g) l (𝓝 (e a)).
+- tendsto_pi_nhds: convergence in a Pi type is coordinatewise convergence.
+
+Independence: the proof uses `IsWeak.isEmbedding` and the generic embedding/product
+lemmas, which are dependencies of the source equivalence. It does not invoke
+LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto, any alias of it, or the mp direction.
+
+Local verification: claim compiles under leanprover/lean4:v4.37.1 with
+flock /tmp/elen-lean-1 lake env lean; #print axioms reports only
+propext, Classical.choice, Quot.sound; replay_mathlib and prompt_replay pass in a
+private copy of the shard.

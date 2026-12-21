@@ -1,0 +1,22 @@
+# 91bb107b4713759a7423f331-2
+source: Mathlib/Analysis/Normed/Operator/ContinuousLinearMap.lean:67
+  continuous_of_linear_of_boundₛₗ
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ["h_bound", "∀ x, ‖f x‖ ≤ C * ‖x‖"]
+
+inspected:
+- The proof builds φ : E →ₛₗ[σ] F from h_add and h_smul and applies
+  AddMonoidHomClass.continuous_of_bound φ C h_bound. h_bound is exactly the quantitative
+  input of that lemma; additivity and σ-semilinearity alone only give a semilinear map.
+
+attempt:
+- The mutation is false in general: on an infinite-dimensional normed space over ℝ (or ℚ)
+  there are additive and homogeneous but discontinuous maps, built from a Hamel basis
+  (pathological solutions of Cauchy's equation). In finite dimension the conclusion holds,
+  which is why no elementary counterexample exists.
+- Mathlib has no Hamel-basis construction of a discontinuous additive map, and building
+  one was out of budget, so no exact Lean certificate.
+
+verdict: UNSOLVED

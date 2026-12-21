@@ -1,0 +1,11 @@
+ID: cdff90fe7c847128b6178875-1
+Declaration: Real.hasDerivAt_qaryEntropy
+Source: Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean:262
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hp₁ : p ≠ 1
+Inspected: Real.qaryEntropy (line 214), Real.binEntropy (line 64),
+  binEntropy_eq_negMulLog_add_negMulLog_one_sub (line 72),
+  differentiableAt_negMulLog_iff (Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean:195),
+  not_DifferentiableAt_log_mul_zero (NegMulLog.lean:115).
+Counterexample: p = 1, any q. binEntropy is not differentiable at 1 because
+  x log x is not differentiable at 0.

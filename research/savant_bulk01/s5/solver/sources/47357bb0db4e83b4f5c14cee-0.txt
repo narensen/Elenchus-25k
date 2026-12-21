@@ -1,0 +1,8 @@
+ID: 47357bb0db4e83b4f5c14cee-0
+Source: Mathlib/CategoryTheory/LocallyCartesianClosed/Over.lean:103 (CategoryTheory.ChosenPullbacksAlong.Over.tensorObj_ext)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop e₁ : f₁ ≫ fst Y.hom Z.hom = f₂ ≫ fst Y.hom Z.hom
+Verdict: UNSOLVED
+Reason: Dropping e₁ leaves only f₁ ≫ snd = f₂ ≫ snd, which does not force f₁ = f₂ since a pullback projection need not be monic (in Type: Y = Bool → PUnit is not injective, so snd : Bool × PUnit → PUnit is constant and two distinct maps PUnit → Bool × PUnit have equal snd-composites). Formalizing the refutation requires a universe-polymorphic category with a ChosenPullbacks instance plus an explicit computation of the chosen pullback projections, which was not completed within the item budget. No proof of the mutated statement was found either.

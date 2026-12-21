@@ -1,0 +1,12 @@
+ID: fc2d1d4a81205a7ef01fbbaf-0
+Source: Mathlib/AlgebraicGeometry/Morphisms/FiniteType.lean:144
+  (lemma AlgebraicGeometry.essentiallySmall_costructuredArrow_Spec)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: delete hP : P ≤ @LocallyOfFiniteType
+Inspected: MorphismProperty.CostructuredArrow (Mathlib/CategoryTheory/MorphismProperty/Comma.lean:800),
+  the source proof, EssentiallySmall definition (Mathlib/CategoryTheory/EssentiallySmall.lean:46),
+  small_skeleton_of_essentiallySmall, essentiallySmall_of_fully_faithful,
+  not_small_cardinal (Mathlib/SetTheory/Cardinal/Basic.lean:183), not_small_type.
+Status: UNSOLVED - no proof of EssentiallySmall for arbitrary P and no formal refutation
+completed within budget.

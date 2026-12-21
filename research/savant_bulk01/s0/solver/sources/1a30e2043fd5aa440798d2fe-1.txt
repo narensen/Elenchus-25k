@@ -1,0 +1,7 @@
+ID 1a30e2043fd5aa440798d2fe-1
+Source sSupIndep_iUnion_of_directed
+Path Mathlib/Order/CompactlyGenerated/Basic.lean:546
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : ∀ i, sSupIndep (s i)
+Verdict UNSOLVED
+Reason Deleting h : ∀ i, sSupIndep (s i) from sSupIndep_iUnion_of_directed. I could not complete a Lean proof or refutation in budget. In fact the deletion looks redundant: for a ∈ ⋃ s i one can use directedness to choose j ≥ i with a ∈ s j, and sSup (⋃ s i \ {a}) = ⨆ i, sSup (s i \ {a}) with each term disjoint from a by independence of s j. Finishing this argument in Lean was not completed within the item budget, so the row is left UNSOLVED rather than claimed.

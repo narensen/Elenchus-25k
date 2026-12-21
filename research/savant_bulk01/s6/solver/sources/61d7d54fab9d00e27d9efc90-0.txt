@@ -1,0 +1,3 @@
+Source: Mathlib/MeasureTheory/Constructions/HaarToSphere.lean:168, ball_subset_sector_of_small_epsilon (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/MeasureTheory/Constructions/HaarToSphere.lean
+Witness: E = ULift ℝ, x = 0, ε = 1. RHS sector empty since ball 0 1 ∩ sphere 0 1 = ∅; 0 ∈ ball 0 (1/4); ‖0‖ ≠ 1.

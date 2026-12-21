@@ -1,0 +1,16 @@
+ID: 26cf136db76e1b885d2032f7-mp
+Source: Mathlib/Analysis/InnerProductSpace/Harmonic/Basic.lean:63
+Declaration: InnerProductSpace.harmonicAt_congr_nhds
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Harmonic/Basic.lean:63
+Signature: theorem harmonicAt_congr_nhds {f₁ f₂ : E → F} {x : E} (h : f₁ =ᶠ[𝓝 x] f₂) :
+    HarmonicAt f₁ x ↔ HarmonicAt f₂ x
+Mutation: iff_direction, direction mp
+Notes: HarmonicAt f x unfolds to ContDiffAt ℝ 2 f x ∧ Δ f =ᶠ[𝓝 x] 0. The draft proves
+    the mp implication directly from this definition: ContDiffAt.congr_of_eventuallyEq
+    along h.symm transfers C² regularity, and InnerProductSpace.laplacian_congr_nhds
+    along h.symm transports the vanishing Laplacian. It never invokes the source iff
+    harmonicAt_congr_nhds. The eventual-equality hypothesis is the only premise and is
+    exactly what makes both conjuncts local at x.

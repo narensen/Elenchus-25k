@@ -1,0 +1,22 @@
+Source locators for e9d3c2002aa18844130198c5-0
+=================================================
+Pinned project: ~/ElenchusPilot, toolchain leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source revision in manifest: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Primary declaration:
+- Mathlib/Data/Finsupp/Sigma.lean:65  Finsupp.embSigma_apply_of_ne
+  theorem embSigma_apply_of_ne {k k' : κ} (f : ι k →₀ M) (hk : k' ≠ k) (i : ι k') :
+      embSigma f ⟨k', i⟩ = 0
+
+Definition and companion lemmas used to locate the counterexample (same file):
+- Mathlib/Data/Finsupp/Sigma.lean:44  Finsupp.embSigma
+    def embSigma {k : κ} (f : ι k →₀ M) : (Σ k, ι k) →₀ M :=
+      embDomain (Embedding.sigmaMk k) f
+- Mathlib/Data/Finsupp/Sigma.lean:48  Finsupp.embSigma_apply
+- Mathlib/Data/Finsupp/Sigma.lean:60  Finsupp.embSigma_apply_self
+    theorem embSigma_apply_self {k : κ} (f : ι k →₀ M) (i : ι k) :
+      embSigma f ⟨k, i⟩ = f i
+
+No external mathematical source is needed: the counterexample is definitional,
+using k' = k and a nonzero value of f at i.

@@ -1,0 +1,1 @@
+{"id": "8a9c72b2d854cdabb416c272-0", "verdict": "UNSOLVED", "reason": "Dropped hc : forall i, c i != infinity. Summability of c i * norm (f (x i)) does not control the sum measure when some c i is infinite; the concrete witness was not completed within budget."}

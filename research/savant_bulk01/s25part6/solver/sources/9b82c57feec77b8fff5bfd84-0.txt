@@ -1,0 +1,7 @@
+Mathlib/RingTheory/Invariant/Basic.lean:510 (map_inertia_of_surjective), :504 (map_stabilizer_of_surjective)
+Mathlib/Algebra/Group/Subgroup/Basic.lean:1246 (Subgroup/AddSubgroup inertia)
+Mathlib/Algebra/Ring/Action/Group.lean:42 (MulSemiringAction of RingEquiv)
+source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain leanprover/lean4:v4.37.1
+Counterexample formalized and compiled in ~/ElenchusPilot at arbitrary universes: R = S = ULift Z, G = G' = ULift (Multiplicative (ZMod 2)) with trivial actions, f = 1, H = bot, p = q = bot.

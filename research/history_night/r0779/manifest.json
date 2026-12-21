@@ -1,0 +1,72 @@
+{
+  "17cc569b52dd20fbca8430ad": {
+    "path": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L148",
+    "name": "periodic_tiling_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "17cc569b52dd20fbca8430ad",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "source_sha256": "a9d53dece5fd37c1653739154beab386782d20591290f06637f1cfa50c495e1c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0779/17cc569b52dd20fbca8430ad.json"
+  },
+  "bd8b550512d25afa3779ba20": {
+    "path": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "line": 159,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L159",
+    "name": "periodic_tiling_conjecture.variants.dim_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bd8b550512d25afa3779ba20",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "source_sha256": "a9d53dece5fd37c1653739154beab386782d20591290f06637f1cfa50c495e1c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0779/bd8b550512d25afa3779ba20.json"
+  },
+  "9775b3d5025d6babfc35b030": {
+    "path": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "line": 169,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L169",
+    "name": "periodic_tiling_conjecture.variants.dim_le_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9775b3d5025d6babfc35b030",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "source_sha256": "a9d53dece5fd37c1653739154beab386782d20591290f06637f1cfa50c495e1c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0779/9775b3d5025d6babfc35b030.json"
+  },
+  "0e346f9f2787853fbfdedf02": {
+    "path": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "line": 180,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L180",
+    "name": "periodic_tiling_conjecture.variants.euclidean_dim_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "0e346f9f2787853fbfdedf02",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "source_sha256": "a9d53dece5fd37c1653739154beab386782d20591290f06637f1cfa50c495e1c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0779/0e346f9f2787853fbfdedf02.json"
+  },
+  "22fec383277d803bbc7b669a": {
+    "path": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean#L191",
+    "name": "periodic_tiling_conjecture.variants.openai",
+    "category": "solved",
+    "proof_links": [],
+    "id": "22fec383277d803bbc7b669a",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean",
+    "source_sha256": "a9d53dece5fd37c1653739154beab386782d20591290f06637f1cfa50c495e1c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0779/22fec383277d803bbc7b669a.json"
+  }
+}

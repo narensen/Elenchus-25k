@@ -1,0 +1,9 @@
+id: f4a2a288a0deca2c39158ff1-0
+source_id: f4a2a288a0deca2c39158ff1
+declaration: basis_le
+source: Mathlib/RingTheory/MvPowerSeries/LinearTopology.lean:81
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hJK : Jd.1 ≤ Ke.1
+verdict: UNSOLVED
+reason: Dropping Jd.1 ≤ Ke.1 removes the comparison between the bases, and the inequality of the corresponding coefficients no longer follows. A formal counterexample needs the two bases J and K inside a tower at universes u_1, u_2 and a coefficient where the comparison fails; setting that up with the Basis API is substantial and was not completed within the item budget.

@@ -1,0 +1,8 @@
+Declaration: Polynomial.degree_pos_induction_on
+Pinned Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Mathlib/Algebra/Polynomial/Inductions.lean:188 (source declaration)
+- Mathlib/Algebra/Polynomial/Inductions.lean:127 (internal recOnHorner step using degree_C_le)
+- Mathlib/Algebra/Polynomial/Degree/Operations.lean:203 (degree_add_C)
+- Mathlib/Algebra/Polynomial/Degree/Operations.lean:521 (natDegree_mul_X)
+- Mathlib/Algebra/Polynomial/Degree/Defs.lean:155 (degree_C)
+Counterexample: R = ULift Q, P q := q != 0, p = 0; the three induction steps hold (C a * X != 0 for a != 0, p * X != 0 for p != 0, p + C a != 0 when 0 < degree p), but P 0 is false and 0 < degree 0 fails.

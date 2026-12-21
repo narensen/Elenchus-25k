@@ -1,0 +1,13 @@
+ID c16fcb08b85ee9e521bc2158-2
+Source ContinuousMap.uniformSpace_eq_iInf_precomp_of_cover
+Path Mathlib/Topology/UniformSpace/CompactConvergence.lean:414 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h_cover : ⋃ i, range (φ i) = univ.
+Inspected compactConvergenceUniformSpace, ContinuousMap.mem_compactConvergence_entourage_iff,
+  UniformOnFun.uniformSpace_eq_iInf_precomp_of_cover and the covering argument in the source proof.
+Local counterexample (universe-generic): α = ULift Unit, β = ULift ℝ, ι = ULift Unit,
+  δ i = ULift Empty, φ the unique map. Ranges are empty so the deleted cover fails, while
+  properness (empty map to a point is closed with compact fibres) and local finiteness hold.
+  The right side collapses to the indiscrete uniformity because C(ULift Empty, ULift ℝ) is a
+  subsingleton. The entourage {p | dist (p.1 ()) (p.2 ()) < 1} belongs to compact convergence
+  and is non-universal (constant maps 0 and 2), so the left side is not indiscrete.

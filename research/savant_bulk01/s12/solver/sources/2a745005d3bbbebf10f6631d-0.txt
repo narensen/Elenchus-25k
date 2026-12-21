@@ -1,0 +1,14 @@
+ID: 2a745005d3bbbebf10f6631d-0
+Declaration: isLUB_image2_of_isGLB_isLUB
+Source: Mathlib/Order/GaloisConnection/Basic.lean:164 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: h₁ : ∀ b, GaloisConnection (swap l b ∘ ofDual) (toDual ∘ u₁ b)
+Verdict: BROKEN
+Witness at level 0: α=β=γ=Prop, l a b = a ∧ b, u₂ a c = a → c, u₁ ≡ ⊥,
+  s={⊥,⊤}, a₀=⊥, t={⊤}, b₀=⊤.
+  - h₂: (a∧b ≤ c) ↔ (b ≤ a→c).
+  - IsGLB s ⊥ and IsLUB t ⊤.
+  - image2 l s t = {⊥,⊤}, LUB = ⊤, but l a₀ b₀ = ⊥.
+  - h₁ fails since (swap l b₀ ∘ ofDual) would have to be antitone, but it is x ↦ x.
+Universe note: ULift of Prop at u_1,u_2,u_3 with the operation on underlying props refutes the claim
+  for arbitrary rigid universes.
+Local check: compiled under flock /tmp/elen-lean-0; no extra axioms.

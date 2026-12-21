@@ -1,0 +1,22 @@
+ID: 46d30f50a8a2d77fd691d864-1
+Source: Mathlib/Combinatorics/Additive/Energy.lean:79 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Finset.mulEnergy_mono
+Signature: lemma mulEnergy_mono (hs : s₁ ⊆ s₂) (ht : t₁ ⊆ t₂) : Eₘ[s₁, t₁] ≤ Eₘ[s₂, t₂]
+Dropped hypothesis: ht : t₁ ⊆ t₂
+Target: ∀ {α : Type u_1} [DecidableEq α] [Mul α] {s₁ s₂ t₁ t₂ : Finset α},
+  s₁ ⊆ s₂ → s₁.mulEnergy t₁ ≤ s₂.mulEnergy t₂
+
+Local definitions consulted:
+- Finset.mulEnergy (Energy.lean:60): the cardinality of the filter of
+  ((s ×ˢ s) ×ˢ t ×ˢ t) on x.1.1 * x.2.1 = x.1.2 * x.2.2, i.e. the number of quadruples
+  (a₁,a₂,b₁,b₂) ∈ s × s × t × t with a₁b₁ = a₂b₂.
+- Finset.mulEnergy_empty_right (Energy.lean:118): Eₘ[s, ∅] = 0.
+- Finset.mulEnergy_pos (Energy.lean:107): nonempty s and t give 0 < Eₘ[s, t].
+- Finset.mulEnergy_mono (Energy.lean:82): the proof is `unfold mulEnergy; gcongr`, which needs both
+  inclusions to compare the filtered product sets.
+
+Diagnosis: the energy is monotone in each variable because it is a cardinality of a filtered
+subset of s × s × t × t. Dropping t₁ ⊆ t₂ leaves t₁ possibly nonempty and t₂ empty, so the
+left count is positive while the right count is zero.
+Counterexample (written at universe u with ULift ℕ): s₁ = s₂ = {1}, t₁ = {1}, t₂ = ∅.
+Then Eₘ[{1},{1}] = 1 > 0 = Eₘ[{1},∅] while s₁ ⊆ s₂ holds and t₁ ⊆ t₂ fails.

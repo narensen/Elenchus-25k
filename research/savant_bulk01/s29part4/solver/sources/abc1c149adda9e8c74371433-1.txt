@@ -1,0 +1,23 @@
+ID: abc1c149adda9e8c74371433-1
+Source: Mathlib.Matrix.submatrix_injective
+File: Mathlib/LinearAlgebra/Matrix/Defs.lean, line 511 (declaration); Matrix.submatrix defined earlier in the same file
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: submatrix_injective (namespace Matrix)
+Deleted hypothesis: hc : c.Surjective
+
+Relevant definitions inspected:
+- Matrix.submatrix (A : Matrix m n α) (r : l → m) (c : o → n) : Matrix l o α :=
+  fun i j => A (r i) (c j)
+- Matrix.submatrix_injective {r : l → m} {c : o → n} (hr : r.Surjective)
+  (hc : c.Surjective) : Function.Injective (submatrix (α := α) · r c)
+  Proof: ext i j; obtain preimages under hr and hc; congr($hAB i' j').
+- Function.Injective, Function.Surjective in Mathlib.Logic.Function.Defs.
+
+Raw target note: the manifest target uses field notation `x.submatrix r c` without a type
+annotation for x, which does not elaborate standalone (invalid field notation, x's type
+unknown). The explicit_target annotates `(x : Matrix m n α)`; this is the same proposition.
+
+Necessity check: l = m = o = ULift Unit, n = ULift Bool, alpha = ULift Nat, r constant
+(surjective), c constant false (not surjective). M1 = 0 and M2 = indicator of the true
+column are distinct but have equal submatrix images, since c never hits true. Hence hc is
+necessary.

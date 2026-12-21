@@ -1,0 +1,19 @@
+ID: 95fd8c2d2c417d9892e542d3-0
+Source: ComplexShape.up_mk
+File: Mathlib/Algebra/Homology/ComplexShape.lean, line 190
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: ComplexShape.up_mk
+Mutation: premise deletion, dropped h : i + 1 = j
+Target: ∀ {α : Type u_2} [inst : Add α] [inst_1 : IsRightCancelAdd α] [inst_2 : One α] (i j : α), (ComplexShape.up α).Rel i j
+
+Relevant definitions inspected:
+- ComplexShape.up (ComplexShape.lean:187): up' 1.
+- ComplexShape.up' (ComplexShape.lean:176): structure with Rel i j := i + a = j; IsRightCancelAdd is used only for prev_eq.
+- ComplexShape.up'_mk (ComplexShape.lean:184).
+- ULift instances Add, One, IsRightCancelAdd (Mathlib/Algebra/.../ULift).
+
+Verdict: BROKEN.
+Counterexample: alpha = ULift.{u_2} Z, i = j = ULift.up 0. Then (up alpha).Rel i j unfolds to 0 + 1 = 0, false.
+Removed premise violated: not (i + 1 = j).
+Universe handling: ULift.{u_2} Z keeps the target's universe u_2 exactly; no specialization.
+Axioms: claim and joint depend only on propext, Classical.choice, Quot.sound.

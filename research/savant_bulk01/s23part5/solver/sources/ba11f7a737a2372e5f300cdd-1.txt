@@ -1,0 +1,8 @@
+ID: ba11f7a737a2372e5f300cdd-1
+Source: Mathlib/LinearAlgebra/Matrix/Adjugate.lean:284, Matrix.det_eq_zero_of_mulVec_eq_zero_of_mem_nonZeroDivisors (revision 3b556f81..., installed 58f6e1ab...).
+Dropped premise: hi : v i ∈ nonZeroDivisors α.
+Target keeps h : M *ᵥ v = 0 and concludes M.det = 0 for every i.
+Inspected definitions: Matrix.mulVec, Matrix.det, nonZeroDivisors (Mathlib/Algebra/GroupWithZero/NonZeroDivisors.lean), MonoidWithZero, CommRing.
+Counterexample: n = ULift (Fin 1), alpha = ULift R, M = 1, v = 0; det 1 = 1 != 0 while 1.mulVec 0 = 0.
+Library support: zero_notMem_nonZeroDivisors, mem_nonZeroDivisors_iff_ne_zero, Matrix.det_one.
+Universe note: ULift is used only to inhabit the arbitrary universes v and w of the statement.

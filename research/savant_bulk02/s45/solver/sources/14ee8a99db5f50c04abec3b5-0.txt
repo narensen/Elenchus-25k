@@ -1,0 +1,14 @@
+ID 14ee8a99db5f50c04abec3b5-0  (source_id 14ee8a99db5f50c04abec3b5)
+Source: Mathlib/RingTheory/PowerSeries/Log.lean:118, PowerSeries.eq_of_derivative_mul_one_add_X_eq_self
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 ; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped premise: hderiv : d/dX g * (1 + X) = g
+Mutation target: forall {A : Type u_1} [CommRing A] [HasUniqueDiv A] {g : PowerSeries A},
+  g = constantCoeff g * (1 + X)
+
+Definitions and lemmas inspected (installed Mathlib):
+- Mathlib/RingTheory/PowerSeries/Log.lean:118  eq_of_derivative_mul_one_add_X_eq_self [HasUniqueDiv A]
+- Mathlib/Algebra/Group/Monoid.lean:603  class HasUniqueDiv (M) [AddMonoid M] : nsmul_right_injective
+- Mathlib/Algebra/Module/Rat.lean:134  HasUniqueDiv.of_module_rat [AddCommGroup M] [Module Q M]
+
+Argument: take A = ULift Q and g = 1. Then constantCoeff 1 = 1 and 1 * (1 + X) = 1 + X != 1 (coefficient of X is 1 versus 0). The dropped differential equation also fails: d/dX 1 = 0, so 0 * (1 + X) = 0 != 1. HasUniqueDiv (ULift Q) is supplied locally from the Q-module structure.
+Self-check: replay_mathlib.py on a copy of the shard returned ok=true (claim type defeq to the negation of the mutated source type; axioms [propext, Classical.choice, Quot.sound]).

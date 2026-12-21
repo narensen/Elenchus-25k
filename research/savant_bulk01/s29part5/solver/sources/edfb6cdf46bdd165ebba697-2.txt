@@ -1,0 +1,9 @@
+ID edfb6cdf46bdd165ebba697-2
+Source Submodule.isPrimary_finsetInf
+Path Mathlib/RingTheory/IsPrimary.lean:73
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hs' : ∀ y in s, ((f y).colon Set.univ).radical = ((f i).colon Set.univ).radical
+Verdict UNSOLVED
+Counterexample idea R = M = Z, s = {0,1}, f 0 = (2), f 1 = (3), i = 0. Both (2) and (3) are primary (prime hence primary) while (2) inf (3) = (6) is not primary because 2*3 in (6), 2 not in (6) and 2^n not in (6) for every n.
+Definitions inspected Submodule.IsPrimary (RingTheory/IsPrimary.lean), IsPrimary.mem_or_mem, Ideal.IsPrime.isPrimary (RingTheory/Ideal/IsPrimary.lean), Ideal.span_singleton_prime (RingTheory/Ideal/Maximal.lean), Finset.inf, Submodule.pointwiseDistribMulAction (Algebra/Module/Submodule/Pointwise.lean).
+Reason The universe-lifted refutation was not completed: the scalar action chosen for ULift Z on its submodules is ULift.smulLeft, while IsPrimary's nilpotence clause uses the scoped pointwise DistribMulAction, and the instance-level bridge (a • top = span {a}) did not close within the per-item budget.

@@ -1,0 +1,1 @@
+{"id": "4e458d8125c75f80ae482928-1", "verdict": "UNSOLVED", "reason": "The mutation may be true (local convexity does not need directedness), but a proof requires a different seminorm basis argument than the directed one in Mathlib; not completed within budget."}

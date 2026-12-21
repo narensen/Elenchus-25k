@@ -1,0 +1,34 @@
+{
+  "224fffb292ae4ddd9a9c8091": {
+    "path": "FormalConjectures/Millennium/NavierStokes.lean",
+    "line": 326,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/NavierStokes.lean#L326",
+    "name": "navier_stokes_breakdown_R3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/NavierStokesAndEuler/commit/8937a8f4cbc7abaab5e9e97d1cc7f5d2319d9538"
+    ],
+    "id": "224fffb292ae4ddd9a9c8091",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/NavierStokes.lean",
+    "source_sha256": "ef8a6143e9531b2d3c08c9fe66d7a2d6842cb26b3dcebbeeda17a81958f740cb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0923/224fffb292ae4ddd9a9c8091.json"
+  },
+  "f8ac913f47addcd1559d7fd6": {
+    "path": "FormalConjectures/Millennium/NavierStokes.lean",
+    "line": 341,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Millennium/NavierStokes.lean#L341",
+    "name": "navier_stokes_breakdown_periodic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/NavierStokesAndEuler/commit/8937a8f4cbc7abaab5e9e97d1cc7f5d2319d9538"
+    ],
+    "id": "f8ac913f47addcd1559d7fd6",
+    "split": "research_only",
+    "family": "FormalConjectures/Millennium/NavierStokes.lean",
+    "source_sha256": "ef8a6143e9531b2d3c08c9fe66d7a2d6842cb26b3dcebbeeda17a81958f740cb",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0923/f8ac913f47addcd1559d7fd6.json"
+  }
+}

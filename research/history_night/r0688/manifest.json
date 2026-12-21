@@ -1,0 +1,98 @@
+{
+  "05dbf19d0e248f00373ee7b9": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 67,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L67",
+    "name": "conjecture_1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+    ],
+    "id": "05dbf19d0e248f00373ee7b9",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/05dbf19d0e248f00373ee7b9.json"
+  },
+  "1b1de1821c687aa6c8a90ab3": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L80",
+    "name": "conjecture_2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+    ],
+    "id": "1b1de1821c687aa6c8a90ab3",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/1b1de1821c687aa6c8a90ab3.json"
+  },
+  "1ba2172dd85ccfcbb75482e5": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L94",
+    "name": "conjecture_3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+    ],
+    "id": "1ba2172dd85ccfcbb75482e5",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/1ba2172dd85ccfcbb75482e5.json"
+  },
+  "41874d56ae6c885cf64b0b76": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 109,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L109",
+    "name": "conjecture_4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L30-L33"
+    ],
+    "id": "41874d56ae6c885cf64b0b76",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/41874d56ae6c885cf64b0b76.json"
+  },
+  "a05738ed2ff7227c6257b43f": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 123,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L123",
+    "name": "conjecture_5",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L35-L38"
+    ],
+    "id": "a05738ed2ff7227c6257b43f",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/a05738ed2ff7227c6257b43f.json"
+  },
+  "fd7b03e43681dec7f1b5244b": {
+    "path": "FormalConjectures/OEIS/211420.lean",
+    "line": 140,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/211420.lean#L140",
+    "name": "conjecture_6",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L40-L43"
+    ],
+    "id": "fd7b03e43681dec7f1b5244b",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/211420.lean",
+    "source_sha256": "7080e1f843134a6f7b28289e4fb4a25f5a7f300430c07a4d35789a89fe3680bd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0688/fd7b03e43681dec7f1b5244b.json"
+  }
+}

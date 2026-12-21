@@ -1,0 +1,1 @@
+{"id": "f28fd97e3a3349a9a6461afb-1", "verdict": "UNSOLVED", "reason": "Budget expired without a verified counterexample or proof for eq_bot_of_comp_quotientMk_eq_sigmaSpec (dropped: hf; f ≫ Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk I)) = sigmaSpec R)."}

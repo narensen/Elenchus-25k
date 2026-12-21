@@ -1,0 +1,21 @@
+Source locator for e2ecc4c0c16e48f8b5790203-2
+
+Origin: Mathlib/Algebra/Category/ModuleCat/Free.lean line 106,
+  declaration ModuleCat.span_exact
+  (theorem span_exact in namespace ModuleCat)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local checkout: ~/ElenchusPilot/.lake/packages/mathlib
+
+Relevant supporting definitions (same pinned checkout):
+- Mathlib/Algebra/Homology/ShortComplex/Exact.lean: ShortComplex.Exact,
+  exact_of_g_is_cokernel, CokernelCofork.IsColimit.ofπ
+- Mathlib/Algebra/Module/ULift.lean: ULift.smul_def, ULift.module, ULift.module'
+- Mathlib/LinearAlgebra/Span/Defs.lean: Submodule.span_singleton_eq_top_iff
+- Mathlib/Algebra/Category/ModuleCat/Basic.lean: ModuleCat, ModuleCat.of
+
+Mutation: premise hw : ⊤ ≤ span R (range (S.g ∘ u ∘ Sum.inr)) deleted.
+Counterexample: R = ULift ℚ, S = (0 : M ⟶ M) followed by (𝟙 M) with
+M = ModuleCat.of R (ULift ℚ), v the constant 1, u the constant 0.
+Local check: solver/work/e2ecc4c0c16e48f8b5790203-2.lean elaborates; #print axioms
+claim / joint report only propext, Classical.choice, Quot.sound.

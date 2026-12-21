@@ -1,0 +1,50 @@
+{
+  "8e2b62edd44d1b719b73b586": {
+    "path": "FormalConjectures/ErdosProblems/1050.lean",
+    "line": 49,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1050.lean#L49",
+    "name": "erdos_1050",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/gotrevor/lean-gallery/blob/main/LeanGallery/NumberTheory/Erdos1050/Statement.lean"
+    ],
+    "id": "8e2b62edd44d1b719b73b586",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1050.lean",
+    "source_sha256": "6c4ba3af84a43be04e1eb114e080534aed98474cf41223d2d8c64f26ea88eb51",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0200/8e2b62edd44d1b719b73b586.json"
+  },
+  "08bb25b5dfbe02ea2b76cec9": {
+    "path": "FormalConjectures/ErdosProblems/1050.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1050.lean#L60",
+    "name": "erdos_1050.variants.two_pow_sub_one",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/gotrevor/lean-gallery/blob/main/LeanGallery/NumberTheory/Erdos1050/Variants.lean"
+    ],
+    "id": "08bb25b5dfbe02ea2b76cec9",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1050.lean",
+    "source_sha256": "6c4ba3af84a43be04e1eb114e080534aed98474cf41223d2d8c64f26ea88eb51",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0200/08bb25b5dfbe02ea2b76cec9.json"
+  },
+  "02c0fb4d697a01319e5159d5": {
+    "path": "FormalConjectures/ErdosProblems/1050.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1050.lean#L71",
+    "name": "erdos_1050.variants.borwein",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/gotrevor/lean-gallery/blob/main/LeanGallery/NumberTheory/Erdos1050/Variants.lean"
+    ],
+    "id": "02c0fb4d697a01319e5159d5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1050.lean",
+    "source_sha256": "6c4ba3af84a43be04e1eb114e080534aed98474cf41223d2d8c64f26ea88eb51",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0200/02c0fb4d697a01319e5159d5.json"
+  }
+}

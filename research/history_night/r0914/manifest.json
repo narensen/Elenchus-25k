@@ -1,0 +1,18 @@
+{
+  "f818ec07fdab262e873dbf69": {
+    "path": "FormalConjectures/OEIS/80170.lean",
+    "line": 88,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/80170.lean#L88",
+    "name": "gcdCondition_iff_primePowerCondition",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/guodk/formal-conjectures/blob/0720658844d76a50d48e4baa152eef14d4462907/FormalConjectures/OEIS/80170.lean#L1823"
+    ],
+    "id": "f818ec07fdab262e873dbf69",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/80170.lean",
+    "source_sha256": "90bda1ad2e7376283b7a9c23338d66a70bf030803d954cf4403638d18af8e43b",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0914/f818ec07fdab262e873dbf69.json"
+  }
+}

@@ -1,0 +1,7 @@
+ID 0c671904e7724092defef519-2
+Source YoungDiagram.up_left_mem
+Path Mathlib/Combinatorics/Young/YoungDiagram.lean:95
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hcell : (i2, j2) ∈ μ
+Verdict BROKEN
+Certificate Counterexample mu = empty Young diagram and i1 = i2 = j1 = j2 = 0: both inequalities hold, but (0,0) is in neither mu nor the upper cell.

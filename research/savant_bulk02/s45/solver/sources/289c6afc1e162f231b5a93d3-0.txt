@@ -1,0 +1,16 @@
+ID 289c6afc1e162f231b5a93d3-0  (source_id 289c6afc1e162f231b5a93d3)
+Source: Mathlib/Order/Filter/CountablyGenerated.lean:186, Filter.isCountablyGenerated_of_seq
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 ; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Dropped premise: h : exists x : Nat -> Set alpha, f = inf_i principal (x i)
+Mutation target: forall {alpha : Type u_1} {f : Filter alpha}, f.IsCountablyGenerated
+
+Definitions and lemmas inspected (installed Mathlib):
+- Mathlib/Order/Filter/CountablyGenerated.lean:33  class IsCountablyGenerated (f : Filter alpha) : out : exists s : Set (Set alpha), s.Countable and f = generate s
+- Mathlib/Order/Filter/CountablyGenerated.lean:142 exists_antitone_basis (f) [f.IsCountablyGenerated] : exists x : Nat -> Set alpha, f.HasAntitoneBasis x
+- Mathlib/Order/Filter/Cofinite.lean:139   countable_compl_ker [l.IsCountablyGenerated] (h : cofinite <= l) : l.ker.compl.Countable
+- Mathlib/Order/Filter/Cofinite.lean:294   le_cofinite_iff_ker : f <= cofinite <-> f.ker = empty
+- Mathlib/Data/Set/Countable.lean      countable_univ_iff / not_countable_univ
+- Mathlib/Analysis/Real/Cardinality.lean:204  instance : Uncountable Real
+
+Argument: the cofinite filter on an uncountable type is not countably generated. If it were, countable_compl_ker would make its kernel complement countable; but ker(cofinite) = empty, so the complement is the whole uncountable type. Formal witness: alpha = ULift.{u_1} Real, f = Filter.cofinite. The same witness refutes the dropped hypothesis, because Filter.isCountablyGenerated_of_seq would turn it into the refuted conclusion.
+Self-check: replay_mathlib.py on a copy of the shard returned ok=true (claim type defeq to the negation of the mutated source type; axioms [propext, Classical.choice, Quot.sound]).

@@ -1,0 +1,18 @@
+{
+  "45342be5841c3b38f3f89395": {
+    "path": "FormalConjectures/OEIS/194806.lean",
+    "line": 113,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/194806.lean#L113",
+    "name": "a_div_prime_counting_bounded",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/194806.wip.lean#L472"
+    ],
+    "id": "45342be5841c3b38f3f89395",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/194806.lean",
+    "source_sha256": "f318ba44069cb41e87b1f01398281c6ff51633b87d74d85aec8e332399a9797c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0451/45342be5841c3b38f3f89395.json"
+  }
+}

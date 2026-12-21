@@ -1,0 +1,64 @@
+{
+  "3bcc9a3ac70acc6aa28927a5": {
+    "path": "FormalConjectures/GreensOpenProblems/42.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/42.lean#L97",
+    "name": "green_42",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/PlanarPacking/Main.lean#L32"
+    ],
+    "id": "3bcc9a3ac70acc6aa28927a5",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/42.lean",
+    "source_sha256": "d06528b574d6b94d4ac7a04ee1a3e2038d907d02b95667af5e5d5020a6b2f024",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0220/3bcc9a3ac70acc6aa28927a5.json"
+  },
+  "e68951384271146a1bf53d03": {
+    "path": "FormalConjectures/GreensOpenProblems/42.lean",
+    "line": 104,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/42.lean#L104",
+    "name": "green_42.variants.dimension_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e68951384271146a1bf53d03",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/42.lean",
+    "source_sha256": "d06528b574d6b94d4ac7a04ee1a3e2038d907d02b95667af5e5d5020a6b2f024",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0220/e68951384271146a1bf53d03.json"
+  },
+  "75fc422dfee77584cc6a3585": {
+    "path": "FormalConjectures/GreensOpenProblems/42.lean",
+    "line": 111,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/42.lean#L111",
+    "name": "green_42.variants.dimension_eight",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/math-inc/Sphere-Packing-Lean/blob/main/SpherePacking/Dim8/MainTheorem.lean"
+    ],
+    "id": "75fc422dfee77584cc6a3585",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/42.lean",
+    "source_sha256": "d06528b574d6b94d4ac7a04ee1a3e2038d907d02b95667af5e5d5020a6b2f024",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0220/75fc422dfee77584cc6a3585.json"
+  },
+  "e357af97a4eb9a37845cc020": {
+    "path": "FormalConjectures/GreensOpenProblems/42.lean",
+    "line": 118,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/42.lean#L118",
+    "name": "green_42.variants.dimension_twenty_four",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/math-inc/Sphere-Packing-Lean/blob/main/SpherePacking/Dim24/MainTheorem.lean"
+    ],
+    "id": "e357af97a4eb9a37845cc020",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/42.lean",
+    "source_sha256": "d06528b574d6b94d4ac7a04ee1a3e2038d907d02b95667af5e5d5020a6b2f024",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0220/e357af97a4eb9a37845cc020.json"
+  }
+}

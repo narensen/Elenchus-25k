@@ -1,0 +1,24 @@
+Source: Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean:1078
+Declaration: CategoryTheory.ShortComplex.isIso_cyclesMap_of_isIso_of_mono'
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma isIso_cyclesMap_of_isIso_of_mono' (φ : S₁ ⟶ S₂) (h₂ : IsIso φ.τ₂)
+    (h₃ : Mono φ.τ₃) [S₁.HasLeftHomology] [S₂.HasLeftHomology] : IsIso (cyclesMap φ)
+Dropped hypothesis: h₂ : IsIso φ.τ₂
+Queue status: submitted UNSOLVED after the item budget (sealed record
+  research/savant_bulk01/s29part8/solver/d4995c80f5757a95d4adc606-0.json). A full Lean counterexample
+  was subsequently completed and compiles with only propext, Classical.choice, Quot.sound; it is
+  preserved at research/savant_bulk01/s29part8/solver/attempts/d4995c80f5757a95d4adc606-0_compiled.lean
+  (partial earlier attempt: ..._partial.lean).
+Mathematical counterexample: the two-object category with objects T, Z in Type u whose hom types are
+  ULift.{v} of linear maps between the representing modules F T = ℚ and F Z = 0 (an inductive Obj with
+  a matching F; Category.{v, u} and HasZeroMorphisms defined by hand). Let
+  S₁ = (0 : T → T, 0 : T → Z) and S₂ = (0 : Z → Z, 0 : Z → Z), and φ = (0, 0, 0).
+  Then φ.τ₃ : Z → Z is mono (every hom into Z is a subsingleton), both complexes have left homology
+  by LeftHomologyData.ofZeros (cycles S₁ = T, cycles S₂ = Z), φ.τ₂ : T → Z is not iso, and
+  cyclesMap φ is not iso: by LeftHomologyMapData.cyclesMap_eq,
+  cyclesMap φ = cyclesIso₁.hom ≫ φ.τ₂ ≫ cyclesIso₂.inv, so an isomorphism would make φ.τ₂ an
+  isomorphism; but T → Z is a subsingleton containing 0, and 0 : T → T = 𝟙 T would force id_ℚ = 0,
+  contradicted at 1.
+Dependency audit: the proof uses LeftHomologyData.ofZeros, LeftHomologyMapData.ofZeros,
+  LeftHomologyMapData.cyclesMap_eq and IsIso cancellation; none of them invokes
+  isIso_cyclesMap_of_isIso_of_mono' or its aliases (no transitive git audit was run for this draft).

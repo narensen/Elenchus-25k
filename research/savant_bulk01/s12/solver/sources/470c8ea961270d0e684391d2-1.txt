@@ -1,0 +1,11 @@
+ID: 470c8ea961270d0e684391d2-1
+Declaration: LinearPMap.mem_inverse_graph_snd_eq_zero (private)
+Source: Mathlib/LinearAlgebra/LinearPMap.lean:1105 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hv : x ∈ f.graph.map (LinearEquiv.prodComm R E F : (E × F) →ₗ[R] (F × E))
+Verdict: BROKEN
+Witness: R=E=F=ULift ℤ at u_1,u_4,u_5; f = identity partial map with full domain; x=(0,⟨1⟩).
+  - ker f = ⊥ since identity is injective.
+  - x.1 = 0 but x.2 = 1 ≠ 0.
+  - x is not in the swapped graph: that would force z = 0 and z = 1 for a domain point z.
+Joint at level 0 uses R=E=F=ℤ.
+Local check: compiled under flock /tmp/elen-lean-0.

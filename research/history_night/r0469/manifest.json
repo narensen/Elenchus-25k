@@ -1,0 +1,30 @@
+{
+  "e5a079f9fc0b9397686846fb": {
+    "path": "FormalConjectures/ErdosProblems/950.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/950.lean#L73",
+    "name": "erdos_950.variants.debruijn_erdos_turan",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e5a079f9fc0b9397686846fb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/950.lean",
+    "source_sha256": "92cfd9efde0cd91d29217d8d25273eb4afde50af6bc5e9722a6bb1509182358c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0469/e5a079f9fc0b9397686846fb.json"
+  },
+  "bf214d95e86495fb71f5f8a7": {
+    "path": "FormalConjectures/ErdosProblems/950.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/950.lean#L94",
+    "name": "erdos_950.variants.weaker_pi_implies_f",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bf214d95e86495fb71f5f8a7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/950.lean",
+    "source_sha256": "92cfd9efde0cd91d29217d8d25273eb4afde50af6bc5e9722a6bb1509182358c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0469/bf214d95e86495fb71f5f8a7.json"
+  }
+}

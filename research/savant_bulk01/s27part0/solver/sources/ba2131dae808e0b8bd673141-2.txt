@@ -1,0 +1,14 @@
+id: ba2131dae808e0b8bd673141-2
+source: Mathlib/RingTheory/MvPowerSeries/Trunc.lean:118 coeff_truncFinset_mul_truncFinset_eq_coeff_mul₂
+manifest revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+locators:
+- Mathlib/RingTheory/MvPowerSeries/Trunc.lean:64 (def truncFinset)
+- Mathlib/RingTheory/MvPowerSeries/Trunc.lean:72 (truncFinset_apply)
+- Mathlib/RingTheory/MvPowerSeries/Trunc.lean:76 (coeff_truncFinset_of_mem)
+- Mathlib/RingTheory/MvPowerSeries/Trunc.lean:82 (coeff_truncFinset_eq_zero)
+- Mathlib/RingTheory/MvPowerSeries/Trunc.lean:118 (main theorem)
+notes: deleted premise hxs : x ∈ s (tier multiple). explicit_target used: the raw target's ↑s/↑t
+coercions do not elaborate standalone. Counterexample: sigma = PEmpty, s = ∅, t = {0}, x = 0,
+f = g = 1, R = Q lifted to u_2.

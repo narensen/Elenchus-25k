@@ -1,0 +1,8 @@
+∀ {C : Type u_1} [inst : CategoryTheory.Category.{v_1, u_1} C] [inst_1 : CategoryTheory.Abelian C]
+  {K L : CochainComplex C ℤ} (f : K ⟶ L) (α : CochainComplex.HomComplex.Cochain K L (-1)) (n m : ℤ),
+  n + 1 = m →
+    HomologicalComplex.ExactAt K m →
+      ∀ [CategoryTheory.Injective (L.X m)],
+        ∃ (h : K.X (n + 2) ⟶ L.X (n + 1)),
+          (CochainComplex.HomComplex.δ (-1) 0 (α + CochainComplex.HomComplex.Cochain.single h (-1))).EqUpTo
+            (CochainComplex.HomComplex.Cochain.ofHom f) m

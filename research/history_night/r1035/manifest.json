@@ -1,0 +1,16 @@
+{
+  "677b2cb054137b0e9237e7d3": {
+    "path": "FormalConjectures/Paper/TuDengConjecture.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/TuDengConjecture.lean#L65",
+    "name": "tu_deng_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "677b2cb054137b0e9237e7d3",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/TuDengConjecture.lean",
+    "source_sha256": "9447d0bc8008a089d451965aa0fb137a286446c33b2f482847e229af97a2f8d0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1035/677b2cb054137b0e9237e7d3.json"
+  }
+}

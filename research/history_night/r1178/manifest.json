@@ -1,0 +1,34 @@
+{
+  "4ab3d3b807ceca2480b87f8e": {
+    "path": "FormalConjectures/Paper/CatchUpConjecture.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/CatchUpConjecture.lean#L191",
+    "name": "fourth_from_top_nonloss",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1"
+    ],
+    "id": "4ab3d3b807ceca2480b87f8e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/CatchUpConjecture.lean",
+    "source_sha256": "470f79410db23cad8b3d74a40753f45d5d4d76589d4e2d828921930f51b0d741",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1178/4ab3d3b807ceca2480b87f8e.json"
+  },
+  "c3fc4740123a33f7fb5cdd59": {
+    "path": "FormalConjectures/Paper/CatchUpConjecture.lean",
+    "line": 202,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/CatchUpConjecture.lean#L202",
+    "name": "fifth_from_top_nonloss",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1"
+    ],
+    "id": "c3fc4740123a33f7fb5cdd59",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/CatchUpConjecture.lean",
+    "source_sha256": "470f79410db23cad8b3d74a40753f45d5d4d76589d4e2d828921930f51b0d741",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1178/c3fc4740123a33f7fb5cdd59.json"
+  }
+}

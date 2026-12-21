@@ -1,0 +1,10 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean, Unital.lean
+Checked declarations/lines:
+- le_iff_norm_sqrt_mul_sqrt_inv, Order.lean lines 357-361
+- CStarAlgebra.inv_le_inv, lines 363-379
+- CStarAlgebra.inv_le_inv_iff, lines 380-385 (mutated iff source)
+- CFC.inv_nonneg_of_nonneg, Unital.lean lines 1024-1025
+- CStarRing.norm_star_mul_self and norm_self_mul_star
+- CFC.sqrt_nonneg and IsSelfAdjoint.of_nonneg
+Notes: MPR direction (b <= a with 0 <= a,b implies a⁻¹ <= b⁻¹) proved by inlining the norm/sqrt argument of inv_le_inv; no invocation of inv_le_inv_iff, inv_le_iff, or le_inv_iff.

@@ -1,0 +1,5 @@
+Source: Mathlib/Combinatorics/Schnirelmann.lean:86, schnirelmannDensity_le_of_le (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Combinatorics/Schnirelmann.lean
+Definition: schnirelmannDensity A = ⨅ n : {n // 0 < n}, #{a ∈ Ioc 0 n | a ∈ A} / n
+Used lemmas: schnirelmannDensity_univ (line 214), schnirelmannDensity_le_div (line 65)
+Witness: A = Set.univ, x = 0, n = 1. Density univ = 1 > 0; card(Ioc 0 1 ∩ univ)/1 = 1 ≰ 0.

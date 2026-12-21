@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/Inclusion/Extension/IntervalInt/Basic.lean:64 Inclusion.IntervalInt.le_mem
+dropped: hy; y ∈ J
+disposition: UNSOLVED. No certificate within budget.

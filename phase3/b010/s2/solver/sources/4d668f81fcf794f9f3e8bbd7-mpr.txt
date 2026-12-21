@@ -1,0 +1,19 @@
+Pinned Mathlib source audit for 4d668f81fcf794f9f3e8bbd7-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Algebra/BigOperators/Group/Finset/Piecewise.lean
+Line: 270
+Declaration: Finset.prod_eq_prod_iff_single (manifest local_name prod_eq_prod_iff_single)
+Signature:
+  lemma prod_eq_prod_iff_single [IsRightCancelMul M] {f g : ι → M} {i : ι} (hi : i ∈ s)
+      (hfg : ∀ j ∈ s, j ≠ i → f j = g j) : ∏ j ∈ s, f j = ∏ j ∈ s, g j ↔ f i = g i
+Section context: namespace Finset, section CommMonoid, variable [CommMonoid M] {s : Finset ι}.
+Direction investigated: mpr, from f i = g i to ∏ j ∈ s, f j = ∏ j ∈ s, g j.
+Retained hypotheses: hi : i ∈ s, hfg : ∀ j ∈ s, j ≠ i → f j = g j.
+Supporting installed lemmas: Finset.prod_congr (products of pointwise equal functions
+  on the same finset are equal), Finset.prod, Finset.mem_...
+Semantics: ∏ j ∈ s, f j is the finite product s.prod (fun j => f j) in the commutative monoid M.
+Independent proof: pointwise case split j = i or j ≠ i, then Finset.prod_congr. The
+  IsRightCancelMul assumption is not needed in this direction; it is needed for the converse.
+  Does not use the source equivalence, its mp direction, or aliases.
+Axioms of the standalone certificate: propext, Classical.choice, Quot.sound.

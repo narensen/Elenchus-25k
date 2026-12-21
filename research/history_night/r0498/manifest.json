@@ -1,0 +1,18 @@
+{
+  "d0ca9cdad96fc52b3b8b53e4": {
+    "path": "FormalConjectures/GreensOpenProblems/52.lean",
+    "line": 58,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/52.lean#L58",
+    "name": "green_52_log",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/green-52-log-counterexample/blob/16cb5d0/lean/Green52LogCounterexampleFC.lean#L661-L668"
+    ],
+    "id": "d0ca9cdad96fc52b3b8b53e4",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/52.lean",
+    "source_sha256": "df8caaa63b2bcbf27b0f1b40e3b2c2e87576bdb8e4faedf1a29eee530f803216",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0498/d0ca9cdad96fc52b3b8b53e4.json"
+  }
+}

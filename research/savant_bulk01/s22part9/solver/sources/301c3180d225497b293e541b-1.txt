@@ -1,0 +1,17 @@
+ID: 301c3180d225497b293e541b-1
+Source: Mathlib/Analysis/Normed/Group/RadialFunction.lean:58
+Local name: Function.IsRadial.comp_isometry
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+
+Signature (installed):
+lemma comp_isometry [SeminormedAddGroup E] {f : E → F} (hf : f.IsRadial) {g : E → E}
+    (hg : Isometry g) (hg₀ : g 0 = 0) : f ∘ g = f
+
+Definitions inspected:
+- Function.IsRadial (RadialFunction.lean:30): f.FactorsThrough (‖·‖ : E → ℝ), with isRadial_def:
+  f.IsRadial ↔ ∀ {x y}, ‖x‖ = ‖y‖ → f x = f y.
+- Isometry, and Isometry.norm_map_of_map_zero (used by the original proof: hg.norm_map_of_map_zero hg₀ x : ‖g x‖ = ‖x‖).
+
+Mutation: drop hg : Isometry g.
+Disposition: BROKEN. Witness E = F = ℝ (ULift ℝ in the standalone claim), f x = ‖x‖, g ≡ 0.
+Checks: f.IsRadial holds since its value depends only on ‖x‖; g 0 = 0; (f ∘ g) x = 0 while f 1 = 1, so f ∘ g ≠ f; ¬ Isometry g since dist (g 0) (g 1) = 0 ≠ 1 = dist 0 1; the dropped premise Isometry g is therefore false.

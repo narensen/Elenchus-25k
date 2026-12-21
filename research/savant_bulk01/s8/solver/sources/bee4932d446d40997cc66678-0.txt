@@ -1,0 +1,9 @@
+id: bee4932d446d40997cc66678-0
+source: Mathlib/Topology/UniformSpace/Dini.lean:161
+declaration: tendsto_of_antitone_of_pointwise
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hF_anti', 'Antitone F']
+disposition: UNSOLVED. tendsto_of_antitone_of_pointwise drops hF_anti : Antitone F. Dini's theorem needs monotonicity: a pointwise converging net of continuous functions with continuous limit on a compact space can fail to converge uniformly when it is not monotone. A full formal counterexample was out of budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

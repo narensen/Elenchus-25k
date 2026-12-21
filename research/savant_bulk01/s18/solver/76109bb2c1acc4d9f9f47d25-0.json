@@ -1,0 +1,1 @@
+{"id": "76109bb2c1acc4d9f9f47d25-0", "verdict": "UNSOLVED", "reason": "Dropped h1 : forall x in M, IsUnit (algebraMap R S' x). Exactness of the localisation sequence needs this unit condition; a concrete ring module counterexample was not assembled within budget."}

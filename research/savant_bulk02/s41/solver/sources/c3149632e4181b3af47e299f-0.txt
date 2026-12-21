@@ -1,0 +1,14 @@
+ID: c3149632e4181b3af47e299f-0
+Source: Mathlib/Order/SetIsMax.lean:26 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Set.not_isMax_coe
+Signature: lemma not_isMax_coe (hm : ¬ IsMax m) : ¬ IsMax m.val   -- m : ↑S, S : Set J, [LE J]
+Dropped hypothesis: hm : ¬ IsMax m
+Target: ∀ {J : Type u} [LE J] {S : Set J} (m : ↑S), ¬ IsMax ↑m
+Definitions inspected: IsMax a := ∀ b, a ≤ b → b ≤ a (LE only); Subtype coercion order.
+Counterexample: J = ULift.{u} (Fin 1) (one-element type in the same universe u),
+  S = Set.univ, m = ⟨ULift.up 0, mem_univ _⟩.
+  J is a subsingleton, so ↑m = ULift.up 0 is maximal in J; m is maximal in ↑S too.
+  Hence the conclusion ¬ IsMax ↑m is false and the dropped premise ¬ IsMax m is violated.
+Verdict: BROKEN. Lean certificate: claim (negation of mutation, uses ULift to keep
+universe u exact) and joint (same witness; retained structure, IsMax m, IsMax ↑m).
+Axioms: propext, Classical.choice, Quot.sound only.

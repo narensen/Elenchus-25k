@@ -1,0 +1,6 @@
+Source: Mathlib/CategoryTheory/Limits/Types/Equalizers.lean:45 CategoryTheory.Limits.Types.unique_of_type_equalizer
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: delete hy : g y = h y.
+Counterexample: X = ULift Empty, Y = Z = ULift Bool, g = id, h = not, y = up true. The fork is a limit by Types.typeEqualizerOfUnique because no y satisfies g y = h y; no x : X exists.
+Supporting declarations: Types.typeEqualizerOfUnique, Types.equalizerLimit.
+Local check: claim and joint compile under the pinned toolchain with only propext, Classical.choice, Quot.sound.

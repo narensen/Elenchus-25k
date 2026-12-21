@@ -1,0 +1,18 @@
+{
+  "c401e4e343332d56e09b1b73": {
+    "path": "FormalConjectures/Wikipedia/HyperperfectNumber.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L103",
+    "name": "two_hyperperfect_characterization",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000002"
+    ],
+    "id": "c401e4e343332d56e09b1b73",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HyperperfectNumber.lean",
+    "source_sha256": "21e6b862a94150efeeeb23fd25e29fa0bb4488a1c58d0ce6a6d93790789167ef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1065/c401e4e343332d56e09b1b73.json"
+  }
+}

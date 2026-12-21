@@ -1,0 +1,96 @@
+{
+  "4ad30b65c4b68a4b4f98eef9": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 253,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L253",
+    "name": "theorem1",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001"
+    ],
+    "id": "4ad30b65c4b68a4b4f98eef9",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/4ad30b65c4b68a4b4f98eef9.json"
+  },
+  "e79d16d4820efb239131cfb2": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 288,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L288",
+    "name": "theorem2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000001"
+    ],
+    "id": "e79d16d4820efb239131cfb2",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/e79d16d4820efb239131cfb2.json"
+  },
+  "12c9d6881b89aa8cb537f60d": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 298,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L298",
+    "name": "F",
+    "category": "solved",
+    "proof_links": [],
+    "id": "12c9d6881b89aa8cb537f60d",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/12c9d6881b89aa8cb537f60d.json"
+  },
+  "deaef47cfe78d72a603c3aaa": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 305,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L305",
+    "name": "F_three",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/fc4f1f1d43b54106b0f932518075fef57829d6fb/Proofs/T_SimpleGraph_F_three.lean#L569"
+    ],
+    "id": "deaef47cfe78d72a603c3aaa",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/deaef47cfe78d72a603c3aaa.json"
+  },
+  "17f37c618b4bc17859f3a045": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 311,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L311",
+    "name": "F_four_le",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/fc4f1f1d43b54106b0f932518075fef57829d6fb/Proofs/T_SimpleGraph_F_four_le.lean#L469"
+    ],
+    "id": "17f37c618b4bc17859f3a045",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/17f37c618b4bc17859f3a045.json"
+  },
+  "0580ea0d385c61240547351e": {
+    "path": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "line": 320,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L320",
+    "name": "F_four_le_fifteen",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/fc4f1f1d43b54106b0f932518075fef57829d6fb/Proofs/T_SimpleGraph_F_four_le.lean#L464"
+    ],
+    "id": "0580ea0d385c61240547351e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DegreeSequencesTriangleFree.lean",
+    "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0928/0580ea0d385c61240547351e.json"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "87cfcf7d352f8272f4c2c06f": {
+    "path": "FormalConjectures/OpenQuantumProblems/36.lean",
+    "line": 138,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/36.lean#L138",
+    "name": "oqp_36",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000053"
+    ],
+    "id": "87cfcf7d352f8272f4c2c06f",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/36.lean",
+    "source_sha256": "c070052ad1a0a928c6cfffd9ba58c11a5d85ecbc26e015098b7801da261ff8cd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0738/87cfcf7d352f8272f4c2c06f.json"
+  },
+  "724c88f8032d9f70cc76df6f": {
+    "path": "FormalConjectures/OpenQuantumProblems/36.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/36.lean#L146",
+    "name": "oqp_36.variants.weak_decoherence",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000053"
+    ],
+    "id": "724c88f8032d9f70cc76df6f",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/36.lean",
+    "source_sha256": "c070052ad1a0a928c6cfffd9ba58c11a5d85ecbc26e015098b7801da261ff8cd",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0738/724c88f8032d9f70cc76df6f.json"
+  }
+}

@@ -1,0 +1,18 @@
+ID: 346bb38a662589ad65bd3c74-1
+Source: Mathlib/Tactic/Matrix/Swaps.lean:36
+Local name: intCast_sign_permOfSwaps
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hk : l.length = k
+Retained hypothesis: hl : l.all (fun p => p.1 != p.2) = true
+
+Definitions inspected: permOfSwaps l = (l.map (fun p => Equiv.swap p.1 p.2)).foldl (· * ·) 1;
+the sign of a product of swaps is (-1) ^ (number of swaps).
+
+Verdict: BROKEN
+Witness: α = ℤ, m = PUnit, l = [], k = 1.
+  - [].all _ = true.
+  - sign (permOfSwaps []) = sign (1) = 1, while (-1)^1 = -1 in ℤ.
+  - [].length = 0 ≠ 1 = k.
+Lean check: /tmp/opencode/s17/r19.lean compiled with core Lean 4.37.1 + Mathlib.

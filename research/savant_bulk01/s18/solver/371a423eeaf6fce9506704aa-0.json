@@ -1,0 +1,1 @@
+{"id": "371a423eeaf6fce9506704aa-0", "verdict": "UNSOLVED", "reason": "Dropped sec : s in G.end. The section condition anchors s as an endomorphism; without it the component formula can fail, but the graph/component combinatorics were not worked out formally within budget."}

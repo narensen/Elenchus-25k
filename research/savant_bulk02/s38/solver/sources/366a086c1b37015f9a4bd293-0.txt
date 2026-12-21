@@ -1,0 +1,29 @@
+ID 366a086c1b37015f9a4bd293-0
+Family e866ab7b5549141f7d14a3a94811f8b6c7046fe6c1a62f3ba1108741b6fee4a4
+Domain MeasureTheory
+Source: Mathlib/MeasureTheory/Measure/Count.lean:120, MeasureTheory.Measure.count_singleton'
+  theorem count_singleton' {a : α} (ha : MeasurableSet ({a} : Set α)) : count ({a} : Set α) = 1
+
+Pinned toolchain: leanprover/lean4:v4.37.1
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+
+Related declarations consulted in the installed Mathlib:
+- Mathlib/MeasureTheory/Measure/Count.lean:25  MeasureTheory.Measure.count := Measure.sum dirac
+- Mathlib/MeasureTheory/Measure/Count.lean:48  le_count_apply
+- Mathlib/MeasureTheory/Measure/Count.lean:52  count_apply (measurable set)
+- Mathlib/MeasureTheory/Measure/Count.lean:68  count_apply_finite' (finite + measurable)
+- Mathlib/MeasureTheory/Measure/Count.lean:88  count_apply_infinite
+- Mathlib/MeasureTheory/Measure/Count.lean:99  count_apply_eq_top'
+- Mathlib/MeasureTheory/Measure/Sum.lean:66  sum_apply_of_countable; its docstring records that
+  the unrestricted identity fails for uncountable index types.
+- Mathlib/MeasureTheory/Measure/OuterMeasure.lean:35  OuterMeasure.toMeasure
+- Mathlib/MeasureTheory/Measure/Basic.lean  measure_toMeasurable, subset_toMeasurable,
+  measurableSet_toMeasurable
+- Mathlib/MeasureTheory/MeasurableSpace/Defs.lean:432  MeasurableSpace.measurableSet_bot_iff
+
+Verdict: BROKEN. The deletion is false: on an infinite type with the trivial sigma-algebra a
+singleton is nonmeasurable and its counting measure is the (infinite) measure of the whole space.
+No source states the deletion; the counterexample is constructed locally.
+Local check: compiled under the pinned toolchain; #print axioms claim and joint report only
+propext, Classical.choice, Quot.sound.

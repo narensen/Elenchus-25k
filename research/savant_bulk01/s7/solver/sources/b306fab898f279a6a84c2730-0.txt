@@ -1,0 +1,6 @@
+ID: b306fab898f279a6a84c2730-0
+Declaration: tendsto_zero_of_isBoundedUnder_smul_of_tendsto_cobounded
+Source: Mathlib/Analysis/SpecificLimits/Normed.lean:1149 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hmul : IsBoundedUnder (· ≤ ·) l fun x ↦ ‖f x • g x‖
+Verdict: UNSOLVED
+Reason: Mutation drops hmul : IsBoundedUnder (· ≤ ·) l fun x ↦ ‖f x • g x‖. It is false: with α = ℕ, l = atTop, f n = n and g n = 1 one has f → cobounded ℝ but g = 1 does not tend to 0. The easy witness is g := fun _ => 1 and f := fun k => k.down at K := ULift ℝ. The refutation requires Tendsto f l (cobounded K), which goes through tendsto_norm_atTop_iff_cobounded' and hit an instance mismatch between ULift.norm and SeminormedGroup.toNorm; the final packaging could not be completed within the per-item budget.

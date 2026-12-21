@@ -1,0 +1,7 @@
+source: Mathlib/NumberTheory/Harmonic/ZetaAsymp.lean:163 (ZetaAsymptotics.term_of_lt)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: a76456ff8bfb328aae194c7a08e3fd31f31fe3e00eaec145a867f3e3b45828a4 split: sft
+drop: ['hs', '1 < s']
+verdict: BROKEN
+counterexample: n = 1, s = 1. term 1 1 = log 2 - 1/2 by term_one, while the right side is -1/2, and log 2 != 0. Also 1 < s fails.
+key Mathlib facts: ZetaAsymptotics.term_one.

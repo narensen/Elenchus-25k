@@ -1,0 +1,50 @@
+{
+  "f15feb8cf90ddda9f6c05ad8": {
+    "path": "FormalConjectures/ErdosProblems/524.lean",
+    "line": 90,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/524.lean#L90",
+    "name": "erdos_524",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1"
+    ],
+    "id": "f15feb8cf90ddda9f6c05ad8",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/524.lean",
+    "source_sha256": "d48b8dc22383650ea7cba0c73fd7e4be487de5ca8b2781a1fbaea6b08be92c15",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0185/f15feb8cf90ddda9f6c05ad8.json"
+  },
+  "bae1579889992109e6584041": {
+    "path": "FormalConjectures/ErdosProblems/524.lean",
+    "line": 102,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/524.lean#L102",
+    "name": "erdos_524.variants.upper_envelope",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1"
+    ],
+    "id": "bae1579889992109e6584041",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/524.lean",
+    "source_sha256": "d48b8dc22383650ea7cba0c73fd7e4be487de5ca8b2781a1fbaea6b08be92c15",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0185/bae1579889992109e6584041.json"
+  },
+  "ca59b2d169548ad2451a47b7": {
+    "path": "FormalConjectures/ErdosProblems/524.lean",
+    "line": 113,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/524.lean#L113",
+    "name": "erdos_524.variants.log_lower_envelope",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1"
+    ],
+    "id": "ca59b2d169548ad2451a47b7",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/524.lean",
+    "source_sha256": "d48b8dc22383650ea7cba0c73fd7e4be487de5ca8b2781a1fbaea6b08be92c15",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0185/ca59b2d169548ad2451a47b7.json"
+  }
+}

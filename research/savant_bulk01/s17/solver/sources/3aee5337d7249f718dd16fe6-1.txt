@@ -1,0 +1,18 @@
+ID: 3aee5337d7249f718dd16fe6-1
+Source: Mathlib/Basic/SetLike/Basic.lean:226
+Local name: SetLike.mem_of_subset
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hx : x ∈ s
+Retained hypothesis: hp : s ⊆ p
+
+Definitions inspected: SetLike A B is a class with coe : A → Set B and injective coe;
+SetLike.mem_coe : x ∈ ↑p ↔ x ∈ p.
+
+Verdict: BROKEN
+Witness (universe-flexible): A = PUnit at universe u, B = PUnit at universe v, with the SetLike
+instance coe _ := ∅; p = the unique element, s = ∅, x = the unique element.
+  - s ⊆ ↑p holds vacuously.
+  - x ∉ p (the carrier is empty), and x ∉ s.
+Lean check: /tmp/opencode/s17/r3.lean compiled with core Lean 4.37.1 + Mathlib.

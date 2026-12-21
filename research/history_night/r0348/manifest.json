@@ -1,0 +1,48 @@
+{
+  "6e633436f7104b8a3c3b2e51": {
+    "path": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "line": 56,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean#L56",
+    "name": "lovasz_plummer_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/da6d56610c43a6eadd15945a3b80a62f223293f8/Proofs/T_LovaszPlummerConjecture_lovasz_plummer_conjecture.lean#L16602"
+    ],
+    "id": "6e633436f7104b8a3c3b2e51",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "source_sha256": "027a743b20a1cad10d3919e89015676b9f28e35415fd07dc1e0a1e00839f0719",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0348/6e633436f7104b8a3c3b2e51.json"
+  },
+  "9bf38a743ea9801f3096fd76": {
+    "path": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean#L72",
+    "name": "lovasz_plummer_conjecture.variants.explicit",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/e1059f02264088e9fc4e2866855b8cf68d9cbeda/Proofs/T_LovaszPlummerConjecture_lovasz_plummer_conjecture_variants_explicit.lean#L34280"
+    ],
+    "id": "9bf38a743ea9801f3096fd76",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "source_sha256": "027a743b20a1cad10d3919e89015676b9f28e35415fd07dc1e0a1e00839f0719",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0348/9bf38a743ea9801f3096fd76.json"
+  },
+  "4e43e3ace3e2d83bf6991fc4": {
+    "path": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean#L107",
+    "name": "sheehan_conjecture.variants.thomassen",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4e43e3ace3e2d83bf6991fc4",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean",
+    "source_sha256": "027a743b20a1cad10d3919e89015676b9f28e35415fd07dc1e0a1e00839f0719",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0348/4e43e3ace3e2d83bf6991fc4.json"
+  }
+}

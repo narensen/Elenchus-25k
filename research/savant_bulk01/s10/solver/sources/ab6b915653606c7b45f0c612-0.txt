@@ -1,0 +1,8 @@
+ID: ab6b915653606c7b45f0c612-0
+Source: Mathlib/Data/TypeVec.lean:154
+Decl: TypeVec.eq_of_drop_last_eq
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h₀ : dropFun f = dropFun g (premise deletion)
+Target fragment: {α β : TypeVec (n + 1)} {f g : α ⟹ β} (h₁ : lastFun f = lastFun g) : f = g
+Verdict: BROKEN
+Record: solver/ab6b915653606c7b45f0c612-0.json (replay-gated locally before sealing)

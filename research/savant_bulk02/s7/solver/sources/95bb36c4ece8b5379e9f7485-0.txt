@@ -1,0 +1,12 @@
+Source: Mathlib/Order/Interval/Finset/Nat.lean:140 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Nat.Ico_succ_right_eq_insert_Ico
+Signature: theorem Ico_succ_right_eq_insert_Ico (h : a ≤ b) : Ico a b.succ = insert b (Ico a b)
+
+Notes:
+- Read the source proof in the pinned file: it is `ext x; simp_rw [mem_insert, mem_Ico]; lia`,
+  so the hypothesis a ≤ b is used exactly to rule out the case where the interval is empty.
+- Counterexample checked in Lean: a = 2, b = 1. Then Ico 2 2 = empty and
+  insert 1 (Ico 2 1) = {1}, and 2 ≤ 1 is false. The joint theorem records the unequal
+  sides together with the negated dropped premise.
+- No universe parameters (a b : Nat).
+- #print axioms claim/joint reports only propext, Classical.choice, Quot.sound.

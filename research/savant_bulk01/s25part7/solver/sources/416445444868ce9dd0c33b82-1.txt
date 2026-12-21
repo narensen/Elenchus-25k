@@ -1,0 +1,7 @@
+source: Mathlib/MeasureTheory/Function/LpSeminorm/Trim.lean:44
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: MeasureTheory.essSup_trim
+signature: theorem essSup_trim (hm : m ≤ m0) {f : α → ℝ≥0∞} (hf : Measurable[m] f) :
+    essSup f (μ.trim hm) = essSup f μ
+mutation: drop hf (Measurable[m] f)
+notes: The mutation is false in general. Counterexample: α = Bool, m = ⊥, m0 = ⊤, μ = dirac true, f = indicator {false} (f false = 1, f true = 0). Then essSup f μ = 0, while essSup f (μ.trim bot_le) = 1 because {false} is not covered by a ⊥-measurable μ-null set: the only ⊥-measurable superset is univ, of measure 1. The source proof needs Measurable[m] f to make {x | a < f x} m-measurable so that limsup_trim can identify the two ae-limsups. Formalizing trim {false} = 1 needs the OuterMeasure.trim iInf computation; attempt saved in solver/attempts/416445444868ce9dd0c33b82-1.lean. Budget expired, no repair left.

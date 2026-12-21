@@ -1,0 +1,6 @@
+Source: Mathlib/LinearAlgebra/BilinearForm/Hom.lean:182
+Declaration: LinearMap.BilinForm.comp_inj
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem comp_inj (B₁ B₂ : BilinForm R M') {l r : M →ₗ[R] M'} (hₗ : Function.Surjective l) (hᵣ : Function.Surjective r) : B₁.comp l r = B₂.comp l r ↔ B₁ = B₂
+Direction: mpr (B₁ = B₂ → B₁.comp l r = B₂.comp l r)
+Independent proof: equality rewriting on B₁ = B₂; no use of comp_inj or aliases in source file. Surjectivity not needed for mpr.

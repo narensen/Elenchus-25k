@@ -1,0 +1,44 @@
+{
+  "510ecd6a6d212150613fe64b": {
+    "path": "FormalConjectures/ErdosProblems/360.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/360.lean#L66",
+    "name": "erdos_360",
+    "category": "solved",
+    "proof_links": [],
+    "id": "510ecd6a6d212150613fe64b",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/360.lean",
+    "source_sha256": "a3203dd8c6ca313d61a210ef694389470a6cd67925b533537cf92f15ba91a10d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0225/510ecd6a6d212150613fe64b.json"
+  },
+  "01e2ca8a6cd87199c5916ef5": {
+    "path": "FormalConjectures/ErdosProblems/360.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/360.lean#L76",
+    "name": "erdos_360.variants.alon_erdos",
+    "category": "solved",
+    "proof_links": [],
+    "id": "01e2ca8a6cd87199c5916ef5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/360.lean",
+    "source_sha256": "a3203dd8c6ca313d61a210ef694389470a6cd67925b533537cf92f15ba91a10d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0225/01e2ca8a6cd87199c5916ef5.json"
+  },
+  "4034527ed1bbac373595f83a": {
+    "path": "FormalConjectures/ErdosProblems/360.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/360.lean#L89",
+    "name": "erdos_360.variants.vu",
+    "category": "solved",
+    "proof_links": [],
+    "id": "4034527ed1bbac373595f83a",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/360.lean",
+    "source_sha256": "a3203dd8c6ca313d61a210ef694389470a6cd67925b533537cf92f15ba91a10d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0225/4034527ed1bbac373595f83a.json"
+  }
+}

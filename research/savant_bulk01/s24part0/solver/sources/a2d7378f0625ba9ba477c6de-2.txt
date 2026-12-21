@@ -1,0 +1,7 @@
+source: Mathlib/Topology/Algebra/Polynomial.lean:167
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Polynomial.eq_one_of_roots_le
+signature: theorem eq_one_of_roots_le {p : F[X]} {f : F ->+* K} {B : R} (hB : B < 0) (h1 : p.Monic) (h2 : Splits (p.map f)) (h3 : forall z in (map f p).roots, norm z <= B) : p = 1
+mutation: drop h2 (Splits (p.map f))
+notes: roots p is the multiset of roots in the coefficient field with multiplicity (Algebra/Polynomial/Roots.lean:58); it is lossy when p does not split. Source proof uses Splits.natDegree_eq_card_roots.
+witness: F = K = ULift R, f = lifted identity, p = X^2+1, B = -1. roots of X^2+1 over R are empty, p is monic, p != 1, and p.map f does not split (natDegree 2, card roots 0).

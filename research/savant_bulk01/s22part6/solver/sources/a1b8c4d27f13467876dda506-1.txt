@@ -1,0 +1,6 @@
+source: Mathlib/NumberTheory/ModularForms/CuspFormSubmodule.lean:122 (declaration ModularForm.isZeroAt_of_coeffZero_eq_zero)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (pinned Mathlib; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: lemma isZeroAt_of_coeffZero_eq_zero (f : ModularForm 𝒮ℒ k) (h : (qExpansion 1 f).coeff 0 = 0) {c : OnePoint ℝ} (hc : IsCusp c 𝒮ℒ) : c.IsZeroAt f k
+drop: hc : IsCusp c 𝒮ℒ
+notes: IsZeroAt c f k is defined in Mathlib/NumberTheory/ModularForms/BoundedAtCusp.lean:57 as ∀ g : GL (Fin 2) ℝ, g • ∞ = c → IsZeroAtImInfty (f ∣[k] g). For k < 0 every level-one form is zero (LevelOne/Basic.lean:104 levelOne_neg_weight_eq_zero) and for k = 0 it is constant (LevelOne/Basic.lean:107 levelOne_weight_zero_const), so the interesting case is k > 0, where a level-one form with vanishing constant q-coefficient is a cusp form. Mathlib only provides the SL(2,ℤ) reduction isZeroAt_iff_forall_SL2Z under IsCusp (BoundedAtCusp.lean:120), so no certificate for arbitrary c was completed.

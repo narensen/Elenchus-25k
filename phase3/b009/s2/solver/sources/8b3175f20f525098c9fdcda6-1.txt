@@ -1,0 +1,22 @@
+Pinned Mathlib source audit for 8b3175f20f525098c9fdcda6-1
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean
+Line: 47
+Declaration: Equiv.Perm.OnCycleFactors.odd_of_centralizer_le_alternatingGroup
+(manifest local_name odd_of_centralizer_le_alternatingGroup)
+Signature:
+  theorem odd_of_centralizer_le_alternatingGroup
+      (h : Subgroup.centralizer {g} ≤ alternatingGroup α)
+      (i : ℕ) (hi : i ∈ g.cycleType) : Odd i
+Deleted premise: hi : i ∈ g.cycleType. Retained premise:
+h : Subgroup.centralizer {g} ≤ alternatingGroup α.
+Definitions inspected:
+- alternatingGroup α is the subgroup of Equiv.Perm α consisting of even permutations.
+- cycleType is the multiset of lengths of nontrivial cycles; Mathlib/GroupTheory/Perm/Cycle/Type.lean:99
+  proves cycleType_one : (1 : Perm α).cycleType = 0.
+Witness: α = Unit (lifted by ULift for the claim at Type u_1), g = 1, i = 2.
+On a one-element type every permutation is the identity, so alternatingGroup Unit is top and
+the centralizer of {1} is contained in it. Odd 2 is false by norm_num, and
+2 ∈ (1 : Perm Unit).cycleType is false because cycleType_one reduces it to 2 ∈ 0.
+No external uncertain fact; checked against pinned source and Lean kernel.

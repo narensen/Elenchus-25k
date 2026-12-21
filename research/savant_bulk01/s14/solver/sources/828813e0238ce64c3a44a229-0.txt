@@ -1,0 +1,9 @@
+Source: Mathlib/RingTheory/Finiteness/Nakayama.lean:27 (local_name exists_sub_one_mem_and_smul_eq_zero_of_fg_of_le_smul)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem exists_sub_one_mem_and_smul_eq_zero_of_fg_of_le_smul {R : Type*} [CommRing R] {M : Type*}
+    [AddCommGroup M] [Module R M] (I : Ideal R) (N : Submodule R M) (hn : N.FG) (hin : N ≤ I • N) :
+    ∃ r : R, r - 1 ∈ I ∧ ∀ n ∈ N, r • n = (0 : M)
+Mutation: drop ['hn', 'N.FG'].
+Why unresolved: the deleted finite generation of N is the main input of Nakayama's lemma; the proof is by induction on a generating set, and without it the statement is false (e.g. N = ⊤ in a local ring with I in the maximal ideal).
+Decision: UNSOLVED.

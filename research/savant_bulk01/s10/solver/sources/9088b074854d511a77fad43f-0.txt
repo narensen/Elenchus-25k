@@ -1,0 +1,8 @@
+ID: 9088b074854d511a77fad43f-0
+Source: Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean:399
+Decl: tprod_int_rec
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hf : Multipliable f (premise deletion)
+Target fragment: [T2Space M] {f g : ℕ → M} (hg : Multipliable g) : ∏' n : ℤ, Int.rec f g n = (∏' n : ℕ, f n) * ∏' n : ℕ, g n
+Verdict: UNSOLVED
+Reason: Dropping Multipliable f removes the convergence certificate for one half of the integer-indexed product. A refutation needs a topological monoid M where the two half-products have limits whose product differs from the tprod of the combined family (e.g. an infinite limit times zero), but deciding Multipliable and tprod for constant ENNReal families and formalizing Int.rec products is delicate; the item budget does not allow a certified witness. The statement is not provable either, since the original proof uses the deleted hypothesis.

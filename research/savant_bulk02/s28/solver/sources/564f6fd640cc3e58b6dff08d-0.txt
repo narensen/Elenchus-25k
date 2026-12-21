@@ -1,0 +1,18 @@
+ID: 564f6fd640cc3e58b6dff08d-0
+Source: Mathlib/Basic/Real/Basic.lean:505
+Declaration: Real.mk_le_of_forall_le
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Local locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Basic/Real/Basic.lean:505
+Signature: theorem mk_le_of_forall_le {f : CauSeq ℚ abs} {x : ℝ}
+    (h : ∃ i, ∀ j ≥ i, (f j : ℝ) ≤ x) : mk f ≤ x
+Dropped premise: h : ∃ i, ∀ j ≥ i, (f j : ℝ) ≤ x
+Target after deletion: ∀ {f : CauSeq ℚ abs} {x : ℝ}, Real.mk f ≤ x
+Disposition: BROKEN
+Witness: f = 0 : CauSeq ℚ abs and x = -1. Then Real.mk 0 = 0 and 0 ≤ -1 is false,
+    so the conclusion fails. Also (0 j : ℝ) = 0 ≤ -1 is false for every index j,
+    so no i witnesses the removed premise. The witness thus falsifies the
+    conclusion and violates the dropped hypothesis.
+Notes: The premise is eventual upper boundedness of the Cauchy sequence by x.
+    It is used in the source proof to reduce to le_mk_of_forall_le applied to -f.

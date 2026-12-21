@@ -1,0 +1,14 @@
+Source: Mathlib/Analysis/SpecialFunctions/Log/Bounds.lean (local_name log_div_le_sum_range_add)
+  line as recorded in the manifest; pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Signature:
+lemma log_div_le_sum_range_add {x : ℝ} (h₀ : 0 ≤ x) (h : x < 1) (n : ℕ) :
+    1 / 2 * log ((1 + x) / (1 - x)) ≤
+      (∑ i ∈ range n, x ^ (2 * i + 1) / (2 * i + 1)) + x ^ (2 * n + 1) / (1 - x ^ 2)
+Mutation: delete h₀ (0 ≤ x).
+Decision: BROKEN. Witness x = -1, n = 1 (x < 1 holds):
+  - LHS = 1/2 * Real.log 0 = 0 (junk value of Real.log at 0);
+  - RHS = x^1/1 + x^3/(1 - x^2) = -1 + (-1)/0 = -1;
+  - 0 ≤ -1 fails;
+  - deleted premise fails: ¬ 0 ≤ -1.
+Lean check: claim and joint compile under flock /tmp/elen-lean-2; #print axioms shows only
+propext, Classical.choice, Quot.sound.

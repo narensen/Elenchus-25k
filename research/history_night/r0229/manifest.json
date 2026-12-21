@@ -1,0 +1,66 @@
+{
+  "5705e9efe160389b56813bf4": {
+    "path": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "line": 238,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/4.lean#L238",
+    "name": "catalytic_majorization_positive",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "5705e9efe160389b56813bf4",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "source_sha256": "45eb099db30fd0226c62a7117eca3b2593e95128fcc5749a8ba44c5858ddd6f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0229/5705e9efe160389b56813bf4.json"
+  },
+  "22799bfd83f731f4a8f94fd1": {
+    "path": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "line": 256,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/4.lean#L256",
+    "name": "catalytic_majorization",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "22799bfd83f731f4a8f94fd1",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "source_sha256": "45eb099db30fd0226c62a7117eca3b2593e95128fcc5749a8ba44c5858ddd6f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0229/22799bfd83f731f4a8f94fd1.json"
+  },
+  "ebcdb1e9d2b68961582d3b6b": {
+    "path": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "line": 276,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/4.lean#L276",
+    "name": "catalytic_majorization.variants.approximate",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "ebcdb1e9d2b68961582d3b6b",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "source_sha256": "45eb099db30fd0226c62a7117eca3b2593e95128fcc5749a8ba44c5858ddd6f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0229/ebcdb1e9d2b68961582d3b6b.json"
+  },
+  "c1713d8650705c7e0d134bfb": {
+    "path": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "line": 295,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/4.lean#L295",
+    "name": "catalytic_majorization.variants.approximate_majorizing",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038"
+    ],
+    "id": "c1713d8650705c7e0d134bfb",
+    "split": "research_only",
+    "family": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "source_sha256": "45eb099db30fd0226c62a7117eca3b2593e95128fcc5749a8ba44c5858ddd6f8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0229/c1713d8650705c7e0d134bfb.json"
+  }
+}

@@ -1,0 +1,7 @@
+ID c80142b9f625a8a4bd5f67c3-0
+Source MeasureTheory.ae_eq_dirac₀
+Path Mathlib/MeasureTheory/Measure/Dirac/Basic.lean:58
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hf : AEMeasurable f (dirac a)
+Verdict UNSOLVED
+Reason Deleting hf : AEMeasurable f (dirac a) from ae_eq_dirac₀. The raw statement is false when {a} is not measurable: with the trivial σ-algebra on α, dirac a = dirac b and f = id has {f a} measurable but is not a.e. equal to a constant. Formalizing the outer-measure value of dirac on non-measurable sets was not completed in budget.

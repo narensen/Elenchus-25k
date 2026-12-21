@@ -1,0 +1,66 @@
+{
+  "78d033a25fe9a2822a968561": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean#L65",
+    "name": "conjecture133.variants.hasC4",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1"
+    ],
+    "id": "78d033a25fe9a2822a968561",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "source_sha256": "a877ff947c519dc2c29974704901cfb3968746e662dcb5020ec10628ba9976c9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0974/78d033a25fe9a2822a968561.json"
+  },
+  "840ad02eab8e8c7ed9d4c2a1": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean#L84",
+    "name": "conjecture133.variants.c4Free_sos_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1"
+    ],
+    "id": "840ad02eab8e8c7ed9d4c2a1",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "source_sha256": "a877ff947c519dc2c29974704901cfb3968746e662dcb5020ec10628ba9976c9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0974/840ad02eab8e8c7ed9d4c2a1.json"
+  },
+  "7f9e185edb3e906bee9259d1": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "line": 98,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean#L98",
+    "name": "conjecture133.variants.radius_le_one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1"
+    ],
+    "id": "7f9e185edb3e906bee9259d1",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "source_sha256": "a877ff947c519dc2c29974704901cfb3968746e662dcb5020ec10628ba9976c9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0974/7f9e185edb3e906bee9259d1.json"
+  },
+  "68aa07fcfe6f9439bc0f2388": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean#L112",
+    "name": "conjecture133.variants.isTree",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1"
+    ],
+    "id": "68aa07fcfe6f9439bc0f2388",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean",
+    "source_sha256": "a877ff947c519dc2c29974704901cfb3968746e662dcb5020ec10628ba9976c9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0974/68aa07fcfe6f9439bc0f2388.json"
+  }
+}

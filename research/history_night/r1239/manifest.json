@@ -1,0 +1,50 @@
+{
+  "1336e76073e72812237cea3e": {
+    "path": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "line": 191,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L191",
+    "name": "four",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/frenzymath/Archon-FirstProof-Results/blob/main/FirstProof/FirstProof4/Problem4.lean"
+    ],
+    "id": "1336e76073e72812237cea3e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "source_sha256": "0c18bd20b38b51592b7a0fefc36fc00a3c846b9924a6b32d75f9b0027310ab91",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1239/1336e76073e72812237cea3e.json"
+  },
+  "394a4d2a3b0ebc23961c1c5b": {
+    "path": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "line": 201,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L201",
+    "name": "four_2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "394a4d2a3b0ebc23961c1c5b",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "source_sha256": "0c18bd20b38b51592b7a0fefc36fc00a3c846b9924a6b32d75f9b0027310ab91",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1239/394a4d2a3b0ebc23961c1c5b.json"
+  },
+  "1019879776ab24f5ffb8eee7": {
+    "path": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "line": 212,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2602.05192/FirstProof4.lean#L212",
+    "name": "four_3",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "1019879776ab24f5ffb8eee7",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2602.05192/FirstProof4.lean",
+    "source_sha256": "0c18bd20b38b51592b7a0fefc36fc00a3c846b9924a6b32d75f9b0027310ab91",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1239/1019879776ab24f5ffb8eee7.json"
+  }
+}

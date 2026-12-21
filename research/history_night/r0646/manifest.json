@@ -1,0 +1,50 @@
+{
+  "60152ea7e83c44c7e769efb1": {
+    "path": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "line": 170,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L170",
+    "name": "kernel_dvd_of_eq_intCast",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AxiomMath/TanArctan/blob/5382d3c20ee3f30e2cbd84362eb07a7e93250348/output/solution.lean#L176"
+    ],
+    "id": "60152ea7e83c44c7e769efb1",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "source_sha256": "a01386a57f48dfa3367894b081d57eb8321d88c545779ccff3af561044f1c72d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0646/60152ea7e83c44c7e769efb1.json"
+  },
+  "02347d5b549f590a6b73988e": {
+    "path": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "line": 180,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L180",
+    "name": "exists_near_half_pi",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AxiomMath/TanArctan/blob/5382d3c20ee3f30e2cbd84362eb07a7e93250348/output/solution.lean#L453"
+    ],
+    "id": "02347d5b549f590a6b73988e",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "source_sha256": "a01386a57f48dfa3367894b081d57eb8321d88c545779ccff3af561044f1c72d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0646/02347d5b549f590a6b73988e.json"
+  },
+  "cd221d519cde63d4250f2663": {
+    "path": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "line": 189,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L189",
+    "name": "exceptional_ncard_le",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AxiomMath/TanArctan/blob/5382d3c20ee3f30e2cbd84362eb07a7e93250348/output/solution.lean#L975"
+    ],
+    "id": "cd221d519cde63d4250f2663",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean",
+    "source_sha256": "a01386a57f48dfa3367894b081d57eb8321d88c545779ccff3af561044f1c72d",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0646/cd221d519cde63d4250f2663.json"
+  }
+}

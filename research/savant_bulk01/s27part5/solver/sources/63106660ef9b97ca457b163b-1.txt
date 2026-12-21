@@ -1,0 +1,15 @@
+ID: 63106660ef9b97ca457b163b-1
+Source declaration: MeasureTheory.levyProkhorovEDist_le_of_forall_add_pos_le
+Source path: Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean:82
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h : ∀ ε B, 0 < ε → ε < ∞ → MeasurableSet B → μ B ≤ ν (thickening (δ + ε).toReal B) + δ + ε ∧ ν B ≤ μ (thickening (δ + ε).toReal B) + δ + ε
+Target (manifest lean.target, byte-identical in record): see manifest.jsonl
+Related declarations inspected in the pinned Mathlib checkout:
+- MeasureTheory.levyProkhorovEDist definition, same file:57
+- MeasureTheory.left_measure_le_of_levyProkhorovEDist_lt, same file:72
+- MeasureTheory.right_measure_le_of_levyProkhorovEDist_lt, same file:78
+- MeasureTheory.levyProkhorovEDist_le_max_measure_univ, same file:110
+Counterexample used: Ω = PUnit (single point, trivial pseudometric), μ = ∞ • dirac (), ν = 0, δ = 0.
+Verdict: BROKEN. If levyProkhorovEDist μ ν < 1 then left_measure_le_of_levyProkhorovEDist_lt at B = univ gives ∞ ≤ 1; hence the distance is ≥ 1 and not ≤ 0. The dropped hypothesis fails for ε = 1, B = univ.
+Axes checked: #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

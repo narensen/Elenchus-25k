@@ -1,0 +1,31 @@
+Source locator
+==============
+ID: 3422038736c0c57ae9e99d39-1
+Family: 1af370b740af2cc92105c9a6ee5e39fd4659774ca73b9312c30a4aae647c50ab
+Declared source: Mathlib/Analysis/Calculus/Deriv/Add.lean:354 (deriv_sub)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Inspected definitions and nearby lemmas
+--------------------------------------
+- Mathlib/Analysis/Calculus/Deriv/Add.lean:354 theorem deriv_sub
+  (hf : DifferentiableAt 𝕜 f x) (hg : DifferentiableAt 𝕜 g x) :
+  deriv (f - g) x = deriv f x - deriv g x
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:246 deriv_zero_of_not_differentiableAt :
+  ¬ DifferentiableAt 𝕜 f x → deriv f x = 0
+- Mathlib/Analysis/Calculus/Deriv/Basic.lean:431 HasDerivAt.deriv.
+- Mathlib/Analysis/Normed/Ring/Basic.lean: ULift instances for (semi)normed rings
+  (ULift.normedAddCommGroup, ULift.seminormedRing, ...).
+- Mathlib/Algebra/Module/ULift.lean: ULift module/smul instances.
+- Mathlib/Algebra/Ring/ULift.lean: ULift semiring/ring instances.
+
+Counterexample used
+-------------------
+𝕜 = ULift.{u} ℝ with a locally built NontriviallyNormedField,
+F = ULift.{v} ℝ with ULift.normedAddCommGroup and a locally built NormedSpace,
+x = 0, f = ULift.up ∘ down (linear inclusion, differentiable, deriv = up 1),
+g = indicator of {0} (g 0 = up 1, g y = up 0 for y ≠ 0).
+- Retained premise: f is differentiable at 0.
+- Conclusion fails: g is discontinuous hence not differentiable, and f - g is
+  discontinuous too, so deriv (f-g) 0 = 0 while deriv f 0 - deriv g 0 = up 1.
+- Deleted premise fails: ¬ DifferentiableAt 𝕜 g 0.
+Verdict: BROKEN. No source locator beyond Mathlib needed.

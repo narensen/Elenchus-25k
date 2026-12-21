@@ -1,0 +1,16 @@
+{
+  "a66ff62b9eb957f05e873105": {
+    "path": "FormalConjectures/ErdosProblems/660.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/660.lean#L66",
+    "name": "erdos_660.variants.altman_planar",
+    "category": "solved",
+    "proof_links": [],
+    "id": "a66ff62b9eb957f05e873105",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/660.lean",
+    "source_sha256": "e49af45802c3a61f0e520c21f321469071514749ec49818d72ec65b8c1c8a7fa",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0381/a66ff62b9eb957f05e873105.json"
+  }
+}

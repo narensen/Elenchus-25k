@@ -1,0 +1,14 @@
+Source locator for 722c8baa487a1742aa71e58b-0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+path: Mathlib/CategoryTheory/Galois/GaloisObjects.lean
+line: 169
+declaration: CategoryTheory.PreGaloisCategory.autMap_unique
+local_name: autMap_unique
+signature: lemma autMap_unique {A B : C} [IsConnected A] [IsGalois B] (f : A ⟶ B) (σ : Aut A) (τ : Aut B) (h : f ≫ τ.asIso.hom = σ.asIso.hom ≫ f) : autMap f σ = τ
+mutation: premise deletion of h
+notes:
+- h is dropped; the target claims autMap f σ = τ for every tau.
+- The statement is false: IsGalois B gives a transitive Aut B action on the fiber, and Aut B is nontrivial whenever the fiber of B has at least two points.
+- Concrete plan: C = Action FintypeCat (Multiplicative (ZMod 2)), B = regular G-set, A = B, f = id, sigma = id; Aut B contains right translations, so two distinct tau exist.
+- Blocked by universes: target quantifies C : Type u_1, the concrete Galois category lives in Type 1, and no GaloisCategory instance in Type 0 is available to refute u_1 = 0 uniformly.

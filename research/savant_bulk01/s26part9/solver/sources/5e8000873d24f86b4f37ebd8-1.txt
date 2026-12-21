@@ -1,0 +1,14 @@
+id: 5e8000873d24f86b4f37ebd8-1
+source_id: 5e8000873d24f86b4f37ebd8
+declaration: CFC.nnrpow_le_nnrpow
+source: Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean:86
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hab : a ≤ b
+related: CFC.nnrpow defined at Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean:88;
+  CFC.monotone_nnrpow at Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean:64;
+  StarOrderedRing class at Mathlib/Algebra/Order/Star/Basic.lean:79;
+  scoped ComplexOrder instances at Mathlib/Analysis/RCLike/Basic.lean:89 (PartialOrder) and :970 (StarOrderedRing)
+notes: Target carries explicit [PartialOrder A] [StarOrderedRing A]. In ℂ both hold
+  under `open scoped ComplexOrder`. Pinned proof is `monotone_nnrpow hp hab`.
+  Counterexample checked locally: p = 1, a = 1, b = 0, where a ^ 1 = a.

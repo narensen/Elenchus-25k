@@ -1,0 +1,8 @@
+Source: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Proper.lean:37 (manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AlgebraicGeometry.Proj.lift_awayMapₐ_awayMapₐ_surjective
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: lemma lift_awayMapₐ_awayMapₐ_surjective {d e : ℕ} {f : A} (hf : f ∈ 𝒜 d) {g : A} (hg : g ∈ 𝒜 e) {x : A} (hx : x = f * g) (hd : 0 < d) : Function.Surjective (Algebra.TensorProduct.lift (awayMapₐ 𝒜 hg hx) (awayMapₐ 𝒜 hf (hx.trans (mul_comm _ _))) (fun _ _ ↦ .all _ _))
+Deletion: hd, the positivity 0 < d of the degree of f
+Definitions inspected: HomogeneousLocalization (RingTheory/GradedAlgebra/HomogeneousLocalization.lean), NumDenSameDeg, mk, mk_surjective, Away, Away.mk, awayMapₐ, awayMap_mk, DirectSum.degree_eq_of_mem_mem (Algebra/DirectSum/Decomposition.lean:147), SetLike.pow_mem_graded, SetLike.mul_mem_graded, SetLike.one_mem_graded, Localization.mk_eq_mk_iff, Localization.r_iff_exists
+Proof strategy: case split on d. For d = 0, take z in Away x, write z = mk ⟨n, a, x^j, j⟩. If x^j = 0 the localization is a subsingleton. Otherwise n = j*(0+e) = j*e, so 1/f^j is a degree-zero element of Away f and a/g^j is a degree-zero element of Away g; their tensor maps to (g^j/x^j)*(a f^j/x^j) = a/x^j = z. For d > 0, invoke the source declaration, whose positivity premise is then satisfied.
+Dependency audit: the d = 0 branch never uses the source declaration or any of its aliases; it uses only the definitions above. The d > 0 branch is discharged by the source theorem itself, which is legitimate because the deleted premise holds there. #print axioms claim reports only propext, Classical.choice, Quot.sound.

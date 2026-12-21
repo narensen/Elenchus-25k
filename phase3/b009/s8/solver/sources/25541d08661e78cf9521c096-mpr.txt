@@ -1,0 +1,11 @@
+id: 25541d08661e78cf9521c096-mpr
+source_id: 25541d08661e78cf9521c096
+declaration: UniqueFactorizationMonoid.dvd_radical_iff
+path: Mathlib/RingTheory/Radical/Basic.lean
+line: 290
+local_name: dvd_radical_iff
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/RingTheory/Radical/Basic.lean:290 (dvd_radical_iff)
+notes: Pinned RingTheory/Radical/Basic.lean source checked: radical_associated and primeFactors_val_eq_normalizedFactors give a|radical a for radical a; radical_dvd_radical uses normalizedFactors inclusion. Direction mpr composes these lemmas without dvd_radical_iff.

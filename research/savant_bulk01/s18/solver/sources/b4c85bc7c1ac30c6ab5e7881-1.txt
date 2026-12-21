@@ -1,0 +1,13 @@
+ID: b4c85bc7c1ac30c6ab5e7881-1
+Source: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean:848 (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Declaration: commutator_diag2_transvection
+Signature: lemma commutator_diag2_transvection (a : F) (ha : a ≠ 0) (b c : F)
+    (hc : c = b * (a ^ 2 - 1)) : ⁅diag2 a ha, SpecialLinearGroup.transvection zero_ne_one b⁆ =
+    (SpecialLinearGroup.transvection zero_ne_one c : SL(2, F))
+Dropped premise: hc : c = b * (a ^ 2 - 1)
+Retained premise: ha : a ≠ 0 (binder hypothesis)
+Locator checked: read lines 820-860 of installed file; hc is used in the final simp block.
+Related lemmas inspected: transvection_coe (1 + single i j b), transvection_coeff_zero (transvection hij 0 = 1), transvection_add, diag2_coe.
+Counterexample: a = 1, b = 0, c = 1 over Q (or any field). Commutator = 1 since both factors are 1; transvection 1 has (0,1) entry 1 while 1 has entry 0. Dropped premise: 1 = 0*(1^2-1) = 0 is false.
+Standalone universe note: claim is universe-polymorphic in F, witness taken in ULift Q and the matrix entry pushed down with ULift.down.

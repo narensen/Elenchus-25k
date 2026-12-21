@@ -1,0 +1,27 @@
+ID: 7144f2d41c6734e1d36d6f6f-0
+Source: Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean:490 (manifest line 487)
+Declaration: SimpleGraph.Walk.exists_boundary_dart
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem exists_boundary_dart {u v : V} (p : G.Walk u v) (S : Set V) (uS : u ∈ S) (vS : v ∉ S) :
+    ∃ d : G.Dart, d ∈ p.darts ∧ d.fst ∈ S ∧ d.snd ∉ S
+
+Dropped premise: uS : u ∈ S
+
+Locators consulted:
+- Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean:490 (the theorem; induction on p)
+- SimpleGraph.Walk.darts, Walk.nil, Dart.toProd
+
+Counterexample:
+V = ULift PUnit, G = the empty graph, u = v = the unique point, S = empty set,
+p = the empty walk (Walk.nil u).
+- v ∉ S holds.
+- p.darts = [], so there is no dart at all, in particular no boundary dart.
+- u ∈ S fails.
+The empty walk starts and ends outside S, so no crossing can occur.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

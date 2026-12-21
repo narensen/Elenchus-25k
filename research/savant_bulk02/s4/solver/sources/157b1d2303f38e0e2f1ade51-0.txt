@@ -1,0 +1,27 @@
+ID: 157b1d2303f38e0e2f1ade51-0
+Source: Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean:170
+  (local_name exists_measurePreserving_probabilityMeasure)
+Declaration: MeasureTheory.exists_measurePreserving_probabilityMeasure
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: premise deletion dropping hf : Continuous f.
+
+Definitions inspected in the installed Mathlib:
+- MeasurePreserving (Mathlib/Dynamics/Ergodic/MeasurePreserving.lean:47): structure with
+  measurable : Measurable f and map_eq : map f mu = mu. So the conclusion already forces
+  Measurable f, not only invariance.
+- exists_measurePreserving_probabilityMeasure (EmpiricalMeasure.lean:170 region): Krylov-
+  Bogolyubov proof using continuity (generally via continuousOn/compact forward-invariant
+  sets in the companion theorem).
+- ENat.instMeasurableSpace (MeasurableSpace/Instances.lean:35) = top on Nat_infinity.
+Verdict: BROKEN. Counterexample X = Nat_infinity (WithTop Nat), g(top) = 0, g(n) = n+1.
+Invariance forces mu{top} = 0, mu{0} = mu{top} = 0 and mu{n+1} = mu{n}, so mu is the zero
+measure by countable additivity, contradicting probability. The same g is discontinuous at
+top, so the dropped premise fails too. The refutation is carried out for an arbitrary
+universe u_1 by working on ULift.{u_1} Nat_infinity and transferring invariant measures down
+along the measurable equivalence ULift Nat_infinity ~ Nat_infinity.
+Local compilation under flock /tmp/elen-lean-0 with Lean 4.37.1 passed; the replay-style
+isDefEq check against mkNot expected (hf removed) reported target ok, and
+#print axioms claim / joint reported only [propext, Classical.choice, Quot.sound].
+
+Standalone target elaboration: raw target elaborates unchanged.

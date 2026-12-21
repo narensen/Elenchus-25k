@@ -1,0 +1,7 @@
+ID: c281a80f6b92af4949fad073-2
+Source: Mathlib/Topology/... exists_mem_nhdsWithin_isCompact_mapsTo (snapshot rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise: hV : V ∈ 𝓝 (f x)
+Retained premise: hf : Continuous f, hx : x ∈ K
+Counterexample: X = Y = ULift R, K = {0}, f = id, x = 0, V = empty. Any L in nhdsWithin 0 {0} contains 0 but MapsTo id L empty is impossible.
+Standalone universe note: claim at ULift R for the rigid universes; joint at plain R.

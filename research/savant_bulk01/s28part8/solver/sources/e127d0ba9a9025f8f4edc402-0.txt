@@ -1,0 +1,15 @@
+ID: e127d0ba9a9025f8f4edc402-0
+SOURCE: Mathlib/RingTheory/Depth/Basic.lean:154 depth_eq_depth_of_support_eq
+SOURCE REVISION (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+INSTALLED REVISION: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+TOOLCHAIN: leanprover/lean4:v4.37.1
+MUTATION: premise deletion of smul_lt : I • (⊤ : Submodule R M) < ⊤
+INSPECTED: ModuleCat.depth (Basic.lean:66) is sSup {n | ∀ i < n, Subsingleton (Ext N M i)};
+  Ideal.depth I M = ModuleCat.depth (Shrink (R ⧸ I)) M; the source proof uses
+  exists_isRegular_tfae (Rees.lean) with smul_lt to compare Ext N M with Ext (R ⧸ I) M.
+UNCERTAINTY: the deletion looks redundant rather than false.  If I • ⊤ = ⊤, then for every
+  p in Supp M with I ≤ p, localizing and applying Nakayama to the finite R_p-module M_p
+  gives M_p = 0, a contradiction; hence Supp M ∩ V(I) = ∅.  Ext N M localizes, so it
+  vanishes at every prime and N.depth M = ⊤ = I.depth M.  I found no counterexample.
+STATUS: no Lean proof completed (no ready-made support/Ext localization lemma); partial
+  attempt saved as solver/failures/e127d0ba9a9025f8f4edc402-0.lean.  Submitted UNSOLVED.

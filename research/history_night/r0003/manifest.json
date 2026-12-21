@@ -1,0 +1,32 @@
+{
+  "bc0ac9abb3d428096fa00c1e": {
+    "path": "FormalConjectures/GreensOpenProblems/87.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/87.lean#L55",
+    "name": "green_87.variants.exists_tendsto",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000049"
+    ],
+    "id": "bc0ac9abb3d428096fa00c1e",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/87.lean",
+    "source_sha256": "af036d22f693b75e14ca2e35ca0ea9380bd7326f1483be6a1b4a25ff4a7c045c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0003/bc0ac9abb3d428096fa00c1e.json"
+  },
+  "6d66de2378a62ae22d03422d": {
+    "path": "FormalConjectures/GreensOpenProblems/87.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/87.lean#L81",
+    "name": "green_87.variants.order",
+    "category": "solved",
+    "proof_links": [],
+    "id": "6d66de2378a62ae22d03422d",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/87.lean",
+    "source_sha256": "af036d22f693b75e14ca2e35ca0ea9380bd7326f1483be6a1b4a25ff4a7c045c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0003/6d66de2378a62ae22d03422d.json"
+  }
+}

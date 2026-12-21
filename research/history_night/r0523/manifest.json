@@ -1,0 +1,88 @@
+{
+  "7e68a3cc51c240a29e182bd0": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L71",
+    "name": "union_closed.variants.yu",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000025&version=1"
+    ],
+    "id": "7e68a3cc51c240a29e182bd0",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/7e68a3cc51c240a29e182bd0.json"
+  },
+  "39ca2c48a74465c83c1e105e": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 86,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L86",
+    "name": "union_closed.variants.univ_card",
+    "category": "solved",
+    "proof_links": [],
+    "id": "39ca2c48a74465c83c1e105e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/39ca2c48a74465c83c1e105e.json"
+  },
+  "43d1bc262a61f3bde0c3eef9": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 103,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L103",
+    "name": "union_closed.variants.family_card",
+    "category": "solved",
+    "proof_links": [],
+    "id": "43d1bc262a61f3bde0c3eef9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/43d1bc262a61f3bde0c3eef9.json"
+  },
+  "c5741cf63fcfbe3add611968": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L116",
+    "name": "union_closed.variants.univ_card_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c5741cf63fcfbe3add611968",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/c5741cf63fcfbe3add611968.json"
+  },
+  "c8f75c30777e2f8681eb68e1": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 127,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L127",
+    "name": "union_closed.variants.singleton_mem",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c8f75c30777e2f8681eb68e1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/c8f75c30777e2f8681eb68e1.json"
+  },
+  "985386515e678bbf019049da": {
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "line": 156,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/UnionClosed.lean#L156",
+    "name": "union_closed.variants.sharpness",
+    "category": "solved",
+    "proof_links": [],
+    "id": "985386515e678bbf019049da",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "source_sha256": "994fdfbe7a9654e8d82167d9445e3c833750ea16a0fb9020d22aabd0c309e170",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0523/985386515e678bbf019049da.json"
+  }
+}

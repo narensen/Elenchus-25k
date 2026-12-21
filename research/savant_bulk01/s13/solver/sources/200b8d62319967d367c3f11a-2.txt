@@ -1,0 +1,38 @@
+ID: 200b8d62319967d367c3f11a-2
+Source: Mathlib/Order/Filter/Bases/Basic.lean:431 (manifest line 428)
+Declaration: Filter.hasBasis_biInf_of_directed
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem hasBasis_biInf_of_directed {ι : Type*} {ι' : Sort _} {dom : Set ι} (hdom : dom.Nonempty)
+    {l : ι → Filter α} (s : ι → ι' → Set α) (p : ι → ι' → Prop)
+    (hl : ∀ i ∈ dom, (l i).HasBasis (p i) (s i)) (h : DirectedOn (l ⁻¹'o GE.ge) dom) :
+    (⨅ i ∈ dom, l i).HasBasis (fun ii' : ι × ι' => ii'.1 ∈ dom ∧ p ii'.1 ii'.2) fun ii' =>
+      s ii'.1 ii'.2
+
+Dropped premise: h : DirectedOn (l ⁻¹'o GE.ge) dom
+
+Locators consulted:
+- Mathlib/Order/Filter/Bases/Basic.lean:431: the theorem; :406 hasBasis_iInf_of_directed';
+  :370 le_principal_iff; :377 principal_mono
+- Mathlib/Order/Filter/Basic.lean: mem_iInf, mem_biInf_of_directed, mem_inf_iff
+- Mathlib/Order/Filter/Bases/Basic.lean: HasBasis.mem_iff
+
+Counterexample (mathematical):
+α = ι = ULift Bool, ι' = ULift PUnit, dom = univ, phi : ι → α the identity map
+(on underlying Bool), l i = P {phi i}, s i j = {phi i}, p i j = True.
+- Each l i has basis (True, {phi i}).
+- The biInf is the trivial filter: indeed the empty set belongs to the
+  iInf, since it is the finite intersection {phi a} ∩ {phi b} for the two
+  distinct indices a = up true, b = up false (mem_iInf).
+- The claimed basis has elements {phi i}, all nonempty, so no basis element
+  is contained in the empty set.
+- The family is not directed: a directed common lower bound k would have
+  l k <= l a and l k <= l b, hence {phi a} = {phi k} = {phi b}, impossible.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].
+- explicit_target annotates the lambda with `: ι × ι'`, needed for standalone
+  elaboration of the target.

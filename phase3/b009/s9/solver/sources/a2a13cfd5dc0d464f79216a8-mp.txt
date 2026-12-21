@@ -1,0 +1,12 @@
+Source: Mathlib/Topology/Compactness/Bases.lean:56 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis
+Installed statement:
+  theorem isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis (b : ι → Set X)
+      (hb : IsTopologicalBasis (Set.range b)) (hb' : ∀ i, IsCompact (b i)) (U : Set X) :
+      IsCompact U ∧ IsOpen U ↔ ∃ s : Set ι, s.Finite ∧ U = ⋃ i ∈ s, b i
+Task direction: mp only.
+Raw target omits the type annotation on `s` in the existential (`∃ s, s.Finite`), so standalone prompts require an explicit_target with `∃ (s : Set ι)`.
+Independent proof: uses hb.open_eq_iUnion hUo to get an index type Y, a family f : Y → Set X, equality e : U = ⋃ i, f i, and basis-membership hf; chooses f' with hf' : f i = b (f' i) and hcomp : b ∘ f' = f; applies IsCompact.elim_finite_subcover to hUc with the open cover b ∘ f' and equality e to get a Finset t with U ⊆ ⋃ i ∈ t, b (f' i); returns s = ↑(t.image f'), finite by Set.toFinite. Both inclusions checked directly; hb' is not needed for mp.
+Does not invoke the source equivalence nor the helper eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open.
+Dependencies: IsTopologicalBasis.open_eq_iUnion, IsCompact.elim_finite_subcover, IsTopologicalBasis.isOpen, Finset.mem_image, Set.subset_iUnion_* . Axioms: [propext, Classical.choice, Quot.sound].
+Standalone prompt: explicit_target with s : Set ι elaborates with universe u_1 u_2; translation ends with exact explicit_target.

@@ -1,0 +1,12 @@
+ID dfa7b79599c9c8db696490a4-1
+Source CategoryTheory.PreGaloisCategory.exists_set_ker_evaluation_subset_of_isOpen
+Path Mathlib/CategoryTheory/Galois/Topology.lean:168 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : IsOpen H.
+Inspected isOpen_induced_iff, isOpen_pi_iff and has_decomp_connected_components in the proof;
+the argument builds I from an open neighbourhood of 1 in the product topology on Aut F.
+Planned counterexample: an infinite profinite Galois category (e.g. ContAction FintypeCat G
+with G infinite) with H = {1}. Then 1 ∈ H, IsOpen H fails, and the conclusion fails because
+the kernel of finitely many evaluations on connected objects is an open subgroup of G, which
+is nontrivial when G is infinite. Formalizing this requires the Galois correspondence, so the
+ID is submitted UNSOLVED with reason.

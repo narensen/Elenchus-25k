@@ -1,0 +1,15 @@
+ID: 60a103702540ad2092055443-1
+Source: Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean:138
+Local name: MvPolynomial.IsSymmetric.add
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hψ : IsSymmetric ψ
+Retained hypothesis: hφ : IsSymmetric φ
+Definitions inspected: IsSymmetric φ := ∀ e : Equiv.Perm σ, rename e φ = φ;
+rename_X : rename e (X i) = X (e i).
+Verdict: BROKEN
+Witness: σ = Fin 2, R = ℚ, φ = 0, ψ = X 0, e = Equiv.swap 0 1.
+  - 0 is symmetric.
+  - (0 + X 0) is not symmetric: renaming by the swap gives X 1 ≠ X 0.
+  - X 0 is not symmetric for the same reason.
+Lean check: /tmp/opencode/s17/r29.lean compiled with core Lean 4.37.1 + Mathlib.

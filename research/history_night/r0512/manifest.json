@@ -1,0 +1,88 @@
+{
+  "51371e319c98fae1413e0ac5": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L93",
+    "name": "maxwell_conjecture.counterexample_morse",
+    "category": "solved",
+    "proof_links": [],
+    "id": "51371e319c98fae1413e0ac5",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/51371e319c98fae1413e0ac5.json"
+  },
+  "9d717b0106f4d40b03e14cd7": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L107",
+    "name": "maxwell_conjecture",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9d717b0106f4d40b03e14cd7",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/9d717b0106f4d40b03e14cd7.json"
+  },
+  "8d9215e943762aa01f131232": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 158,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L158",
+    "name": "maxwell_conjecture.counterexample",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8d9215e943762aa01f131232",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/8d9215e943762aa01f131232.json"
+  },
+  "1448bfe4b914d7b37e666af7": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 186,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L186",
+    "name": "maxwell_conjecture.phiZero_critical_points",
+    "category": "solved",
+    "proof_links": [],
+    "id": "1448bfe4b914d7b37e666af7",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/1448bfe4b914d7b37e666af7.json"
+  },
+  "5835a0ea3cd07001fcab2132": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 200,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L200",
+    "name": "maxwell_conjecture.iterated",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5835a0ea3cd07001fcab2132",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/5835a0ea3cd07001fcab2132.json"
+  },
+  "5886d501ee62e259ba464814": {
+    "path": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "line": 230,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L230",
+    "name": "maxwell_conjecture.variants.three_equal_magnitudes",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000045&version=1"
+    ],
+    "id": "5886d501ee62e259ba464814",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean",
+    "source_sha256": "26b92a9896fd58fe31417b32020dcad2c278bae6f4459a3d3df8eb61ecd5ea90",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0512/5886d501ee62e259ba464814.json"
+  }
+}

@@ -1,0 +1,19 @@
+ID: 92d80912fbe4d38be612ceb0-mp
+Mutation: iff_direction, direction mp
+Source path: Mathlib/RingTheory/Polynomial/Quotient.lean
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: Polynomial.modByMonic_eq_zero_iff_quotient_eq_zero
+Line: 72
+Local name: modByMonic_eq_zero_iff_quotient_eq_zero
+Signature: lemma modByMonic_eq_zero_iff_quotient_eq_zero (p q : R[X]) (hq : q.Monic) :
+    p %ₘ q = 0 ↔ (p : R[X] ⧸ Ideal.span {q}) = 0
+Original type: ∀ {R : Type u_1} [inst : CommRing R] (p q : Polynomial R),
+  q.Monic → (p %ₘ q = 0 ↔ (Ideal.Quotient.mk (Ideal.span {q})) p = 0)
+Mutated target: ∀ {R : Type u_1} [inst : CommRing R] (p q : Polynomial R),
+  q.Monic → p %ₘ q = 0 → (Ideal.Quotient.mk (Ideal.span {q})) p = 0
+Proof: from Polynomial.modByMonic_add_div and h : p %ₘ q = 0 get q * (p /ₘ q) = p,
+  hence q ∣ p; then Ideal.Quotient.eq_zero_iff_mem + Ideal.mem_span_singleton.
+Audit: no alias of the source iff used; hq not needed for this direction (degree bound
+  is only needed for the converse).
+Toolchain: leanprover/lean4:v4.37.1

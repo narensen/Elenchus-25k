@@ -1,0 +1,22 @@
+ID: de8abf977ce0fef284a80e46-0
+Source: Mathlib/CategoryTheory/Comma/Arrow.lean:60
+Local name: Arrow.hom_ext
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: h₁ : f.left = g.left
+Retained hypothesis: h₂ : f.right = g.right
+
+Definitions inspected: Arrow T = Comma (𝟭 T) (𝟭 T); Arrow.Hom f g = CommaMorphism f g with
+fields left, right and w : L.map left ≫ Y.hom = X.hom ≫ R.map right; CommaMorphism.ext needs both.
+
+Verdict: BROKEN
+Witness: T = SingleObj ℕ (one object, endomorphisms ℕ under multiplication),
+X = Y = Arrow.mk (0 : star ⟶ star),
+f = { left = 0, right = 0 }, g = { left = 1, right = 0 }.
+  - Both squares commute: the condition is 0 * left = right * 0.
+  - right f = right g = 0.
+  - f ≠ g because left differs (0 ≠ 1).
+Lean check: /tmp/opencode/s17/r21.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target fixes Category.{0,0} (universe specialization, as in other savant_bulk01
+drafts; the raw target has Category.{v,u}).

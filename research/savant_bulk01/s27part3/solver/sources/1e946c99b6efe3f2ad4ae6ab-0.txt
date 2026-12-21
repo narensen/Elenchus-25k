@@ -1,0 +1,8 @@
+id: 1e946c99b6efe3f2ad4ae6ab-0
+source: Mathlib/RingTheory/Ideal/Defs.lean:142 mul_sub_mul_mem
+source_id: 1e946c99b6efe3f2ad4ae6ab
+toolchain: leanprover/lean4:v4.37.1
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+local_mathlib: ~/ElenchusPilot/.lake/packages/mathlib
+used: Ideal.mul_sub_mul_mem, Ideal.mul_mem_right, Ideal.mul_mem_left (Mathlib/RingTheory/Ideal/Defs.lean)
+

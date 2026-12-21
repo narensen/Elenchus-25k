@@ -1,0 +1,12 @@
+ID: 877ee9792e7099a1fb0d4be2-0
+Source: Mathlib/Topology/OpenPartialHomeomorph/Basic.lean (OpenPartialHomeomorph.ext)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h : ∀ x, e x = e' x.
+Notes: raw target uses ↑e.symm x which fails to elaborate standalone (coercion expected type unknown);
+explicit_target spells the same proposition as e.symm x. Explicit target used.
+Verdict: BROKEN.
+Witness: X = Y = ULift ℝ; mkOPH c has empty source/target, invFun := const 0, toFun := const c;
+e = mkOPH 0, e' = mkOPH 1. Inverse functions agree, sources agree, e ≠ e', forward functions differ.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

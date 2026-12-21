@@ -1,0 +1,37 @@
+ID: eb8a77e5a0c8667ab1f0ccb6-0
+Source: Mathlib/Probability/Distributions/TwoValued.lean:38
+Declaration: MeasureTheory.integral_one_sub_of_ae_eq_zero_or_one
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma integral_one_sub_of_ae_eq_zero_or_one (hXmeas : AEMeasurable X μ)
+    (hX : ∀ᵐ ω ∂μ, X ω = 0 ∨ X ω = 1) : ∫ ω, 1 - X ω ∂μ = μ.real {ω | X ω = 0}
+
+Dropped premise: hXmeas : AEMeasurable X μ
+
+Locators consulted:
+- Mathlib/MeasureTheory/Function/AEMeasurable.lean: definition AEMeasurable f μ := ∃ g, Measurable g ∧ f =ᵐ[μ] g
+- Mathlib/MeasureTheory/Integral/Bochner/Basic.lean: integral_undef (¬ Integrable f μ → ∫ f ∂μ = 0); Integrable.aemeasurable
+- Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean: Measure.real μ s = (μ s).toReal
+- Mathlib/MeasureTheory/MeasurableSpace/Defs.lean:432: MeasurableSpace.measurableSet_bot_iff : MeasurableSet[⊥] s ↔ s = ∅ ∨ s = univ
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean: dirac_apply_of_mem, dirac_apply_eq_zero_or_one
+
+Counterexample (mathematical):
+Ω = ULift Bool with the indiscrete σ-algebra ⊥ (only ∅ and univ measurable),
+μ = δ_{up true} + δ_{up false}, X = 1 on {up true}, 0 elsewhere.
+- X is 0 or 1 everywhere, so hX holds.
+- Any measurable g that equals X a.e. must equal X everywhere: the only
+  μ-null set is ∅ because each point has positive measure (a point in s
+  forces the corresponding dirac summand of μ s to be 1).
+- Then {g = 1} = {X = 1} = {up true}, which is not measurable in ⊥; contradiction.
+  Hence X is not AEMeasurable.
+- Consequently 1 - X is not AEMeasurable either, so ∫ (1 - X) ∂μ = 0 (integral_undef).
+- {X = 0} = {up false} is nonempty; every measurable superset of it is univ,
+  so μ {X = 0} = μ univ ≥ δ_{up false} {up false} = 1, and μ.real {X = 0} ≥ 1.
+Thus the conclusion fails: 0 ≠ μ.real {X = 0}.
+
+Lean checks:
+- joint and claim compile in a fresh process with
+  #print axioms: [propext, Classical.choice, Quot.sound].
+- No sorry, no native_decide, no extra axioms.

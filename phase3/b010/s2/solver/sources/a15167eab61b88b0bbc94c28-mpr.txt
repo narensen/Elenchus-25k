@@ -1,0 +1,22 @@
+Pinned Mathlib source audit for a15167eab61b88b0bbc94c28-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Algebra/Ring/Idempotent.lean
+Line: 134
+Declaration: IsIdempotentElem.sub_iff (manifest local_name sub_iff)
+Signature:
+  theorem sub_iff [NonUnitalRing R] [HasUniqueDiv R] {p q : R}
+      (hp : IsIdempotentElem p) (hq : IsIdempotentElem q) :
+      IsIdempotentElem (q - p) ↔ p * q = p ∧ q * p = p
+Section context: namespace IsIdempotentElem, section NonUnitalRing? The declaration's binders are
+  [NonUnitalRing R] [HasUniqueDiv R], with p q : R and hp hq as explicit hypotheses.
+Direction investigated: mpr, from p * q = p ∧ q * p = p to IsIdempotentElem (q - p).
+Retained hypotheses: hp : IsIdempotentElem p, hq : IsIdempotentElem q.
+Supporting installed definitions: IsIdempotentElem a is a * a = a; NonUnitalRing gives
+  distributivity and subtraction (sub_mul, mul_sub).
+Semantics: no hidden assumptions. HasUniqueDiv is a typeclass in this section; the mpr
+  computation does not invoke any division or cancellation fact.
+Independent proof: expand (q - p) * (q - p) using distributivity, then rewrite with
+  h1 : p * q = p, h2 : q * p = p, hp : p * p = p, hq : q * q = q and p - p = 0.
+Does not use the source equivalence, the sibling lemma IsIdempotentElem.sub, or aliases.
+Axioms of the standalone certificate: propext only.

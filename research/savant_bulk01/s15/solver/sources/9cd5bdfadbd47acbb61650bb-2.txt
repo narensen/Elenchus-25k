@@ -1,0 +1,8 @@
+id: 9cd5bdfadbd47acbb61650bb-2
+source: Mathlib/Analysis/Convex/TriangleEquality.lean:66 (sum_ne_zero_of_pairwise_sameRay)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['hvi', 'v i ≠ 0']
+
+Disposition: BROKEN. Deleted v i ≠ 0; witness iota=ULift Unit, s={()}, v≡0 in ULift Real: pairwise SameRay holds (SameRay.zero_left), sum = 0. Checked SameRay definition and zero_left in Mathlib/LinearAlgebra/Ray.lean:41-93.

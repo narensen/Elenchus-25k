@@ -1,0 +1,19 @@
+{
+  "fe2464d24ae902250750a085": {
+    "path": "FormalConjectures/ErdosProblems/947.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/947.lean#L50",
+    "name": "erdos_947",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos947.lean#L277",
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000024"
+    ],
+    "id": "fe2464d24ae902250750a085",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/947.lean",
+    "source_sha256": "85db29de53e5ce0189e492571d089bc2e699b6278e23b71cec011687e49cc161",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1385/fe2464d24ae902250750a085.json"
+  }
+}

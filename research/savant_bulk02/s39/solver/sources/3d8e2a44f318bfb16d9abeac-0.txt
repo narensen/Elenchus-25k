@@ -1,0 +1,10 @@
+ID: 3d8e2a44f318bfb16d9abeac-0
+Source: Mathlib/Topology/Algebra/FilterBasis.lean, line 317 (revision 3b556f8), local name smul_right
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (ModuleFilterBasis.smul_right)
+Scope: premise deletion of hU (U ∈ B). Verdict: BROKEN.
+Witness: R = ULift.{u_1} ℕ with the discrete topology, M = ULift.{u_2} ℤ, B = default (trivial) module filter basis with sets = {{0}},
+  m₀ = ULift.up 0, U = ∅.
+Checked: ∅ ∉ B because every set of B contains 0 (AddGroupFilterBasis.zero'); the conclusion fails because
+  𝓝 (0 : ULift ℕ) = pure 0 under DiscreteTopology, and 0 • ULift.up 0 = 0 ∉ ∅.
+Universe handling: the witness is built at the exact source binders with ULift, so the claim is universe-polymorphic in u_1 u_2.
+Repair: none needed; the source theorem is recovered by restoring hU.

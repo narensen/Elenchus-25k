@@ -1,0 +1,7 @@
+ID 7c06b74a43938b663b6ed8e0-2
+Source derivWithin_div
+Path Mathlib/Analysis/Calculus/Deriv/Inv.lean:194
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hx : d x ≠ 0
+Verdict UNSOLVED
+Reason Dropping hx : d x ≠ 0 leaves the quotient rule at a zero of d. The formula's right-hand side is then always 0, since it is (A*0 - c x*B)/0^2, so any witness with c/d differentiable and (c/d)' x ≠ 0 refutes it. Over ℝ take x = 0, s = univ, c y = y^2, d y = y: then c/d = id, so the left side is derivWithin id univ 0 = 1, while the right side is 0. The statement is universe-polymorphic in 𝕜 : Type u and 𝕜' : Type u_1, so a formal proof must instantiate at ULift ℝ in both universes. NormedField transfers across Equiv (Equiv.normedField), but no NormedAlgebra (ULift ℝ) (ULift ℝ) instance exists, and the local construction collides with the transferred Field/Semiring structures (structure diamonds), so the counterexample could not be transported to the stated universes within budget. Genuine attempt made at the exact mutation; no shared edits.

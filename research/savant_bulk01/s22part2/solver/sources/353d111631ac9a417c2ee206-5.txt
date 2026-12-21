@@ -1,0 +1,18 @@
+ID: 353d111631ac9a417c2ee206-5
+Source declaration: Complex.integral_boundary_unbounded_rect_eq_zero_of_differentiable_on_off_countable
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+Source file: Mathlib/Analysis/Complex/CauchyIntegral.lean, line 893
+Toolchain: leanprover/lean4:v4.37.1
+
+Locators inspected:
+- Mathlib/Analysis/Complex/CauchyIntegral.lean:850 (private lemma integral_intermediate_rectangle_eq_zero)
+- Mathlib/Analysis/Complex/CauchyIntegral.lean:875 (tendsto_integral_boundary_unbounded_rect_one_side_atTop_nhds_sum_other_two_sides,
+  uses htendsto through tendsto_integral_atTop_nhds_zero_of_tendsto_im_atTop_nhds_zero)
+- Mathlib/Analysis/Complex/CauchyIntegral.lean:893 (the mutated theorem; htendsto retained)
+
+Analysis: the conclusion is equivalent to lim_m ∫_{x1}^{x2} f (t + m*I) dt = 0, which is the top edge of the
+unbounded rectangle. The retained hypotheses give existence of an antiderivative G of f on the strip and of
+h_j = lim_m G (x_j + m*I); the conclusion is h_2 - h_1 = 0. Since G is bounded in the strip (convergent on both
+boundary lines plus compact bottom, then maximum modulus), the strip maps conformally to a half-disk and G extends
+across its diameter, forcing h_1 = h_2. So no counterexample is expected; the mutation is true but the formal
+bounded-antiderivative/removable-singularity argument was not completed within the budget. Verdict: UNSOLVED.

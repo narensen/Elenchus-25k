@@ -1,0 +1,16 @@
+ID: a6401466a37d543a7a696ef0-1
+Source declaration: exists_disjoint_smul_of_isCompact
+Source file: Mathlib/Topology/Algebra/Group/Basic.lean:394-406 (Mathlib source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed checkout: ~/ElenchusPilot/.lake/packages/mathlib, revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped hypothesis: hL : IsCompact L
+Retained hypothesis: hK : IsCompact K
+
+Definitions inspected:
+- NoncompactSpace: Mathlib/Topology/Defs/Filter.lean:302-307, class with noncompact_univ : ¬ IsCompact (Set.univ : Set X)
+- Set.smul: requires `open scoped Pointwise`; g • L = (fun x => g * x) '' L
+- IsCompact product/inv: IsCompact.mul, IsCompact.inv used in the original proof
+- IsTopologicalGroup (Multiplicative (ULift ℝ)) and NoncompactSpace instances: Mathlib/Topology/Algebra/Group/Basic.lean:219, 420; Mathlib/Topology/Constructions.lean:96
+
+Counterexample: G = Multiplicative ℝ (ULift ℝ in the claim), K = {1}, L = Set.univ.
+K is compact. For every g, g • univ = univ, and 1 ∈ {1} ∩ univ, so no translate is disjoint
+from K. Moreover L = univ is not compact since G is noncompact.

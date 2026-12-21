@@ -1,0 +1,9 @@
+Source vadd_mem_affineSpan_of_mem_affineSpan_of_mem_vectorSpan
+Path Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean:526
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hv : v ∈ vectorSpan k s
+Verdict BROKEN
+Reason Take k = V = P = Q, s = {0}, p = 0, v = 1. Then affineSpan k {0} = {0} contains p,
+but v +ᵥ p = 1 is not in {0}. Also vectorSpan k {0} = ⊥ does not contain 1, so the dropped
+premise fails for the same witness. The Lean witness uses ULift copies of Q to inhabit the
+three universe parameters and a transported AddTorsor instance.

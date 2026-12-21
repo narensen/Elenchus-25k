@@ -1,0 +1,32 @@
+{
+  "a390253d8a1f9c0bb4da6adb": {
+    "path": "FormalConjectures/ErdosProblems/166.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/166.lean#L51",
+    "name": "erdos_166",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos166.lean#L83"
+    ],
+    "id": "a390253d8a1f9c0bb4da6adb",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/166.lean",
+    "source_sha256": "ae6dd971dd38b1a547ada60639582c98da4f84bc207a1ff0449b6bc41e588c04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1378/a390253d8a1f9c0bb4da6adb.json"
+  },
+  "25d4b5be0234e0f0a544e53e": {
+    "path": "FormalConjectures/ErdosProblems/166.lean",
+    "line": 64,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/166.lean#L64",
+    "name": "erdos_166.variants.mattheus_verstraete",
+    "category": "solved",
+    "proof_links": [],
+    "id": "25d4b5be0234e0f0a544e53e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/166.lean",
+    "source_sha256": "ae6dd971dd38b1a547ada60639582c98da4f84bc207a1ff0449b6bc41e588c04",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1378/25d4b5be0234e0f0a544e53e.json"
+  }
+}

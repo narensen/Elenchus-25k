@@ -1,0 +1,48 @@
+{
+  "65f4e60dc98900b4da74e3f5": {
+    "path": "FormalConjectures/ErdosProblems/508.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/508.lean#L66",
+    "name": "HadwigerNelsonAtLeastFive",
+    "category": "solved",
+    "proof_links": [],
+    "id": "65f4e60dc98900b4da74e3f5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/508.lean",
+    "source_sha256": "fee9fcfdffc1e7430230caf190d5d1d4a3ebb8805c70d40b3b13fb1b3f4a5c03",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0005/65f4e60dc98900b4da74e3f5.json"
+  },
+  "5e1b4dacff90338e83c6242d": {
+    "path": "FormalConjectures/ErdosProblems/508.lean",
+    "line": 77,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/508.lean#L77",
+    "name": "HadwigerNelsonAtLeastSix",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/PlaneColoring/Five.lean#L124"
+    ],
+    "id": "5e1b4dacff90338e83c6242d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/508.lean",
+    "source_sha256": "fee9fcfdffc1e7430230caf190d5d1d4a3ebb8805c70d40b3b13fb1b3f4a5c03",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0005/5e1b4dacff90338e83c6242d.json"
+  },
+  "ba1c982638794a3ff2b62a95": {
+    "path": "FormalConjectures/ErdosProblems/508.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/508.lean#L89",
+    "name": "HadwigerNelsonAtLeast4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/394ec1c1ff92bdf2fa10f30d62ae9d0455d3ce20/Proofs/T_Erdos508_HadwigerNelsonAtLeast4.lean#L88"
+    ],
+    "id": "ba1c982638794a3ff2b62a95",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/508.lean",
+    "source_sha256": "fee9fcfdffc1e7430230caf190d5d1d4a3ebb8805c70d40b3b13fb1b3f4a5c03",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0005/ba1c982638794a3ff2b62a95.json"
+  }
+}

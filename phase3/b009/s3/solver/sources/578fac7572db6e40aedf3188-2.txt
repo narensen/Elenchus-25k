@@ -1,0 +1,9 @@
+Source: Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean, line 607 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Polynomial.dvd_C_mul_X_sub_one_pow_add_one
+Statement inspected:
+lemma dvd_C_mul_X_sub_one_pow_add_one {p : ℕ} (hpri : p.Prime)
+    (hp : p ≠ 2) (a r : R) (h₁ : r ∣ a ^ p) (h₂ : r ∣ p * a) : C r ∣ (C a * X - 1) ^ p + 1
+
+Mutation: delete hypothesis h₁ : r ∣ a ^ p. Target keeps Nat.Prime p, p ≠ 2, and r ∣ p * a and concludes C r divides (C a * X - 1)^p + 1.
+
+Counterexample: R = ULift.{u_1} ℤ, p = 3, a = ULift.up 1, r = ULift.up 3. Retained hypothesis r ∣ p*a holds. If C r divided the polynomial, evaluation at 1 would give 1 = 3 * q(1) in ℤ, impossible. The dropped premise r ∣ a^3 is also false (3 does not divide 1).

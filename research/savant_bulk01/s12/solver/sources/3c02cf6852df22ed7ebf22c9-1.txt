@@ -1,0 +1,11 @@
+ID: 3c02cf6852df22ed7ebf22c9-1
+Declaration: Int.gcd_greatest
+Source: Mathlib/Data/Int/GCD.lean:222 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hda : d ∣ a
+Verdict: BROKEN
+Witness: a = 1, b = 0, d = 2.
+  - 0 ≤ 2, 2 ∣ 0.
+  - Upper bound: every e with e ∣ 1 and e ∣ 0 divides 2 (divisors of 1 are ±1).
+  - Conclusion fails: gcd(1,0) = 1 ≠ 2.
+  - Deleted premise fails: 2 ∤ 1.
+Local check: compiled under flock /tmp/elen-lean-0; claim/joint axioms propext, Classical.choice, Quot.sound only.

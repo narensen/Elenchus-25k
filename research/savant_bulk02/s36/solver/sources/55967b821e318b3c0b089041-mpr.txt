@@ -1,0 +1,8 @@
+ID: 55967b821e318b3c0b089041-mpr
+Source: Mathlib/Algebra/Homology/Embedding/HomEquiv.lean, line 123 (revision 3b556f8), local name isIso_liftExtend_f_iff
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (ComplexShape.Embedding.isIso_liftExtend_f_iff)
+Scope: iff_direction, direction mpr. Target: e.f i = i' -> IsIso (φ.f i) -> IsIso ((e.liftExtend φ hφ).f i').
+Facts used: ComplexShape.Embedding.liftExtend_f (component formula
+  (e.liftExtend φ hφ).f i' = (K.restrictionXIso e hi).inv ≫ φ.f i ≫ (L.extendXIso e hi).inv);
+  IsIso closure under composition (infer_instance), Iso isomorphisms for the comparison maps.
+Independence: does not invoke ComplexShape.Embedding.isIso_liftExtend_f_iff, its Arrow.isoMk alias or liftExtendfArrowIso.

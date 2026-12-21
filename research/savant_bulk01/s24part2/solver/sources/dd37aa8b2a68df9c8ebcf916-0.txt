@@ -1,0 +1,7 @@
+ID dd37aa8b2a68df9c8ebcf916-0
+Source Set.IsIntersectingOf.anti
+Path Mathlib/Combinatorics/SetFamily/Intersecting.lean:228
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : ℬ ⊆ 𝒜
+Verdict BROKEN
+Certificate Counterexample L = empty, A = {empty}, B = {empty, {1}}: B is not L-intersecting and B is not a subset of A.

@@ -1,0 +1,40 @@
+Source: Mathlib/Probability/Martingale/OptionalSampling.lean:158
+  (declaration MeasureTheory.Martingale.condExp_stoppedValue_stopping_time_ae_eq_restrict_le)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Original signature: theorem condExp_stoppedValue_stopping_time_ae_eq_restrict_le (h : Martingale f ℱ μ)
+    (hτ : IsStoppingTime ℱ τ) (hσ : IsStoppingTime ℱ σ) [SigmaFinite (μ.trim hσ.measurableSpace_le)]
+    (hτ_le : ∀ x, τ x ≤ i) :
+    μ[stoppedValue f τ | hσ.measurableSpace] =ᵐ[μ.restrict {x : Ω | τ x ≤ σ x}]
+      stoppedValue f τ
+Dropped hypothesis: hτ_le, ∀ x, τ x ≤ i
+Target (mutation): the same statement without hτ_le (raw target in manifest.jsonl).
+Relevant definitions: Mathlib/Probability/Process/Stopping.lean
+  - stoppedValue u τ ω = u (τ ω).untopA ω (line 806)
+  - IsStoppingTime.measurableSpace (line 449)
+Relevant facts:
+  - MeasureTheory.condExp returns 0 when the function is not integrable
+    (Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean:102).
+Explicit target (verified to elaborate standalone):
+  ∀ {Ω : Type u_1} {E : Type u_2} {m : MeasurableSpace Ω} {μ : MeasureTheory.Measure Ω} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [CompleteSpace E] {ι : Type u_3} [inst_3 : LinearOrder ι] [LocallyFiniteOrder ι]
+  [inst_5 : OrderBot ι] [inst_6 : TopologicalSpace ι] [DiscreteTopology ι] [inst_8 : MeasurableSpace ι] [BorelSpace ι]
+  [inst_10 : MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {ℱ : MeasureTheory.Filtration ι m}
+  {τ σ : Ω → WithTop ι} {f : ι → Ω → E} {i : ι},
+  MeasureTheory.Martingale f ℱ μ →
+    MeasureTheory.IsStoppingTime ℱ τ →
+      ∀ (hσ : MeasureTheory.IsStoppingTime ℱ σ) [MeasureTheory.SigmaFinite (μ.trim hσ.measurableSpace_le)],
+        μ[MeasureTheory.stoppedValue f τ | hσ.measurableSpace] =ᵐ[μ.restrict {x | τ x ≤ σ x}]
+          MeasureTheory.stoppedValue f τ
+Verdict: UNSOLVED.
+Analysis of a genuine attempt:
+  - The Mathlib proof needs hτ_le precisely to obtain integrability of stoppedValue f τ
+    (integrable_stoppedValue with a bound i).
+  - If stoppedValue f τ is integrable, the conclusion holds on general grounds: {τ ≤ σ} is
+    measurable for hσ.measurableSpace, ℱ_τ agrees with ℱ_σ on {τ ≤ σ}, so f_τ is ℱ_σ-measurable
+    there and condExp f_τ | ℱ_σ = f_τ a.e. on {τ ≤ σ}.
+  - Hence a refutation needs a martingale f with stoppedValue f τ non-integrable at an unbounded
+    stopping time τ. Such an example requires the standard escaping-mass construction on an
+    infinite atom space (atoms B_n with p(B_n) = 2^{-(n+1)}, f n = 2^n on B_n balanced on the
+    tail, τ = n on B_n), whose formalization exceeds the 5 minute item budget.
+  - No Lean proof or refutation was completed within the item budget.

@@ -1,0 +1,10 @@
+ID: 0f295f2b03e7e8e5a03d6b01-1
+Source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean (Real.cos_le_one_div_sqrt_sq_add_one)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hx2 : x ≤ 3 * π / 2.
+Verdict: BROKEN.
+Witness: x = 2π. -(3π/2) ≤ 2π; cos(2π) = 1 > 1/√((2π)^2+1) since √((2π)^2+1) > 1; ¬ 2π ≤ 3π/2.
+Inspected: Real.cos_two_pi (Trigonometric/Basic.lean:228), Real.lt_sqrt (Real/Sqrt.lean:399).
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

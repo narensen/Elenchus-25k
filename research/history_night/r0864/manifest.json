@@ -1,0 +1,18 @@
+{
+  "8ec8f643690b827df106beb5": {
+    "path": "FormalConjectures/Books/BorweinSineSeries.lean",
+    "line": 51,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BorweinSineSeries.lean#L51",
+    "name": "borwein_sine_series",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/AxiomMath/gdm-formal-conjectures/blob/main/BorweinSineSeries/solution.lean"
+    ],
+    "id": "8ec8f643690b827df106beb5",
+    "split": "research_only",
+    "family": "FormalConjectures/Books/BorweinSineSeries.lean",
+    "source_sha256": "b4112da224d482aa78110270dc7e42e1f2e6beb12c141e360394c03992ce6a79",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0864/8ec8f643690b827df106beb5.json"
+  }
+}

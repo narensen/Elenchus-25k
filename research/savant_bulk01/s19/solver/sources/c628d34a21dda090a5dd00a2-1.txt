@@ -1,0 +1,6 @@
+source: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean:40 (Polynomial.cyclotomic_expand_eq_cyclotomic_mul)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: 588cd3aacdabc0548fe6197897606855d9e9c295c51d7632cb8fc122adee33af split: sft
+drop: ['hdiv', '¬p ∣ n']
+verdict: BROKEN
+counterexample: p = n = 2, R = ULift Z. expand 2 (cyclotomic 2) = X^2+1 evaluates to 2 at -1, while cyclotomic 4 * cyclotomic 2 has the factor X+1 and evaluates to 0; 2 != 0 in Z.

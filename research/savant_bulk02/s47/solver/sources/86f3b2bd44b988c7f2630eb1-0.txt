@@ -1,0 +1,28 @@
+ID: 86f3b2bd44b988c7f2630eb1-0
+Source: Mathlib.Basic.Countable.Basic.countable_right_of_prod_of_nonempty
+File: Mathlib/Basic/Countable/Basic.lean, line 117
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: countable_right_of_prod_of_nonempty
+Mutation: premise deletion, drop ["h", "Countable (α × β)"]
+Target: ∀ {α : Type u} {β : Type v} [Nonempty α], Countable β
+
+Relevant definitions inspected:
+- Basic/Countable/Defs.lean:42: class Countable (α : Sort u) : Prop, with exists_injective_nat'.
+- Defs.lean:126: class Uncountable (α : Sort*) : Prop, field not_countable : ¬Countable α.
+- Defs.lean:135: not_countable_iff : ¬Countable α ↔ Uncountable α.
+- Defs.lean:141: not_countable [Uncountable α] : ¬Countable α.
+- Defs.lean:55: Function.Injective.countable [Countable β] {f : α → β} (hf : Injective f) : Countable α.
+- Defs.lean:74: Equiv.countable_iff (e : α ≃ β) : Countable α ↔ Countable β.
+- Defs.lean:77: instance [Countable β] : Countable (ULift.{u} β).
+- Defs.lean:167: instance [Uncountable β] : Uncountable (ULift.{u} β).
+- Basic.lean:104: instance [Countable α] [Countable β] : Countable (α × β).
+- Basic.lean:107: instance [Uncountable α] [Nonempty β] : Uncountable (α × β).
+- Basic.lean:117: countable_right_of_prod_of_nonempty [Nonempty α] (h : Countable (α × β)) : Countable β,
+  proved by contrapose! h; infer_instance (uses Uncountable (α × β) from Nonempty α and Uncountable β).
+- Analysis/Real/Cardinality.lean:204: instance : Uncountable ℝ.
+
+Verdict: BROKEN.
+Witness: α = PUnit, β = ULift.{v} ℝ. Retained [Nonempty PUnit] holds; ¬ Countable (ULift ℝ)
+from Uncountable ℝ via Equiv.ulift; ¬ Countable (PUnit × ULift ℝ) by injection into the product.
+Proof checked in ~/ElenchusPilot with flock /tmp/elen-lean-3; #print axioms claim/joint = propext,
+Classical.choice, Quot.sound.

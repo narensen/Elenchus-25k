@@ -1,0 +1,62 @@
+{
+  "973de01e34652fd4dcac8779": {
+    "path": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MoserWorm.lean#L91",
+    "name": "mosers_worm_problem_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000007&version=1"
+    ],
+    "id": "973de01e34652fd4dcac8779",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "source_sha256": "f1694695baae3d0a0ca7d8181e761899fed6057781a916fcf9b6112042bd4178",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0980/973de01e34652fd4dcac8779.json"
+  },
+  "f8941b10041fe9c55bffdb99": {
+    "path": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "line": 119,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MoserWorm.lean#L119",
+    "name": "convex_mosers_worm_problem_bound_attained",
+    "category": "solved",
+    "proof_links": [],
+    "id": "f8941b10041fe9c55bffdb99",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "source_sha256": "f1694695baae3d0a0ca7d8181e761899fed6057781a916fcf9b6112042bd4178",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0980/f8941b10041fe9c55bffdb99.json"
+  },
+  "f063bcf34109c4def2945094": {
+    "path": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "line": 131,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MoserWorm.lean#L131",
+    "name": "convex_mosers_worm_problem_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000007&version=1"
+    ],
+    "id": "f063bcf34109c4def2945094",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "source_sha256": "f1694695baae3d0a0ca7d8181e761899fed6057781a916fcf9b6112042bd4178",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0980/f063bcf34109c4def2945094.json"
+  },
+  "ae75083b615faf2eaaefbc2d": {
+    "path": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/MoserWorm.lean#L146",
+    "name": "convex_mosers_worm_problem_lower_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ae75083b615faf2eaaefbc2d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/MoserWorm.lean",
+    "source_sha256": "f1694695baae3d0a0ca7d8181e761899fed6057781a916fcf9b6112042bd4178",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0980/ae75083b615faf2eaaefbc2d.json"
+  }
+}

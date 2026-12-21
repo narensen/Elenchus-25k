@@ -1,0 +1,10 @@
+ID: 65bfd121518c23b11311c0e3-2
+Source: Mathlib/Analysis/Normed/Affine/Ceva.lean:43
+Local name: prod_dist_div_dist_eq_one_of_mem_line_of_mem_line
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hp' : ∀ i : Fin 3, p' ∈ line[𝕜, t.points i, p i]
+Retained: hp0 and hp (each p i on the opposite side of the triangle)
+Analysis: hp' is the concurrence of the cevians at p'; Ceva's product formula equals 1 exactly
+under concurrence. Without it the product is unconstrained. No Lean certificate within budget.
+Verdict: UNSOLVED.

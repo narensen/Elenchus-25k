@@ -1,0 +1,12 @@
+ID 2f3dc102ef129faab797f364-1
+Source CanonicallyOrderedAdd.mul_lt_mul_of_lt_of_lt
+Path Mathlib/Algebra/Order/Ring/Canonical.lean:72 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hcd : c < d.
+Inspected CanonicallyOrderedAdd (Algebra/Order/Monoid/Canonical/Defs.lean:34),
+PosMulStrictMono (Algebra/Order/GroupWithZero/Defs.lean:119), mul_pos and the source proof:
+the case c = 0 rewrites a * 0 = 0 and applies mul_pos hab.pos hcd, so hcd supplies 0 < d.
+Local counterexample (universe-generic): R = ULift ℕ, a = 0, b = 1, c = 0, d = 0.
+Then a < b holds, a * c = 0 = b * d so a * c < b * d fails, and c < d is 0 < 0, false.
+Lean check: claim and joint compiled under the pinned toolchain in a fresh process;
+#print axioms gives only [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,18 @@
+{
+  "660de77110c8e7d43113c656": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture314.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture314.lean#L81",
+    "name": "conjecture314",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/glyaea/wow-ii-314/blob/7b35f1252e4aaae3c787faf8091f9c7cd4edc41f/solution.lean"
+    ],
+    "id": "660de77110c8e7d43113c656",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture314.lean",
+    "source_sha256": "d92c5d6262543ffb39624c489793b9a26cef0912fc6e6b7db01209c9e94eb766",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0227/660de77110c8e7d43113c656.json"
+  }
+}

@@ -1,0 +1,3 @@
+source: Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean:131 QuadraticMap.Equivalent.trans
+dropped: h; Q₁.Equivalent Q₂
+disposition: UNSOLVED. Non-equivalence of two quadratic forms over concrete modules at several rigid universes; the counterexample proof was not completed within budget.

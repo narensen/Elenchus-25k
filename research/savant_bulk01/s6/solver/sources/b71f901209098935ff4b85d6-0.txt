@@ -1,0 +1,4 @@
+Source: Mathlib/Analysis/SpecialFunctions/Log/PosLog.lean:117, Real.posLog_le_posLog (installed rev 58f6e1ab...)
+Locator: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/PosLog.lean
+Used: Real.posLog_neg (evenness), Real.posLog_eq_log, Real.posLog_one, Real.log_pos
+Witness: x = -2, y = 1. x ≤ y; posLog(-2) = log 2 > 0 = posLog(1); -1 ≤ -2 fails.

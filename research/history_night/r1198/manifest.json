@@ -1,0 +1,32 @@
+{
+  "e95dd66483625506b3cfbb60": {
+    "path": "FormalConjectures/Other/SuffixPrefixAvoidance.lean",
+    "line": 75,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SuffixPrefixAvoidance.lean#L75",
+    "name": "suffix_prefix_avoidance_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e95dd66483625506b3cfbb60",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SuffixPrefixAvoidance.lean",
+    "source_sha256": "324c5381593d09056b1e106483324db44bcc97affb19415490961a4d58ddd131",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1198/e95dd66483625506b3cfbb60.json"
+  },
+  "f1d26e48dec42f62c93ed332": {
+    "path": "FormalConjectures/Other/SuffixPrefixAvoidance.lean",
+    "line": 89,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/SuffixPrefixAvoidance.lean#L89",
+    "name": "suffix_prefix_avoidance_weaker_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/102e47fee802d461946e3a4e0b47fdbe7db4c1ed/FormalConjectures/Other/SuffixPrefixAvoidance.lean#L157"
+    ],
+    "id": "f1d26e48dec42f62c93ed332",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/SuffixPrefixAvoidance.lean",
+    "source_sha256": "324c5381593d09056b1e106483324db44bcc97affb19415490961a4d58ddd131",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1198/f1d26e48dec42f62c93ed332.json"
+  }
+}

@@ -4,7 +4,7 @@ set -euo pipefail
 shard=${1:?provide shard path}
 slot=${shard%/corrected}
 slot=${slot##*/s}
-[[ $slot =~ ^[0-9]$ ]]
+[[ $slot =~ ^(0|[1-9][0-9]?)$ ]]
 exec 8>/tmp/elen-coordinator-replay
 flock 8
 export ELEN_REPLAY_WORKERS=4

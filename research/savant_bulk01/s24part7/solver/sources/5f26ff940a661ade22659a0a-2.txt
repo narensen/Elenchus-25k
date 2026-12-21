@@ -1,0 +1,15 @@
+source: Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean:129
+declaration: Submodule.mem_span_singleton_of_inner_eq_zero_of_inner_eq_zero
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: delete huv : inner k v u = 0
+status: UNSOLVED (universe-dependent)
+locators:
+- finrank_orthogonal_span_singleton: Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean:120
+- RCLike instances: Mathlib/Analysis/RCLike/Basic.lean:808 (Real.instRCLike)
+notes: at k = R, E = EuclideanSpace R (Fin 2), u = v = (1,0), w = (0,1),
+Fact (finrank = 2) holds, the retained hypotheses hold, u is not in R • w, and the
+deleted hypothesis fails (inner v u = 1). This Type-0 refutation compiles in Lean
+(s24part7 solver draft, id5.lean of this run). RCLike has only Type-0 instances in
+Mathlib (R and C), so for universe u_1 > 0 the Pi over [RCLike k] could be neither
+proven nor refuted; the polymorphic target is universe-dependent.

@@ -1,0 +1,11 @@
+ID: f20e55e54e16ee932628e86e-1
+Source: Mathlib/Analysis/Calculus/ContDiff/RestrictScalars.lean, line 34 (revision 3b556f8), local name fderivWithin_restrictScalars_comp
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (fderivWithin_restrictScalars_comp)
+Scope: premise deletion of hs : UniqueDiffWithinAt k s x. Verdict: UNSOLVED.
+Definitions inspected:
+  fderivWithin (Mathlib/Analysis/Calculus/FDeriv/Defs.lean:154) = if HasFDerivWithinAt f 0 s x then 0 else if h : DifferentiableWithinAt k f s x then Classical.choose h else 0.
+  fderivWithin_zero_of_not_uniqueDiffWithinAt (Basic.lean:390) needs {f : k -> F} {x : k} {s : Set k}, i.e. E = the field, dimension 1 only.
+  DifferentiableWithinAt.restrictScalars_fderivWithin (FDeriv/RestrictScalars.lean:97) is exactly the hs-dependent step.
+Findings: restrictScalars preserves the underlying function and the norm on F, so "0 is a derivative" is the same for phi and restrictScalars o phi; then both fderivWithin values are 0.
+  Otherwise both are Classical.choose values of different existentials; derivative sets are affine over the annihilator of the tangent cone and share the restricted k'-derivative. No lemma determines either chosen value, so neither the equality (proof) nor a disequality (refutation) was established within budget.
+Universe note: the source is universe-polymorphic (u_1..u_4, v_1), so a counterexample at concrete universes would not pass the replay universe check.

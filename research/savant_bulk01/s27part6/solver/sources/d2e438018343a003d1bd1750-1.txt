@@ -1,0 +1,20 @@
+ID: d2e438018343a003d1bd1750-1
+Source: LatticeOrderedAddCommGroup.solidClosure_min
+File: Mathlib/Algebra/Order/Group/Unbundled/Abs.lean, line 297 (declaration)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: LatticeOrderedAddCommGroup.solidClosure_min
+Dropped premise ht : IsSolid t.
+
+Definitions inspected (same file):
+- IsSolid (line 292): fun s => forall x, x in s -> forall y, |y| <= |x| -> y in s.
+- solidClosure (line 295): fun s => {y | exists x in s, |y| <= |x|}.
+- isSolid_solidClosure (line 296) and the source proof of solidClosure_min:
+  fun _ ⟨_, hy, hxy⟩ => ht (hst hy) hxy.
+
+Counterexample: alpha = Z with the usual lattice-ordered abelian group structure, s = t = {1}.
+s subset t holds. solidClosure {1} = {y | |y| <= 1} = {-1, 0, 1}, so -1 is in the solid closure but
+not in t = {1}. The dropped hypothesis fails for t = {1}: 1 in t and |0| <= |1| but 0 not in t.
+
+Universe handling: for arbitrary u_1 the draft uses ULift.{u_1} Z, which inherits the
+lattice-ordered abelian group structure; |ULift.up a| = ULift.up |a| holds definitionally, and the
+refutation ULift.up (-1) in solidClosure {ULift.up 1} but not in {ULift.up 1} is checked in Lean.

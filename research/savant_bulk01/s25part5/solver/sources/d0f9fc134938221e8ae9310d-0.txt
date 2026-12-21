@@ -1,0 +1,7 @@
+ID: d0f9fc134938221e8ae9310d-0
+Source: Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean:228 (local name Complex.transcendental_exp)
+Signature: theorem transcendental_exp {a : ℂ} (a0 : a ≠ 0) (ha : IsAlgebraic ℤ a) : Transcendental ℤ (exp a)
+Related: Complex.exp_zero (Mathlib/Analysis/Complex/Exponential.lean:99), isAlgebraic_zero and isAlgebraic_one (Mathlib/RingTheory/Algebraic/Basic.lean:138,149).
+Counterexample used: a = 0. Then IsAlgebraic ℤ 0 holds, exp 0 = 1 is algebraic (root of X - 1), so exp 0 is not transcendental, and 0 ≠ 0 fails.
+Pinned toolchain: leanprover/lean4:v4.37.1; installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Locator checked in ~/ElenchusPilot/.lake/packages/mathlib on 2026-12-21.

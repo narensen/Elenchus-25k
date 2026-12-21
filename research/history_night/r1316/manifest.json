@@ -1,0 +1,34 @@
+{
+  "9b85dfb8cc43ae107eaea956": {
+    "path": "FormalConjectures/OEIS/60957.lean",
+    "line": 157,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/60957.lean#L157",
+    "name": "counterexample",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/3be119e75ba5b31f034dc0c0b249975d17def711/LeanOeisProofs/NewProofs/A060957.lean#L1479"
+    ],
+    "id": "9b85dfb8cc43ae107eaea956",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/60957.lean",
+    "source_sha256": "579626263454443bf76dfc2d5ed3a157ca814a9517fb31283f6f336176dae233",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1316/9b85dfb8cc43ae107eaea956.json"
+  },
+  "a1ede6cc612b2791cdf757b0": {
+    "path": "FormalConjectures/OEIS/60957.lean",
+    "line": 179,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/60957.lean#L179",
+    "name": "conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/3be119e75ba5b31f034dc0c0b249975d17def711/LeanOeisProofs/NewProofs/A060957.lean#L1499"
+    ],
+    "id": "a1ede6cc612b2791cdf757b0",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/60957.lean",
+    "source_sha256": "579626263454443bf76dfc2d5ed3a157ca814a9517fb31283f6f336176dae233",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1316/a1ede6cc612b2791cdf757b0.json"
+  }
+}

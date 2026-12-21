@@ -1,0 +1,9 @@
+id: 35eb71c13859718e172b476d-1
+source: Mathlib/Topology/Homotopy/Basic.lean:356
+declaration: comp
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hf', 'Homotopic f₀ f₁']
+disposition: UNSOLVED. comp drops hf : Homotopic f₀ f₁. Composing homotopies requires the homotopy being composed; without it there is no relation between f₀ ≫ h and f₁ ≫ h. No proof or witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

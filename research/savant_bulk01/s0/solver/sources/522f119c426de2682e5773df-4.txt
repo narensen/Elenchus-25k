@@ -1,0 +1,7 @@
+ID 522f119c426de2682e5773df-4
+Source MeasureTheory.indicatorConstLp_disjoint_union
+Path Mathlib/MeasureTheory/Function/LpSpace/Indicator.lean:236
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hst : Disjoint s t
+Verdict UNSOLVED
+Reason Deleting hst : Disjoint s t from indicatorConstLp_disjoint_union. The natural witness is s = t with μ s ≠ 0 and c ≠ 0, where the left side is the indicator of s while the right side is twice it. Establishing the inequality of Lp elements requires the indicatorConstLp API and p ≠ 0 hypotheses, which I did not complete in budget.

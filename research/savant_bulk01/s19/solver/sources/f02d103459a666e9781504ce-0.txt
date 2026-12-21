@@ -1,0 +1,6 @@
+source: Mathlib/Data/Multiset/Bind.lean:227 (Multiset.rel_bind)
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf toolchain: leanprover/lean4:v4.37.1
+family: bad179208600f872397e523eddce47d20220ef1fac91aeaaf833c1fc50ec6895 split: sft
+drop: ['h', '(r ⇒ Rel p) f g']
+verdict: BROKEN
+counterexample: r = True, p = False, s = t = {()}, f = fun _ => {()}, g = fun _ => empty. Rel r s t holds, Rel p (s.bind f) (t.bind g) is Rel False {()} empty (card mismatch), and (r => Rel p) f g fails.

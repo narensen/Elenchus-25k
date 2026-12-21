@@ -1,0 +1,98 @@
+{
+  "8bd007a4008a84ad0b85eb88": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 41,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L41",
+    "name": "hasAddVCDimAtMost_three_of_convex_r2",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000134"
+    ],
+    "id": "8bd007a4008a84ad0b85eb88",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/8bd007a4008a84ad0b85eb88.json"
+  },
+  "db42f8b6a29ca9212f739b39": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 47,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L47",
+    "name": "exists_infinite_convex_r3_shatters",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000134"
+    ],
+    "id": "db42f8b6a29ca9212f739b39",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/db42f8b6a29ca9212f739b39.json"
+  },
+  "f1632af01d83888e51464e87": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L55",
+    "name": "exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000134"
+    ],
+    "id": "f1632af01d83888e51464e87",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/f1632af01d83888e51464e87.json"
+  },
+  "c634ea38e88e6277d028bd71": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L65",
+    "name": "hasAddVCNDimAtMost_two_one_of_convex_r3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/vcdim-convex-counterexample/blob/ad7ffff1514843c886633f5408c6456dfb2e2a49/formal-conjectures-v4.27.0/VCDimConvexCounterexample.lean"
+    ],
+    "id": "c634ea38e88e6277d028bd71",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/c634ea38e88e6277d028bd71.json"
+  },
+  "9f91aecc83339c3091655d0b": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L73",
+    "name": "hasAddVCNDimAtMost_two_two_of_convex_r3",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000053"
+    ],
+    "id": "9f91aecc83339c3091655d0b",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/9f91aecc83339c3091655d0b.json"
+  },
+  "92f864adb3768298314dc9da": {
+    "path": "FormalConjectures/Other/VCDimConvex.lean",
+    "line": 87,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Other/VCDimConvex.lean#L87",
+    "name": "exists_hasAddVCNDimAtMost_n_of_convex_rn_add_one",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/vcdim-convex-finite-bound/blob/9d7685c7c7c8c8e82f47d59da5495a8d5374db99/lean/VCDimConvexBoundFC.lean#L14-L17"
+    ],
+    "id": "92f864adb3768298314dc9da",
+    "split": "research_only",
+    "family": "FormalConjectures/Other/VCDimConvex.lean",
+    "source_sha256": "98933273148267474305d6a2211b5a50709000ac89be5685d50d3b3bfbf6ffd7",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0520/92f864adb3768298314dc9da.json"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "c14a0fba9691576343cb4418": {
+    "path": "FormalConjectures/OEIS/51293.lean",
+    "line": 81,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/51293.lean#L81",
+    "name": "tendsto_aReal_asymptotic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/51293.wip.lean#L503"
+    ],
+    "id": "c14a0fba9691576343cb4418",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/51293.lean",
+    "source_sha256": "62fca853b8c1b3b541136be0bbf0b80e7744ca680faf47c0f5498cad9fe6a63c",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1040/c14a0fba9691576343cb4418.json"
+  }
+}

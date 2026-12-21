@@ -1,0 +1,11 @@
+id: b53fd193f84fb127e8aafc9f-0
+declaration: monotone_and
+manifest source: Mathlib/Order/BoundedOrder/Monotone.lean:60 @ revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed source: Mathlib/Order/BoundedOrder/Monotone.lean:63 @ revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+installed path: /home/naren/ElenchusPilot/.lake/packages/mathlib/Mathlib/Order/BoundedOrder/Monotone.lean
+signature: theorem monotone_and {p q : α → Prop} (m_p : Monotone p) (m_q : Monotone q) : Monotone fun x => p x ∧ q x
+dropped premise: m_p : Monotone p
+definitions checked: Monotone (Mathlib/Order/Defs/...: ∀ a b, a ≤ b → f a ≤ f b); Preorder ℕ and Preorder (ULift α) (ULift.instPreorder)
+toolchain: leanprover/lean4:v4.37.1
+lean check: flock /tmp/elen-lean-2 lake env lean (run in ~/ElenchusPilot)
+disposition: BROKEN. Counterexample α = ULift ℕ, p x := (x = 0), q := fun _ => True: Monotone q holds, but 0 ≤ 1, p 0 holds and p 1 fails, so neither p nor p ∧ q is monotone. Local replay_mathlib and prompt_replay both pass.

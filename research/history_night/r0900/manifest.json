@@ -1,0 +1,18 @@
+{
+  "252c252ad1f5c566e4fb0ff2": {
+    "path": "FormalConjectures/ErdosProblems/600.lean",
+    "line": 70,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/600.lean#L70",
+    "name": "erdos_600.variants.ruzsa_szemeredi_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000122"
+    ],
+    "id": "252c252ad1f5c566e4fb0ff2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/600.lean",
+    "source_sha256": "3c39f821d5dfd2702089f7855bc5d02b9a649655d9fbdb014c95622269445de4",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0900/252c252ad1f5c566e4fb0ff2.json"
+  }
+}

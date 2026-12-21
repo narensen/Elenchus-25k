@@ -1,0 +1,8 @@
+ID: c41d609918c17d72d983a114-1
+Source: Mathlib/LinearAlgebra/ExteriorPower/WedgePairing.lean:67
+Decl: exteriorPower.wedge_apply_of_disjoint
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h : Disjoint I.val J.val (premise deletion)
+Target fragment: (hkl : k + l = Fintype.card ι) {I : powersetCard ι k} {J : powersetCard ι l} : wedge R M k l (b.exteriorPower k I) (b.exteriorPower l J) = powersetCard.sign I • b.ExteriorAlgebra (I.val ∪ J.val)
+Verdict: UNSOLVED
+Reason: Without Disjoint I J the wedge of two exterior basis vectors sharing an index vanishes while the right-hand side does not. Formalizing the exterior-power pairing and its sign across the TypeVec universes exceeds the item budget.

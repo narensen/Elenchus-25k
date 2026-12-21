@@ -1,0 +1,26 @@
+ID: ce09d3fc7d91c291abbc7deb-0
+Declaration: ext_nat'' (Mathlib.Data.Nat.Cast.Basic)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Data/Nat/Cast/Basic.lean
+Manifest source line: 118
+Installed line: 121
+Signature (installed): theorem ext_nat'' [ZeroHomClass F ℕ A] (f g : F)
+  (h_pos : ∀ {n : ℕ}, 0 < n → f n = g n) : f = g
+Dropped premise: h_pos : ∀ {n : ℕ}, 0 < n → f n = g n
+Target: ∀ {A : Type u_3} {F : Type u_4} [inst : MulZeroOneClass A] [inst_1 : FunLike F ℕ A]
+  [ZeroHomClass F ℕ A] (f g : F), f = g
+
+Locators / notes:
+- Source universes are u_3 (A) and u_4 (F); the claim restates the target at exactly these
+  universe parameters (the manifest target string names them u_3/u_4).
+- FunLike is the reducible abbreviation DFunLike F α (fun _ => β); the counterexample
+  gives DFunLike (ULift.{u_4} Bool) ℕ (fun _ => ULift.{u_3} ℕ) with coe phi, where
+  phi (up false) = 0 and phi (up true) n = if n = 0 then 0 else 1.
+- The coercion is injective because the two functions differ at n = 1; both are
+  zero-preserving, giving ZeroHomClass. Applying the assumed universal statement to
+  up false and up true yields false = true after ULift.down.
+- With h_pos restored the source proof uses f 0 = g 0 = 0 (map_zero) and h_pos at every
+  positive n, then funext.
+- Claim type checked with isDefEq against the source telescope minus h_pos, wrapped in mkNot;
+  #print axioms claim reports propext and Quot.sound only, joint adds Classical.choice.

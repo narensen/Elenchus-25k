@@ -1,0 +1,50 @@
+{
+  "fbea8fc01772c1b4f8473d70": {
+    "path": "FormalConjectures/OEIS/100434.lean",
+    "line": 164,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/100434.lean#L164",
+    "name": "conjecture1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/chy4pro/formal-conjectures/blob/32f88077a444b83741f1db6734390eebd3678ecf/FormalConjectures/OEIS/100434.lean#L287"
+    ],
+    "id": "fbea8fc01772c1b4f8473d70",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/100434.lean",
+    "source_sha256": "173217cba8c65b926544cd980d288995b1101f02a27fb4222a38209a05acf31e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1221/fbea8fc01772c1b4f8473d70.json"
+  },
+  "74da7d45584d9df331bcf289": {
+    "path": "FormalConjectures/OEIS/100434.lean",
+    "line": 181,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/100434.lean#L181",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/chy4pro/formal-conjectures/blob/32f88077a444b83741f1db6734390eebd3678ecf/FormalConjectures/OEIS/100434.lean#L306"
+    ],
+    "id": "74da7d45584d9df331bcf289",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/100434.lean",
+    "source_sha256": "173217cba8c65b926544cd980d288995b1101f02a27fb4222a38209a05acf31e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1221/74da7d45584d9df331bcf289.json"
+  },
+  "f352c3613785569cf799cde3": {
+    "path": "FormalConjectures/OEIS/100434.lean",
+    "line": 198,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/100434.lean#L198",
+    "name": "conjecture3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/chy4pro/formal-conjectures/blob/32f88077a444b83741f1db6734390eebd3678ecf/FormalConjectures/OEIS/100434.lean#L335"
+    ],
+    "id": "f352c3613785569cf799cde3",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/100434.lean",
+    "source_sha256": "173217cba8c65b926544cd980d288995b1101f02a27fb4222a38209a05acf31e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1221/f352c3613785569cf799cde3.json"
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "1fbe2194a84a9393987a3d8c-1", "verdict": "UNSOLVED", "reason": "Dropping nilpotence of g - μ leaves trace(f ∘ g) unrelated to μ trace f; e.g. f = diag(1,0), g = diag(0,1), μ = 1. Certifying it needs trace computations for endomorphisms of a free module at the rigid universes u, v, which exceeds the item budget."}

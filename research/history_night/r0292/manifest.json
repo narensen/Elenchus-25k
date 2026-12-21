@@ -1,0 +1,18 @@
+{
+  "35687985470126cd83ace42f": {
+    "path": "FormalConjectures/GreensOpenProblems/47.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/47.lean#L50",
+    "name": "green_47",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/green-47-exact-containment-counterexample/blob/d6912b65cd04463ca81d2e7dfb52367718a3e3b2/lean/Green47ExactContainmentFC.lean#L19-L25"
+    ],
+    "id": "35687985470126cd83ace42f",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/47.lean",
+    "source_sha256": "063d6346513a476d1edd691e863aa9cd1e61fd748a3776b2160f90fc433b6b0e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0292/35687985470126cd83ace42f.json"
+  }
+}

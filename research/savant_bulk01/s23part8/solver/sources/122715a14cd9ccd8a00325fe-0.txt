@@ -1,0 +1,12 @@
+ID 122715a14cd9ccd8a00325fe-0
+Source one_le_pow_mul_abs_eval_div
+Path Mathlib/Algebra/Polynomial/DenomsClearable.lean:86
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Toolchain leanprover/lean4:v4.37.1
+Dropped premise b0 : 0 < b
+Inspected DenomsClearable.denomsClearable_natDegree and the proof of one_le_pow_mul_abs_eval_div:
+b0 is used to show (algebraMap Z K b) != 0 and to rewrite one_div_mul_cancel, so the cleared
+denominator product is an integer cast. Counterexample: K = ULift Q, f = X + 1, a = 0, b = 0.
+eval 0 (X+1) = 1 != 0 but 0^1 * 1 = 0, so 1 <= 0 fails; 0 < 0 also fails.
+Verified: claim and joint compile, #print axioms only propext, Classical.choice, Quot.sound,
+and claim.type is defeq to the negation of the target with b0 removed.

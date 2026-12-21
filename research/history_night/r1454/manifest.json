@@ -1,0 +1,18 @@
+{
+  "cb4506116762357d4db8e0eb": {
+    "path": "FormalConjectures/OEIS/228143.lean",
+    "line": 97,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/228143.lean#L97",
+    "name": "exists_power_series_eighth_pow_eq",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/228143.wip.lean#L698"
+    ],
+    "id": "cb4506116762357d4db8e0eb",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/228143.lean",
+    "source_sha256": "6a9b7692626970c7cc4c2536948cb519ed725818747f0001f1802c156d4faa06",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1454/cb4506116762357d4db8e0eb.json"
+  }
+}

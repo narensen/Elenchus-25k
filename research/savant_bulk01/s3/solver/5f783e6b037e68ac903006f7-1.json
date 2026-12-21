@@ -1,0 +1,1 @@
+{"id": "5f783e6b037e68ac903006f7-1", "verdict": "UNSOLVED", "reason": "Dropping x ≠ 0 ∨ 0 ≤ m: whether the formula survives at x = 0 needs a case analysis of derivWithin and zpow; no certificate within budget."}

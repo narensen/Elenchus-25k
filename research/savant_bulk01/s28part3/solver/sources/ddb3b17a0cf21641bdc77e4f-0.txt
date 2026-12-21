@@ -1,0 +1,32 @@
+ID: ddb3b17a0cf21641bdc77e4f-0
+Source: Mathlib.Topology.Order.PrimitiveSpectrum.hull_kernel_of_isClosed
+File: Mathlib/Topology/Order/HullKernel.lean, line 203
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: PrimitiveSpectrum.hull_kernel_of_isClosed
+
+Statement (with all hypotheses):
+lemma hull_kernel_of_isClosed [TopologicalSpace α] [IsLower α]
+    (hT : ∀ p ∈ T, InfPrime p) (hG : OrderGenerates T) {C : Set T} (h : IsClosed C) :
+    hull T (kernel C) = C
+
+Relevant definitions and lemmas inspected (same file):
+- abbrev hull (T : Set α) (a : α) := T ↓∩ Ici a   (line 70)
+- abbrev kernel (S : Set T) := sInf (Subtype.val '' S)   (line 169)
+- def OrderGenerates := ∀ (a : α), ∃ (S : Set T), a = kernel S   (line 187)
+- def gi (hG : OrderGenerates T) : GaloisInsertion ... (line 198), and
+  lemma kernel_hull (hG : OrderGenerates T) (a : α) : kernel (hull T a) = a
+- lemma isClosed_iff [TopologicalSpace α] [IsLower α] (hT : ∀ p ∈ T, InfPrime p)
+    {S : Set T} : IsClosed S ↔ ∃ (a : α), S = hull T a   (line 157)
+- theorem gc : GaloisConnection ... ; lemma gc_closureOperator (S : Set T) :
+    gc.closureOperator S = hull T (kernel S)   (line 172-179)
+- InfPrime a := ¬ IsMax a ∧ ∀ b c, b ⊓ c ≤ a → b ≤ a ∨ c ≤ a  (Mathlib.Order.Irreducible,
+  the dual of SupPrime)
+
+Counterexample used in the draft (works at any universe):
+α = ULift (Set Bool) with the lower topology (Topology.lower), T = Set.univ, C = ∅.
+- hG holds: for each a, {a} ⊆ T has kernel sInf {a} = a.
+- C = ∅ is closed (isClosed_empty).
+- kernel ∅ = sInf ∅ = ⊤, and hull T ⊤ = T ∩ Ici ⊤ = {⊤}, which is nonempty, so
+  hull T (kernel C) ≠ C.
+- hT fails: ⊤ ∈ T but InfPrime ⊤ is false because its first conjunct is ¬ IsMax ⊤,
+  while isMax_top proves IsMax ⊤.

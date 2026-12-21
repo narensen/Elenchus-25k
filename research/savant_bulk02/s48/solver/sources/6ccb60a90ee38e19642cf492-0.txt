@@ -1,0 +1,8 @@
+Source locator for 6ccb60a90ee38e19642cf492-0
+Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed), toolchain leanprover/lean4:v4.37.1.
+- Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean:257 theorem sum_mulShift (source declaration; hψ : IsPrimitive ψ dropped).
+- Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean:64 def IsPrimitive (ψ : AddChar R R') : Prop := forall a, a != 0 -> mulShift ψ a != 1.
+Counterexample: R = ULift (ZMod 2), R' = ULift Complex, ψ the trivial character (1), b = ULift.up 1.
+Left side: sum over x of ψ (x * b) = sum of 1 = Fintype.card (ULift (ZMod 2)) = 2. Right side: cast of (if b = 0 then card else 0) = 0 since b != 0. In ULift Complex, 2 != 0.
+Deleted premise fails: IsPrimitive 1 is false because mulShift 1 (ULift.up 1) = 1.
+Universe handling: R lives at Type u_1 and R' at Type u_2 via ULift, so both binders keep their exact universes.

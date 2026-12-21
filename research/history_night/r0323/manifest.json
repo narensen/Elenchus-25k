@@ -1,0 +1,18 @@
+{
+  "914bd41153fb00eed5a6c3e4": {
+    "path": "FormalConjectures/ErdosProblems/796.lean",
+    "line": 63,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/796.lean#L63",
+    "name": "erdos_796",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-796/Research/CanonicalTail.lean"
+    ],
+    "id": "914bd41153fb00eed5a6c3e4",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/796.lean",
+    "source_sha256": "190043b14af42eb9f0c74409522c74126ddb769b545a332111b6f5707594dbf9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0323/914bd41153fb00eed5a6c3e4.json"
+  }
+}

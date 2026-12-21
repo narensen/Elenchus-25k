@@ -1,0 +1,32 @@
+{
+  "43b3e606dff4a8564ff5c4da": {
+    "path": "FormalConjectures/ErdosProblems/180.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/180.lean#L74",
+    "name": "erdos_180",
+    "category": "solved",
+    "proof_links": [],
+    "id": "43b3e606dff4a8564ff5c4da",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/180.lean",
+    "source_sha256": "d336cf55dcb4cd97302452bc2d3f1c6e037daacf41fe3bc0b803910b31dbfecf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0587/43b3e606dff4a8564ff5c4da.json"
+  },
+  "0916ac3fda7de6cf965276bc": {
+    "path": "FormalConjectures/ErdosProblems/180.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/180.lean#L85",
+    "name": "erdos_180.variants.counterexample",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/CompactnessAndDegeneracy.lean"
+    ],
+    "id": "0916ac3fda7de6cf965276bc",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/180.lean",
+    "source_sha256": "d336cf55dcb4cd97302452bc2d3f1c6e037daacf41fe3bc0b803910b31dbfecf",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0587/0916ac3fda7de6cf965276bc.json"
+  }
+}

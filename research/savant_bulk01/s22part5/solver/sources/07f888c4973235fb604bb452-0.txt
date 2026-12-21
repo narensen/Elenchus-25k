@@ -1,0 +1,9 @@
+id: 07f888c4973235fb604bb452-0
+source_id: 07f888c4973235fb604bb452
+manifest source: Mathlib/Data/Fin/SuccPred.lean:541 (succAbove_castPred_of_le)
+declaration: Fin.succAbove_castPred_of_le
+manifest revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+https://github.com/leanprover-community/mathlib4/blob/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf/Mathlib/Data/Fin/SuccPred.lean
+checked locally in ~/ElenchusPilot against the installed Mathlib: declaration type, implicit binders, and the lemmas used by the certificate; certificate compiled under flock /tmp/elen-lean-1 and axioms inspected.

@@ -1,0 +1,8 @@
+ID: e56aa54df0b75262d3e60d82-1
+Source: Mathlib/NumberTheory/RamificationInertia/Basic.lean:444
+Decl: Ideal.rank_pow_quot_aux
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hi : i < e (premise deletion)
+Target fragment: [NeZero (ramificationIdx' p P)] [IsDedekindDomain S] [p.IsMaximal] [P.IsPrime] (hP0 : P ≠ ⊥) {i : ℕ} : Module.rank (R ⧸ p) (Ideal.map (Ideal.Quotient.mk (P ^ e)) (P ^ i)) = Module.rank (R ⧸ p) (S ⧸ P) + Module.rank (R ⧸ p) (Ideal.map (Ideal.Quotient.mk (P ^ e)) (P ^ (i + 1)))
+Verdict: UNSOLVED
+Reason: Module.rank computations for powers of a prime ideal without the bound i < e; no small witness is certifiable in budget.

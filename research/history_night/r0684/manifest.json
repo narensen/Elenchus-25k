@@ -1,0 +1,58 @@
+{
+  "5996808b59c285b263593f1e": {
+    "path": "FormalConjectures/Paper/DeGiorgi.lean",
+    "line": 100,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L100",
+    "name": "DeGiorgi_ge_nine",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5996808b59c285b263593f1e",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DeGiorgi.lean",
+    "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0684/5996808b59c285b263593f1e.json"
+  },
+  "94d1f74b2bdbc387a10912d4": {
+    "path": "FormalConjectures/Paper/DeGiorgi.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L107",
+    "name": "DeGiorgi_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "94d1f74b2bdbc387a10912d4",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DeGiorgi.lean",
+    "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0684/94d1f74b2bdbc387a10912d4.json"
+  },
+  "27141d9e2b435f41f47408ee": {
+    "path": "FormalConjectures/Paper/DeGiorgi.lean",
+    "line": 127,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L127",
+    "name": "DeGiorgi_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "27141d9e2b435f41f47408ee",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DeGiorgi.lean",
+    "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0684/27141d9e2b435f41f47408ee.json"
+  },
+  "e3777d468bf2c590d3757c65": {
+    "path": "FormalConjectures/Paper/DeGiorgi.lean",
+    "line": 134,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L134",
+    "name": "DeGiorgi_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e3777d468bf2c590d3757c65",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/DeGiorgi.lean",
+    "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0684/e3777d468bf2c590d3757c65.json"
+  }
+}

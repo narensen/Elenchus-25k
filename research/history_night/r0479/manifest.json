@@ -1,0 +1,18 @@
+{
+  "aad442d479a8c6fd189aaead": {
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture32.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture32.lean#L57",
+    "name": "conjecture32",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/VictorLiwentao/lean-graph-proofs/blob/b60c2e548910b32eb3b602f6a8e67af806e4b9f6/LeanGraphProofs/WOWII32.lean#L114"
+    ],
+    "id": "aad442d479a8c6fd189aaead",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture32.lean",
+    "source_sha256": "256d6389d952d9c289ed88428ca7dcf16c8b1aa37aaedada73ff1b2f0942c34e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0479/aad442d479a8c6fd189aaead.json"
+  }
+}

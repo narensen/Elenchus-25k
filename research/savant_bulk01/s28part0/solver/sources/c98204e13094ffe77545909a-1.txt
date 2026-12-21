@@ -1,0 +1,34 @@
+ID: c98204e13094ffe77545909a-1
+Source: Mathlib/Topology/Homotopy/Lifting.lean:527 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le
+Signature: theorem existsUnique_continuousMap_lifts_of_range_le
+  [PathConnectedSpace A] [LocallyPathConnectedSpace A]
+  {f : C(A, X)} {a₀ : A} {e₀ : E} (he : p e₀ = f a₀)
+  (le : (map f a₀).range ≤ (mapOfEq ⟨p, cov.continuous⟩ he).range) :
+  ∃! F : C(A, E), F a₀ = e₀ ∧ p ∘ F = f
+Dropped hypothesis: le, the fundamental-group range condition.
+
+Target (raw, from manifest): the same conclusion without `le`, but the pretty printer
+dropped the binder type of F:
+  ... p e₀ = f a₀ → ∃! F, F a₀ = e₀ ∧ p ∘ ⇑F = ⇑f
+Standalone elaboration of the raw target fails: `F a₀` reports "Function expected at F" because
+the type of the bound variable F is an unresolved metavariable. Mathematically the intended
+binder is F : C(A, E) (the original theorem's binder), giving the explicit_target:
+  ∀ {E : Type u_1} {X : Type u_2} {A : Type u_3} [TopologicalSpace E] [TopologicalSpace X]
+    [TopologicalSpace A] {p : E → X}, IsCoveringMap p →
+    ∀ [PathConnectedSpace A] [LocallyPathConnectedSpace A] {f : C(A, X)} {a₀ : A} {e₀ : E},
+      p e₀ = f a₀ → ∃! F : C(A, E), F a₀ = e₀ ∧ p ∘ ⇑F = ⇑f
+
+Diagnosis: the mutation is false. Take the universal cover p = Circle.exp : ℝ → Circle,
+A = Circle, f = Circle.exp? No: take f = id on Circle, a₀ = 1, e₀ = 0. A continuous section
+F : Circle → ℝ of exp would satisfy exp ∘ F = id. Using unique path lifting on the loop
+γ t = exp (2 π t): F ∘ γ is a path lift of γ starting at 0, hence equals the unique lift
+Γ t = 2 π t; evaluating at 1 gives F 1 = 2 π ≠ 0 = F 1, a contradiction. Equivalently the
+range condition fails by the FundamentalGroupCircle computation π₁(S¹) ≃ ℤ while π₁(ℝ) = 1.
+
+Attempt log: verified the raw target fails to elaborate (probe /tmp/opencode/s28p0/id4probe4.lean);
+checked Circle.isCoveringMap_exp, Circle.exp_zero, Circle.exp_two_pi, PathConnectedSpace ℝ and
+LocallyPathConnectedSpace ℝ are available; the unique path-lift API is
+IsCoveringMap.liftPath / liftPath_lifts / liftPath_zero / eq_liftPath_iff'. The full formal
+refutation (path lift endpoint 2π vs 0) was not completed inside the per-item budget and is left
+to the repair backlog. No record was submitted for it.

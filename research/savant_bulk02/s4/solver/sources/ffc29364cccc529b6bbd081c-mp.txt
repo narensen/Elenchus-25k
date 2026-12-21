@@ -1,0 +1,23 @@
+ID: ffc29364cccc529b6bbd081c-mp
+Source: Mathlib/RingTheory/Localization/Saturation.lean:42
+  (local_name isLocalization_iff_of_saturation_eq)
+Declaration: IsLocalization.isLocalization_iff_of_saturation_eq
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: iff_direction, direction mp: IsLocalization S A -> IsLocalization T A under
+S.saturation = T.saturation.
+
+Definitions inspected in the installed Mathlib:
+- IsLocalization.saturation_iff (Saturation.lean:34): IsLocalization S.saturation.toSubmonoid A
+  iff IsLocalization S A.
+- IsLocalization.mem_saturation_iff_isUnit_algebraMap (Saturation.lean:29): x is in the
+  saturation iff algebraMap R A x is a unit.
+- SaturatedSubmonoid / Submonoid.saturation, with S <= S.saturation.
+Proof strategy: mpr of saturation_iff on the assumption, rewrite the saturation equality,
+then mp of saturation_iff. The source iff is not invoked; the proof only depends on the
+separate saturation equivalence, which does not depend on the source iff.
+Local compilation under flock /tmp/elen-lean-0 with Lean 4.37.1 passed; the replay-style
+isDefEq check for the mp implication (premise left side, conclusion right side) reported
+target ok and #print axioms claim gave [propext, Classical.choice, Quot.sound].
+
+Standalone target elaboration: raw target elaborates unchanged.

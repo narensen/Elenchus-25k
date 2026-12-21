@@ -1,0 +1,13 @@
+ID: 514ef8ec8fd9aba037c0e756-mpr
+mutation: iff_direction, direction mpr
+source: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean:90-95
+local_name: measurable_smul_const (in section NormedSpace)
+signature: theorem measurable_smul_const {f : α → 𝕜} {c : E} (hc : c ≠ 0) :
+    (Measurable fun x => f x • c) ↔ Measurable f
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Mathlib v4.37.1)
+source_path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
+related_locator: Mathlib/MeasureTheory/Group/Arithmetic.lean:561-562
+  theorem Measurable.smul_const (hf : Measurable f) (y : X) : Measurable fun x => f x • y
+  := (MeasurableSMul.measurable_smul_const y).comp hf
+notes: mpr direction is proved by composing with continuous scalar multiplication;
+  hc is not needed in this direction.

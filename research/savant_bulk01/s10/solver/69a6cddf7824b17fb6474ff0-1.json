@@ -1,0 +1,1 @@
+{"id": "69a6cddf7824b17fb6474ff0-1", "verdict": "UNSOLVED", "reason": "Dropping x ≠ 0 makes x = 0 admissible, but A.PosDef needs a witness: Matrix.PosDef.one requires StarOrderedRing, which RCLike does not provide, and RCLike does not lift to ULift at the rigid universe u_3."}

@@ -1,0 +1,50 @@
+{
+  "35406b3dec92641049b497cd": {
+    "path": "FormalConjectures/Mathoverflow/347178.lean",
+    "line": 41,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/347178.lean#L41",
+    "name": "mathoverflow_347178",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/fc20c0b55eab6fc26e2bb5b24fb3005303a0910b/FormalConjectures/Mathoverflow/347178.lean#L670"
+    ],
+    "id": "35406b3dec92641049b497cd",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/347178.lean",
+    "source_sha256": "6791b912fe5f92ea545f2e007f2b95abb32b5ea90dffba749aba9b8a4e7a0563",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0373/35406b3dec92641049b497cd.json"
+  },
+  "2262c1163d4d63a743fb2bef": {
+    "path": "FormalConjectures/Mathoverflow/347178.lean",
+    "line": 57,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/347178.lean#L57",
+    "name": "mathoverflow_347178.variants.bounded_iff",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/fc20c0b55eab6fc26e2bb5b24fb3005303a0910b/FormalConjectures/Mathoverflow/347178.lean#L690"
+    ],
+    "id": "2262c1163d4d63a743fb2bef",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/347178.lean",
+    "source_sha256": "6791b912fe5f92ea545f2e007f2b95abb32b5ea90dffba749aba9b8a4e7a0563",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0373/2262c1163d4d63a743fb2bef.json"
+  },
+  "6725849970df85d2ffeb3006": {
+    "path": "FormalConjectures/Mathoverflow/347178.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/347178.lean#L73",
+    "name": "mathoverflow_347178.variants.bounded_only",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/inozemtsev/gradient-supremum/blob/56743ea06dd2953e02274841c16e0f56927b5a44/GradientSupremum/Mathoverflow347178.lean#L30"
+    ],
+    "id": "6725849970df85d2ffeb3006",
+    "split": "research_only",
+    "family": "FormalConjectures/Mathoverflow/347178.lean",
+    "source_sha256": "6791b912fe5f92ea545f2e007f2b95abb32b5ea90dffba749aba9b8a4e7a0563",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0373/6725849970df85d2ffeb3006.json"
+  }
+}

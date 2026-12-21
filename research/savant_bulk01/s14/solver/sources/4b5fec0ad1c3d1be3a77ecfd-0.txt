@@ -1,0 +1,8 @@
+Source: Mathlib/LinearAlgebra/SModEq/Pow.lean:22 (local_name pow_mul_of_le)
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Signature:
+theorem pow_mul_of_le {x y : R} (h : x ≡ y [SMOD J]) (hJI : J ≤ I) :
+    x ^ p ≡ y ^ p [SMOD J * I]
+Mutation: drop ['h', 'x ≡ y [SMOD J]'].
+Why unresolved: the deleted congruence x ≡ y modulo J is exactly what allows powers to be compared modulo J; without it x ^ (k * n) and y ^ (k * n) can differ.
+Decision: UNSOLVED.

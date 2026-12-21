@@ -1,0 +1,10 @@
+Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+- Mathlib/NumberTheory/SiegelsLemma.lean:156  Int.Matrix.exists_ne_zero_int_vec_norm_le
+- Mathlib/NumberTheory/SiegelsLemma.lean:36   local instance Matrix.seminormedAddCommGroup (sup norm)
+- Mathlib/NumberTheory/SiegelsLemma.lean:120  one_le_norm_A_of_ne_zero
+Supporting declarations used in the repair:
+- Pi.norm_single (sup norm of a single coordinate vector is the norm of the entry)
+- Real.rpow_zero (x ^ (0 : R) = 1)
+- Fintype.card_pos_iff (0 < card beta <-> Nonempty beta)
+- Fintype.card_eq_zero_iff (card alpha = 0 <-> IsEmpty alpha)
+Mutation: drop hm : 0 < Fintype.card alpha. The m = 0 case is handled directly; m > 0 reuses the source theorem.

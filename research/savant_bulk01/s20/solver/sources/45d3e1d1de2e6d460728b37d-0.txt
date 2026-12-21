@@ -1,0 +1,3 @@
+source: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean:143 CliffordAlgebra.evenOdd_induction
+dropped: range_ι_pow; ∀ (v) (h : v ∈ LinearMap.range (ι Q) ^ n.val), motive v (Submodule.mem_iSup_of_mem ⟨n.val, n.natCast_zmod_val⟩ h)
+disposition: UNSOLVED. Clifford algebra induction with the range case removed; choosing a motive that distinguishes the two inductions and proving it exceeded budget.

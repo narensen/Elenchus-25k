@@ -1,0 +1,16 @@
+ID: ffb29f7dd3c4a0d57183dadb-1
+Source: Mathlib/NumberTheory/ModularForms/LevelOne/GradedRing.lean:283 (manifest locator; installed file has it at line 286)
+Declaration: _private.Mathlib.NumberTheory.ModularForms.LevelOne.GradedRing.0.ModularForm.exists_eq_reduced_add_discriminantPoly_mul
+Revision: source 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: hn : 12 ≤ n
+Retained: hp : p.IsWeightedHomogeneous (![4, 6] : Fin 2 → ℕ) n
+
+Relevant declarations inspected:
+- GradedRing.lean:154 private def discriminantPoly = (1 / 1728 : ℂ) • (X 0 ^ 3 - X 1 ^ 2)
+- GradedRing.lean:259 discriminantPoly_isWeightedHomogeneous
+- GradedRing.lean:278 lex_degree_discriminantPoly (leading monomial X 0 ^ 3)
+- RingTheory/MvPolynomial/Groebner.lean:251 MonomialOrder.div_single_of_isWeightedHomogeneous (requires divisor degree ≤ dividend degree)
+- RingTheory/MvPolynomial/WeightedHomogeneous.lean:118 IsWeightedHomogeneous definition, :207 isWeightedHomogeneous_zero
+
+Verdict: PROVEN. For n < 12 no monomial has X0-exponent ≥ 3 because 4 * d 0 + 6 * d 1 = n, so r = p, s = 0 works. For 12 ≤ n replicate the original division by the discriminant polynomial. The private discriminant constant is written out as its body; the local target-equality check against the installed private declaration passed.

@@ -1,0 +1,50 @@
+{
+  "2c40fe51cc9d4f7d295c5cb1": {
+    "path": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "line": 94,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L94",
+    "name": "pierce_birkhoff_conjecture",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000027"
+    ],
+    "id": "2c40fe51cc9d4f7d295c5cb1",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "source_sha256": "b65abab3a12f5e8be312bb374b6d4eba967ac6435d4363b4e7373652050103f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0678/2c40fe51cc9d4f7d295c5cb1.json"
+  },
+  "fec63d84f413f5ea62fc52ef": {
+    "path": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L107",
+    "name": "pierce_birkhoff_conjecture_dim_one",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085"
+    ],
+    "id": "fec63d84f413f5ea62fc52ef",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "source_sha256": "b65abab3a12f5e8be312bb374b6d4eba967ac6435d4363b4e7373652050103f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0678/fec63d84f413f5ea62fc52ef.json"
+  },
+  "fd95f3c7e1a70c7f1a72e979": {
+    "path": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "line": 120,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L120",
+    "name": "pierce_birkhoff_conjecture_dim_two",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000066&version=1"
+    ],
+    "id": "fd95f3c7e1a70c7f1a72e979",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PierceBirkhoff.lean",
+    "source_sha256": "b65abab3a12f5e8be312bb374b6d4eba967ac6435d4363b4e7373652050103f6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0678/fd95f3c7e1a70c7f1a72e979.json"
+  }
+}

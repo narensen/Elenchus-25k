@@ -1,0 +1,18 @@
+{
+  "9d2fb46d8980cafb121a5b52": {
+    "path": "FormalConjectures/OEIS/63880.lean",
+    "line": 233,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/63880.lean#L233",
+    "name": "exists_primitive_of_a",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_OeisA63880_exists_primitive_of_a.lean#L491"
+    ],
+    "id": "9d2fb46d8980cafb121a5b52",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/63880.lean",
+    "source_sha256": "8c860facbe9cfba448f7a596ca92a62f782baed734c97eea80ebc2b0229c90a0",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1105/9d2fb46d8980cafb121a5b52.json"
+  }
+}

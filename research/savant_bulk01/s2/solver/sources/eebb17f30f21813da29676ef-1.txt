@@ -1,0 +1,19 @@
+Source notes for eebb17f30f21813da29676ef-1 (s2)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+Source declaration: Stirling.second_wallis_limit
+  Mathlib/Analysis/SpecialFunctions/Stirling.lean:205
+  signature: (a : ℝ) (hane : a ≠ 0) (ha : Tendsto stirlingSeq atTop (𝓝 a)) :
+    Tendsto Wallis.W atTop (𝓝 (a ^ 2 / 2))
+
+Definitions/lemmas inspected:
+- Stirling.stirlingSeq (Stirling.lean:55)
+- Stirling.stirlingSeq_pow_four_div_stirlingSeq_pow_two_eq (Stirling.lean:192):
+    stirlingSeq n ^ 4 / stirlingSeq (2n) ^ 2 * (n/(2n+1)) = Wallis.W n
+- Real.Wallis.tendsto_W_nhds_pi_div_two (Mathlib/Analysis/Real/Pi/Wallis.lean:95):
+    Tendsto W atTop (𝓝 (π/2))
+- Stirling.tendsto_stirlingSeq_sqrt_pi (Stirling.lean:217): Tendsto stirlingSeq atTop (𝓝 (√π))
+
+Counterexample: a = 1. Then 1 ≠ 0, but W does not tend to 1^2/2 = 1/2 since its
+actual limit is π/2 and π ≠ 1 (π > 3). Also stirlingSeq does not tend to 1 since its
+limit is √π ≠ 1. Verdict: BROKEN.

@@ -1,0 +1,28 @@
+ID: 481991407ad02eb5edb7ca9a-mp
+Source ID: 481991407ad02eb5edb7ca9a
+Source: irreducible_isUnit_mul
+File: Mathlib/Algebra/Group/Irreducible/Lemmas.lean (installed line 51; collection revision line 48)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Local name: irreducible_isUnit_mul (root namespace, {M : Type*} [Monoid M] {x y : M})
+Mutation: iff_direction, direction mp
+Target: ∀ {M : Type u_2} [inst : Monoid M] {x y : M}, IsUnit x → Irreducible (x * y) → Irreducible y
+
+Definitions inspected (installed revision):
+- Irreducible structure, Mathlib/Algebra/Group/Irreducible/Defs.lean:50
+  (not_isUnit : ¬ IsUnit p; isUnit_or_isUnit : p = a * b → IsUnit a ∨ IsUnit b).
+- irreducible_iff, Defs.lean:56.
+- IsUnit.mul, Mathlib/Algebra/Group/Units/Defs.lean:420.
+- IsUnit.mul_left_iff, Units/Defs.lean:537.
+- irreducible_units_mul, Lemmas.lean:40 (sibling equivalence for units).
+
+Verdict: PROVEN.
+Proof outline: intro M _ x y hx hxy; rw [irreducible_iff] at hxy ⊢;
+  exact ⟨fun hy => hxy.1 (hx.mul hy), fun a b hab => by
+    rcases hxy.2 (by rw [hab, mul_assoc]) with h | h
+    · exact Or.inl (hx.mul_left_iff.mp h)
+    · exact Or.inr h⟩
+Dependency audit: the proof uses only the Irreducible structure/irreducible_iff and the IsUnit
+  lemmas IsUnit.mul and IsUnit.mul_left_iff, all from files imported before Lemmas.lean. It does not
+  use irreducible_isUnit_mul, irreducible_units_mul, irreducible_mul_units or MulEquiv.irreducible_iff,
+  so the direction is established independently of the source equivalence.
+Axioms from #print axioms claim: propext, Classical.choice.

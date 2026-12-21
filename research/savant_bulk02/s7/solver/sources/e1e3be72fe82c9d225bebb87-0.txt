@@ -1,0 +1,18 @@
+Source: Mathlib/ModelTheory/ElementarySubstructures.lean:157 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: FirstOrder.Language.MeetsDefinable.closure_eq_self
+Signature: theorem closure_eq_self (hA : L.MeetsDefinable A) : closure L A = A
+
+Notes:
+- Inspected the definitions of `FirstOrder.Language.MeetsDefinable` (A meets every nonempty
+  definable subset) and `FirstOrder.Language.Substructure.closure` (lower adjoint of the
+  coercion to sets) in the pinned file.
+- The proof of the source theorem uses `coe_closure_eq_range_term_realize` and the fact that
+  a singleton is definable, so the hypothesis is essential: term values in the closure must
+  be shown to lie in A via definability of singletons.
+- Counterexample checked: a language with one constant symbol over a one-element structure
+  with A = empty has constant in closure A, and A does not meet the nonempty definable set
+  univ. Verified the joint statement in Lean with #print axioms restricted to
+  propext, Classical.choice, Quot.sound.
+- Universe polymorphism: source declaration has universe params u_1 (M), u_2 and u_3 (L).
+  The claim names them identically and the language witness is built with ULift at those
+  universes, so the target check isDefEq passes without specializing Type u to Type.

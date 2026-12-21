@@ -1,0 +1,8 @@
+ID: ed16be8f68690cd5eeda5c31-0
+Source: Mathlib/Order/SuccPred/ENat.lean:68 (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Name: ENat.le_sub_one_of_lt
+Signature: protected lemma le_sub_one_of_lt (h : a < b) : a ≤ b - 1
+Mutation: premise deletion of h : a < b; target ∀ {a b : ℕ∞}, a ≤ b - 1
+Inspected: source proof cases b; b = 0 handled by simp (a < 0 impossible), b = n+1 via
+ENat.le_sub_of_add_le_right one_ne_top and lt_natCast_add_one_iff. ℕ∞ = WithTop ℕ with
+truncated subtraction (0 - 1 = 0). Local check: a = 1, b = 0 refutes target and the deleted premise.

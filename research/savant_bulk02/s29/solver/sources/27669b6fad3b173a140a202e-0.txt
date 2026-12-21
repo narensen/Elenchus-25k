@@ -1,0 +1,14 @@
+Source locator for 27669b6fad3b173a140a202e-0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+path: Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean
+line: 493
+declaration: IncidenceAlgebra.mu_eq_neg_sum_Ioc_of_ne
+local_name: mu_eq_neg_sum_Ioc_of_ne
+signature: lemma mu_eq_neg_sum_Ioc_of_ne (hab : a ≠ b) : mu 𝕜 a b = -∑ x ∈ Ioc a b, mu 𝕜 x b
+mutation: premise deletion of hab
+notes:
+- mu is defined as the left inverse of zeta; mu_self : mu 𝕜 a a = 1 (line 387).
+- Ioc a a = ∅, so the right side is 0 on the diagonal, while the left side is 1.
+- Witness: any nontrivial ring, e.g. ULift ℤ at the ambient universe; alpha = ULift ℕ with the locally finite order transported from ℕ via LocallyFiniteOrder.ofOrderIsoClass ULift.orderIso.
+- The deleted premise is refuted at a = b: ¬ (a ≠ b).

@@ -1,0 +1,1 @@
+{"id": "f8edf275d6a067506d2957ff-0", "verdict": "UNSOLVED", "target": "∀ {t : ℝ} {z : ℂ}, ‖z‖ < 1 → ‖(1 + ↑t * z)⁻¹‖ ≤ (1 - ‖z‖)⁻¹", "reason": "Budget expired. Dropping t ∈ Icc 0 1 removes the range condition on t; a counterexample near the endpoint needs the norm inequality API and was not completed."}

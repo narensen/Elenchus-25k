@@ -1,0 +1,6 @@
+ID: 96d38315492df2a860be55ba-0
+Declaration: ContinuousMultilinearMap.prod_ext
+Source: Mathlib/Topology/Algebra/Module/Multilinear/Basic.lean:335 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: h₁ : (ContinuousLinearMap.fst _ _ _).compContinuousMultilinearMap f = (ContinuousLinearMap.fst _ _ _).compContinuousMultilinearMap g
+Verdict: UNSOLVED
+Reason: Mutation drops h₁, the fst projection equality, from prod_ext. It is false: with ι = Empty one can take f with first component 1 and second 0, and g = 0. Constructing the multilinear maps at universes ι : Type v, M₁ : ι → Type w₁ was not completed within budget.

@@ -1,0 +1,9 @@
+id: e85ba8ad12c7cab65a9e222e-1
+source: Mathlib/Order/SemiconjSup.lean:62
+declaration: unique
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₂', 'IsOrderRightAdjoint f g₂']
+disposition: BROKEN. Counterexample and joint witness are recorded in solver/e85ba8ad12c7cab65a9e222e-1.json;
+  the record code was compiled locally with flock /tmp/elen-lean-0 lake env lean (exit 0).

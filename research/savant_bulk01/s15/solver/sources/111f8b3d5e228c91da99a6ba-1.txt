@@ -1,0 +1,8 @@
+id: 111f8b3d5e228c91da99a6ba-1
+source: Mathlib/Order/Int/ConditionallyCompleteOrder.lean:82 (csInf_mem)
+source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ['h2', 'BddBelow s']
+
+Disposition: BROKEN. Int.csInf_of_not_bddBelow (Mathlib/Order/Int/ConditionallyCompleteOrder.lean:84) sets sInf s = 0 for unbounded-below s. Deleted h2 (BddBelow s); witness s=Iio 0 ∪ {1}: nonempty, unbounded below, sInf s = 0 ∉ s. Original csInf_mem at line 90 uses boundedness to get the least element.

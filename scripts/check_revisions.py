@@ -29,7 +29,15 @@ for i,h in src.items():
   assert digest(payload)==h['recovered'] and x==json.loads(payload.read_bytes())
   original=json.loads((p/'solver'/name).read_bytes())
   assert x.keys()==original.keys() and all(x[k]==original[k] for k in original if k!='views')
- assert all(manifest[i][k]==base[i][k] for k in ('family','source_id','split','lean','drop'))
+ assert manifest[i].get('mutation_type')==base[i].get('mutation_type')
+ keys=('family','source_id','split','lean')
+ if base[i].get('mutation_type')=='iff_direction':
+  assert base[i]['direction'] in ('mp','mpr') and x['verdict']=='PROVEN'
+  assert 'drop' not in base[i] and 'drop' not in manifest[i]
+  keys+=('direction',)
+ else:
+  keys+=('drop',)
+ assert all(manifest[i][k]==base[i][k] for k in keys)
  assert lean[i]['sha256']==digest(new)==a['sha256']
  t=x.get('explicit_target') or x['target']
  ok=lean[i]['ok'] and prompts[i]['ok'] and prompts[i]['target']==t and x['views']['translation'].endswith(t)

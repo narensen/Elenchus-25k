@@ -1,0 +1,6 @@
+ID: 45ad00e848f82a744fecc3cf-1
+Declaration: IsUnit.isQuotientMap_smul
+Source: Mathlib/Topology/Algebra/ConstMulAction.lean:520 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hc : IsUnit (c • 1 : M)
+Verdict: UNSOLVED
+Reason: Mutation drops hc : IsUnit (c • 1 : M) from isQuotientMap_smul. Multiplication by a non-unit is not a quotient map (e.g. x ↦ 2x on ℤ is not surjective); proving the non-surjectivity in the ConstMulAction setting was not completed within budget.

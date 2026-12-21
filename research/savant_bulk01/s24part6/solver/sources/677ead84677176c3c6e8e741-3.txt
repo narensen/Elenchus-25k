@@ -1,0 +1,12 @@
+ID 677ead84677176c3c6e8e741-3
+Source PseudoMetricSpace.le_two_mul_dist_ofPreNNDist
+Path Mathlib/Topology/Metrizable/Uniformity.lean:102 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hd : ∀ x₁ x₂ x₃ x₄, d x₁ x₄ ≤ 2 * max (d x₁ x₂) (max (d x₂ x₃) (d x₃ x₄)).
+Inspected PseudoMetricSpace.ofPreNNDist, PseudoMetricSpace.dist_ofPreNNDist,
+  PseudoMetricSpace.dist_ofPreNNDist_le and the source proof (transitivity of the zero
+  relation and the almost-middle split of a shortest path).
+Local counterexample (universe-generic): X = ULift (Fin 3), d = 1 on the unordered pair {0,2}
+  and 0 otherwise. The path 0 → 1 → 2 has total length d 0 1 + d 1 2 + d 2 2 = 0, so
+  dist 0 2 = 0, while d 0 2 = 1, so 1 ≤ 2 * 0 fails. The deleted quadrilateral inequality
+  fails at (0,1,2,2): the left side is 1 but the right side is 0.

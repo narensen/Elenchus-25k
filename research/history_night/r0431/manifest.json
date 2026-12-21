@@ -1,0 +1,18 @@
+{
+  "b1ea4263171185a89fba434b": {
+    "path": "FormalConjectures/OEIS/340737.lean",
+    "line": 139,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/340737.lean#L139",
+    "name": "tendsto_exp_one",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/340737.wip.lean#L438"
+    ],
+    "id": "b1ea4263171185a89fba434b",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/340737.lean",
+    "source_sha256": "d6383e2b8b7edc5e0f1ca5167b94f7ed8ee6dc8784cb5b895d240da814f02978",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0431/b1ea4263171185a89fba434b.json"
+  }
+}

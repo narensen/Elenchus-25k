@@ -1,0 +1,3 @@
+source: Mathlib/MeasureTheory/Group/FoelnerFilter.lean:166 IsFoelner.mean_smul_eq_mean_smul
+dropped: hfoel; IsFoelner G μ u F
+disposition: UNSOLVED. Foelner mean without the Foelner hypothesis; constructing an ultrafilter-based counterexample exceeded the per-item budget.

@@ -1,0 +1,3 @@
+source: Mathlib/Algebra/Module/DedekindDomain.lean:34 Submodule.isInternal_prime_power_torsion_of_is_torsion_by_ideal
+dropped: hI; I ≠ ⊥
+disposition: UNSOLVED. Likely counterexample with I = ⊥ and M = R, but DedekindDomain and Module instances on ULift types at two universes were not assembled within budget.

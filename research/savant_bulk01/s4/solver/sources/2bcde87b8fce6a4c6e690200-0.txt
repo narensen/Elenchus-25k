@@ -1,0 +1,9 @@
+id: 2bcde87b8fce6a4c6e690200-0
+source_id: 2bcde87b8fce6a4c6e690200
+declaration: mul_apply_eq_zero
+source: Mathlib/Algebra/DirectSum/Internal.lean:436
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hr : ∀ i < m, r i = 0
+verdict: UNSOLVED
+reason: Dropping hr removes the vanishing condition on r below m. The coefficient of r * r' at k is a sum over i + j = k of r i * r' j; with r nonzero at some i < m and r' nonzero at j < n one gets k = i + j < m + n with a potentially nonzero term. A formal counterexample needs the DirectSum and graded monoid API over an ordered additive index type at universes u_1, u_2, u_4 (constructing A, the graded monoid instance and the two direct sum elements); not completed within the item budget.

@@ -1,0 +1,18 @@
+{
+  "1cd975309fc4f8e92b7a30f2": {
+    "path": "FormalConjectures/ErdosProblems/9.lean",
+    "line": 68,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/9.lean#L68",
+    "name": "erdos_9.variants.infinite",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/linrock/math-proofs/blob/de08009e59829727653bfa20b8d8f7ed1b1baf79/erdos-9/Solution.lean#L25"
+    ],
+    "id": "1cd975309fc4f8e92b7a30f2",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/9.lean",
+    "source_sha256": "81dfbb4728a66d4f18c3e23aef0f883f2f9b9a85834d6cee2e694c61e18e1c3e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1155/1cd975309fc4f8e92b7a30f2.json"
+  }
+}

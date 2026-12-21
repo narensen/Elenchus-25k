@@ -1,0 +1,19 @@
+ID 9b65922fe1fed87f55b647a0-1
+Declaration IsLocalRing.of_subring'
+Source Mathlib/RingTheory/LocalRing/Subring.lean:47 (installed Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1
+Dropped premise h : ∀ a, a ∈ R⁰ → IsUnit a
+Inspected: of_subring' = IsLocalRing.of_injective (Subsemiring.inclusion_injective inc) h;
+  of_injective uses IsLocalRing S to get isUnit_or_isUnit_of_add_one and nonZeroDivisors;
+  Subsemiring.isLocalRing_of_unit; IsLocalRing.not_isLocalRing_def; Int.isUnit_iff_abs_eq;
+  mem_nonZeroDivisors_iff_ne_zero; Subsemiring.mem_bot.
+Counterexample: S = ULift.{u_1} ℚ, R = (Int.castRingHom (ULift ℚ)).range.toSubsemiring (image of ℤ),
+  R' = ⊤. IsLocalRing ↥⊤ holds because ℚ is a field (Subsemiring.isLocalRing_of_unit with
+  Subsemiring.topEquiv), and R ≤ ⊤. But ↥R is not local: in the image of ℤ the elements 3 and -2 are
+  nonunits (their inverses 1/3 and -1/2 are not integer casts) and 3 + (-2) = 1, so
+  IsLocalRing.not_isLocalRing_def applies. The dropped premise also fails: 3 is a non-zero-divisor in
+  the domain ↥R but is not a unit.
+Universe note: all objects are ULift of ℚ into Type u_1, so the refutation is at the same universe as
+  the quantified S.
+Verdict BROKEN (claim : ¬ target; joint : ∃ witness with R ≤ R', ¬ IsLocalRing ↥R,
+  ¬ (∀ a, a ∈ R⁰ → IsUnit a)).

@@ -1,0 +1,8 @@
+Source: Mathlib/Data/EReal/Basic.lean:428 (manifest source revision; installed revision line 428)
+Declaration: EReal.coe_toReal
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem coe_toReal {x : EReal} (hx : x ≠ ⊤) (h'x : x ≠ ⊥) : (x.toReal : EReal) = x
+Mutation: drop hx : x ≠ ⊤
+Witness: x = ⊤. Retained h'x = (⊤ ≠ ⊥) holds. Conclusion false: ⊤.toReal = 0 by EReal.toReal_top, and (0 : EReal) ≠ ⊤ since 0 is a finite coercion (EReal.coe_ne_top). Dropped premise false: ¬ (⊤ ≠ ⊤).
+Definitions inspected: EReal.toReal (junk value 0 at both endpoints), EReal.toReal_top, EReal.toReal_bot, EReal.toReal_coe, EReal.coe_ne_top, EReal.coe_zero.
+Result: BROKEN.

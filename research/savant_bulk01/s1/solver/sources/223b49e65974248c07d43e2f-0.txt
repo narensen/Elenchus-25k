@@ -1,0 +1,8 @@
+Source: Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean:106
+Declaration: MeasureTheory.meas_ge_le_lintegral_div
+Pinned source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted premise: AEMeasurable f μ
+
+Disposition: UNSOLVED. Not solved within the item budget: the trivial-sigma-algebra witness of the sibling Probability record refutes it, but packaging the joint witness (AEMeasurable refutation) exceeded the budget.

@@ -1,0 +1,9 @@
+ID 9059a9da3350f1d1bf41d7aa-3
+Source analyticOn_taylorComp
+Path Mathlib/Analysis/Calculus/ContDiff/FaaDiBruno.lean:979
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : MapsTo f s t
+Verdict UNSOLVED
+Counterexample idea t = {2}, s = univ, q y n = if n = 0 then expNegInvGlue (y - 1) • m0 else 0 with m0 the canonical 0-multilinear map, p = 0, f = id. The n = 0 conclusion says x ↦ expNegInvGlue (x - 1) is analytic on univ, false at x = 1 since expNegInvGlue is not analytic at 0.
+Definitions inspected FormalMultilinearSeries.taylorComp, ContinuousMultilinearMap.mkPiAlgebra, expNegInvGlue.not_analyticAt_zero (Analysis/SpecialFunctions/SmoothTransition.lean), AnalyticAt.congr, AnalyticAt.comp, AnalyticOn.
+Reason Not completed: the Type-0 formalization needs analyticity of expNegInvGlue at nonzero points (Mathlib has smoothness, not analyticity) and bookkeeping of taylorComp at n = 0; the universe-faithful version needs NontriviallyNormedField and NormedSpace instances on ULift R, which Mathlib does not provide.

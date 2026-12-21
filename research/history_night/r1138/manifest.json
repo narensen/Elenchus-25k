@@ -1,0 +1,18 @@
+{
+  "d0a10eeacf36ad4935069bee": {
+    "path": "FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean",
+    "line": 65,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L65",
+    "name": "pittel_hyperbola_threshold",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000033"
+    ],
+    "id": "d0a10eeacf36ad4935069bee",
+    "split": "research_only",
+    "family": "FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean",
+    "source_sha256": "eea512d78628a56ef481e5968074dbfaad1fae7126166df9e023e73f97560a4e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1138/d0a10eeacf36ad4935069bee.json"
+  }
+}

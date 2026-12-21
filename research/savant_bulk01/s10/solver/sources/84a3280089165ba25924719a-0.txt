@@ -1,0 +1,8 @@
+ID: 84a3280089165ba25924719a-0
+Source: Mathlib/Algebra/SkewMonoidAlgebra/Single.lean:62
+Decl: SkewMonoidAlgebra.induction
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop h0 : p 0 (premise deletion)
+Target fragment: {p : SkewMonoidAlgebra M α → Prop} (f : SkewMonoidAlgebra M α) (ha : ∀ (a b) (f : SkewMonoidAlgebra M α), a ∉ f.support → b ≠ 0 → p f → p (single a b + f)) : p f
+Verdict: BROKEN
+Record: solver/84a3280089165ba25924719a-0.json (replay-gated locally before sealing)

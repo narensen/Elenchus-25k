@@ -1,0 +1,10 @@
+ID: 701717f2fdd2d699ac730e5f-1
+Split: sft
+Source declaration: Projectivization.continuous_map
+Pinned Mathlib path: Mathlib/Topology/Algebra/Projectivization.lean
+Pinned line: 74
+Source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped hypotheses: hfc, Continuous f
+Notes: Inspected the pinned statement: the proof is continuous_iff.2 (continuous_mk (hfc.comp continuous_subtypeVal) _). The quotient map mk' is a quotient map, so continuity of map f hf is equivalent to continuity of mk' ∘ f on nonzero vectors; injectivity of f alone does not appear to supply this. No compiling counterexample was completed.

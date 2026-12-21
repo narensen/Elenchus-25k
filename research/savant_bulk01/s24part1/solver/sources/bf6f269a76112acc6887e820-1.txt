@@ -1,0 +1,14 @@
+Source: Mathlib/Combinatorics/Quiver/ReflQuiver.lean:80 (CategoryTheory.ReflPrefunctor.ext')
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- ReflPrefunctor.ext' statement and proof (ReflQuiver.lean:80-90): it first applies Prefunctor.ext' with h_obj and h_map, then closes by rfl.
+- ReflPrefunctor structure (ReflQuiver.lean:60-66): extends Prefunctor V W with map_id.
+- Prefunctor structure (Mathlib/Combinatorics/Quiver/Prefunctor.lean:23): only obj and map fields (quivers have no composition), so equality of prefunctors is equality of obj and map.
+- ReflQuiver class (ReflQuiver.lean:34): extends Quiver with id.
+Counterexample checked in Lean (flock /tmp/elen-lean-1, ~/ElenchusPilot, v4.37.1):
+- V = W = ULift (Fin 1), a one-object type, with Hom X Y := ULift Bool and id := ULift.up true.
+- F is the identity refl prefunctor (map f = f); G has the same object map but map _ = ULift.up true.
+- h_obj : ∀ X, F.obj X = G.obj X holds by rfl, but F ≠ G at ULift.up false.
+- The deleted h_map fails: F.map (ULift.up false) = ULift.up false while homOfEq (G.map ...) = ULift.up true.
+- #print axioms: propext only.

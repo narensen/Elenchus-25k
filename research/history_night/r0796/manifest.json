@@ -1,0 +1,48 @@
+{
+  "c7d98d985cc443dac5c01d2b": {
+    "path": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "line": 121,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ClaudesCycles.lean#L121",
+    "name": "cube_hamiltonian_arc_decomposition",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/kim-em/KnuthClaudeLean/blob/bdda6025fb7954f614ed9a7ac7382455fd064940/Solution.lean#L5"
+    ],
+    "id": "c7d98d985cc443dac5c01d2b",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "source_sha256": "b102ba1fd241b73580ef1a77a33f61464e5740bab6bec35d3c7e529cfee0cd8f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0796/c7d98d985cc443dac5c01d2b.json"
+  },
+  "21280200a0c3ca7e9d9e525b": {
+    "path": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "line": 128,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ClaudesCycles.lean#L128",
+    "name": "cube_hamiltonian_arc_decomposition_impossible_m2",
+    "category": "solved",
+    "proof_links": [],
+    "id": "21280200a0c3ca7e9d9e525b",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "source_sha256": "b102ba1fd241b73580ef1a77a33f61464e5740bab6bec35d3c7e529cfee0cd8f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0796/21280200a0c3ca7e9d9e525b.json"
+  },
+  "bc4fc47b923b7d76a666b35d": {
+    "path": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "line": 136,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/ClaudesCycles.lean#L136",
+    "name": "cube_hamiltonian_arc_decomposition_even",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000139"
+    ],
+    "id": "bc4fc47b923b7d76a666b35d",
+    "split": "research_only",
+    "family": "FormalConjectures/Paper/ClaudesCycles.lean",
+    "source_sha256": "b102ba1fd241b73580ef1a77a33f61464e5740bab6bec35d3c7e529cfee0cd8f",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0796/bc4fc47b923b7d76a666b35d.json"
+  }
+}

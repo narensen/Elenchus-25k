@@ -1,0 +1,7 @@
+Newly bound: []
+bulk01 sealed (111 shards, 1500 rows): B=730 P=35 solved=765 U=735 src_miss=266
+bulk01 in-progress (0 shards, 0 files): B=0 P=0 solved=0 U=0
+b010 sealed (draft-only): solved=57 U=3
+b010 + bulk01 sealed solved: 822 (threshold=1000)
+b010 + bulk01 all on-disk solved: 822 (threshold=1000)
+Undispatched (0): []

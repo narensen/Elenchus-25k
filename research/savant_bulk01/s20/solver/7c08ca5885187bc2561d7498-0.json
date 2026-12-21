@@ -1,0 +1,1 @@
+{"id": "7c08ca5885187bc2561d7498-0", "verdict": "UNSOLVED", "reason": "Counterexample needs a nonzero untrimmed MultiseriesExpansion; assembling the mutual Multiseries/MultiseriesExpansion internals and proving Trimmed/IsZero of the witness exceeded the per-item budget."}

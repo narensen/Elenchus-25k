@@ -1,0 +1,7 @@
+ID dcf419f8f7fe6a81652e1ede-1
+Source IsCyclotomicExtension.discr_prime_pow_eq_unit_mul_pow
+Path Mathlib/NumberTheory/Cyclotomic/Discriminant.lean:181
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hirr : Irreducible (cyclotomic (p ^ k) K)
+Verdict UNSOLVED
+Reason The source proof goes through discr_prime_pow, which uses hirr via finrank L hirr and minpoly_eq_cyclotomic_of_irreducible. Without hirr neither the formula nor its unit-multiple consequence follows directly. Candidate refutation: K = ℚ(√5), p = 5, k = 1, ζ primitive 5th root in L = ℚ(ζ₅); then IsCyclotomicExtension {5} K L holds, hirr fails, the minpoly of ζ over K is X² - tX + 1 with t = ζ + ζ⁻¹ = (-1 + √5)/2, and the power-basis discriminant is t² - 4 = (-5 - √5)/2, not of the form ±5^n. The discriminant computation was not completed in Lean within budget.

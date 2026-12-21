@@ -1,0 +1,9 @@
+id: 13c8e12743bd38df3fff5ce0-2
+source: Mathlib/Analysis/Calculus/Implicit.lean:499
+declaration: tendsto_implicitFunction
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h₁', 'Tendsto g₁ l (𝓝 <| f a)']
+disposition: UNSOLVED. tendsto_implicitFunction drops h₁, one of the derivative hypotheses of the implicit function theorem. The limit formula for the implicit function needs invertibility of the derivative, which is precisely what the dropped hypothesis provides. No proof or witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

@@ -1,0 +1,12 @@
+Pinned source: Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source snapshot: Mathlib/AlgebraicGeometry/Artinian.lean, AffineScheme.lean, Restrict.lean, Morphisms/Immersion.lean
+Checked declarations/lines:
+- IsLocallyArtinian class and fields, Artinian.lean lines 51-64
+- IsLocallyArtinian.of_isImmersion, lines 108-112
+- Scheme.isLocallyArtinianScheme_Spec, lines 115-120
+- isLocallyArtinian_iff_openCover, lines 122-132
+- isLocallyArtinian_iff_of_isOpenCover, lines 134-141 (mutated iff source)
+- Scheme.openCoverOfIsOpenCover, Restrict.lean lines 186-200 (scheme open cover with X i = U i)
+- IsAffineOpen.isoSpec, AffineScheme.lean lines 388-393
+- IsOpenImmersion.of_isIso and IsImmersion instance in OpenImmersion.lean/Immersion.lean
+Notes: MPR direction only: cover by U i, pass to each open U i via isoSpec from Spec Γ(X,U i), whose local Artinian property follows from the ring hypothesis. The mutated equivalence itself is not used; isLocallyArtinian_iff_openCover is the earlier general open-cover characterization.

@@ -1,0 +1,8 @@
+ID: 69a6cddf7824b17fb6474ff0-1
+Source: Mathlib/Analysis/Matrix/PosDef.lean:80
+Decl: Matrix.PosDef.re_dotProduct_pos
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hx : x ≠ 0 (premise deletion)
+Target fragment: (hA : A.PosDef) {x : n → 𝕜} : 0 < RCLike.re (star x ⬝ᵥ (A *ᵥ x))
+Verdict: UNSOLVED
+Reason: Dropping x ≠ 0 makes x = 0 admissible, but A.PosDef needs a witness: Matrix.PosDef.one requires StarOrderedRing, which RCLike does not provide, and RCLike does not lift to ULift at the rigid universe u_3.

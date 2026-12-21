@@ -1,0 +1,15 @@
+source: Mathlib/LinearAlgebra/Eigenspace/Semisimple.lean:38 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+declaration: Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil
+mutation: delete hypothesis hss : g.IsFinitelySemisimple
+notes:
+- Inspected Mathlib/LinearAlgebra/Semisimple.lean: IsFinitelySemisimple is defined as
+  semisimplicity of the restriction of f to each finitely generated invariant submodule;
+  the lemma eq_zero_of_isNilpotent_of_isFinitelySemisimple proves a nilpotent finitely
+  semisimple endomorphism is zero.
+- Inspected Mathlib/LinearAlgebra/Eigenspace/Basic.lean: genEigenspace μ k is the supremum
+  of the kernels of (f - μ • 1)^l for l ≤ k; mem_genEigenspace_top exposes the kernel form.
+- Counterexample: R = ULift.{u_1} ℚ, M = Shrink.{u_2} (R × R), n the conjugate of
+  (x,y) ↦ (0,x), f = g = n, μ = 0, k = ⊤, m = e.symm (1,0). Then n^2 = 0, n ≠ 0,
+  m ∈ (n.genEigenspace 0) ⊤, Commute n n, IsNilpotent (n - n), but n m ≠ 0.
+- Supporting declarations: Module.End.mem_genEigenspace_top, LinearMap.mem_ker,
+  Module.End.eq_zero_of_isNilpotent_of_isFinitelySemisimple, Shrink.linearEquiv.

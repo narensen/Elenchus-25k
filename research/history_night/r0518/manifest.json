@@ -1,0 +1,44 @@
+{
+  "e91b8097b31dabb8f82e637d": {
+    "path": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "line": 143,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DescartesNumber.lean#L143",
+    "name": "descartes_cubeFree_not_dvd_three_primeFactors_gt_million",
+    "category": "solved",
+    "proof_links": [],
+    "id": "e91b8097b31dabb8f82e637d",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "source_sha256": "4a7c5f58e9c6821c345f7e3fdf4bc2fad3ca00722b5de6a52d43b05571d545f2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0518/e91b8097b31dabb8f82e637d.json"
+  },
+  "daae3aba400edb33fccab5fa": {
+    "path": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "line": 151,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DescartesNumber.lean#L151",
+    "name": "descartes_non_example_factor_gt_ten_pow_twelve",
+    "category": "solved",
+    "proof_links": [],
+    "id": "daae3aba400edb33fccab5fa",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "source_sha256": "4a7c5f58e9c6821c345f7e3fdf4bc2fad3ca00722b5de6a52d43b05571d545f2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0518/daae3aba400edb33fccab5fa.json"
+  },
+  "121e870114062b4f96a93ee9": {
+    "path": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "line": 160,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/DescartesNumber.lean#L160",
+    "name": "descartes_cubeFree_lt_seven_primeFactors_unique",
+    "category": "solved",
+    "proof_links": [],
+    "id": "121e870114062b4f96a93ee9",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/DescartesNumber.lean",
+    "source_sha256": "4a7c5f58e9c6821c345f7e3fdf4bc2fad3ca00722b5de6a52d43b05571d545f2",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0518/121e870114062b4f96a93ee9.json"
+  }
+}

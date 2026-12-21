@@ -1,0 +1,16 @@
+{
+  "aa5bc95a00284bbdcf5563cf": {
+    "path": "FormalConjectures/Wikipedia/Hall.lean",
+    "line": 76,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Hall.lean#L76",
+    "name": "danilov",
+    "category": "solved",
+    "proof_links": [],
+    "id": "aa5bc95a00284bbdcf5563cf",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/Hall.lean",
+    "source_sha256": "6bd8048a5d1dadc80ffd3125163c954872e72188099aa6f6f31f132d7cf15a69",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0473/aa5bc95a00284bbdcf5563cf.json"
+  }
+}

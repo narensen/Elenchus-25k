@@ -1,0 +1,7 @@
+ID 3df2a2072569b5d0037e3187-1
+Source Nat.exists_prime_lt_and_le_two_mul_succ
+Path Mathlib/NumberTheory/Bertrand.lean:217
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise H : n < q → ∃ p : ℕ, p.Prime ∧ n < p ∧ p ≤ 2 * n
+Verdict BROKEN
+Verified Lean witness in solver/3df2a2072569b5d0037e3187-1.json (claim negates the mutated target; joint states the same witness with retained premises, failed conclusion and failed dropped premise).

@@ -1,0 +1,14 @@
+Source: Mathlib/Combinatorics/SimpleGraph/Hamiltonian/Perm.lean:29 (SimpleGraph.cycleGraph_isContained_of_isCycleOn)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision inspected: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (v4.37.1)
+Locators inspected:
+- cycleGraph_isContained_of_isCycleOn statement and proof (Perm.lean:29-46); the proof uses hσ for injectivity of i ↦ σ^i v and for σ^#s v = v.
+- SimpleGraph.cycleGraph definition (Combinatorics/SimpleGraph/CycleGraph.lean:33): graph on Fin n, bottom for n = 0, 1, and Adj a b ↔ a - b = 1 ∨ b - a = 1 for n + 2.
+- SimpleGraph.IsContained H G := Nonempty (Copy H G) (Combinatorics/SimpleGraph/Copy.lean:247); Copy is an injective graph homomorphism (Copy.lean:95-100).
+- Equiv.Perm.IsCycleOn (GroupTheory/Perm/Cycle/Basic.lean:695): Set.BijOn f s s and every two points of s are SameCycle.
+Counterexample checked in Lean (flock /tmp/elen-lean-1, ~/ElenchusPilot, v4.37.1):
+- α = ULift (Fin 4), G = matching with edges {0,1} and {2,3}, σ = (0 1)(2 3), s = {0,1,2}.
+- hadj : ∀ v, G.Adj v (σ v) holds by finite case analysis.
+- σ (up 2) = up 3 ∉ s, hence ¬ σ.IsCycleOn ↑s (s is not invariant).
+- ¬ (cycleGraph 3) ⊑ G: cycleGraph 3 = K_3 and a copy would be an injective graph hom, but in a matching two neighbours of one vertex coincide, contradicting injectivity.
+- #print axioms: propext, Classical.choice, Quot.sound only.

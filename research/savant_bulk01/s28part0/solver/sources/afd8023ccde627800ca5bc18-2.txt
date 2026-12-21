@@ -1,0 +1,24 @@
+ID: afd8023ccde627800ca5bc18-2
+Source: Mathlib/MeasureTheory/Function/Jacobian.lean:1211 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
+Signature: theorem integral_image_eq_integral_abs_det_fderiv_smul (hs : MeasurableSet s)
+  (hf' : ∀ x ∈ s, HasFDerivWithinAt f (f' x) s x) (hf : InjOn f s) (g : E → F) :
+  ∫ x in f '' s, g x ∂μ = ∫ x in s, |(f' x).det| • g (f x) ∂μ
+Dropped hypothesis: hf : InjOn f s
+Target: same conclusion for every g, without injectivity.
+
+Local definitions consulted:
+- Mathlib/MeasureTheory/Function/Jacobian.lean:959 (restrict_map_withDensity_abs_det_fderiv_eq_addHaar) uses injectivity to turn the restricted pushforward into a weighted measure.
+- Mathlib/MeasureTheory/Function/Jacobian.lean:1051 (measurableEmbedding_of_fderivWithin) uses injectivity to get a measurable embedding, hence the integral_map step.
+- Mathlib/Topology/Algebra/Module/Determinant.lean: ContinuousLinearMap.det (abbrev of LinearMap.det) and det_smulRight.
+
+Diagnosis: the formula is a change of variables. Without injectivity, the right-hand side counts
+every preimage with weight |det f'|, while the left-hand side counts each point of the image once.
+Counterexample: s = [0,1] ∪ [2,3], f x = x on [0,1] and f x = x - 2 on [2,3], f' = 1, g = 1,
+μ = Lebesgue. Then f is differentiable within s at every point (the only kink is at x = 1, an
+endpoint of s, where the one-sided derivative is 1), f '' s = [0,1], and the two sides are
+1 and 2 respectively. f(0) = f(2) = 0, so InjOn f s fails.
+
+Universe handling: the claim is stated for arbitrary universe u using ULift.{u} ℝ for both E and F
+and the Haar measure volume.map ULift.up; all integrals are transferred across the measurable
+equivalence ULift.up. The joint witness is recorded at the base universe.

@@ -1,0 +1,32 @@
+{
+  "39e5b6616cfda055e25df41e": {
+    "path": "FormalConjectures/ErdosProblems/1067.lean",
+    "line": 60,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1067.lean#L60",
+    "name": "erdos_1067",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/main/src/v4.24.0/ErdosProblems/Erdos1067.lean"
+    ],
+    "id": "39e5b6616cfda055e25df41e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1067.lean",
+    "source_sha256": "d332308069cef38485a58a29b9745702f1b84342f4b7fd99f7f2b09e06ae8080",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0647/39e5b6616cfda055e25df41e.json"
+  },
+  "8caeaafaa33b6ec124e2a124": {
+    "path": "FormalConjectures/ErdosProblems/1067.lean",
+    "line": 73,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1067.lean#L73",
+    "name": "erdos_1067.variants.infinite_edge_connectivity",
+    "category": "solved",
+    "proof_links": [],
+    "id": "8caeaafaa33b6ec124e2a124",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1067.lean",
+    "source_sha256": "d332308069cef38485a58a29b9745702f1b84342f4b7fd99f7f2b09e06ae8080",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0647/8caeaafaa33b6ec124e2a124.json"
+  }
+}

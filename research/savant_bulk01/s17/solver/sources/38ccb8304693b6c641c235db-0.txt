@@ -1,0 +1,11 @@
+ID: 38ccb8304693b6c641c235db-0
+Source: Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean:114
+Local name: CFC.nnrpow_add
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hx : 0 < x
+Retained hypothesis: hy : 0 < y
+Definitions inspected: nnrpow_zero : a ^ (0 : ℝ≥0) = 0; nnrpow_one : a ^ (1 : ℝ≥0) = a.
+Analysis: at x = 0 the identity reads a ^ y = 0 * a ^ y = 0, false for a ^ y ≠ 0. A concrete algebra
+with the required CFC instances was not found in the installed environment within budget, so the
+counterexample is not certified in Lean. Verdict: UNSOLVED.

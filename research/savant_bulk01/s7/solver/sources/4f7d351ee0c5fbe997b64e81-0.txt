@@ -1,0 +1,8 @@
+ID: 4f7d351ee0c5fbe997b64e81-0
+Declaration: Complex.exists_eq_const_of_bounded (Liouville)
+Source: Mathlib/Analysis/Complex/Liouville.lean:130
+  (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hf : Differentiable ℂ f
+Inspected: Bornology.IsBounded, Metric.isBounded_closedBall.
+Counterexample: f : ℂ → ℂ the indicator of {0}; range ⊆ closedBall 0 1, not
+  constant (f 0 = 1, f 1 = 0). At arbitrary universes via ULift ℂ.

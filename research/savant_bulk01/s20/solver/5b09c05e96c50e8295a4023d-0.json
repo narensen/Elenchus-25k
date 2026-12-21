@@ -1,0 +1,1 @@
+{"id": "5b09c05e96c50e8295a4023d-0", "verdict": "UNSOLVED", "reason": "The p = 0 edge case of eLpNorm is needed for a counterexample; computing eLpNorm at p = 0 and arranging the hypothesis sum ≠ ∞ exceeded the per-item budget."}

@@ -1,0 +1,6 @@
+ID: a9da0b6d1677d1e6b75c3d61-0
+Declaration: Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
+Source: Mathlib/Analysis/Complex/Hadamard.lean:593 (Mathlib rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped binder: hul : l < u
+Verdict: UNSOLVED
+Reason: Mutation drops hul : l < u from norm_le_interpStrip_of_mem_verticalClosedStrip. The degenerate case l = u needs the ThreeLines interpolation API at an empty strip; the counterexample analysis and formalization were not completed within budget.

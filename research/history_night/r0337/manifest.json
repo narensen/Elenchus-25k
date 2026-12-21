@@ -1,0 +1,18 @@
+{
+  "70547d7688c875d86c2de529": {
+    "path": "FormalConjectures/ErdosProblems/1212.lean",
+    "line": 72,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1212.lean#L72",
+    "name": "erdos_1212",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/crabsatellite/erdos-1212-visible-lattice-path/blob/400001f0847afe36a26c588d34445210dbdc116e/kernel/Erdos1212Kernel/AlgebraicCorridorKernelAudit.lean"
+    ],
+    "id": "70547d7688c875d86c2de529",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/1212.lean",
+    "source_sha256": "22eddd957e13622e787faf6bf50e612eb40df407fe1bc38551c42fab3d852d29",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0337/70547d7688c875d86c2de529.json"
+  }
+}

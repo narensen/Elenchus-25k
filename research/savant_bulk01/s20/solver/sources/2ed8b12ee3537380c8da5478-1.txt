@@ -1,0 +1,4 @@
+source: Mathlib/Order/Fin/Basic.lean:136 Fin.monotone_castPred_comp
+dropped: hf2 : Monotone f
+target: (hf : forall a, f a != last n) -> Monotone (fun a => castPred (f a) (hf a))
+disposition: BROKEN. n=2, alpha=ULift (Fin 2), f = if down=0 then 1 else 0: castPred composite maps 0<=1 to 1 not<= 0; f itself not monotone.

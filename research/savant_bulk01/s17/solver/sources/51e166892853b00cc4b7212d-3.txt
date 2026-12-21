@@ -1,0 +1,10 @@
+ID: 51e166892853b00cc4b7212d-3
+Source: Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Basic.lean:631
+Local name: logCounting_mul_top_eventuallyLE
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₂f₂ : ∀ z, meromorphicOrderAt f₂ z ≠ ⊤
+Retained: h₁f₁ Meromorphic f₁, h₂f₁, h₁f₂ Meromorphic f₂
+Analysis: the hypothesis excludes infinite-order points of f₂ (e.g. f₂ = 0). The divisor-based
+counts on both sides may become junk at such points. Determining whether the inequality survives
+and formalizing it exceeded the item budget. Verdict: UNSOLVED.

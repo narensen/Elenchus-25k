@@ -1,0 +1,7 @@
+ID 4ace2d746a7b0784635b941b-0
+Source iInter_union_of_monotone
+Path Mathlib/Data/Set/Lattice/Indexed.lean:440
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hs : Monotone s
+Verdict BROKEN
+Verified Lean witness in solver/4ace2d746a7b0784635b941b-0.json (claim negates the mutated target, transported to the stated universes via ULift; joint states the same witness on ℕ with retained premise Monotone t, failed conclusion and failed dropped premise).

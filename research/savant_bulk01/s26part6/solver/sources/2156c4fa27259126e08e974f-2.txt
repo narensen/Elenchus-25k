@@ -1,0 +1,17 @@
+ID: 2156c4fa27259126e08e974f-2
+Source: Mathlib/Topology/Algebra/Group/Neighborhood.lean:122, theorem continuous_of_continuousAt_one₂ (revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0, installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+Locators inspected:
+- Mathlib/Topology/Algebra/Group/Neighborhood.lean:100-130: continuous_of_tendsto_nhds_one, continuous_of_continuousAt_one and the source theorem continuous_of_continuousAt_one₂. Its proof rewrites 𝓝 (x, y) as (x * ·, y * ·) pushed from 𝓝 (1, 1); the three factors tend to 1 by hl x, hf and hr y, respectively. The hr y factor is exactly the continuity of g ↦ f g y at 1 for fixed y, so dropping hr removes the only control on the first argument at fixed second argument.
+- Mathlib/Topology/Algebra/Group/Basic.lean: IsTopologicalGroup class (extends ContinuousMul and ContinuousInv; no separation axiom), Group/MonoidHom instances.
+- Mathlib/Topology/Order.lean:151-210: order on TopologicalSpace; TopologicalSpace.isOpen_top_iff (open sets of ⊤ are exactly ∅ and univ), so ⊤ is the indiscrete topology.
+
+Counterexample construction:
+- G = ULift.{u_1} (Multiplicative ℤ) with TopologicalSpace ⊤ (indiscrete); IsTopologicalGroup holds because multiplication and inversion into an indiscrete space are continuous (isOpen_top_iff).
+- H = ULift.{u_2} (Units ℤ), the two-element group, with the discrete topology; IsTopologicalGroup is the ULift instance.
+- M = ULift.{u_3} ℤ with the discrete topology and multiplication.
+- f g y = Units.val ((y.down : ℤˣ) ^ g.down.toAdd) : f is a hom in g (zpow_add) and in y (mul_zpow).
+- hf: in H discrete, y = 1 on a neighborhood of 1, hence f g y = 1 near (1,1).
+- hl: each f g is locally constant because H is discrete.
+- hnot: at (1, -1), g ↦ f g (-1) = (-1)^g is not continuous at 1 in the indiscrete topology (the preimage of the open singleton {1} is the even part of G, which is neither ∅ nor univ).
+- hnotdel: the same y = -1 violates ∀ y, ContinuousAt (f · y) 1.

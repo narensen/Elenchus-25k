@@ -1,0 +1,30 @@
+{
+  "158bba7f9846227f6650cef7": {
+    "path": "FormalConjectures/Wikipedia/LinearizationConjecture.lean",
+    "line": 78,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LinearizationConjecture.lean#L78",
+    "name": "linearization_conjecture.variants.dim_two",
+    "category": "solved",
+    "proof_links": [],
+    "id": "158bba7f9846227f6650cef7",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LinearizationConjecture.lean",
+    "source_sha256": "c84a759dedf008d34be6ad16733221ce1282330d62bbf43f181c6d82539470ed",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1524/158bba7f9846227f6650cef7.json"
+  },
+  "3267df5abd81da22cdd478ba": {
+    "path": "FormalConjectures/Wikipedia/LinearizationConjecture.lean",
+    "line": 83,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/LinearizationConjecture.lean#L83",
+    "name": "linearization_conjecture.variants.dim_three",
+    "category": "solved",
+    "proof_links": [],
+    "id": "3267df5abd81da22cdd478ba",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/LinearizationConjecture.lean",
+    "source_sha256": "c84a759dedf008d34be6ad16733221ce1282330d62bbf43f181c6d82539470ed",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1524/3267df5abd81da22cdd478ba.json"
+  }
+}

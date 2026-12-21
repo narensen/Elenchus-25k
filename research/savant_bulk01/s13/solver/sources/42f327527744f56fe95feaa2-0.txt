@@ -1,0 +1,26 @@
+ID: 42f327527744f56fe95feaa2-0
+Source: Mathlib/Tactic/ComputeAsymptotics/Lemmas.lean:72 (manifest line 69)
+Declaration: Tactic.ComputeAsymptotics.isBigOWith_of_tendsto_top
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem isBigOWith_of_tendsto_top {C : ℝ} {f g : ℝ → ℝ} {l : Filter ℝ}
+    (h : Tendsto (fun x ↦ g x / f x) l atTop) (hC : 0 < C) : IsBigOWith C l f g
+
+Dropped premise: h (the ratio g/f tends to atTop along l)
+
+Locators consulted:
+- Mathlib/Tactic/ComputeAsymptotics/Lemmas.lean:72 (the theorem)
+- Mathlib/Analysis/Asymptotics/Defs.lean: IsBigOWith C l f g := ∀ᶠ x in l, ‖f x‖ ≤ C * ‖g x‖
+- Mathlib/Order/Filter/AtTopBot/... : eventually_ge_atTop
+
+Counterexample:
+C = 1, f = 1 (constant), g = 0 (constant), l = atTop on ℝ.
+- IsBigOWith 1 atTop f g would require eventually ‖1‖ ≤ 1 * ‖0‖, i.e. 1 ≤ 0, false.
+- The dropped premise fails: g/f = 0 does not tend to atTop, since eventually
+  the values would have to be ≥ 1 but they are 0.
+
+Lean checks:
+- joint and claim compile in a fresh process; #print axioms gives
+  [propext, Classical.choice, Quot.sound].

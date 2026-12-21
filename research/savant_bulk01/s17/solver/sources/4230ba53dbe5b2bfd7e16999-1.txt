@@ -1,0 +1,20 @@
+ID: 4230ba53dbe5b2bfd7e16999-1
+Source: Mathlib/RingTheory/UniqueFactorizationDomain/Multiplicity.lean:139
+Local name: emultiplicity_eq_count_normalizedFactors
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hb : b ≠ 0
+Retained hypothesis: ha : Irreducible a
+
+Definitions inspected: emultiplicity a b : ℕ∞; emultiplicity_zero_right : emultiplicity a 0 = ⊤
+(Mathlib/RingTheory/Multiplicity.lean:565); normalizedFactors_zero : normalizedFactors (0 : α) = 0
+(Mathlib/RingTheory/UniqueFactorizationDomain/NormalizedFactors.lean:131).
+
+Verdict: BROKEN
+Witness: R = ℕ, a = 2 (irreducible), b = 0.
+  - emultiplicity 2 0 = ⊤.
+  - normalizedFactors 0 = 0, so the count is 0.
+  - ⊤ ≠ 0, and b = 0 violates b ≠ 0.
+Lean check: /tmp/opencode/s17/r10.lean compiled with core Lean 4.37.1 + Mathlib.
+Note: explicit_target uses Type at universe 0 (as in other savant_bulk01 drafts).

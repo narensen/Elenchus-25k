@@ -1,0 +1,11 @@
+ID: 2653c789f5e1a8b7d3b1e074-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean, line 173 (revision 3b556f8), local name normalizedChainComplex_hom_ext
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (SSet.normalizedChainComplex_hom_ext)
+Scope: premise deletion of h (the jointly epic family condition). Verdict: UNSOLVED.
+Checked: the counterexample at C = ModuleCat Q, X = standard 0-simplex, n = 0, T = normalizedChainComplex Q at 0, f = 0, g = 1.
+  SSet.stdSimplex.nonDegenerate_top_dim shows nonDegenerate 0 = {objEquiv.symm 1}.
+  SSet.isColimitCofanNormalizedChainComplex gives desc with iota x ≫ desc = 1, so iota x is a split mono and h fails, while f ≠ g.
+Universe obstacle: replay check (scripts/replay_mathlib.py, exact meta code) requires a claim at the source binders with universe params u v w.
+  A claim at concrete universes (C : Type 1, Category.{0,1}, HasCoproducts.{0,0,1}) is rejected: "target mismatch" verified locally.
+  At u = 0 ModuleCat Q : Type 1 does not fit; HasCoproducts.{w} requires coproducts for every J : Type w, and a nonzero object with two parallel maps would force an object type of unbounded cardinality.
+  Thus neither the target nor its negation is provable at full universe generality with the available witnesses.

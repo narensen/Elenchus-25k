@@ -1,0 +1,12 @@
+ID: 8d8960aaebc4aabf2d9be4ac-0
+Source: Mathlib/GroupTheory/Perm/Support/Finset/Card.lean:54
+Declaration: Equiv.Perm.one_lt_card_supportFinset_of_ne_one
+Signature: theorem one_lt_card_supportFinset_of_ne_one {f : Perm α} (h : f ≠ 1) : 1 < #f.supportFinset
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (verified in ~/ElenchusPilot/lake-manifest.json)
+Mutation: premise deletion of h : f ≠ 1
+Locators inspected in installed source:
+- Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean:61 supportFinset_eq_empty_iff : σ.supportFinset = ∅ ↔ σ = 1
+- Mathlib/GroupTheory/Perm/Support/Finset/Basic.lean:68 supportFinset_one : (1 : Perm α).supportFinset = ∅
+- Mathlib/GroupTheory/Perm/Support/Finset/Card.lean:52 card_supportFinset_eq_zero : #f.supportFinset = 0 ↔ f = 1
+- Mathlib/GroupTheory/Perm/Support/Finset/Card.lean:69 card_supportFinset_ne_one (f : Perm α) : #f.supportFinset ≠ 1
+Witness check: f = 1 has empty support, so card = 0 and 1 < 0 is false; the deleted premise fails since 1 = 1.

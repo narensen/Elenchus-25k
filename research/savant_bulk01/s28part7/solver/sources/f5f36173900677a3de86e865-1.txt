@@ -1,0 +1,9 @@
+Declaration: Polynomial.signRight_eq_of_eval_eq
+Pinned Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Mathlib/Analysis/Polynomial/SignRight.lean:119 (source declaration)
+- Mathlib/Analysis/Polynomial/SignRight.lean:64 (signRight definition as sign of taylor trailing coefficient)
+- Mathlib/Analysis/Polynomial/SignRight.lean:110 (signRight_of_eval_ne_zero, uses the deleted hypothesis)
+- Mathlib/Algebra/Polynomial/Taylor.lean:48 (taylor_X)
+- Mathlib/Algebra/Polynomial/Degree/TrailingDegree.lean:411 (trailingCoeff_X_pow)
+- Mathlib/Basic/Sign/Defs.lean:275 (sign_apply)
+Counterexample: x = 0, p = X, q = 0 over ULift Q; eval 0 X = eval 0 0 = 0, signRight 0 X = 1, signRight 0 0 = 0.

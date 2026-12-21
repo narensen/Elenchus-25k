@@ -1,0 +1,34 @@
+ID: 56de4d4e5cbee95281520a98-1
+verdict: UNSOLVED (genuine attempt, budget expired)
+source: Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean:1371
+declaration: CategoryTheory.ShortComplex.isIso_opcyclesMap_of_isIso_of_epi'
+signature: lemma isIso_opcyclesMap_of_isIso_of_epi' (φ : S₁ ⟶ S₂) (h₂ : IsIso φ.τ₂) (h₁ : Epi φ.τ₁)
+  [S₁.HasRightHomology] [S₂.HasRightHomology] : IsIso (opcyclesMap φ)
+dropped premise: h₁ : Epi φ.τ₁
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+
+Definitions and lemmas inspected (pinned Mathlib checkout):
+- ShortComplex.opcycles := cokernel S.f, ShortComplex.p := cokernel.π S.f
+- ShortComplex.opcyclesMap, Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean
+- isIso_opcyclesMap'_of_isIso_of_epi, RightHomology.lean:1363 (proof uses h₁ via cancel_epi φ.τ₁)
+- ModuleCat.isZero_iff_subsingleton / subsingleton_of_isZero,
+  Mathlib/Algebra/Category/ModuleCat/Basic.lean:358-369
+- ModuleCat.cokernelIsoRangeQuotient, Mathlib/Algebra/Category/ModuleCat/Kernels.lean:125
+- ConcreteCategory.isIso_iff_bijective, Mathlib/CategoryTheory/ConcreteCategory/EpiMono.lean:185
+
+Mathematical counterexample plan:
+  Let C = ModuleCat Z, S₁ = (0 -> Z --0--> Z) and S₂ = (Z --id--> Z -> 0),
+  and φ = (τ₁, τ₂, τ₃) = (0 : 0 ⟶ Z, id : Z ⟶ Z, 0 : Z ⟶ 0).
+  Then φ.τ₂ is an iso, φ.τ₁ is not epi (0 -> Z is not surjective), and both right
+  homology data exist (abelian C). Now opcycles S₁ = coker(0) = Z and
+  opcycles S₂ = coker(id) = 0, and opcyclesMap φ : Z ⟶ 0 is a map to the zero
+  object. It cannot be an iso: an iso would identify Z with 0, contradicting 1 ≠ 0.
+
+Verified fragment: /tmp/opencode/s26part8/id5p.lean compiles rc 0 with
+  flock /tmp/elen-lean-0 lake env lean (from ~/ElenchusPilot, lock 0 as assigned):
+  S5a := (0 -> Z --0--> Z), S5b := (Z --id--> Z -> 0) as ShortComplex (ModuleCat Z).
+Not completed: the morphism φ5 commutation proofs (S5a/S5b are opaque defs, so the
+goals 0 = S5a.f ≫ 𝟙 S5a.X₂ and 𝟙 S5a.X₂ ≫ S5b.g = 0 need unfolding with simp [S5a, S5b])
+and the final ¬ IsIso (opcyclesMap φ5) proof, which needs the cokernel.π range/quotient
+API to show coker(0 : 0 -> Z) is not a subsingleton.

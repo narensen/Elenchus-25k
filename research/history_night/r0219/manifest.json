@@ -1,0 +1,16 @@
+{
+  "5d6cf6537a069532c32ef7cb": {
+    "path": "FormalConjectures/GreensOpenProblems/65.lean",
+    "line": 84,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/65.lean#L84",
+    "name": "green_65.variants.prime_minus_one",
+    "category": "solved",
+    "proof_links": [],
+    "id": "5d6cf6537a069532c32ef7cb",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/65.lean",
+    "source_sha256": "49a7ac49e805756a61f66f0de89ccd666e29ee53ba5d4f2596d66d7e766560e3",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0219/5d6cf6537a069532c32ef7cb.json"
+  }
+}

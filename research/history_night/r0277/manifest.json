@@ -1,0 +1,34 @@
+{
+  "8df3c0ec726c6636f0fbcd76": {
+    "path": "FormalConjectures/ErdosProblems/72.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/72.lean#L66",
+    "name": "erdos_72",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos72.lean#L184"
+    ],
+    "id": "8df3c0ec726c6636f0fbcd76",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/72.lean",
+    "source_sha256": "e6d3988e21f8578a49d338f3a4ebc47fbea4a1da4e3dfc896d7f64f08b1c73ff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0277/8df3c0ec726c6636f0fbcd76.json"
+  },
+  "de226ae2a8df265d5bc7e099": {
+    "path": "FormalConjectures/ErdosProblems/72.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/72.lean#L80",
+    "name": "erdos_72.variants.powers_of_two",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos72.lean#L157"
+    ],
+    "id": "de226ae2a8df265d5bc7e099",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/72.lean",
+    "source_sha256": "e6d3988e21f8578a49d338f3a4ebc47fbea4a1da4e3dfc896d7f64f08b1c73ff",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0277/de226ae2a8df265d5bc7e099.json"
+  }
+}

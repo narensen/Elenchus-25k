@@ -1,0 +1,21 @@
+ID: 1c55f481d1bc7d674f086ef4-1
+Source: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean:325 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: NonUnitalStarAlgHom.continuous_realContinuousMapZeroOfNNReal
+Signature:
+  lemma continuous_realContinuousMapZeroOfNNReal (φ : C(X, ℝ≥0)₀ →⋆ₙₐ[ℝ≥0] A)
+      (hφ : Continuous φ) : Continuous φ.realContinuousMapZeroOfNNReal
+Mutation: delete premise hφ ("Continuous φ").
+Inspected:
+- Def realContinuousMapZeroOfNNReal (line ~250): toFun f := φ f.toNNReal - φ (-f).toNNReal,
+  a nonunital star ℝ-algebra hom C(X,ℝ)₀ →⋆ₙₐ[ℝ] A.
+- ContinuousMapZero.toNNReal : C(X,ℝ)₀ → C(X,ℝ≥0)₀ is continuous
+  (ContinuousMapZero.continuous_toNNReal).
+- The source proof is `dsimp [realContinuousMapZeroOfNNReal]; fun_prop`, using hφ.
+Reduction: the inclusion i : C(X,ℝ≥0)₀ → C(X,ℝ)₀ (f ↦ f) is continuous and
+  φ = (realContinuousMapZeroOfNNReal φ) ∘ i, because for f ≥ 0, f.toNNReal = f and (-f).toNNReal = 0.
+  Hence continuity of the extension implies continuity of φ, and the deletion asks exactly whether
+  every nonunital NNReal-star-algebra homomorphism C(X,ℝ≥0)₀ → A is automatically continuous.
+Status: neither polarity established within budget. A is only a semitopological ring (no norm
+  bound on φ is available), so I found no automatic-continuity proof; conversely I found no
+  concrete discontinuous φ (a derivation-like construction at a character is forced to vanish on
+  the NNReal cone).

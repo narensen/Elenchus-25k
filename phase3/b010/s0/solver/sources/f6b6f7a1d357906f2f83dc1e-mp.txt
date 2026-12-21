@@ -1,0 +1,7 @@
+Source: Mathlib/Data/List/TFAE.lean:50
+Declaration: List.tfae_congr
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem tfae_congr (h₁₂ : l₁ ⊆ l₂) (h₂₁ : l₂ ⊆ l₁) : TFAE l₁ ↔ TFAE l₂
+Direction: mp (TFAE l₁ → TFAE l₂)
+Independent proof: unfold List.TFAE to its definition ∀ x ∈ l, ∀ y ∈ l, x ↔ y, and apply the hypothesis TFAE l₁ to the two members transported into l₁ by h₂₁.
+Dependency audit: the proof does not reference tfae_congr, TFAE.subset, TFAE.iff, TFAE.mp or any other TFAE direction lemma. It uses only the definition of List.TFAE and function application. #print axioms reports no axioms at all for claim.

@@ -1,0 +1,9 @@
+id: 92ab99bcaa0bcac6ae170452-1
+source: Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean:95
+declaration: map₁
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h', 'MakesOverArrow η s u']
+disposition: UNSOLVED. The deleted hypothesis h : MakesOverArrow η s u is the only link between η.app u and yonedaEquiv s. Given hε : ε ≫ μ = η, the conclusion MakesOverArrow μ s (ε.app u) needs μ.app (ε.app u) = yonedaEquiv s, and the left side only rewrites to η.app u; without h there is no reason for it to equal yonedaEquiv s. A counterexample is constructible (for C = PUnit with constant Bool presheaves, ε = μ = η the identity, u = true and s the map with yonedaEquiv s = false), but a complete Lean counterexample or a standalone proof was not finished within the 5 minute budget, so no verdict is claimed.
+  no deep definitional audit is recorded for this row beyond the source locator above.

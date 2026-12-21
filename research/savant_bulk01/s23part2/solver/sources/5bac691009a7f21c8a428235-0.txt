@@ -1,0 +1,16 @@
+ID 5bac691009a7f21c8a428235-0
+Source parallelPair_initial_mk
+Path Mathlib/CategoryTheory/Limits/Final/ParallelPair.lean line 46 (installed checkout)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₁ : ∀ Z, Nonempty (X ⟶ Z).
+Inspected Functor.Initial at Mathlib/CategoryTheory/Limits/Final.lean:106
+  (Initial.out Z : IsConnected (CostructuredArrow F Z)); IsConnected at
+  Mathlib/CategoryTheory/IsConnected.lean:82 (extends IsPreconnected, has is_nonempty);
+  CostructuredArrow is Comma F (Functor.fromPUnit Z), so objects are morphisms
+  F.obj j ⟶ Z for j in the walking parallel pair.
+Counterexample C = ULift.{u} (Fin 2) with hom types ULift.{v} (PLift (A = B)), X = Y = up 0,
+  f = g = 𝟙 X. h₂ holds because each hom type is a subsingleton (take a := i, j = i).
+  At Z = up 1 there is no morphism X ⟶ Z, the costructured arrow category is empty,
+  so it is not connected; h₁ fails at the same Z.
+Local check /tmp/opencode/s23part2/item1_code.lean compiles under the pinned toolchain;
+  #print axioms claim and joint report [propext, Classical.choice, Quot.sound].

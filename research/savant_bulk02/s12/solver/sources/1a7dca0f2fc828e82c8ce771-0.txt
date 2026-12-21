@@ -1,0 +1,18 @@
+ID: 1a7dca0f2fc828e82c8ce771-0
+mutation: premise deletion
+dropped: h : ∀ v, G.degree v ≤ k
+source: Mathlib/Combinatorics/SimpleGraph/Finite.lean:512-516
+local_name: SimpleGraph.maxDegree_le_of_forall_degree_le
+signature: theorem maxDegree_le_of_forall_degree_le [DecidableRel G.Adj] (k : ℕ) (h : ∀ v, G.degree v ≤ k) :
+    G.maxDegree ≤ k
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Mathlib v4.37.1)
+source_path: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Combinatorics/SimpleGraph/Finite.lean
+definition_locator: SimpleGraph.maxDegree, same file line 493
+  def maxDegree [DecidableRel G.Adj] : ℕ := WithBot.unbotD 0 (univ.image fun v => G.degree v).max
+related_locator: SimpleGraph.maxDegree_top, same file line 541
+  lemma maxDegree_top [DecidableEq V] : (⊤ : SimpleGraph V).maxDegree = Fintype.card V - 1
+related_locator: SimpleGraph.neighborFinset_top, same file line 198
+counterexample: V = ULift.{u_1,0} (Fin 2), G = ⊤, k = 0
+  conclusion: maxDegree = 1, so 1 ≤ 0 is false
+  dropped premise: every vertex has degree 1, so ∀ v, degree v ≤ 0 is false
+  retained assumptions: Fintype V and DecidableRel (⊤ : SimpleGraph V).Adj hold

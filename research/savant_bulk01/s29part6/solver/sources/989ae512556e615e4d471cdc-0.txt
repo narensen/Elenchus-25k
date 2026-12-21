@@ -1,0 +1,7 @@
+pinned Mathlib: /home/naren/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dataset source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+file: Mathlib/Data/Finset/Lattice/Prod.lean:46
+declaration: Finset.sup_prodMap
+inspected: Finset.sup_product_left and sup_product_right (Finset/Lattice/Prod.lean:32-43), sup_prodMap (:46), Finset.sup over empty = bottom
+mutation: dropped hs (s.Nonempty)
+counterexample: s = empty, t = singleton unit, alpha = beta = ULift Nat, f = 0, g = 1; LHS = bottom = 0, RHS = (0, 1)

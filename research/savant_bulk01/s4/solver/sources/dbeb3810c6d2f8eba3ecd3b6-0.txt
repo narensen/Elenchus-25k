@@ -1,0 +1,16 @@
+id: dbeb3810c6d2f8eba3ecd3b6-0
+source_id: dbeb3810c6d2f8eba3ecd3b6
+declaration: discrete_gronwall
+source: Mathlib/Analysis/ODE/DiscreteGronwall.lean:80
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hun₀ : 0 ≤ u n₀
+target: ∀ {u b c : ℕ → ℝ} {n₀ : ℕ},
+  (∀ n ≥ n₀, u (n + 1) ≤ (1 + c n) * u n + b n) →
+    (∀ n ≥ n₀, 0 ≤ c n) →
+      (∀ n ≥ n₀, 0 ≤ b n) →
+        ∀ ⦃n : ℕ⦄, n₀ ≤ n → u n ≤ (u n₀ + ∑ k ∈ Finset.Ico n₀ n, b k) * Real.exp (∑ i ∈ Finset.Ico n₀ n, c i)
+verdict: BROKEN
+witness: u n = -(2^n), b = 0, c = 1, n₀ = 0, n = 1
+checks: recurrence holds with equality; 0 <= b and 0 <= c; u 0 = -1 < 0; conclusion -2 <= -exp 1 fails since exp 1 > 2
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

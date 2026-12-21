@@ -1,0 +1,9 @@
+id: 4ab594994f4bbc9788e7b1ec-1
+source: Mathlib/CategoryTheory/Presentable/Limits.lean:165
+declaration: isCardinalPresentable_of_isColimit'
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['hK', 'HasCardinalLT (Arrow K) κ']
+disposition: UNSOLVED. isCardinalPresentable_of_isColimit' drops hK : HasCardinalLT (Arrow K) κ, the smallness of the indexing category. Cardinal presentability needs the indexing category to be κ-small; without it the colimit can be too large. No proof or witness within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

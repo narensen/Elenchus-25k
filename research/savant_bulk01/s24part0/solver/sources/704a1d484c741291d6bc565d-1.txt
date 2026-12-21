@@ -1,0 +1,7 @@
+source: Mathlib/Combinatorics/Matroid/Rank/ENat.lean:231
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source), installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+declaration: Matroid.eRk_eq_eRk_of_subset_of_le
+signature: lemma eRk_eq_eRk_of_subset_of_le (hXY : X ⊆ Y) (hYX : M.eRk Y ≤ M.eRk X) : M.eRk X = M.eRk Y
+mutation: drop hYX (M.eRk Y ≤ M.eRk X)
+notes: eRk is the N-infinity valued rank; inspected Matroid.eRk_mono (line 224) and Matroid.eRk_empty (line 167).
+witness: alpha = ULift.{u_1,0} (Fin 2), M = free matroid on univ, X = empty, Y = {a}; eRk X = 0, eRk Y = 1, and not (1 <= 0).

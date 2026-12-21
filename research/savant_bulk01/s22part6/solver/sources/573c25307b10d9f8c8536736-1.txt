@@ -1,0 +1,6 @@
+source: Mathlib/Analysis/Polynomial/MahlerMeasure.lean:436 (declaration Polynomial.norm_coeff_le_choose_mul_mahlerMeasure_of_one_le_mahlerMeasure)
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (pinned Mathlib; installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+toolchain: leanprover/lean4:v4.37.1
+signature: theorem norm_coeff_le_choose_mul_mahlerMeasure_of_one_le_mahlerMeasure (n : ℕ) (g h : ℂ[X]) (hh : 1 ≤ h.mahlerMeasure) : ‖g.coeff n‖ ≤ ↑(g.natDegree.choose n) * (g * h).mahlerMeasure
+drop: hh : 1 ≤ h.mahlerMeasure
+witness: n = 0, g = 1, h = 0. Then mahlerMeasure h = 0 (mahlerMeasure_zero, MahlerMeasure.lean:97), so 1 ≤ 0 fails and the right side is 0 while ‖(1).coeff 0‖ = 1.

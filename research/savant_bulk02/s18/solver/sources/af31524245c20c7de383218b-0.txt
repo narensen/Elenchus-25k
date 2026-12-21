@@ -1,0 +1,18 @@
+Source notes for af31524245c20c7de383218b-0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (pinned toolchain leanprover/lean4:v4.37.1)
+Source record revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Source file: Mathlib/Topology/Algebra/Module/Equiv/Basic.lean, line 255
+Source declaration: ContinuousLinearEquiv.ext₁
+Mutation: premise deletion, drop ["h", "f 1 = g 1"]
+Target: ∀ {R₁ : Type u_1} [Semiring R₁] {M₁ : Type u_4} [TopologicalSpace M₁]
+  [AddCommMonoid M₁] [Module R₁ M₁] [TopologicalSpace R₁] {f g : R₁ ≃L[R₁] M₁}, f = g
+Verdict: BROKEN. Witness R₁ = ULift.{u_1} ℤ, M₁ = ULift.{u_4} ℤ,
+  f x = up (down x), g x = up (-(down x)). f 1 = 1, g 1 = -1, 1 ≠ -1.
+Definitions inspected: ContinuousLinearEquiv (structure, toLinearEquiv + continuity fields),
+  ULift.module / ULift.module' / ULift.smul_def (Mathlib/Algebra/Module/ULift.lean),
+  ULift.topologicalSpace (Mathlib/Topology/Constructions.lean:71),
+  continuous_uliftUp / continuous_uliftDown (Mathlib/Topology/Constructions.lean:1402-1406).
+Independent verification: compiled standalone in ~/ElenchusPilot under the pinned toolchain;
+  exact target elaborates as a standalone proposition; #print axioms claim and joint report only
+  propext, Classical.choice, Quot.sound.
+Universe handling: u_1 and u_4 preserved through ULift; no Type u is specialized to Type.

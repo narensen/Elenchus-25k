@@ -1,0 +1,10 @@
+ID 8db459efeb337a5bd953b951-1
+Source norm_lineDeriv_le_of_lipschitzOn
+Path Mathlib/Analysis/Calculus/LineDeriv/Basic.lean:486 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hlip : LipschitzOnWith C f s.
+Inspected lineDeriv, HasLineDerivAt, norm_lineDeriv_le_of_lip', HasLineDerivAt.le_of_lipschitzOn
+and HasDerivAt.smul_const.
+Local counterexample (universe-generic): k = ULift R with the normed field structure induced by
+ULift.ringEquiv, E = F = ULift R, f x = ULift.up x.down, x0 = 0, v = ULift.up 1, s = univ, C = 0.
+The line derivative is ULift.up 1, of norm 1, while 0 * ‖v‖ = 0.

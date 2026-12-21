@@ -1,0 +1,18 @@
+ID: 1c7c59e3ed8f98f585cf287d-mpr
+Mutation: iff_direction, direction mpr
+Source repo: mathlib4
+Source path: Mathlib/RingTheory/Localization/Submodule.lean
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed declaration: IsLocalization.coeSubmodule_fg
+Line: 65
+Local name: coeSubmodule_fg
+Signature: theorem coeSubmodule_fg (hS : Function.Injective (algebraMap R S)) (I : Ideal R) :
+    Submodule.FG (coeSubmodule S I) ↔ Submodule.FG I
+Relevant definitions: IsLocalization.coeSubmodule I = Submodule.map (Algebra.linearMap R S) I
+  (Mathlib/RingTheory/Localization/Submodule.lean, def at line 40).
+Supporting declaration used: Submodule.FG.map (image of a finitely generated submodule
+  under a linear map is finitely generated), Mathlib/LinearAlgebra/... (core module API).
+Audit note: the mpr direction does not use hS; injectivity is only needed for the converse
+  (Submodule.fg_of_fg_map_injective). No alias of the source iff is invoked.
+Toolchain: leanprover/lean4:v4.37.1

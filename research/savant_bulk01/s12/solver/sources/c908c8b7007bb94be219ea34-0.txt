@@ -1,0 +1,11 @@
+ID: c908c8b7007bb94be219ea34-0
+Declaration: PadicInt.zmodRepr_unique
+Source: Mathlib/NumberTheory/Padics/RingHoms.lean:185 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hy₁ : y < p
+Verdict: BROKEN
+Witness: p=2, x=3 (as ℤ_[2]), y=3.
+  - x - y = 0 ∈ maximalIdeal.
+  - zmodRepr 3 = 1 (by the original theorem with y=1 < 2), so 1 ≠ 3.
+  - Deleted premise false: 3 < 2 fails.
+No universe binders.
+Local check: compiled under flock /tmp/elen-lean-0.

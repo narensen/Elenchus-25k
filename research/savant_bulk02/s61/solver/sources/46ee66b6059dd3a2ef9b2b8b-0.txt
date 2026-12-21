@@ -1,0 +1,5 @@
+ID: 46ee66b6059dd3a2ef9b2b8b-0
+Source: Mathlib/Tactic/CategoryTheory/CancelIso.lean, line 49, Mathlib.Tactic.CategoryTheory.CancelIso.hom_inv_id_of_eq_assoc (installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1).
+Pinned definitions inspected: CategoryTheory.IsIso and IsIso.inv_eq_of_hom_inv_id (Mathlib/CategoryTheory/Iso.lean line 301).
+Verdict: BROKEN. Counterexample on the one-object category with endomorphism monoid ULift.{v_1} N: f = identity, g = ULift.up 1, k = identity. Then f >> g >> k = g != k and inv f = identity != g. The dropped hypothesis h : inv f = g is exactly the cancellation certificate.
+Local check: compiled with flock /tmp/elen-lean-1 lake env lean (exit 0).

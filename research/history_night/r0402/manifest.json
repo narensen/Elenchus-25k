@@ -1,0 +1,16 @@
+{
+  "c458091890c978683f6679ca": {
+    "path": "FormalConjectures/Wikipedia/HasseWeil.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/HasseWeil.lean#L112",
+    "name": "exists_hasAnalyticContinuation_rat",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c458091890c978683f6679ca",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/HasseWeil.lean",
+    "source_sha256": "90d8e027e145ec94fbc48ef29683d077ced22564d838591201344bb69df46f02",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0402/c458091890c978683f6679ca.json"
+  }
+}

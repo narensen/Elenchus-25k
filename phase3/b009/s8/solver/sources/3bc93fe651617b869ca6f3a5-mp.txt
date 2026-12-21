@@ -1,0 +1,11 @@
+id: 3bc93fe651617b869ca6f3a5-mp
+source_id: 3bc93fe651617b869ca6f3a5
+declaration: ArithmeticFunction.prod_eq_iff_prod_pow_moebius_eq_on_of_ne_zero
+path: Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean
+line: 362
+local_name: prod_eq_iff_prod_pow_moebius_eq_on_of_ne_zero
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+checked_location: Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean:362 (prod_eq_iff_prod_pow_moebius_eq_on_of_ne_zero)
+notes: Pinned Moebius source checked: main theorem is lifted from prod_eq_iff_prod_pow_moebius_eq_on via units; direction mp follows merely from mu*zeta=1 in arithmetic functions. No use of original equivalence or aliases; direct unit/arithmetic-function proof.

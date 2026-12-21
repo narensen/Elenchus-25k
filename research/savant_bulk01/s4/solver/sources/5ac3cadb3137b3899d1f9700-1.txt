@@ -1,0 +1,13 @@
+id: 5ac3cadb3137b3899d1f9700-1
+source_id: 5ac3cadb3137b3899d1f9700
+declaration: Mathlib.Order.Bounds.Image.mem_upperBounds_image2
+source: Mathlib/Order/Bounds/Image.lean:197
+source_revision: (from manifest source.revision)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hb : b ∈ upperBounds t
+target: ∀ {α : Type u} {β : Type v} {γ : Type w} [Preorder α] [Preorder β] [Preorder γ] {f : α → β → γ} {s : Set α} {t : Set β} {a : α} {b : β}, (∀ (b : β), Monotone (Function.swap f b)) → (∀ (a : α), Monotone (f a)) → a ∈ upperBounds s → f a b ∈ upperBounds (Set.image2 f s t)
+verdict: BROKEN
+witness: alpha,beta,gamma = ULift Z at universes u,v,w (claim); Z (joint); f = addition; s = {0}; t = {100}; a = 0; b = 0
+checks: retained premise holds; conclusion fails since 100 is in the image and not <= 0; deleted premise fails since 0 is not an upper bound of {100}
+local_lean: claim and joint compile; #print axioms only propext, Classical.choice, Quot.sound

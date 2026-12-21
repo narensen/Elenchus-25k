@@ -1,0 +1,3 @@
+source: Mathlib/Tactic/NormNum/GCD.lean:27 Mathlib.Meta.NormNum.int_gcd_helper'
+dropped: h₁; (d : ℤ) ∣ x
+disposition: BROKEN. d=2,x=1,y=2,a=0,b=1: 2|y, xa+yb=2, gcd(1,2)=1 != 2; 2 not| 1.

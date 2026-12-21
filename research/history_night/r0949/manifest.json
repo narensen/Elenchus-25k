@@ -1,0 +1,16 @@
+{
+  "43e7458d2a46008d14972671": {
+    "path": "FormalConjectures/GreensOpenProblems/66.lean",
+    "line": 50,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/66.lean#L50",
+    "name": "green_66.variants.trivial_bound",
+    "category": "solved",
+    "proof_links": [],
+    "id": "43e7458d2a46008d14972671",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/66.lean",
+    "source_sha256": "3314d9ff72c489b57434ec24979ac9a87795b20bd7a7ecc8ec7bb135b59cebf6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0949/43e7458d2a46008d14972671.json"
+  }
+}

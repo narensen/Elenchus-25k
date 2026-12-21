@@ -1,0 +1,20 @@
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source path: Mathlib/CategoryTheory/Localization/Triangulated.lean
+Source line: 86, declaration CategoryTheory.Functor.complete_distinguished_essImageDistTriang_morphism
+Signature:
+lemma complete_distinguished_essImageDistTriang_morphism
+    (H : ∀ (T₁' T₂' : Triangle C) (_ : T₁' ∈ distTriang C) (_ : T₂' ∈ distTriang C)
+      (a : L.obj (T₁'.obj₁) ⟶ L.obj (T₂'.obj₁)) (b : L.obj (T₁'.obj₂) ⟶ L.obj (T₂'.obj₂))
+      (_ : L.map T₁'.mor₁ ≫ b = a ≫ L.map T₂'.mor₁),
+      ∃ (φ : L.mapTriangle.obj T₁' ⟶ L.mapTriangle.obj T₂'), φ.hom₁ = a ∧ φ.hom₂ = b)
+    (T₁ T₂ : Triangle D)
+    (hT₁ : T₁ ∈ Functor.essImageDistTriang L) (hT₂ : T₂ ∈ L.essImageDistTriang)
+    (a : T₁.obj₁ ⟶ T₂.obj₁) (b : T₁.obj₂ ⟶ T₂.obj₂) (fac : T₁.mor₁ ≫ b = a ≫ T₂.mor₁) :
+    ∃ c, T₁.mor₂ ≫ c = b ≫ T₂.mor₂ ∧ T₁.mor₃ ≫ a⟦1⟧' = c ≫ T₂.mor₃
+Manifest drop: H (the lifting property for compatible pairs of morphisms between
+distinguished triangles of C). Retained hypotheses: triangle structures, L, shifts,
+pretriangulated structures on C, hT₁, hT₂, a, b, fac.
+Status: UNSOLVED at 5 min/item budget; no certificate. Next recovery: search for a small
+explicit pretriangulated model (e.g. zero Hom completion / derived category) and a functor L
+whose image triangle has a compatible morphism pair not liftable in the third component.

@@ -1,0 +1,16 @@
+ID: e61082349b70bcee31279a13-1
+Source declaration: CategoryTheory.PreOneHypercover.congrIndexOneOfEq_congrFun
+Source path: Mathlib/CategoryTheory/Sites/Hypercover/One.lean:487
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: h₁ : ∀ (i j : E.I₀) (k : E.I₁ i j), u₁ k = F.congrIndexOneOfEq (by simp [h₀]) (by simp [h₀]) (v₁ k)
+Target (manifest lean.target, byte-identical in record): see manifest.jsonl
+Note: the raw target contains ⋯ placeholders for the proof arguments of congrIndexOneOfEq and does not elaborate standalone; the record carries an explicit_target with (by rw [h₀]) proofs and PreOneHypercover.{w} pinned.
+Related declarations inspected in the pinned Mathlib checkout:
+- CategoryTheory.PreOneHypercover.congrIndexOneOfEq, Mathlib/CategoryTheory/Sites/Hypercover/One.lean:465
+- CategoryTheory.PreOneHypercover.congrIndexOneOfEq_refl, same file:471
+- CategoryTheory.PreOneHypercover.congrIndexOneOfEq_naturality, same file:483
+- CategoryTheory.PreOneHypercover structure and PreZeroHypercover, Mathlib/CategoryTheory/Sites/Hypercover/Zero.lean:37
+Counterexample used: C = the one-object category from PUnit, S its unique object, E = F the hypercover with I₀ = PUnit and I₁ i j = ULift Bool, u₀ = v₀ = id, u₁ = const (ULift.up true), v₁ = const (ULift.up false), h₀ = rfl, k = ULift.up true.
+Verdict: BROKEN. With h₀ = rfl the transport is the identity equivalence, so the conclusion asserts ULift.up false = ULift.up true; the dropped h₁ fails as well.
+Axes checked: #print axioms claim / joint report only propext, Quot.sound.

@@ -1,0 +1,33 @@
+ae9b888173ba54b1fcb80f5b-0  (shard s46, solver, draft only)
+
+SOURCE
+- Declaration: SSet.stdSimplex.hasDimensionLT_face
+- File: Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean:742
+- Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Toolchain: leanprover/lean4:v4.37.1
+- Signature: lemma hasDimensionLT_face {n : ℕ} (S : Finset (Fin (n + 1)))
+    (d : ℕ) (hd : S.card ≤ d) : HasDimensionLT (face.{u} S) d
+- Dropped premise: hd : S.card ≤ d
+
+DEFINITIONS INSPECTED
+- HasDimensionLT X d (Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean:34):
+  every nondegenerate simplex has dimension < d; class field
+  degenerate_eq_top (n) (hn : d ≤ n) : X.degenerate n = ⊤.
+- face S : (Δ[n]).Subcomplex (StdSimplex.lean:294): the subcomplex of simplices
+  supported on S; face_univ : face univ = ⊤; face_empty : face ∅ = ⊥.
+- Subcomplex.topIso X : X ⊤ ≅ X; hasDimensionLT_iff_of_iso e d.
+- SSet.stdSimplex.not_hasDimensionLT n : HasDimensionLT Δ[n] n -> False
+  (StdSimplex.lean:780).
+
+WHY THE MUTATION IS FALSE
+- face univ : Finset (Fin (0+1)) is ⊤, i.e. Δ[0] itself, which has a nondegenerate
+  0-simplex (objEquiv.symm 𝟙), so HasDimensionLT Δ[0] 0 is false.
+- 1 = (univ : Finset (Fin 1)).card ≰ 0, so the dropped hypothesis fails in the
+  same witness.
+
+LOCAL CHECKS
+- Compiled in ~/ElenchusPilot under Lean 4.37.1 + pinned Mathlib, lean lock 2.
+- Replay-style meta check against the installed declaration (drop binder hd,
+  isDefEq with mkNot expected): passed.
+- #print axioms claim / joint: [propext, Classical.choice, Quot.sound].
+- Verdict: BROKEN.

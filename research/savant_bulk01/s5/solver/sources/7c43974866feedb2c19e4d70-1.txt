@@ -1,0 +1,8 @@
+ID: 7c43974866feedb2c19e4d70-1
+Source: Mathlib/MeasureTheory/Integral/Lebesgue/Countable.lean:76 (MeasureTheory.setLIntegral_dirac')
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (~/ElenchusPilot/.lake/packages/mathlib)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop hs : MeasurableSet s
+Verdict: UNSOLVED
+Reason: The verdict hinges on pathological measurable spaces. Without hs the identity becomes ∫⁻ x in s, f x ∂dirac a = if a ∈ s then f a else 0 for arbitrary s. Using restrict_dirac_eq_smul it reduces to deciding whether dirac a s equals the indicator of s at a. That is not available without MeasurableSingletonClass: in the indiscrete measurable space every nonempty s has measurable hull univ, so dirac a s = 1 even when a ∉ s, which would make the mutation false, while for well-behaved spaces it is true. Completing the formal computation of the trimmed measure was not possible within the item budget.

@@ -1,0 +1,16 @@
+{
+  "9f906d8c98a947c1bbf97f81": {
+    "path": "FormalConjectures/GreensOpenProblems/68.lean",
+    "line": 105,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/68.lean#L105",
+    "name": "green_68.variants.voloch",
+    "category": "solved",
+    "proof_links": [],
+    "id": "9f906d8c98a947c1bbf97f81",
+    "split": "research_only",
+    "family": "FormalConjectures/GreensOpenProblems/68.lean",
+    "source_sha256": "3d5d964d9971f2e065ca65c722dda568a1358ff890081fe1f2bf4d07137c4afc",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0501/9f906d8c98a947c1bbf97f81.json"
+  }
+}

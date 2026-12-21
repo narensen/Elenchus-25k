@@ -1,0 +1,10 @@
+ID: 632d5b4eed36521ef9e77a9e-1
+Source: Mathlib/Tactic/Module.lean:169 (Mathlib.Tactic.Module.NF.neg_eq_eval)
+Manifest source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: drop h : x = l₀.eval.
+Verdict: BROKEN.
+Witness: S = R = M = ULift.{u_i} ℚ, l = l₀ = [], x = 1.
+l.eval = l₀.eval = 0; (-l).eval = 0 ≠ -1 = -x; x ≠ l₀.eval.
+Local check: flock /tmp/elen-lean-1 lake env lean, axioms [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,8 @@
+Source: Mathlib/Combinatorics/Enumerative/Bell.lean:183 (uniformBell_eq_div), actually line 186 in installed file
+Declaration: Nat.uniformBell_eq_div
+Pinned revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Original signature: theorem uniformBell_eq_div (m : ℕ) {n : ℕ} (hn : n ≠ 0) : uniformBell m n = (m * n)! / (n ! ^ m * m !)
+Mutation: delete hypothesis hn : n ≠ 0
+Independent facts used: Nat.uniformBell_zero_right (uniformBell m 0 = 1)
+Dependency audit: uniformBell_zero_right is proved from uniformBell_eq (Finset product form) in the same file and does not mention uniformBell_eq_div. The counterexample m = 2, n = 0 satisfies the retained assumptions (none), falsifies the conclusion (1 ≠ 0) and violates the deleted premise (0 = 0 is false as n ≠ 0).

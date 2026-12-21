@@ -1,0 +1,18 @@
+{
+  "71ec0d4a7c5c05bde36b467c": {
+    "path": "FormalConjectures/ErdosProblems/345.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/345.lean#L61",
+    "name": "kthPowers_isAddComplete",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    ],
+    "id": "71ec0d4a7c5c05bde36b467c",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/345.lean",
+    "source_sha256": "5a3111565f1a6f7ddf083b8e72fe262b326428d059bdb42fe3942b27fc4d9cef",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0408/71ec0d4a7c5c05bde36b467c.json"
+  }
+}

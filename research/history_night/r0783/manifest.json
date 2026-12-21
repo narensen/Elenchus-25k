@@ -1,0 +1,18 @@
+{
+  "a96ec2198fc0d20799884a46": {
+    "path": "FormalConjectures/WrittenOnTheWallII/160.lean",
+    "line": 82,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/160.lean#L82",
+    "name": "conjecture160",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/anagnorisis2peripeteia/formal-conjectures/blob/f0d70dfa13f92a4b631289e44487690833be8798/WOWII160AltProof.lean#L714"
+    ],
+    "id": "a96ec2198fc0d20799884a46",
+    "split": "research_only",
+    "family": "FormalConjectures/WrittenOnTheWallII/160.lean",
+    "source_sha256": "420baf500d47e43088fb6d3506ddb6fffa93e8a4a421f0e6313fca4ab47bdcd8",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0783/a96ec2198fc0d20799884a46.json"
+  }
+}

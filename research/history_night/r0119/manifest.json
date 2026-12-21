@@ -1,0 +1,50 @@
+{
+  "e8327347b1f3776203515991": {
+    "path": "FormalConjectures/ErdosProblems/873.lean",
+    "line": 55,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/873.lean#L55",
+    "name": "erdos_873.variants.triple_upper_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000008"
+    ],
+    "id": "e8327347b1f3776203515991",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/873.lean",
+    "source_sha256": "37be48138101308e605ac37e328d38db3d8b06a91d4275b22ca7e0e0b0fced01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0119/e8327347b1f3776203515991.json"
+  },
+  "e52658f57d103f9212e90820": {
+    "path": "FormalConjectures/ErdosProblems/873.lean",
+    "line": 66,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/873.lean#L66",
+    "name": "erdos_873.variants.triple_lower_bound_infinitely_often",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000008"
+    ],
+    "id": "e52658f57d103f9212e90820",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/873.lean",
+    "source_sha256": "37be48138101308e605ac37e328d38db3d8b06a91d4275b22ca7e0e0b0fced01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0119/e52658f57d103f9212e90820.json"
+  },
+  "9f9df4b0d73a4a96d79e698e": {
+    "path": "FormalConjectures/ErdosProblems/873.lean",
+    "line": 80,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/873.lean#L80",
+    "name": "erdos_873.variants.supplement_all_scale",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/erdos-873-lean/blob/44cbf183239517795522bd3f18124b08c095cc6d/lean/RealBridge.lean#L138-L146"
+    ],
+    "id": "9f9df4b0d73a4a96d79e698e",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/873.lean",
+    "source_sha256": "37be48138101308e605ac37e328d38db3d8b06a91d4275b22ca7e0e0b0fced01",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0119/9f9df4b0d73a4a96d79e698e.json"
+  }
+}

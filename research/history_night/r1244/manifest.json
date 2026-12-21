@@ -1,0 +1,30 @@
+{
+  "08903b4907bf4f9ce5aa967d": {
+    "path": "FormalConjectures/ErdosProblems/668.lean",
+    "line": 71,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/668.lean#L71",
+    "name": "erdos_668.parts.ii",
+    "category": "solved",
+    "proof_links": [],
+    "id": "08903b4907bf4f9ce5aa967d",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/668.lean",
+    "source_sha256": "7aeebb35a05cdf882e62f42228608dfc33c7ad439fd533c61d34e705057e905a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1244/08903b4907bf4f9ce5aa967d.json"
+  },
+  "68725e8d16e64fa222ec7cc5": {
+    "path": "FormalConjectures/ErdosProblems/668.lean",
+    "line": 83,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/668.lean#L83",
+    "name": "erdos_668.variants.four_points",
+    "category": "solved",
+    "proof_links": [],
+    "id": "68725e8d16e64fa222ec7cc5",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/668.lean",
+    "source_sha256": "7aeebb35a05cdf882e62f42228608dfc33c7ad439fd533c61d34e705057e905a",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1244/68725e8d16e64fa222ec7cc5.json"
+  }
+}

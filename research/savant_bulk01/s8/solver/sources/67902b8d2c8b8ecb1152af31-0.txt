@@ -1,0 +1,9 @@
+id: 67902b8d2c8b8ecb1152af31-0
+source: Mathlib/Algebra/MvPolynomial/NoZeroDivisors.lean:84
+declaration: totalDegree_le_of_dvd_of_isDomain
+upstream revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest source revision)
+installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+mutation: multiple (premise deletion), dropped ['h', 'f ∣ g']
+disposition: UNSOLVED. totalDegree_le_of_dvd_of_isDomain drops h : f ∣ g. Divisibility is exactly the relation that bounds the degree of g by that of f; without it g is arbitrary. A one-line counterexample needs a formalization over a lifted domain, which was not completed within budget.
+  no deep definitional audit is recorded for this row beyond the source locator above.

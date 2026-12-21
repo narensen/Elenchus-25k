@@ -1,0 +1,12 @@
+id: 7e8de82184b44ef634a32c85-0
+source_id: 7e8de82184b44ef634a32c85
+declaration: List.concat_get_prefix
+source: Mathlib/Data/List/Infix.lean:117
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: h : x <+: y
+target: ∀ {α : Type u_1} {x y : List α} (hl : x.length < y.length), x ++ [y.get ⟨x.length, hl⟩] <+: y
+verdict: BROKEN
+witness: alpha = ULift Bool at universe u_1 (claim), Bool (joint), x = [true], y = [false, false]
+checks: length 1 < 2; [true,false] is not a prefix of [false,false]; deleted [true] <+: [false,false] fails
+local_lean: claim and joint compile; axioms only propext, Classical.choice, Quot.sound

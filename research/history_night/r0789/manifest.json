@@ -1,0 +1,44 @@
+{
+  "46fa8b53cb762de9fecdaf3f": {
+    "path": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "line": 142,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L142",
+    "name": "pcp_undecidable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "46fa8b53cb762de9fecdaf3f",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "source_sha256": "3faea5a56525c89896f665bf5d1b22fe906e8eecc32b9bfdcd49395b43f6cf2e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0789/46fa8b53cb762de9fecdaf3f.json"
+  },
+  "c06da1cb5f618710901e2ccf": {
+    "path": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "line": 148,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L148",
+    "name": "pcp_two_decidable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "c06da1cb5f618710901e2ccf",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "source_sha256": "3faea5a56525c89896f665bf5d1b22fe906e8eecc32b9bfdcd49395b43f6cf2e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0789/c06da1cb5f618710901e2ccf.json"
+  },
+  "858b0158ff61d6f650c48003": {
+    "path": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "line": 154,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean#L154",
+    "name": "pcp_ge_five_undecidable",
+    "category": "solved",
+    "proof_links": [],
+    "id": "858b0158ff61d6f650c48003",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean",
+    "source_sha256": "3faea5a56525c89896f665bf5d1b22fe906e8eecc32b9bfdcd49395b43f6cf2e",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0789/858b0158ff61d6f650c48003.json"
+  }
+}

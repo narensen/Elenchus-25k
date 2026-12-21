@@ -1,0 +1,15 @@
+ID: 339a37ae5d916b8a16e0d416-0
+Source declaration: isCompact_sInter_of_subset_constructibleTopologySubbasis
+Source path: Mathlib/Topology/Spectral/ConstructibleTopology.lean:150
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Deleted hypothesis: hs : s ⊆ constructibleTopologySubbasis X
+Target (manifest lean.target, byte-identical in record): see manifest.jsonl
+Related declarations inspected in the pinned Mathlib checkout:
+- constructibleTopologySubbasis definition, Mathlib/Topology/Spectral/ConstructibleTopology.lean:40
+- isCompact_of_mem_constructibleTopologySubbasis, same file:154
+- QuasiSeparatedSpace definition, Mathlib/Topology/QuasiSeparated.lean:51
+- IsCompact.isClosed (T2), IsClosed.isCompact (compact space), Set.sInter_singleton
+Counterexample used: X = ULift (Set.Icc 0 1), s = {(0,1)} (as a subset of X), a finite family whose intersection is the open interval.
+Verdict: BROKEN. The open interval is not closed (1 is in its closure but not in it), hence not compact in the compact Hausdorff space X; and it is not in the constructible subbasis (neither compact nor closed).
+Axes checked: #print axioms claim / joint report only propext, Classical.choice, Quot.sound.

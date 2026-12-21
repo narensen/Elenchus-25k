@@ -1,0 +1,9 @@
+ID 7eaf8367f1afcbc7451fbb1d-1
+Source DirectedOn.prod
+Path Mathlib/Order/Directed.lean? (declaration in pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h₂ : DirectedOn (· ≼₂ ·) d₂.
+Inspected DirectedOn and the product Set/prod relation.
+Local counterexample (universe-generic): α = ULift Unit, r = True on univ;
+β = ULift Bool, r₂ = Eq on univ. h₁ holds; the product is not directed for true/false;
+h₂ fails for equality.

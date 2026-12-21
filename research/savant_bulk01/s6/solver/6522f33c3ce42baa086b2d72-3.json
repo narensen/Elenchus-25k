@@ -1,0 +1,1 @@
+{"id": "6522f33c3ce42baa086b2d72-3", "verdict": "UNSOLVED", "reason": "Budget expired without a verified counterexample or proof for of_eq (dropped: h; f' = eqToHom hX.symm ≫ f ≫ eqToHom hY)."}

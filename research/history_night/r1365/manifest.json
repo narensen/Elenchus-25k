@@ -1,0 +1,80 @@
+{
+  "43718ee4b7c5c1465f0ff167": {
+    "path": "FormalConjectures/ErdosProblems/841.lean",
+    "line": 61,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/841.lean#L61",
+    "name": "erdos_841",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos841/Core.lean#L16920"
+    ],
+    "id": "43718ee4b7c5c1465f0ff167",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/841.lean",
+    "source_sha256": "18a2657e9561d1e120f8c9566fdd9851df87db32d915a7327b41861f0821a1de",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1365/43718ee4b7c5c1465f0ff167.json"
+  },
+  "07df4dbf1faf835e776a5c86": {
+    "path": "FormalConjectures/ErdosProblems/841.lean",
+    "line": 74,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/841.lean#L74",
+    "name": "erdos_841.variants.selfridge_large_prime",
+    "category": "solved",
+    "proof_links": [],
+    "id": "07df4dbf1faf835e776a5c86",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/841.lean",
+    "source_sha256": "18a2657e9561d1e120f8c9566fdd9851df87db32d915a7327b41861f0821a1de",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1365/07df4dbf1faf835e776a5c86.json"
+  },
+  "9cd2af9105c147f307891373": {
+    "path": "FormalConjectures/ErdosProblems/841.lean",
+    "line": 112,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/841.lean#L112",
+    "name": "erdos_841.variants.selfridge_sqrt",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos841/Core.lean#L1373"
+    ],
+    "id": "9cd2af9105c147f307891373",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/841.lean",
+    "source_sha256": "18a2657e9561d1e120f8c9566fdd9851df87db32d915a7327b41861f0821a1de",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1365/9cd2af9105c147f307891373.json"
+  },
+  "5a31d006a5359acd2516458f": {
+    "path": "FormalConjectures/ErdosProblems/841.lean",
+    "line": 125,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/841.lean#L125",
+    "name": "erdos_841.variants.many_small_values",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos841/Core.lean#L16105"
+    ],
+    "id": "5a31d006a5359acd2516458f",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/841.lean",
+    "source_sha256": "18a2657e9561d1e120f8c9566fdd9851df87db32d915a7327b41861f0821a1de",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1365/5a31d006a5359acd2516458f.json"
+  },
+  "6f52af353a151157c3847d56": {
+    "path": "FormalConjectures/ErdosProblems/841.lean",
+    "line": 139,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/841.lean#L139",
+    "name": "erdos_841.variants.lower_bound",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos841/LowerBound.lean#L3166"
+    ],
+    "id": "6f52af353a151157c3847d56",
+    "split": "research_only",
+    "family": "FormalConjectures/ErdosProblems/841.lean",
+    "source_sha256": "18a2657e9561d1e120f8c9566fdd9851df87db32d915a7327b41861f0821a1de",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1365/6f52af353a151157c3847d56.json"
+  }
+}

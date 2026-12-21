@@ -1,0 +1,8 @@
+ID: 055a887364534891d37e65b4-0
+Source: Mathlib/MeasureTheory/Measure/EverywherePos.lean:105
+Decl: MeasureTheory.Measure.measure_eq_zero_of_subset_sdiff_everywherePosSubset
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mutation: drop hk : IsCompact k (premise deletion)
+Target fragment: (h'k : k ⊆ s \ μ.everywherePosSubset s) : μ k = 0
+Verdict: UNSOLVED
+Reason: Without compactness of k a nonregular measure can give k positive measure inside s minus the everywhere-positive subset; no such measure is constructible in budget.

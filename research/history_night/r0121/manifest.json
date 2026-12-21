@@ -1,0 +1,16 @@
+{
+  "bf00d13de475531006a80b3e": {
+    "path": "FormalConjectures/Wikipedia/IdonealCompleteness.lean",
+    "line": 116,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/IdonealCompleteness.lean#L116",
+    "name": "idoneal_numbers_completeness",
+    "category": "solved",
+    "proof_links": [],
+    "id": "bf00d13de475531006a80b3e",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/IdonealCompleteness.lean",
+    "source_sha256": "8158288684cdd03d43b694b15ee54e68932f05833b6d07d5fb5d1c30ad793bc6",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0121/bf00d13de475531006a80b3e.json"
+  }
+}

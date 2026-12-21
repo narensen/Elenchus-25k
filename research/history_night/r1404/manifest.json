@@ -1,0 +1,18 @@
+{
+  "09fe29cd0cd487af40fae624": {
+    "path": "FormalConjectures/OEIS/323557.lean",
+    "line": 91,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/323557.lean#L91",
+    "name": "odd_a_implies_pronic",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/323557.wip.lean#L193"
+    ],
+    "id": "09fe29cd0cd487af40fae624",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/323557.lean",
+    "source_sha256": "4f13512861ccf22e200970f7710e9cb25361c35453cd5c0e4f09d449e836c8a1",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1404/09fe29cd0cd487af40fae624.json"
+  }
+}

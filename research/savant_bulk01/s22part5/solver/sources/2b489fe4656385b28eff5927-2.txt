@@ -1,0 +1,9 @@
+id: 2b489fe4656385b28eff5927-2
+source_id: 2b489fe4656385b28eff5927
+manifest source: Mathlib/NumberTheory/NumberField/Cyclotomic/PID.lean:108 (lt_pow_orderOf_eleven)
+declaration: _private.Mathlib.NumberTheory.NumberField.Cyclotomic.PID.0.IsCyclotomicExtension.Rat.lt_pow_orderOf_eleven
+manifest revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+https://github.com/leanprover-community/mathlib4/blob/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf/Mathlib/NumberTheory/NumberField/Cyclotomic/PID.lean
+checked locally in ~/ElenchusPilot against the installed Mathlib: declaration type, implicit binders, and the lemmas used by the certificate; certificate compiled under flock /tmp/elen-lean-1 and axioms inspected.

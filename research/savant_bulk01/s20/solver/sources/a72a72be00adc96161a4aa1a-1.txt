@@ -1,0 +1,3 @@
+source: Mathlib/Algebra/Group/Graph.lean:195 MonoidHom.exists_mulEquiv_range_eq_graph
+dropped: hf₂; Surjective (Prod.snd ∘ f)
+disposition: UNSOLVED. Monoid-hom graph counterexample across three rigid universes; the ULift ℤ hom construction was not completed within budget.

@@ -1,0 +1,18 @@
+ID e3dac1916e103786f3925653-1
+Source relative_of_snd
+Path Mathlib/CategoryTheory/MorphismProperty/Representable.lean line 363 (installed checkout)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise h : ∀ ⦃a : C⦄ (g : F.obj a ⟶ Y), P (hf.snd g).
+Inspected MorphismProperty.relative (same file, definition above line 363): it is
+  F.relativelyRepresentable f ∧ ∀ a b (g : F.obj a ⟶ Y) (fst : F.obj b ⟶ X) (snd : b ⟶ a),
+    IsPullback fst (F.map snd) f g → P snd.
+  Also inspected Functor.relativelyRepresentable and of_isIso, and IsPullback.of_id_fst
+  (Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean:301).
+Counterexample: C and D are one-object categories at the assigned universes, with hom types
+  ULift.{v} (PLift (A = B)) (all hom types subsingleton). F is the constant functor between
+  them, P is the empty morphism property (it respects isomorphisms vacuously), X = Y is the
+  unique object of D and f = 𝟙 X. Then f is representable (it is an isomorphism), but
+  P.relative F f fails: over g = 𝟙 X the identity square is a pullback (IsPullback.of_id_fst)
+  whose projection is 𝟙, and P (𝟙) is false. The dropped premise also fails at that g.
+Local check /tmp/opencode/s23part2/item2_code.lean compiles under the pinned toolchain;
+  #print axioms claim and joint report [propext, Classical.choice, Quot.sound].

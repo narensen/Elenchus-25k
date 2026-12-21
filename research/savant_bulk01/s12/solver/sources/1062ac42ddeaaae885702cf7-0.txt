@@ -1,0 +1,13 @@
+ID: 1062ac42ddeaaae885702cf7-0
+Declaration: ODE_solution_unique_of_mem_Ioo
+Source: Mathlib/Analysis/ODE/ExistUnique.lean:279 (pinned revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hv : ∀ t ∈ Ioo a b, LipschitzOnWith K (v t) (s t)
+Verdict: BROKEN
+Witness on (0,1), t₀=1/2: v(t,x) = if t<1/2 then -sqrt x else sqrt x, s=univ, K=0,
+  f(t)=(t-1/2)^2/4 and g(t)=0.
+  - f'(t)=(t-1/2)/2 = v(t,f(t)) because sqrt(f(t))=|t-1/2|/2.
+  - g'=0=v(t,0).
+  - f(t₀)=g(t₀)=0 but f(3/4)=1/64 ≠ 0.
+  - Deleted premise fails at t₀: sqrt is not Lipschitz (scaling argument at x=(K+1)^(-2)).
+Universe note: E=ULift ℝ refutes the claim at arbitrary rigid u_1; the joint witness uses E=ℝ.
+Local check: compiled under flock /tmp/elen-lean-0; axioms propext, Classical.choice, Quot.sound only.

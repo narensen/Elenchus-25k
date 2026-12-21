@@ -1,0 +1,14 @@
+id: f5ace675f30f716217e103ed-1
+source: Mathlib/Algebra/Group/Submonoid/Finite.lean:28 (Submonoid.pi_mem_of_mulSingle_mem_aux)
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: h2 : ∀ i, i ∈ I → Pi.mulSingle i (x i) ∈ H
+locators:
+- Mathlib/Algebra/Group/Submonoid/Finite.lean:28 original theorem (Finset induction using h1 and h2)
+- Mathlib/Basic/SetLike/Basic.lean:186 SetLike.mem_coe
+notes: Counterexample at the manifest universes: η = ULift Unit, f = fun _ => ULift ℕ,
+  S = ULift Unit with SetLike coercion {y | y = 1} and the induced SubmonoidClass, H the unique
+  element, I = univ, x = fun _ => ULift.up 2. h1 is vacuous, x ∉ H (2 ≠ 1), and h2 fails at the
+  unique index. The trick is that the Set-valued coercion makes membership reduce definitionally
+  to y = 1, avoiding a universe mismatch between S : Type u_3 and the Pi type. Verified in a
+  fresh process under flock /tmp/elen-lean-0 with the exact JSON code.

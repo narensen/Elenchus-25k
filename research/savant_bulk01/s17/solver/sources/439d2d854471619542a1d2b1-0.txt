@@ -1,0 +1,15 @@
+ID: 439d2d854471619542a1d2b1-0
+Source: Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean:178
+Local name: normSq_le_normSq_of_re_le_of_im_le
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Deleted hypothesis: hre : |x.re| ≤ |y.re|
+Retained hypothesis: him : |x.im| ≤ |y.im|
+Definitions inspected: Complex.normSq z = z.re^2 + z.im^2.
+Verdict: BROKEN
+Witness: x = 2, y = I.
+  - |x.im| = 0 ≤ 1 = |y.im|.
+  - normSq 2 = 4 > 1 = normSq I.
+  - |x.re| = 2 > 0 = |y.re|.
+Lean check: /tmp/opencode/s17/r16.lean compiled with core Lean 4.37.1 + Mathlib.

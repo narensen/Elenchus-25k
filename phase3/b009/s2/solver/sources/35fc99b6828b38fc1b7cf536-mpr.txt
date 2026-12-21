@@ -1,0 +1,24 @@
+Pinned Mathlib source audit for 35fc99b6828b38fc1b7cf536-mpr
+Source revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+File: Mathlib/Combinatorics/Additive/Corner/Defs.lean
+Line: 90
+Declaration: isCorner_image (manifest local_name isCorner_image)
+Signature:
+  lemma isCorner_image (hf : IsAddFreimanIso 2 s t f) (hAs : A ⊆ s ×ˢ s)
+      (hx₁ : x₁ ∈ s) (hy₁ : y₁ ∈ s) (hx₂ : x₂ ∈ s) (hy₂ : y₂ ∈ s) :
+      IsCorner (Prod.map f f '' A) (f x₁) (f y₁) (f x₂) (f y₂) ↔
+        IsCorner A x₁ y₁ x₂ y₂
+Definitions inspected:
+- IsCorner at Defs.lean:32 has fields fst_fst_mem, fst_snd_mem, snd_fst_mem and
+  add_eq_add : x₁ + y₂ = x₂ + y₁.
+- IsAddFreimanIso is defined in Mathlib/Combinatorics/Additive/FreimanHom.lean; the lemma
+  IsMulFreimanIso.mul_eq_mul at FreimanHom.lean:207 (to_additive name IsAddFreimanIso.add_eq_add)
+  gives f a + f b = f c + f d ↔ a + b = c + d for a,b,c,d ∈ s when the iso is at level 2.
+Direction assigned: mpr, i.e. IsCorner A x₁ y₁ x₂ y₂ → IsCorner (Prod.map f f '' A)
+(f x₁) (f y₁) (f x₂) (f y₂) with hf, hAs and all four membership hypotheses retained.
+Independent proof used: construct the three image-membership fields with Set.mem_image_of_mem
+and the additive equality with (hf.add_eq_add hx₁ hy₂ hx₂ hy₁).mpr hA.add_eq_add.
+Dependency provenance: neither isCorner_image nor the alias IsCorner.of_image (Defs.lean:102)
+nor IsCorner.image is invoked. The proof uses only the structure fields, image membership and
+the independently defined 2-Freiman-iso equality lemma. Verified by kernel replay and #print axioms.

@@ -1,0 +1,26 @@
+# b40719d7ef578ef2879d1b51-0
+source: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean:159
+  hasCoequalizer_of_common_section
+source revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: ["rf", "r ≫ f = 𝟙 _"]
+
+inspected:
+- The proof packages (f, g, r) as a reflexive pair with IsReflexivePair.mk' r rf rg and then
+  uses the HasReflexiveCoequalizers instance. With only rg the pair need not be reflexive.
+- isSplitEpiCoequalizes shows a split epi g coequalizes (g ≫ section g, 𝟙), which is not
+  the pair (f, g).
+
+attempt:
+- Mathematical counterexample: the category of sets and injective maps. A reflexive pair
+  (f, g) has a common section r, which is injective; r ≫ f = r ≫ g = 𝟙 forces f = g, and
+  the coequalizer of (f, f) is the identity, so reflexive coequalizers exist. Take
+  A = B = ℕ, g = id, r = id (so r ≫ g = id) and f = Nat.succ. A cofork c : ℕ → C is an
+  injection with c ∘ succ = c, hence c is constant, contradicting injectivity since ℕ is
+  infinite. So HasCoequalizer succ id fails.
+- The same witness was encoded as a one-object category with Hom = ULift {f : ℕ → ℕ // Injective f}
+  in solver/attempts/b40719d7ef578ef2879d1b51-0_base.lean, but the colimit construction
+  and the constant-hom composition inference were not completed within budget.
+
+verdict: UNSOLVED

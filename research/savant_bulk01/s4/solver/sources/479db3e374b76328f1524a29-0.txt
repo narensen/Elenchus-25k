@@ -1,0 +1,13 @@
+id: 479db3e374b76328f1524a29-0
+source_id: 479db3e374b76328f1524a29
+declaration: List.perm_comp_forall₂
+source: Mathlib/Data/List/Perm/Basic.lean:131
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+drop: hlu : Perm l u
+target: ∀ {α : Type u_1} {β : Type u_2} {r : α → β → Prop} {l u : List α} {v : List β},
+  List.Forall₂ r u v → Relation.Comp (List.Forall₂ r) List.Perm l v
+verdict: BROKEN
+witness: alpha = beta = ULift Unit (claim) / Unit (joint), r = fun _ _ => True, l = [()], u = [], v = []
+checks: Forall2 r [] [] holds; no b with Forall2 r [()] b and b ~ []; [()] not ~ []
+local_lean: claim and joint compile; axioms only propext, Quot.sound / propext

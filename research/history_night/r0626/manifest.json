@@ -1,0 +1,66 @@
+{
+  "39e002d3313fcd699ec5c24c": {
+    "path": "FormalConjectures/OEIS/129365.lean",
+    "line": 85,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/129365.lean#L85",
+    "name": "conjecture1",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a129365-conjectures/blob/9c0201540c337733d6b8afb2aff209f5489c122a/lean/OeisA129365FC.lean#L234-L395"
+    ],
+    "id": "39e002d3313fcd699ec5c24c",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/129365.lean",
+    "source_sha256": "b0cca385e5013c55d5bd5e7fc857731c859e27a6ea0662399874beec964c5a74",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0626/39e002d3313fcd699ec5c24c.json"
+  },
+  "0099f9f0c6308cc2b9e824b9": {
+    "path": "FormalConjectures/OEIS/129365.lean",
+    "line": 107,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/129365.lean#L107",
+    "name": "conjecture2",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a129365-conjectures/blob/9c0201540c337733d6b8afb2aff209f5489c122a/lean/OeisA129365FC.lean#L234-L395"
+    ],
+    "id": "0099f9f0c6308cc2b9e824b9",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/129365.lean",
+    "source_sha256": "b0cca385e5013c55d5bd5e7fc857731c859e27a6ea0662399874beec964c5a74",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0626/0099f9f0c6308cc2b9e824b9.json"
+  },
+  "bf7cd913e060e96deb7a511c": {
+    "path": "FormalConjectures/OEIS/129365.lean",
+    "line": 128,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/129365.lean#L128",
+    "name": "conjecture3",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a129365-conjectures/blob/9c0201540c337733d6b8afb2aff209f5489c122a/lean/OeisA129365FC.lean#L234-L395"
+    ],
+    "id": "bf7cd913e060e96deb7a511c",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/129365.lean",
+    "source_sha256": "b0cca385e5013c55d5bd5e7fc857731c859e27a6ea0662399874beec964c5a74",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0626/bf7cd913e060e96deb7a511c.json"
+  },
+  "07a87dae4cd959b8b9ca02e5": {
+    "path": "FormalConjectures/OEIS/129365.lean",
+    "line": 146,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/129365.lean#L146",
+    "name": "conjecture4",
+    "category": "solved",
+    "proof_links": [
+      "https://github.com/KitaKen1/oeis-a129365-conjectures/blob/9c0201540c337733d6b8afb2aff209f5489c122a/lean/OeisA129365FC.lean#L234-L395"
+    ],
+    "id": "07a87dae4cd959b8b9ca02e5",
+    "split": "research_only",
+    "family": "FormalConjectures/OEIS/129365.lean",
+    "source_sha256": "b0cca385e5013c55d5bd5e7fc857731c859e27a6ea0662399874beec964c5a74",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0626/07a87dae4cd959b8b9ca02e5.json"
+  }
+}

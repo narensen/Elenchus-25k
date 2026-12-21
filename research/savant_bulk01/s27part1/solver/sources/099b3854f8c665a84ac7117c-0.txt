@@ -1,0 +1,10 @@
+Source CliffordAlgebra.commute_map_mul_map_of_isOrtho_of_mem_evenOdd_zero_right
+Path Mathlib/LinearAlgebra/CliffordAlgebra/Prod.lean:101
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hm₁ : m₁ ∈ CliffordAlgebra.evenOdd Q₁ i₁
+Verdict PROVEN
+Reason The graded product formula has sign (-1)^(i₁*i₂); with the right factor even (i₂ = 0)
+the sign is 1 for every parity of the left factor. The even and odd graded pieces span the
+Clifford algebra (evenOdd_isCompl) and the elements commuting with a fixed element form a
+submodule, so an arbitrary m₁ commutes with map f₂ m₂. The proof splits m₁ over
+evenOdd Q₁ 0 ⊔ evenOdd Q₁ 1 and applies the zero-left and zero-right forms of the theorem.

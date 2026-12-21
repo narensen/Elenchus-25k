@@ -1,0 +1,11 @@
+ID 8d3f6ea580fc15a5bea04f6a-0
+Source List.Ico.append_consecutive
+Path Mathlib/Data/List/Intervals.lean:85 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hnm : n ≤ m.
+Inspected List.Ico (Intervals.lean:45), List.Ico.self_empty, List.Ico.eq_empty_iff and
+range'_append in the same file.
+Local counterexample: n = 5, m = 0, l = 1. Then m ≤ l holds, Ico 5 0 ++ Ico 0 1 = [0],
+while Ico 5 1 = []; the dropped premise 5 ≤ 0 fails.
+Lean check: claim and joint compiled under the pinned toolchain in a fresh process;
+#print axioms gives only [propext, Classical.choice, Quot.sound].

@@ -1,0 +1,16 @@
+{
+  "ee85d681b58046459150970c": {
+    "path": "FormalConjectures/Wikipedia/BusyBeaver.lean",
+    "line": 93,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BusyBeaver.lean#L93",
+    "name": "BB_5",
+    "category": "solved",
+    "proof_links": [],
+    "id": "ee85d681b58046459150970c",
+    "split": "research_only",
+    "family": "FormalConjectures/Wikipedia/BusyBeaver.lean",
+    "source_sha256": "11958dde77a4ac7e56d0623c6dd17644a31fef28c618baa1ef43ab8737382ad9",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r1504/ee85d681b58046459150970c.json"
+  }
+}

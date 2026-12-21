@@ -1,0 +1,17 @@
+ID 4dae116f6879c9ec752f44a5-1
+Source List.isChain_getLast_head_splitByLoop (private)
+Path Mathlib/Data/List/SplitBy.lean:126 (pinned Mathlib)
+Source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (manifest)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hgs : gs.IsChain fun b a => exists ha hb, r (a.getLast ha) (b.head hb) = false.
+Inspected the declaration, List.isChain_getLast_head_splitBy (line 153), List.isChain_cons and
+  List.isChain_reverse (Mathlib/Data/List/Chain.lean), and the core definition of List.splitBy.loop
+  (leanprover/lean4:v4.37.1, Init/Data/List/Basic.lean, splitBy section; terminal branch
+  loop [] a g acc = ((a::g).reverse :: acc).reverse).
+Local counterexample in ULift.{u_1} Bool: r x y = !x.down || y.down, l = [], a = up false, g = [],
+  gs = [[up true], [up false]]. [] is not in gs; head gs = [up true] and r true false = false so hga
+  holds; but r false true = true, so the boundary relation fails inside gs and in the loop result
+  [[up false], [up true], [up false]].
+Universe note: the witness uses ULift.{u_1} Bool to inhabit the target universe u_1.
+Verdict BROKEN (claim : not target; joint : exists witness with retained premises, false conclusion,
+  false dropped premise).

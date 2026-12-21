@@ -1,0 +1,5 @@
+source: Mathlib/Probability/Distributions/Pareto.lean:136 (ProbabilityTheory.cdf_paretoMeasure_eq_lintegral)
+repo revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, lean 4.37.1
+mutation: drop hr : 0 < r
+finding: BROKEN. t=1, r=0: paretoPDF = 0 so paretoMeasure = 0 and RHS = 0, but cdf 0 tends to 1 at top (condCDF is always a probability CDF), so some x has cdf 0 x > 1/2 != 0.

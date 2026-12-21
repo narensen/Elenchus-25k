@@ -1,0 +1,20 @@
+Source: Mathlib/Algebra/Homology/Refinements.lean, line 30 (pinned Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: HomologicalComplex.exactAt_iff_exact_up_to_refinements
+Statement inspected:
+lemma exactAt_iff_exact_up_to_refinements (i j k : ι) (hi : c.prev j = i) (hk : c.next j = k) :
+    K.ExactAt j ↔ ∀ ⦃A : C⦄ (x₂ : A ⟶ K.X j) (_ : x₂ ≫ K.d j k = 0),
+      ∃ (A' : C) (π : A' ⟶ A) (_ : Epi π) (x₁ : A' ⟶ K.X i), π ≫ x₂ = x₁ ≫ K.d i j
+
+Mutation: iff_direction, direction mp. The target keeps the category, complex, indices and both index equations and asks for the forward implication K.ExactAt j → refinement property.
+
+Source proof inspected (same declaration):
+  rw [K.exactAt_iff' i j k hi hk]
+  exact (K.sc' i j k).exact_iff_exact_up_to_refinements
+
+Independent facts used:
+- HomologicalComplex.exactAt_iff' (Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean:706): K.ExactAt j ↔ (K.sc' i j k).Exact, obtained from ShortComplex.exact_iff_of_iso applied to the canonical isomorphism K.isoSc' i j k.
+- CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements (Mathlib/CategoryTheory/Abelian/Refinements.lean:100).
+
+Dependency audit: exact_iff_exact_up_to_refinements is proved from exact_iff_epi_toCycles and epi_iff_surjective_up_to_refinements; the latter constructs the pullback of an epimorphism along an arbitrary morphism, whose first projection is epi. Neither lemma references exactAt_iff_exact_up_to_refinements. Homological-complex exactness at j is defined through exactness of the short complex K.sc j, and exactAt_iff' transfers this along an isomorphism of short complexes. The dependency runs from the source theorem to these general lemmas, not the reverse, so the directed proof is independent of the source equivalence.
+
+Standalone elaboration: the raw target's existentials A', π and x₁ are untyped and cannot elaborate without an expected type. explicit_target annotates them as A' : C, π : A' ⟶ A and x₁ : A' ⟶ K.X i, leaving the mathematical content unchanged.

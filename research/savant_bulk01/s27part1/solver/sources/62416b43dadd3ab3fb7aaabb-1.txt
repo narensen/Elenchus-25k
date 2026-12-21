@@ -1,0 +1,8 @@
+Source Polynomial.degree_annIdealGenerator_le_of_mem
+Path Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean:139
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hpn0 : p ≠ 0
+Verdict BROKEN
+Reason Take p = 0, which lies in every annihilating ideal. For A = Q and a = 0 the
+annihilating ideal is (X), whose monic generator has degree 1, while degree 0 = ⊥, so
+1 ≤ ⊥ fails. The dropped premise p ≠ 0 is false for this witness.

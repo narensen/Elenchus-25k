@@ -1,0 +1,18 @@
+{
+  "57d260ca0d7ba0e2551dbace": {
+    "path": "FormalConjectures/Kourovka/20_52.lean",
+    "line": 59,
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Kourovka/20_52.lean#L59",
+    "name": "kourovka_20_52.variants.two_pow_three_pow",
+    "category": "solved",
+    "proof_links": [
+      "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000062"
+    ],
+    "id": "57d260ca0d7ba0e2551dbace",
+    "split": "research_only",
+    "family": "FormalConjectures/Kourovka/20_52.lean",
+    "source_sha256": "7c496deed9813e5dc9dee073ac4c9285a21b86e4892f3a6fd4853fb30a467588",
+    "model": "opencode-go/subq-savant-1.4-free",
+    "output": "research/history_night/r0536/57d260ca0d7ba0e2551dbace.json"
+  }
+}

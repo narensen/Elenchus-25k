@@ -1,0 +1,12 @@
+ID 8bf7009d014b5c4f3bb5faa4-0
+Source MeasureTheory.eLpNorm'_const_mul_ennreal
+Path Mathlib/MeasureTheory/Function/LpSeminorm/SMul.lean:154 (pinned Mathlib)
+Installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Dropped premise hq_pos : 0 < q.
+Inspected eLpNorm' (Defs.lean:76: `(∫⁻ a, ‖f a‖ₑ ^ q ∂μ) ^ (1 / q)`), eLpNorm at p = 0
+(defined to be 0), and ENNReal.rpow_zero (`x ^ (0:ℝ) = 1`, unconditional).
+Counterexample: q = 0, c = 2, f ≡ 1, μ = δ() on ULift Unit (one point).
+Then 1/q = 0, ∫⁻ ‖f‖ₑ^0 = μ univ = 1, so both eLpNorm' terms are 1^0 = 1,
+while c * eLpNorm' f 0 μ = 2 * 1 = 2. The identity would force 1 = 2.
+The dropped premise fails since ¬ 0 < 0.
+Verified in Lean: claim (negation) and joint witness both compile.

@@ -1,0 +1,14 @@
+id: 74d41aa7369f0a253b4c78ce-1
+source_id: 74d41aa7369f0a253b4c78ce
+declaration: NormedSpace.polar_ball_subset_closedBall_div
+source: Mathlib/Analysis/Normed/Module/Dual.lean:71
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+toolchain: leanprover/lean4:v4.37.1
+dropped: hr : 0 < r
+related: StrongDual.polar defined at Mathlib/Analysis/LocallyConvex/Polar.lean:229;
+  StrongDual.mem_polar_iff at Mathlib/Analysis/LocallyConvex/Polar.lean:250;
+  Metric.ball_zero at Mathlib/Topology/MetricSpace/Pseudo/Defs.lean:422
+notes: Raw target does not elaborate standalone (the numeral 0 in Metric.ball 0 r gets
+  E = ℕ), so explicit_target annotates the zeros. Pinned proof uses hr through
+  div_pos and opNorm_le_of_shell. Counterexample checked locally: 𝕜 = E = ℝ,
+  c = 2, r = 0, f = identity continuous linear map.

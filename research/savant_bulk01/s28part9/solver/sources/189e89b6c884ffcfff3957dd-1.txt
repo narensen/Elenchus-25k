@@ -1,0 +1,20 @@
+ID: 189e89b6c884ffcfff3957dd-1
+Source: private theorem MulHom.srange_mk_aux_mul (Mathlib.Algebra.Group.Subsemigroup.Operations)
+File: Mathlib/Algebra/Group/Subsemigroup/Operations.lean, line 558 (declaration); srange at line 541
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: _private.Mathlib.Algebra.Group.Subsemigroup.Operations.0.MulHom.srange_mk_aux_mul
+Dropped hypothesis: hx : x ∈ Set.range f
+
+Relevant definitions inspected:
+- MulHom.srange (Operations.lean:541): ((⊤ : Subsemigroup M).map f).copy (Set.range f) ..., with
+  coe_srange : (f.srange : Set N) = Set.range f.
+- Subsemigroup.mul_mem: a subsemigroup is closed under multiplication.
+- The source proof is (srange ⟨f, hf⟩).mul_mem hx hy, so hx and hy are both membership inputs.
+
+Counterexample used in the draft (in ULift to hit arbitrary universes):
+M = ULift PUnit, N = ULift ℕ, f the constant map with value 1, y = 1, x = 0.
+- hf holds: f (x*y) = 1 = f x * f y for all x y.
+- y ∈ Set.range f via the unique element of M.
+- x * y = 0 is not in Set.range f = {1}, and x = 0 is not in the range either.
+So the mutated statement is false and the joint witness satisfies the retained premise, violates the
+conclusion and violates the deleted premise.
