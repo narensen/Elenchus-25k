@@ -1,0 +1,23 @@
+ID: a79d0ffd8dd1bc3306518fa9-0
+source_id: a79d0ffd8dd1bc3306518fa9
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+mathlib_file: Mathlib/Algebra/Order/Ring/Defs.lean
+manifest_line: 173
+declaration: one_add_le_one_add_mul_one_sub
+signature: lemma one_add_le_one_add_mul_one_sub (h : a + c + b * c ≤ b) : 1 + a ≤ (1 + b) * (1 - c)
+actual_decl_line (pinned checkout): 176
+context: section OrderedRing, variable [Ring R] [PartialOrder R] [IsOrderedRing R] {a b c : R}
+related_declarations:
+  - line 172: one_add_le_one_sub_mul_one_add (h : a + b + b * c ≤ c) : 1 + a ≤ (1 - b) * (1 + c)
+  - line 180: one_sub_le_one_sub_mul_one_add (h : b + b * c ≤ a + c) : 1 - a ≤ (1 - b) * (1 + c)
+  - line 69: class IsOrderedRing (R) [Semiring R] [PartialOrder R] extends
+      IsOrderedAddMonoid R, ZeroLEOneClass R, PosMulMono R, MulPosMono R
+  - line 94: lemma IsOrderedRing.of_mul_nonneg ... (used to build the lifted witness)
+notes:
+  - Key algebra: (1 + b) * (1 - c) = 1 + b - c - b * c, so the conclusion
+    1 + a ≤ (1 + b) * (1 - c) is equivalent (in an ordered ring) to a + c + b * c ≤ b,
+    i.e. to the deleted hypothesis. The source proof rewrites with mul_one_sub, one_add_mul,
+    le_sub_iff_add_le, add_assoc, ← add_assoc and closes with gcongr.
+  - Counterexample: a = 0, b = 0, c = 1 gives 1 + 0 ≤ (1 + 0) * (1 - 1), i.e. 1 ≤ 0, which fails in ℤ;
+    the deleted premise reads 1 ≤ 0 as well.
+  - Witness for universe u: ULift.{u} ℤ with transported Ring/PartialOrder/IsOrderedRing.

@@ -1,0 +1,24 @@
+Source: Mathlib/Probability/Kernel/Category/SFinKer.lean, line 72, declaration SFinKer.hom_ext
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1)
+
+Mutation: premise deletion of h : κ.hom = η.hom.
+Dropped target: forall {X Y : SFinKer.{u}} {κ η : X ⟶ Y}, κ = η.
+
+Local definitions inspected (same revision):
+- Mathlib/Probability/Kernel/Category/SFinKer.lean:41 structure SFinKer (carrier : Type u, MeasurableSpace carrier)
+- Mathlib/Probability/Kernel/Category/SFinKer.lean:55 structure Hom (X Y : SFinKer) with hom : Kernel X Y and property : IsSFiniteKernel hom
+- Mathlib/Probability/Kernel/Category/SFinKer.lean:72 @[ext] lemma hom_ext (h : κ.hom = η.hom) : κ = η
+- Mathlib/Probability/Kernel/Defs.lean:93   instance instZero : Zero (Kernel α β)
+- Mathlib/Probability/Kernel/Defs.lean:211  instance : IsZeroOrMarkovKernel (0 : Kernel α β)
+- Mathlib/Probability/Kernel/Defs.lean:226  IsZeroOrMarkovKernel.isFiniteKernel
+- Mathlib/Probability/Kernel/Defs.lean:345  IsFiniteKernel.isSFiniteKernel
+- Mathlib/Probability/Kernel/Basic.lean:113 def Kernel.id ; :117 id_apply (a) : Kernel.id a = Measure.dirac a
+
+Verdict BROKEN. Counterexample: X = Y = one-point space (ULift PUnit for the claim at universe u,
+PUnit for the joint at universe 0), κ = ⟨Kernel.id, _⟩, η = ⟨0, _⟩.
+Both are s-finite; they differ at the unique point and Set.univ: mass 1 versus 0.
+
+Lean check: claim and joint compiled with
+  flock /tmp/elen-lean-3 lake env lean (fresh file) in ~/ElenchusPilot
+Also checked: example : ¬ (forall {X Y : SFinKer} {κ η : X ⟶ Y}, κ = η) := claim.
+No axioms beyond the standard three.

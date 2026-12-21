@@ -1,0 +1,6 @@
+Source: Mathlib/Analysis/Asymptotics/Ring.lean line 59 (pinned installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Asymptotics.isBigO_self_const_mul' {c : R} (hc : IsUnit c) (f : α → R) (l : Filter α) : f =O[l] fun x => c * f x
+Related: Asymptotics.isBigOWith_self_const_mul' (unit case), Asymptotics.isBigO_self_const_mul {c : S} (hc : c ≠ 0)
+Counterexample: c = 0, f = constant 1, l = ⊤, R = ℝ, α = ULift Unit.
+Reason: IsBigO against the zero function forces an eventual bound ‖f x‖ ≤ C * 0, impossible where ‖f x‖ = 1.
+IsUnit 0 fails in a nontrivial ring (isUnit_zero_iff, not_isUnit_zero).

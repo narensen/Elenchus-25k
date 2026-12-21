@@ -1,0 +1,20 @@
+ID: 7bbdfdb1246792edb0243ff8-0
+Source: Function.Embedding.isEmpty_of_card_lt
+File: Mathlib/Data/Fintype/Pigeonhole.lean, line 64
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: premise deletion, dropped h : Fintype.card β < Fintype.card α
+Target: ∀ {α : Type u_1} {β : Type u_2} [inst : Fintype α] [inst_1 : Fintype β], IsEmpty (α ↪ β)
+
+Relevant definitions inspected:
+- Function.Embedding (Mathlib/Logic/Function/Embedding.lean): bundled injective maps.
+- Fintype.exists_ne_map_eq_of_card_lt (Pigeonhole.lean:50): the proof input of the source lemma.
+- isEmpty_of_card_lt (Pigeonhole.lean:64): IsEmpty (α ↪ β) from the strict cardinality inequality.
+
+Verdict: BROKEN.
+Counterexample: α = ULift.{u_1} (Fin 1), β = ULift.{u_2} (Fin 1). Both are finite with
+cardinality 1, and the identity (more precisely the lift of the unique map Fin 1 → Fin 1) is an
+embedding α ↪ β, so IsEmpty (α ↪ β) is false. The dropped premise is false since 1 < 1 fails.
+Joint: same α, β, ¬ IsEmpty (α ↪ β) ∧ ¬ (Fintype.card β < Fintype.card α).
+Lean check: claim and joint compile; the embedding is built from ULift.up 0 and injectivity is
+discharged by Subsingleton.elim on the lifted Fin 1. Axioms: claim and joint depend on propext,
+Classical.choice, Quot.sound only.

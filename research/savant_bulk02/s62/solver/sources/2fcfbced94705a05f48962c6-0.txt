@@ -1,0 +1,25 @@
+ID: 2fcfbced94705a05f48962c6-0
+Declaration: SimpleGraph.card_edgeFinset_le_extremalNumber (Mathlib.Combinatorics.SimpleGraph.Extremal)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean
+Manifest source line: 104
+Installed line: 107
+Signature (installed): theorem card_edgeFinset_le_extremalNumber (h : H.Free G) :
+  #G.edgeFinset ≤ extremalNumber (card V) H
+Dropped premise: h : H.Free G
+Target: ∀ {V : Type u_1} {W : Type u_2} {G : SimpleGraph V} {H : SimpleGraph W}
+  [inst : Fintype V] [inst_1 : DecidableRel G.Adj],
+  G.edgeFinset.card ≤ SimpleGraph.extremalNumber (Fintype.card V) H
+
+Locators / notes:
+- Read the installed declaration at Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean:107
+  and the surrounding definitions: extremalNumber n H = sup over H-free graphs on Fin n of
+  the edge count (Finset.sup of the edgeFinset cardinality).
+- Counterexample: V = W = ULift (Fin 2), G = H = ⊤. Card V = 2 and the complete graph has
+  choose 2 2 = 1 edge (SimpleGraph.card_edgeFinset_top_eq_card_choose_two). By
+  SimpleGraph.extremalNumber_top the extremal number is the edge count of turanGraph 2 1,
+  whose adjacency v % 1 ≠ w % 1 is always false, so it is 0 (kernel decide).
+- Joint: the same witness satisfies ¬ H.Free G since ⊤ ⊑ ⊤ (via
+  SimpleGraph.isContained_iff_exists_le_comap and the lifted injection ULift (Fin 2) ↪ ULift (Fin 2)).
+- Universes preserved: V stays at Type u_1 and W at Type u_2 via ULift.

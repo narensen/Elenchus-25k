@@ -1,0 +1,10 @@
+ID 714e5b61eada742f414db60a-0
+Installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0.
+File: Mathlib/Order/Filter/AtTopBot/Prod.lean, line 79.
+Declaration: Filter.eventually_atTop_curry
+Dropped premise: hp : ∀ᶠ x : α × β in atTop, p x.
+Target: ∀ᶠ k in atTop, ∀ᶠ l in atTop, p (k, l).
+Inspection: atTop on a product of preorders is the product filter; the source proof extracts thresholds from hp and feeds the product-order domination. Deleting hp leaves an unconstrained predicate.
+Verdict: BROKEN.
+Witness (claim, at arbitrary universes): α = ULift ℕ, β = ULift ℕ, p x := False. Since atTop is nontrivial (Nonempty type), ∀ᶠ l, False is false, hence so is the curried statement. This works at any universe because ULift ℕ : Type u.
+Joint (universe 0): p (k, l) := l < k on ℕ × ℕ. For every k the inner eventual statement fails (l is eventually ≥ k); and the deleted hypothesis fails because for any threshold a the pair (a.1, a.1 + a.2 + 1) dominates a but has second coordinate larger than the first.

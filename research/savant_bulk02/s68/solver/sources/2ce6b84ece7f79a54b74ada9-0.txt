@@ -1,0 +1,6 @@
+s68 item 2ce6b84ece7f79a54b74ada9-0
+source: Mathlib/Logic/Pairwise.lean:85 (manifest revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, Lean v4.37.1
+declaration: Set.pairwise_of_forall
+dropped premise: h : forall a b, r a b
+local checks: counterexample with alpha = ULift Bool, s = univ and r = fun _ _ => False; Pairwise at two distinct lifted booleans gives False. Verified under lean lock 0.

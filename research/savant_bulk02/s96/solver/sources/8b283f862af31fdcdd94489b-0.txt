@@ -1,0 +1,11 @@
+# Source notes for 8b283f862af31fdcdd94489b-0
+- Pinned installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Source snapshot revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Source: Mathlib/LinearAlgebra/Dimension/Localization.lean:283, declaration aleph0_le_rank_of_isEmpty_oreSet
+- Signature: lemma aleph0_le_rank_of_isEmpty_oreSet (hS : IsEmpty (OreLocalization.OreSet R⁰)) : ℵ₀ ≤ Module.rank R R
+- Definitions inspected:
+  - OreLocalization.OreSet, Mathlib/GroupTheory/OreLocalization/OreSet.lean:57, class on a submonoid
+  - oreSetComm instance, OreSet.lean:122, OreSet S for any submonoid of a CommMonoid
+  - nonempty_oreSet_iff_of_noZeroDivisors, Mathlib/RingTheory/OreLocalization/OreSet.lean:59
+  - Module.rank_self, Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean:460
+- Authoritative reasoning: no external source needed. For R = ULift Q (a field) the Ore set of nonzero divisors is inhabited (commutative case) while rank_R R = 1, so the dropped hypothesis is essential.

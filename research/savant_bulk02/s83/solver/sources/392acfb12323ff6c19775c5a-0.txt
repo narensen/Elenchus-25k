@@ -1,0 +1,12 @@
+id: 392acfb12323ff6c19775c5a-0
+source_id: 392acfb12323ff6c19775c5a
+declaration: conGen_star
+locator: Mathlib/GroupTheory/Congruence/Star.lean:32 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+related definitions inspected:
+- ConGen.Rel / conGen (Mathlib.GroupTheory.Congruence.Defs:92,103); ConGen.Rel.recOn
+- ConGen.Rel.star (same file, above conGen_star)
+- FreeMonoid StarMul instance (Mathlib.Algebra.Star.Free: star is word reversal)
+- OrderHom ℕ ℕ monoid under composition (OrderHom.instMonoid)
+mutation: drop hr : ∀ a b, r a b → r (star a) (star b). Target: conGen r a b → conGen r (star a) (star b).
+verdict: BROKEN. Witness M = FreeMonoid (ULift (Fin 2)), r = {(x*y, 1)}: x*y ~ 1, but y*x ≁ 1 (monoid hom x ↦ n-1, y ↦ n+1 into OrderHom ℕ ℕ has φ(x*y) = id ≠ succ∘pred = φ(y*x)), and r is not star-invariant since y*x ≠ x*y.

@@ -1,0 +1,13 @@
+{
+  "id": "e958d1960bac78bda202ebf0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L87",
+  "status": "unresolved",
+  "statement": "Let G be a finite simple graph on n vertices (n \u2265 3) that is 2-connected with minimum degree \u03b4(G) \u2265 (n+2)/3. Let C be a longest cycle of G. Then G \u2212 V(C) is edgeless (each component of G \u2212 V(C) is an isolated vertex); equivalently every path P in G \u2212 V(C) has at most 1 vertex, i.e. |V(P)| + 1 \u2264 2.",
+  "evidence": "Read research/history_night/r0052/manifest.json (entry: name bondy_conjecture.variants.two, line 87, category solved, proof_links \u2192 https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000038) and research/history_night/r0052/source.lean lines 84-94 (declaration ends in 'sorry' at line 94). Fetched https://arxiv.org/abs/2606.03696 and its HTML full text: the introduction states Nash-Williams' dominating cycle theorem exactly in this form ('if G is 2-connected on n \u2265 3 vertices with minimum degree at least (n+2)/3, then every longest cycle C of G is dominating, that is, G \u2212 V(C) consists of isolated vertices'), attributes it to C. St. J. A. Nash-Williams, Edge-disjoint Hamiltonian circuits in graphs with vertices of large valency (1971), and says the k=2 case of Bondy's conjecture is precisely that theorem. The Palomar entry page returned only a JS placeholder, so no certificate content was inspected.",
+  "gap": "The pinned source has no proof ('sorry'), and I could not reconstruct a complete proof of the dominating cycle theorem. Precise obstacle: one must derive n \u2264 3\u03b4 \u2212 2 from the existence of an edge in a component H of G \u2212 V(C). What I could check myself: let P = p1 ... pt be a longest path of H with p1 adjacent to C. All neighbours of p1 lie in V(P) \u222a V(C). The rotation sets S (endpoints reachable from p1) and T (from pt) along P are disjoint, because a cycle spanning P together with two vertex-disjoint connections to C (which exist by 2-connectivity/Menger) would give a cycle longer than C. Hence deg(p1) + deg(pt) \u2264 (t\u22121) + d_C(p1) + d_C(pt). Missing: the Nash-Williams counting argument that converts local maximality (paths in H between C-attachments are no longer than the corresponding C-segments) and the inequality above into n \u2264 3\u03b4 \u2212 2. I found no inspectable copy of the 1971 proof in this environment.",
+  "job": "history-r0052-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e236982db189e910ae1abe87a29c0487cec2147ab0f876bd63436235e3dbc6c4"
+}

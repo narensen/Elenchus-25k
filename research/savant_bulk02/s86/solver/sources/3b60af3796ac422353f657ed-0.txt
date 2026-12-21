@@ -1,0 +1,17 @@
+ID: 3b60af3796ac422353f657ed-0  (UNSOLVED)
+Source: Mathlib/MeasureTheory/Integral/Pi.lean, line 144
+  (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Lean 4.37.1)
+Declaration: MeasureTheory.integral_comp_eval [NormedSpace ℝ E] [∀ i, IsProbabilityMeasure (μ i)]
+  {i : ι} {f : X i → E} (hf : AEStronglyMeasurable f (μ i)) :
+  ∫ x : Π i, X i, f (x i) ∂Measure.pi μ = ∫ x, f x ∂μ i
+Deleted hypothesis: hf : AEStronglyMeasurable f (μ i)
+Related declarations inspected: MeasureTheory.measurePreserving_eval (Constructions/Pi.lean:405),
+  MeasureTheory.integral_map, MeasureTheory.integral_non_aestronglyMeasurable
+  (Integral/Bochner/Basic.lean:210), MeasureTheory.AEStronglyMeasurable.comp_measurePreserving,
+  MeasureTheory.MeasurePreserving.aestronglyMeasurable_comp_iff (needs MeasurableEmbedding),
+  MeasurableEmbedding.aestronglyMeasurable_map_iff.
+Status: no counterexample and no complete proof. In the hf branch the original lemma applies; in the
+  other branch both integrals are zero, but proving the composite is not AEStronglyMeasurable needs a
+  Fubini section argument that is not available as a ready Mathlib lemma. One repair attempt, then
+  submitted UNSOLVED with reason at budget expiry.

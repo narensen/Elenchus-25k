@@ -1,0 +1,5 @@
+84727643dcaa11016438d3ad-0
+source: Mathlib/Logic/Relator.lean:88 (Relator.left_unique_of_rel_eq), installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dropped premise: he : (R ⇒ (R ⇒ Iff)) Eq eq'
+target after deletion: ∀ {α : Sort u₁} {β : Sort u₂} {R : α → β → Prop} {eq' : β → β → Prop}, Relator.LeftUnique R
+status: UNSOLVED. Not uniformly false: at u₁ = 0, α : Sort 0 = Prop and all elements of a Prop are equal by proof irrelevance, so LeftUnique R holds for every R. A counterexample (α = β = Bool, R = eq' = fun _ _ => True) requires Bool : Sort u₁, which is not derivable for a rigid universe parameter u₁ (it needs u₁ ≥ 1). No Lean certificate exists for the negation at arbitrary u₁.

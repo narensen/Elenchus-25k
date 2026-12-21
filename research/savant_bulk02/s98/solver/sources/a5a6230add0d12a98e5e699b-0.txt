@@ -1,0 +1,20 @@
+Source: Mathlib/CategoryTheory/Action/Limits.lean:135
+(Action.preservesColimitsOfShape_of_preserves)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Locators:
+- Mathlib/CategoryTheory/Action/Limits.lean:135-143 -- source lemma with hypothesis
+  h : PreservesColimitsOfShape J (F ⋙ Action.forget V G).
+- Mathlib/CategoryTheory/Action/Limits.lean -- Action.preservesColimit_of_preserves,
+  preservesColimit_of_reflects_of_preserves, functorCategoryEquivalence.
+- Mathlib/CategoryTheory/Action/Basic.lean:43-50,93-121,261 -- Action structure, Action.Hom,
+  the category instance and Action.forget.
+- Mathlib/CategoryTheory/Limits/ConeCategory.lean:313 -- Cocone.isColimitEquivIsInitial.
+
+Attempted witness: a thin walking-arrow category in the required universes, G = PUnit,
+C = PUnit with a thin category, F constant at the action on the non-initial object, and J the
+empty category. The empty colimit would force the constant value to be initial, which it is
+not (no map from object 1 to object 0). The remaining Lean work was assembling an IsColimit
+cocone for the empty diagram: Cocone's ι is a natural transformation and IsInitial is
+Type-valued in this Mathlib, so the argument was not completed within budget. Submitted
+UNSOLVED.

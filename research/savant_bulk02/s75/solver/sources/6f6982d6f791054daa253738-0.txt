@@ -1,0 +1,40 @@
+Source audit for 6f6982d6f791054daa253738-0
+==========================================
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Primary declaration
+-------------------
+Mathlib/Combinatorics/Quiver/Path/Weight.lean:96
+  lemma weight_pos {w : ∀ {i j : V}, (i ⟶ j) → R}
+      (hw : ∀ {i j : V} (e : i ⟶ j), 0 < w e) {i j : V} (p : Path i j) :
+      0 < weight w p
+
+Relevant surrounding declarations (same file)
+---------------------------------------------
+- weight_nil: weight w (Path.nil : Path a a) = 1
+- weight_cons: weight w (p.cons e) = weight w p * w e
+- weight_comp: weight w (p.comp q) = weight w p * weight w q
+- weight_nonneg: the analogous statement from nonnegative edge weights
+
+Context used in the counterexample
+----------------------------------
+- Quiver is a class on V with Hom : V -> V -> Type v; the Hom universe is the
+  third universe parameter of weight_pos (see #print Quiver.Path.weight_pos).
+- The target's R is an arbitrary Type u_2 with Semiring, LinearOrder and
+  IsStrictOrderedRing instances. ULift.{u_2} ℤ carries these; the strict ordered
+  ring structure is pulled back along the injective map ULift.down with
+  Function.Injective.isStrictOrderedRing (Mathlib/Algebra/Order/Ring/InjSurj.lean).
+- The quiver used is a one-object quiver (ULift of a singleton) with a single
+  endomorphism arrow; the one-edge path has weight 1 * 0 = 0 when w = 0.
+
+Post-submission self-check
+--------------------------
+The submitted draft's `claim` writes `[Quiver V]` without universe annotation.
+Lean then drops the unused declared universe u_3 and auto-binds a fresh u_4 for
+the Hom universe, so replay reports a target mismatch against
+Quiver.Path.weight_pos.{u_1, u_2, u_3}. The corrected statement annotates the
+class explicitly as `[Quiver.{u_3, u_1} V]` (Quiver's first universe is Hom,
+the second is the object universe); with that annotation the same proof
+compiles and the record passes replay. The submitted file was not overwritten.
+

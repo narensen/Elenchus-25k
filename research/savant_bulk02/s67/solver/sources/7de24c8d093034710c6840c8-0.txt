@@ -1,0 +1,9 @@
+Source: Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean:77 (toHoCat_map_eq)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Inspected: BifibrantObject.homRel (RightHomotopyRel), toHoCat (Quotient functor), toHoCat_map_eq_iff,
+PathObject/PrepathObject.RightHomotopy, RightHomotopyRel.factorsThroughLocalization.
+Notes: without h : homRel C f g the statement is mathematically false (homRel is not universal on
+bifibrant objects), but a certified counterexample needs a non-thin model category in the exact
+universes u, v of the target. Trivial model structure (all maps (co)fibrations, weak equivalences =
+isomorphisms) was built on FintypeCat.Skeleton; universe lifting to arbitrary u, v through
+ULiftHom/ULift left kernel-level instance-coherence gaps, so no certificate was produced.

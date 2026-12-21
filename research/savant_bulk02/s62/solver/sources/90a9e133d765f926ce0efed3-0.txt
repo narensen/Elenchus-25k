@@ -1,0 +1,29 @@
+ID: 90a9e133d765f926ce0efed3-0
+Declaration: CategoryTheory.Presheaf.isSheaf_coherent_of_hasPullbacks_comp (Mathlib.CategoryTheory.Sites.Coherent)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/CategoryTheory/Sites/Coherent/SheafComparison.lean
+Manifest source line: 278
+Installed line: 281
+Signature (installed): lemma isSheaf_coherent_of_hasPullbacks_comp [Preregular C] [FinitaryExtensive C]
+  [h : ∀ {Y X : C} (f : Y ⟶ X) [EffectiveEpi f], HasPullback f f] [PreservesFiniteLimits s]
+  (hF : IsSheaf (coherentTopology C) F) : IsSheaf (coherentTopology C) (F ⋙ s)
+Dropped premise: hF : IsSheaf (coherentTopology C) F
+Target: ∀ {C : Type u_1} [Category.{v_1, u_1} C] {A : Type u_3} [Category.{v_3, u_3} A]
+  (F : Cᵒᵖ ⥤ A) {B : Type u_4} [Category.{v_4, u_4} B] (s : A ⥤ B) [inst_3 : Preregular C]
+  [inst_4 : FinitaryExtensive C]
+  [h : ∀ {Y X : C} (f : Y ⟶ X) [EffectiveEpi f], HasPullback f f]
+  [PreservesFiniteLimits s], IsSheaf (coherentTopology C) (F.comp s)
+Verdict: UNSOLVED. Reason recorded in solver/90a9e133d765f926ce0efed3-0.json.
+
+Locators / notes:
+- Read the installed declaration at Mathlib/CategoryTheory/Sites/Coherent/SheafComparison.lean:281
+  and its proof (rewrite to finite products + equalizer condition, then
+  isLimitForkMapOfIsLimit s _ (hF.2 π c hc).some).
+- General IsSheaf for A-valued presheaves is Mathlib/CategoryTheory/Sites/Sheaf.lean:74:
+  ∀ E : A, Presieve.IsSheaf J (P ⋙ coyoneda.obj (op E)).
+- The empty presieve is covering at the initial object via the empty effective epi family
+  (Coverage.Saturate.of); a matching family then has no amalgamation when the presheaf is empty
+  there. Instances available: Preregular CompHaus, FinitaryExtensive CompHaus, HasPullbacks.
+- Blocker: a universe-general witness requires a category with objects at Type u_3 and
+  morphisms at Type v_3, plus EffectiveEpiFamily for the empty family; not completed in budget.

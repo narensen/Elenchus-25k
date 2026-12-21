@@ -1,0 +1,21 @@
+ID: bc63318be3a1945b5ec194b4-0
+Source: Mathlib/Algebra/Algebra/NonUnitalHom.lean:221
+Declaration: NonUnitalAlgHom.to_distribMulActionHom_injective
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source manifest)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Inspected in the pinned checkout:
+- The structure NonUnitalAlgHom extends A →ₑ+[φ] B and A →ₙ* B.
+- The declaration drops the premise h : (f : A →ₑ+[φ] B) = (g : A →ₑ+[φ] B) and concludes f = g.
+- NonUnitalAlgHom.id, the One instance A →ₙₐ[R] A and the Zero instance A →ₛₙₐ[φ] B.
+- ULift monoid and semiring instances for universe lifting.
+
+Verdict: BROKEN. Counterexample: trivial actions r • a = a on ULift ℕ,
+φ constant 1, f = ULift.up ∘ ULift.down and g = 0. They differ at ULift.up 1
+(f gives ULift.up 1, g gives 0), and their underlying distrib-mul-action homs
+also differ at ULift.up 1.
+
+Checks: compiled with flock /tmp/elen-lean-3 lake env lean; local replay of
+claim (¬ of the target with h dropped) and joint passed; prompt target
+elaboration passed; #print axioms only propext, Classical.choice, Quot.sound.

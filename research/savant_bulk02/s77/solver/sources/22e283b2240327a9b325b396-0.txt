@@ -1,0 +1,7 @@
+Source: Mathlib/LinearAlgebra/Basis/Basic.lean line 96 (pinned installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Module.Basis.injective_constr_of_linearIndependent [Semiring R₂] [Module R₂ M'] [SMulCommClass R R₂ M'] {v : ι → M'} (hv : LinearIndependent R v) : Injective (b.constr R₂ v)
+Proof: b.repr.injective composed with hv.finsuppLinearCombination_injective and constr_def.
+Counterexample: v = 0, any basis b of a nontrivial free module. b.constr R₂ 0 = 0, which is not injective.
+Joint witness: ι = Unit, R = R₂ = M = M' = ℕ, b = Basis.singleton Unit ℕ, v = 0.
+  - b.constr ℕ 0 maps both 0 and b () = 1 to 0.
+  - ¬ LinearIndependent ℕ (fun _ : Unit => 0) via linearIndependent_zero_iff: it would force IsEmpty Unit.

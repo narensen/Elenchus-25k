@@ -1,0 +1,1838 @@
+{
+  "r0000": [
+    {
+      "job": "history-r0000-1",
+      "ids": [
+        "4957edfe6b731926b72c98fb"
+      ],
+      "started": 1797871101.1854587,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0000-2",
+      "ids": [
+        "4957edfe6b731926b72c98fb"
+      ],
+      "started": 1797871642.2012138,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0001": [
+    {
+      "job": "history-r0001-1",
+      "ids": [
+        "43269e4ee9e3d0870b5c9adf"
+      ],
+      "started": 1797871101.1854587,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0001-2",
+      "ids": [
+        "43269e4ee9e3d0870b5c9adf"
+      ],
+      "started": 1797871221.4596694,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0002": [
+    {
+      "job": "history-r0002-1",
+      "ids": [
+        "39e0153b053157b74fea465b"
+      ],
+      "started": 1797871161.3423662,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0002-2",
+      "ids": [
+        "39e0153b053157b74fea465b"
+      ],
+      "started": 1797871401.6836958,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0003": [
+    {
+      "job": "history-r0003-1",
+      "ids": [
+        "bc0ac9abb3d428096fa00c1e",
+        "6d66de2378a62ae22d03422d"
+      ],
+      "started": 1797871221.4596694,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0003-2",
+      "ids": [
+        "bc0ac9abb3d428096fa00c1e",
+        "6d66de2378a62ae22d03422d"
+      ],
+      "started": 1797871582.0579095,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0004": [
+    {
+      "job": "history-r0004-1",
+      "ids": [
+        "2f07b53e9ea1cd84daac5716",
+        "1650fd13d9e19935ff228677"
+      ],
+      "started": 1797871461.8610713,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0005": [
+    {
+      "job": "history-r0005-1",
+      "ids": [
+        "65f4e60dc98900b4da74e3f5",
+        "5e1b4dacff90338e83c6242d",
+        "ba1c982638794a3ff2b62a95"
+      ],
+      "started": 1797871582.0579095,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0006": [
+    {
+      "job": "history-r0006-1",
+      "ids": [
+        "976b3f088b917eea863c6d8a",
+        "ab90e5841ea0a2cc9dfa3bd2"
+      ],
+      "started": 1797871642.2012138,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0007": [
+    {
+      "job": "history-r0007-1",
+      "ids": [
+        "01435533d11c34d02fb08e1a"
+      ],
+      "started": 1797871702.3583853,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0008": [
+    {
+      "job": "history-r0008-1",
+      "ids": [
+        "bf20ce8ca55e40d946ff32b2",
+        "738bfeff3f60ab81abd42561"
+      ],
+      "started": 1797871762.473997,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0008-2",
+      "ids": [
+        "bf20ce8ca55e40d946ff32b2",
+        "738bfeff3f60ab81abd42561"
+      ],
+      "started": 1797872183.4159687,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0009": [
+    {
+      "job": "history-r0009-1",
+      "ids": [
+        "35ed03635c848ae7e4c19865",
+        "64864a55f6a0f36400ce0491",
+        "b55e73db7a311e7970d73977",
+        "bacec9fffe7f93c2412053da"
+      ],
+      "started": 1797871762.473997,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0009-2",
+      "ids": [
+        "35ed03635c848ae7e4c19865",
+        "64864a55f6a0f36400ce0491",
+        "b55e73db7a311e7970d73977",
+        "bacec9fffe7f93c2412053da"
+      ],
+      "started": 1797872243.5393255,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0009-3",
+      "ids": [
+        "c48905be57198f0ae19924c1",
+        "7312c217dcd24dda12343163"
+      ],
+      "started": 1797873747.124194,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0009-4",
+      "ids": [
+        "c48905be57198f0ae19924c1",
+        "7312c217dcd24dda12343163"
+      ],
+      "started": 1797874889.8973074,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0010": [
+    {
+      "job": "history-r0010-1",
+      "ids": [
+        "c0e5be73a44fd1f0ef64bd89",
+        "ea9e07d2734642e071e371c1"
+      ],
+      "started": 1797871822.5972211,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0011": [
+    {
+      "job": "history-r0011-1",
+      "ids": [
+        "af04730af1b084adc5dae0f7"
+      ],
+      "started": 1797871882.8262691,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0012": [
+    {
+      "job": "history-r0012-1",
+      "ids": [
+        "f9c25c83c56074fcd955bed6",
+        "b7a53283959cbbb41414e04e"
+      ],
+      "started": 1797871882.8262691,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0012-2",
+      "ids": [
+        "f9c25c83c56074fcd955bed6",
+        "b7a53283959cbbb41414e04e"
+      ],
+      "started": 1797872243.5393255,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0013": [
+    {
+      "job": "history-r0013-1",
+      "ids": [
+        "7d35552fa5d5e4bdf2998a42",
+        "bddd2c752c395c4d0611de97",
+        "d4627dfdc8c2cc745808300c"
+      ],
+      "started": 1797871942.954888,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0013-2",
+      "ids": [
+        "7d35552fa5d5e4bdf2998a42",
+        "bddd2c752c395c4d0611de97",
+        "d4627dfdc8c2cc745808300c"
+      ],
+      "started": 1797872303.6708698,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0014": [
+    {
+      "job": "history-r0014-1",
+      "ids": [
+        "49fd1dc55808622fa2d3d492"
+      ],
+      "started": 1797872003.1063232,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0014-2",
+      "ids": [
+        "49fd1dc55808622fa2d3d492"
+      ],
+      "started": 1797872484.0733926,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0015": [
+    {
+      "job": "history-r0015-1",
+      "ids": [
+        "8153d7ef929ab9e9ad090cb0"
+      ],
+      "started": 1797872123.3029528,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0015-2",
+      "ids": [
+        "8153d7ef929ab9e9ad090cb0"
+      ],
+      "started": 1797872604.370893,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0016": [
+    {
+      "job": "history-r0016-1",
+      "ids": [
+        "b0aaee723568e58532648001",
+        "bab9723b688e342bd0014450",
+        "e65f5ee986a197d5fd4ba132",
+        "44ae9933ddd4e99c61c39696"
+      ],
+      "started": 1797872123.3029528,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0016-2",
+      "ids": [
+        "b0590aaea4492f3ef8b0719e",
+        "69cf084bf8008a9ec016a112",
+        "3636c7a47920a5da3ad9aec4",
+        "34d850cd5da26b0f9f27d945"
+      ],
+      "started": 1797872604.370893,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0016-3",
+      "ids": [
+        "e2e8c567ead30914df4e7be8"
+      ],
+      "started": 1797873446.3957975,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0017": [
+    {
+      "job": "history-r0017-1",
+      "ids": [
+        "7344479b9a7b5d2e4cf7180e"
+      ],
+      "started": 1797872183.4159687,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0017-2",
+      "ids": [
+        "7344479b9a7b5d2e4cf7180e"
+      ],
+      "started": 1797872484.0733926,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0018": [
+    {
+      "job": "history-r0018-1",
+      "ids": [
+        "5a453f3474ffcdf234d58e1e"
+      ],
+      "started": 1797872303.6708698,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0018-2",
+      "ids": [
+        "5a453f3474ffcdf234d58e1e"
+      ],
+      "started": 1797872544.2489522,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0019": [
+    {
+      "job": "history-r0019-1",
+      "ids": [
+        "881e93bfcc1369b71e067f8b",
+        "d47edfa01d97aeb1c951df05"
+      ],
+      "started": 1797872363.865214,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0020": [
+    {
+      "job": "history-r0020-1",
+      "ids": [
+        "5a8cfb8fdcb9622d5e7b6ef1"
+      ],
+      "started": 1797872363.865214,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0020-2",
+      "ids": [
+        "5a8cfb8fdcb9622d5e7b6ef1"
+      ],
+      "started": 1797872664.5104108,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0021": [
+    {
+      "job": "history-r0021-1",
+      "ids": [
+        "d23d75e4f959ebc6e19219f1"
+      ],
+      "started": 1797872544.2489522,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0021-2",
+      "ids": [
+        "d23d75e4f959ebc6e19219f1"
+      ],
+      "started": 1797873566.6990035,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0022": [
+    {
+      "job": "history-r0022-1",
+      "ids": [
+        "8a715e9274dd2b7a1a8e3770",
+        "8dfca7f90d7a1fba0cc5671a"
+      ],
+      "started": 1797872664.5104108,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0022-2",
+      "ids": [
+        "8a715e9274dd2b7a1a8e3770",
+        "8dfca7f90d7a1fba0cc5671a"
+      ],
+      "started": 1797873566.6990035,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0023": [
+    {
+      "job": "history-r0023-1",
+      "ids": [
+        "894a96cba4254be1dd9623be"
+      ],
+      "started": 1797872724.613108,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0023-2",
+      "ids": [
+        "894a96cba4254be1dd9623be"
+      ],
+      "started": 1797873025.3922794,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0024": [
+    {
+      "job": "history-r0024-1",
+      "ids": [
+        "cac7c1fdc8657c2873cceb86",
+        "dfd7cea65d27af2be30fd9fc",
+        "c533f561a7b1463871f6c36e",
+        "15a1406c1c727b89ec4765c7"
+      ],
+      "started": 1797872724.613108,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0024-2",
+      "ids": [
+        "cac7c1fdc8657c2873cceb86",
+        "dfd7cea65d27af2be30fd9fc",
+        "c533f561a7b1463871f6c36e",
+        "15a1406c1c727b89ec4765c7"
+      ],
+      "started": 1797872965.198131,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0024-3",
+      "ids": [
+        "e5761b406e83ce4971940da5",
+        "b455bb70bd78631713b7b660"
+      ],
+      "started": 1797873686.9865193,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0024-4",
+      "ids": [
+        "e5761b406e83ce4971940da5",
+        "b455bb70bd78631713b7b660"
+      ],
+      "started": 1797874288.0394816,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0025": [
+    {
+      "job": "history-r0025-1",
+      "ids": [
+        "05d9e05332d14d71ff8ec372",
+        "29460268a289db6e73d641ed",
+        "a7af0a5ee615174c2c030555"
+      ],
+      "started": 1797872784.7697682,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0025-2",
+      "ids": [
+        "05d9e05332d14d71ff8ec372",
+        "29460268a289db6e73d641ed",
+        "a7af0a5ee615174c2c030555"
+      ],
+      "started": 1797876752.5307758,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0026": [
+    {
+      "job": "history-r0026-1",
+      "ids": [
+        "f3042c5c711aa1df35516f6d"
+      ],
+      "started": 1797872784.7697682,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0026-2",
+      "ids": [
+        "f3042c5c711aa1df35516f6d"
+      ],
+      "started": 1797872965.198131,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0027": [
+    {
+      "job": "history-r0027-1",
+      "ids": [
+        "a18c9f6c107022e8444aa8d7"
+      ],
+      "started": 1797872844.899404,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0027-2",
+      "ids": [
+        "a18c9f6c107022e8444aa8d7"
+      ],
+      "started": 1797873386.2496848,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0028": [
+    {
+      "job": "history-r0028-1",
+      "ids": [
+        "60361d96d28921217a96e7f8",
+        "4d02cdd1c0cf5783c65e2519",
+        "e5f554beabdc285a3b01bc5f"
+      ],
+      "started": 1797872844.899404,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0029": [
+    {
+      "job": "history-r0029-1",
+      "ids": [
+        "a8c3fde71aa8893b38282c2a"
+      ],
+      "started": 1797872905.0149062,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0030": [
+    {
+      "job": "history-r0030-1",
+      "ids": [
+        "a6543c825443cddf7765eb8f",
+        "aa3ed9f59c18ee6f57166edd",
+        "08d27eceac91a6c14176a488"
+      ],
+      "started": 1797872905.0149062,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0030-2",
+      "ids": [
+        "a6543c825443cddf7765eb8f",
+        "aa3ed9f59c18ee6f57166edd",
+        "08d27eceac91a6c14176a488"
+      ],
+      "started": 1797873747.124194,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0031": [
+    {
+      "job": "history-r0031-1",
+      "ids": [
+        "35a98f14e6dee82a28ef5f59"
+      ],
+      "started": 1797873025.3922794,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0031-2",
+      "ids": [
+        "35a98f14e6dee82a28ef5f59"
+      ],
+      "started": 1797873446.3957975,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0032": [
+    {
+      "job": "history-r0032-1",
+      "ids": [
+        "38c11276b08171aa0e059378"
+      ],
+      "started": 1797873085.5567348,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0032-2",
+      "ids": [
+        "38c11276b08171aa0e059378"
+      ],
+      "started": 1797873807.270614,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0033": [
+    {
+      "job": "history-r0033-1",
+      "ids": [
+        "8f33ac66be1bf1d89f982616",
+        "7d48e3f48a4ec3487a3c7bce"
+      ],
+      "started": 1797873085.5567348,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0034": [
+    {
+      "job": "history-r0034-1",
+      "ids": [
+        "3bdc923e5b036ee8bf71f775",
+        "4577ec14ac3a827a2ddda923"
+      ],
+      "started": 1797873145.6691177,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0035": [
+    {
+      "job": "history-r0035-1",
+      "ids": [
+        "de256c6baf56a162459bd1f4",
+        "f49f8d25df263edeafc871e4"
+      ],
+      "started": 1797873145.6691177,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0036": [
+    {
+      "job": "history-r0036-1",
+      "ids": [
+        "b7cd46b28e89c71d992c0120",
+        "0596c2980768e759f512c00c",
+        "023bed1b851875037958d93b",
+        "3019021dee1887fd588688ff"
+      ],
+      "started": 1797873205.8198369,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0036-2",
+      "ids": [
+        "b7cd46b28e89c71d992c0120",
+        "0596c2980768e759f512c00c",
+        "023bed1b851875037958d93b",
+        "3019021dee1887fd588688ff"
+      ],
+      "started": 1797873506.5813577,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0036-3",
+      "ids": [
+        "67821a97f4f429b722b5ac80"
+      ],
+      "started": 1797873927.5505116,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0036-4",
+      "ids": [
+        "67821a97f4f429b722b5ac80"
+      ],
+      "started": 1797874288.0394816,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0037": [
+    {
+      "job": "history-r0037-1",
+      "ids": [
+        "1efd555d9dc4b38092603b88"
+      ],
+      "started": 1797873205.8198369,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0038": [
+    {
+      "job": "history-r0038-1",
+      "ids": [
+        "0d21d8e16f7081d41e41daf5",
+        "8f5f043eb983dbf406690f9e",
+        "ee1f89263985b4ecb92ea004",
+        "d54a27e72dc12f0dc2cce606"
+      ],
+      "started": 1797873326.0761347,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0038-2",
+      "ids": [
+        "0d21d8e16f7081d41e41daf5",
+        "8f5f043eb983dbf406690f9e",
+        "ee1f89263985b4ecb92ea004",
+        "d54a27e72dc12f0dc2cce606"
+      ],
+      "started": 1797875310.534142,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0038-3",
+      "ids": [
+        "14274daaa4633644b3ba47ae",
+        "5a1c814698b84f2fc9fed56c",
+        "1244efb478ae491e9756166c"
+      ],
+      "started": 1797879397.319976,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0038-4",
+      "ids": [
+        "14274daaa4633644b3ba47ae",
+        "5a1c814698b84f2fc9fed56c",
+        "1244efb478ae491e9756166c"
+      ],
+      "started": 1797879637.7877963,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0039": [
+    {
+      "job": "history-r0039-1",
+      "ids": [
+        "de6170d9641bca480516c735"
+      ],
+      "started": 1797873326.0761347,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0039-2",
+      "ids": [
+        "de6170d9641bca480516c735"
+      ],
+      "started": 1797874349.22544,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0040": [
+    {
+      "job": "history-r0040-1",
+      "ids": [
+        "410a6cc9dcd91274ba35f0f2",
+        "7ed94fba5c505a2864c169de",
+        "19afb9e597bcef92f20063d0"
+      ],
+      "started": 1797873386.2496848,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0040-2",
+      "ids": [
+        "410a6cc9dcd91274ba35f0f2",
+        "7ed94fba5c505a2864c169de",
+        "19afb9e597bcef92f20063d0"
+      ],
+      "started": 1797873807.270614,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0041": [
+    {
+      "job": "history-r0041-1",
+      "ids": [
+        "e980a601e6114ac851cc156e",
+        "3e20d1e76f33a2d87f2dddce"
+      ],
+      "started": 1797873506.5813577,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0041-2",
+      "ids": [
+        "e980a601e6114ac851cc156e",
+        "3e20d1e76f33a2d87f2dddce"
+      ],
+      "started": 1797873867.4040365,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0042": [
+    {
+      "job": "history-r0042-1",
+      "ids": [
+        "861511e57d6b11cfc25f0968",
+        "2f72125dca30f574db74567a"
+      ],
+      "started": 1797873626.8238626,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0042-2",
+      "ids": [
+        "861511e57d6b11cfc25f0968",
+        "2f72125dca30f574db74567a"
+      ],
+      "started": 1797874889.8973074,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0043": [
+    {
+      "job": "history-r0043-1",
+      "ids": [
+        "cb4f63b7ef97df09e67792a4"
+      ],
+      "started": 1797873626.8238626,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0043-2",
+      "ids": [
+        "cb4f63b7ef97df09e67792a4"
+      ],
+      "started": 1797873867.4040365,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0044": [
+    {
+      "job": "history-r0044-1",
+      "ids": [
+        "b42dc4e75c18823b96a1fbfc"
+      ],
+      "started": 1797873686.9865193,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0045": [
+    {
+      "job": "history-r0045-1",
+      "ids": [
+        "ae11bb52be1c92c005b36ba1",
+        "e9921831e1516f31a02298be",
+        "cda2f199d5dc514f93f2f9fe"
+      ],
+      "started": 1797873927.5505116,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0045-2",
+      "ids": [
+        "ae11bb52be1c92c005b36ba1",
+        "e9921831e1516f31a02298be",
+        "cda2f199d5dc514f93f2f9fe"
+      ],
+      "started": 1797874950.0078273,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0046": [
+    {
+      "job": "history-r0046-1",
+      "ids": [
+        "6a72a73f65cd1c0dc19219e1",
+        "50b3822415daf31d369c4f43"
+      ],
+      "started": 1797874349.22544,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0047": [
+    {
+      "job": "history-r0047-1",
+      "ids": [
+        "13cc1a9773504be9b2159c11"
+      ],
+      "started": 1797874409.3329191,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0048": [
+    {
+      "job": "history-r0048-1",
+      "ids": [
+        "bc941302a3848f0bcd14ddd1"
+      ],
+      "started": 1797874409.3329191,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0048-2",
+      "ids": [
+        "bc941302a3848f0bcd14ddd1"
+      ],
+      "started": 1797874950.0078273,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0049": [
+    {
+      "job": "history-r0049-1",
+      "ids": [
+        "73d0f945b1df6572219013ff"
+      ],
+      "started": 1797874469.4455938,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0050": [
+    {
+      "job": "history-r0050-1",
+      "ids": [
+        "2d2d1d652de9a4c6e6962d97",
+        "b29ae84492d27fb2c539235b",
+        "a9679a8451766dc183753f43"
+      ],
+      "started": 1797874469.4455938,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0051": [
+    {
+      "job": "history-r0051-1",
+      "ids": [
+        "fa56a8f248d0661280032c8c"
+      ],
+      "started": 1797875010.1230874,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0051-2",
+      "ids": [
+        "fa56a8f248d0661280032c8c"
+      ],
+      "started": 1797875250.4215102,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0052": [
+    {
+      "job": "history-r0052-1",
+      "ids": [
+        "5c87c6d9af97994d7f46d67b",
+        "e958d1960bac78bda202ebf0",
+        "262ad4191824123652a1dd2e",
+        "e8129a41e7ef60c929bcbbee"
+      ],
+      "started": 1797875010.1230874,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0052-2",
+      "ids": [
+        "f5037f3b16aff47caec0b691",
+        "4d865b093fc9677d8f76c177"
+      ],
+      "started": 1797875671.2321577,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0052-3",
+      "ids": [
+        "f5037f3b16aff47caec0b691",
+        "4d865b093fc9677d8f76c177"
+      ],
+      "started": 1797876211.8858516,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0053": [
+    {
+      "job": "history-r0053-1",
+      "ids": [
+        "fedea6b94b2dc92b20083000"
+      ],
+      "started": 1797875190.3152359,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0053-2",
+      "ids": [
+        "fedea6b94b2dc92b20083000"
+      ],
+      "started": 1797876211.8858516,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0054": [
+    {
+      "job": "history-r0054-1",
+      "ids": [
+        "bf17ff8de29372c5836ea495",
+        "095cbd498f5898fc8ecd25d8"
+      ],
+      "started": 1797875190.3152359,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0055": [
+    {
+      "job": "history-r0055-1",
+      "ids": [
+        "9d1cfb475ba4775e4113591e"
+      ],
+      "started": 1797875250.4215102,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0055-2",
+      "ids": [
+        "9d1cfb475ba4775e4113591e"
+      ],
+      "started": 1797876271.9991648,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0056": [
+    {
+      "job": "history-r0056-1",
+      "ids": [
+        "abc9122cbc868775877ad666"
+      ],
+      "started": 1797875310.534142,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0057": [
+    {
+      "job": "history-r0057-1",
+      "ids": [
+        "7f1d27dcf7c44e3bec968d42"
+      ],
+      "started": 1797875370.66324,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0057-2",
+      "ids": [
+        "7f1d27dcf7c44e3bec968d42"
+      ],
+      "started": 1797876271.9991648,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0058": [
+    {
+      "job": "history-r0058-1",
+      "ids": [
+        "6113ace16e2a8c12ffe22a65",
+        "36428354786400837f4306b6"
+      ],
+      "started": 1797875370.66324,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0058-2",
+      "ids": [
+        "6113ace16e2a8c12ffe22a65",
+        "36428354786400837f4306b6"
+      ],
+      "started": 1797875671.2321577,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0059": [
+    {
+      "job": "history-r0059-1",
+      "ids": [
+        "256db0bcda820bcd0122a35e"
+      ],
+      "started": 1797875430.7838974,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0059-2",
+      "ids": [
+        "256db0bcda820bcd0122a35e"
+      ],
+      "started": 1797875731.3740523,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0060": [
+    {
+      "job": "history-r0060-1",
+      "ids": [
+        "2579cf3035a0ee0fdb95bb34"
+      ],
+      "started": 1797875430.7838974,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0061": [
+    {
+      "job": "history-r0061-1",
+      "ids": [
+        "d08ca578170ab54e98c2afdd",
+        "d2e8aa234ad6903e50aec6e8"
+      ],
+      "started": 1797875490.9144356,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0062": [
+    {
+      "job": "history-r0062-1",
+      "ids": [
+        "b97b2e7facb32e6b80dbcaeb",
+        "44ed91d52e7aaaef8c2c9591",
+        "74166397e1c83b2fd9d3e2ec",
+        "e712451f11e0ee71b0ae1238"
+      ],
+      "started": 1797875490.9144356,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0062-2",
+      "ids": [
+        "b97b2e7facb32e6b80dbcaeb",
+        "44ed91d52e7aaaef8c2c9591",
+        "74166397e1c83b2fd9d3e2ec",
+        "e712451f11e0ee71b0ae1238"
+      ],
+      "started": 1797876752.5307758,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0062-3",
+      "ids": [
+        "28744449ae0436f0de3bfa41",
+        "0cb686773afa0af8f0bcc30e",
+        "2d7c64dca4156f11c7dbb025"
+      ],
+      "started": 1797878195.8002048,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0062-4",
+      "ids": [
+        "28744449ae0436f0de3bfa41",
+        "0cb686773afa0af8f0bcc30e",
+        "2d7c64dca4156f11c7dbb025"
+      ],
+      "started": 1797879397.319976,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0063": [
+    {
+      "job": "history-r0063-1",
+      "ids": [
+        "a171196f1b6698862fdb77f2"
+      ],
+      "started": 1797875551.040664,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0064": [
+    {
+      "job": "history-r0064-1",
+      "ids": [
+        "b34966e51ca8618345ee3f93",
+        "9b73e2555c4a6f5d1b331c52"
+      ],
+      "started": 1797875551.040664,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0064-2",
+      "ids": [
+        "b34966e51ca8618345ee3f93",
+        "9b73e2555c4a6f5d1b331c52"
+      ],
+      "started": 1797876332.102856,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0065": [
+    {
+      "job": "history-r0065-1",
+      "ids": [
+        "cbc1200aa44cba4172377123"
+      ],
+      "started": 1797875731.3740523,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0065-2",
+      "ids": [
+        "cbc1200aa44cba4172377123"
+      ],
+      "started": 1797876332.102856,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0066": [
+    {
+      "job": "history-r0066-1",
+      "ids": [
+        "7deafd9ac4e3097c5aec8e32"
+      ],
+      "started": 1797876812.640888,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0066-2",
+      "ids": [
+        "7deafd9ac4e3097c5aec8e32"
+      ],
+      "started": 1797877113.2134845,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0067": [
+    {
+      "job": "history-r0067-1",
+      "ids": [
+        "0d9684dab4b32ec462e252c9"
+      ],
+      "started": 1797876812.640888,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0067-2",
+      "ids": [
+        "0d9684dab4b32ec462e252c9"
+      ],
+      "started": 1797877053.0951855,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0068": [
+    {
+      "job": "history-r0068-1",
+      "ids": [
+        "50870503331b2a26aa0e3be2",
+        "c837a20fe0650ed470f2477f"
+      ],
+      "started": 1797876872.7462158,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0068-2",
+      "ids": [
+        "50870503331b2a26aa0e3be2",
+        "c837a20fe0650ed470f2477f"
+      ],
+      "started": 1797877113.2134845,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0069": [
+    {
+      "job": "history-r0069-1",
+      "ids": [
+        "1348352ca31501dee231ad1c"
+      ],
+      "started": 1797876872.7462158,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0070": [
+    {
+      "job": "history-r0070-1",
+      "ids": [
+        "9baee405182a11dcba7aee63",
+        "7b8c88ffca12c400c79c573f"
+      ],
+      "started": 1797876932.8663197,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0070-2",
+      "ids": [
+        "9baee405182a11dcba7aee63",
+        "7b8c88ffca12c400c79c573f"
+      ],
+      "started": 1797877954.3105888,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0071": [
+    {
+      "job": "history-r0071-1",
+      "ids": [
+        "07d06dbf2a20a1f8890aa67e"
+      ],
+      "started": 1797876932.8663197,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0071-2",
+      "ids": [
+        "07d06dbf2a20a1f8890aa67e"
+      ],
+      "started": 1797877173.3396592,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0072": [
+    {
+      "job": "history-r0072-1",
+      "ids": [
+        "dd91811242282f682ac01199",
+        "ad72cb950e5c54dadb6940c8",
+        "655dd11fc10c6c40c75e5fc4"
+      ],
+      "started": 1797876992.985101,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0072-2",
+      "ids": [
+        "dd91811242282f682ac01199",
+        "ad72cb950e5c54dadb6940c8",
+        "655dd11fc10c6c40c75e5fc4"
+      ],
+      "started": 1797877954.3105888,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0073": [
+    {
+      "job": "history-r0073-1",
+      "ids": [
+        "c8bd458c6a53296752409fff",
+        "dbb5554bf16adc7aa15f9b03"
+      ],
+      "started": 1797876992.985101,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0073-2",
+      "ids": [
+        "c8bd458c6a53296752409fff",
+        "dbb5554bf16adc7aa15f9b03"
+      ],
+      "started": 1797877353.6910172,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0074": [
+    {
+      "job": "history-r0074-1",
+      "ids": [
+        "c74c04e3ed1fcd96e5d166d2"
+      ],
+      "started": 1797877053.0951855,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0074-2",
+      "ids": [
+        "c74c04e3ed1fcd96e5d166d2"
+      ],
+      "started": 1797878015.4452424,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0075": [
+    {
+      "job": "history-r0075-1",
+      "ids": [
+        "a49dad18dc8bc574461345ea"
+      ],
+      "started": 1797877173.3396592,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0075-2",
+      "ids": [
+        "a49dad18dc8bc574461345ea"
+      ],
+      "started": 1797878015.4452424,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0076": [
+    {
+      "job": "history-r0076-1",
+      "ids": [
+        "d65cc23e24aceae662ec218e",
+        "c4d344406025fa17c683acf3"
+      ],
+      "started": 1797877233.4660053,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0076-2",
+      "ids": [
+        "d65cc23e24aceae662ec218e",
+        "c4d344406025fa17c683acf3"
+      ],
+      "started": 1797878075.5682302,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0077": [
+    {
+      "job": "history-r0077-1",
+      "ids": [
+        "ee014b7bf2fd957a599ebc98",
+        "484e3dd0309b020b6b9c1317"
+      ],
+      "started": 1797877233.4660053,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0077-2",
+      "ids": [
+        "ee014b7bf2fd957a599ebc98",
+        "484e3dd0309b020b6b9c1317"
+      ],
+      "started": 1797878075.5682302,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0078": [
+    {
+      "job": "history-r0078-1",
+      "ids": [
+        "3a3f32b1b65cdd7ab4f22bc1",
+        "b83bc19ca502ed4880c77c47",
+        "47d37181385c735dd62a703f",
+        "f475c7ee3d2c7bdc205b2242"
+      ],
+      "started": 1797877293.5796363,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0079": [
+    {
+      "job": "history-r0079-1",
+      "ids": [
+        "1967efc5b1e91e680e546dda",
+        "7d9892f08f07732e7d9b9480",
+        "5f8ff9a298d752862bc1ec34",
+        "e53b0cb0b68b48ee99aa3aea"
+      ],
+      "started": 1797877293.5796363,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0079-2",
+      "ids": [
+        "1967efc5b1e91e680e546dda",
+        "7d9892f08f07732e7d9b9480",
+        "5f8ff9a298d752862bc1ec34",
+        "e53b0cb0b68b48ee99aa3aea"
+      ],
+      "started": 1797878616.3063996,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0080": [
+    {
+      "job": "history-r0080-1",
+      "ids": [
+        "b54e20cfab0825a42e2d7cb7",
+        "c02e097a54d6c2290782a02a",
+        "157361156807a1dc2d7ab600",
+        "d29069cd60c1a30e0f760973"
+      ],
+      "started": 1797877353.6910172,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0080-2",
+      "ids": [
+        "b54e20cfab0825a42e2d7cb7",
+        "c02e097a54d6c2290782a02a",
+        "157361156807a1dc2d7ab600",
+        "d29069cd60c1a30e0f760973"
+      ],
+      "started": 1797878135.68313,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0080-3",
+      "ids": [
+        "12812cfade7b566939493771",
+        "5ace5b9756258d2a7d96aa61",
+        "c54053d046438c60381e97d9",
+        "63691a8675d81d02c9919429"
+      ],
+      "started": 1797879457.4386654,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0081": [
+    {
+      "job": "history-r0081-1",
+      "ids": [
+        "59fa3074f16c502510f49852",
+        "a5a19c8efe262281db6536fe",
+        "e533496708976850101ec051",
+        "ae9285bf42a668182ea7d575"
+      ],
+      "started": 1797878135.68313,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0081-2",
+      "ids": [
+        "59fa3074f16c502510f49852",
+        "a5a19c8efe262281db6536fe",
+        "e533496708976850101ec051",
+        "ae9285bf42a668182ea7d575"
+      ],
+      "started": 1797879457.4386654,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0082": [
+    {
+      "job": "history-r0082-1",
+      "ids": [
+        "8052e62517210c07acfd90c1"
+      ],
+      "started": 1797878195.8002048,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0082-2",
+      "ids": [
+        "8052e62517210c07acfd90c1"
+      ],
+      "started": 1797878616.3063996,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0083": [
+    {
+      "job": "history-r0083-1",
+      "ids": [
+        "07c26e1bbc85a1679f435b49",
+        "3f47363f9bdff3cd645cb960",
+        "6dc895b9989ed605501a9ced",
+        "08576e875a67e8bffc0e6e69"
+      ],
+      "started": 1797878255.9198909,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0084": [
+    {
+      "job": "history-r0084-1",
+      "ids": [
+        "4664d7fb9f7b456641c6ece9"
+      ],
+      "started": 1797878255.9198909,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0084-2",
+      "ids": [
+        "4664d7fb9f7b456641c6ece9"
+      ],
+      "started": 1797878676.421249,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0085": [
+    {
+      "job": "history-r0085-1",
+      "ids": [
+        "965444654bcbec227684053c"
+      ],
+      "started": 1797878676.421249,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0085-2",
+      "ids": [
+        "965444654bcbec227684053c"
+      ],
+      "started": 1797878856.7704213,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0086": [
+    {
+      "job": "history-r0086-1",
+      "ids": [
+        "2abd99328355b1d8bc85bf69"
+      ],
+      "started": 1797878736.5328417,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0086-2",
+      "ids": [
+        "2abd99328355b1d8bc85bf69"
+      ],
+      "started": 1797879517.5527537,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0087": [
+    {
+      "job": "history-r0087-1",
+      "ids": [
+        "34bbec9a9bc2e1aa40b342f9"
+      ],
+      "started": 1797878736.5328417,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0087-2",
+      "ids": [
+        "34bbec9a9bc2e1aa40b342f9"
+      ],
+      "started": 1797878856.7704213,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0088": [
+    {
+      "job": "history-r0088-1",
+      "ids": [
+        "f740d0882229fd87b7d02656",
+        "644a9db87443975b87d80b33",
+        "84ae5694a9e37d39c076331f",
+        "d0d795ff12f4f4b220957a7d"
+      ],
+      "started": 1797878796.6485193,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0088-2",
+      "ids": [
+        "f740d0882229fd87b7d02656",
+        "644a9db87443975b87d80b33",
+        "84ae5694a9e37d39c076331f",
+        "d0d795ff12f4f4b220957a7d"
+      ],
+      "started": 1797879517.5527537,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0088-3",
+      "ids": [
+        "e664384d5c67339ac362d613",
+        "94f9765e418788a8ff75940f",
+        "49cc16029ed645fcbb7d4286"
+      ],
+      "started": 1797880298.5738657,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0089": [
+    {
+      "job": "history-r0089-1",
+      "ids": [
+        "d3c3826bea1435cf6f0316f8"
+      ],
+      "started": 1797878796.6485193,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0089-2",
+      "ids": [
+        "d3c3826bea1435cf6f0316f8"
+      ],
+      "started": 1797879577.6768842,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0090": [
+    {
+      "job": "history-r0090-1",
+      "ids": [
+        "8c47d50ee67c911ee44a1363",
+        "5623a86dbcfb570dc6c5f449",
+        "3bd89f089f32544776e6a5da"
+      ],
+      "started": 1797879577.6768842,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0091": [
+    {
+      "job": "history-r0091-1",
+      "ids": [
+        "b0f74c8405c4d3d3b4414b16"
+      ],
+      "started": 1797879637.7877963,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0091-2",
+      "ids": [
+        "b0f74c8405c4d3d3b4414b16"
+      ],
+      "started": 1797880178.3424034,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0092": [
+    {
+      "job": "history-r0092-1",
+      "ids": [
+        "072d18813da42141954f050e",
+        "9d037be449a6153f99801089"
+      ],
+      "started": 1797879697.8961449,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0093": [
+    {
+      "job": "history-r0093-1",
+      "ids": [
+        "bae9b4ede05403df4d3ea674",
+        "90b9782cfc0d628c96b8d3b4",
+        "0122229e8a470caf32dacdd2",
+        "c1d57c20eb505e5f3c194911"
+      ],
+      "started": 1797879697.8961449,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0093-2",
+      "ids": [
+        "bae9b4ede05403df4d3ea674",
+        "90b9782cfc0d628c96b8d3b4",
+        "0122229e8a470caf32dacdd2",
+        "c1d57c20eb505e5f3c194911"
+      ],
+      "started": 1797880418.8103085,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0094": [
+    {
+      "job": "history-r0094-1",
+      "ids": [
+        "852000ee266bd28b30ca12aa"
+      ],
+      "started": 1797880178.3424034,
+      "model": "opencode-go/subq-savant-1.4-free"
+    },
+    {
+      "job": "history-r0094-2",
+      "ids": [
+        "852000ee266bd28b30ca12aa"
+      ],
+      "started": 1797880418.8103085,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0095": [
+    {
+      "job": "history-r0095-1",
+      "ids": [
+        "a3131018ef5d6327773aa0f4"
+      ],
+      "started": 1797880238.4558735,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0096": [
+    {
+      "job": "history-r0096-1",
+      "ids": [
+        "a57ca4e1b3c42ac21f00952d"
+      ],
+      "started": 1797880238.4558735,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0097": [
+    {
+      "job": "history-r0097-1",
+      "ids": [
+        "c8f06d1d79439b680a5f59bf",
+        "26e9a9f5e5736c7c1e68484f"
+      ],
+      "started": 1797880298.5738657,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0098": [
+    {
+      "job": "history-r0098-1",
+      "ids": [
+        "463249f0f4c27ce5741ca36b",
+        "d2f091dfed0aeaf181a2a6c8"
+      ],
+      "started": 1797880358.6937277,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0099": [
+    {
+      "job": "history-r0099-1",
+      "ids": [
+        "b27322acc9975a3f968c2222",
+        "5eb242d8f2b9624eb20f9128",
+        "1b62b079f93ded43ba0625b4",
+        "f6255a95e5bae8e2b270074f"
+      ],
+      "started": 1797880358.6937277,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0100": [
+    {
+      "job": "history-r0100-1",
+      "ids": [
+        "8e0476a81c1cea7e3e0d19b3"
+      ],
+      "started": 1797880478.9324262,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ],
+  "r0101": [
+    {
+      "job": "history-r0101-1",
+      "ids": [
+        "3e42c4652861b229cc8bb3d6"
+      ],
+      "started": 1797880478.9324262,
+      "model": "opencode-go/subq-savant-1.4-free"
+    }
+  ]
+}

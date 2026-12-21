@@ -1,0 +1,9 @@
+ID: df4482022ac0db2fba3e0a75-0 (single, Topology)
+Source: Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean:116, WeakBilin.pairing_surjective
+Pinned install: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Related definitions inspected:
+- WeakBilin: same file (type synonym for E)
+- WeakBilin.pairing and pairing_apply: same file, section LinearEquiv
+- WeakBilin.pairing_injective (dual statement)
+Deletion: hB : Function.Surjective B
+Verdict: BROKEN. pairing B is B conjugated by the linear equivalence WeakBilin.linearEquiv B k, so range (pairing B) = range B. Counterexample: B = 0 over ULift Z at the exact universes; the functional y |-> ULift.up y.down is a nonzero element of the dual, but pairing 0 = 0. Joint: over Z, B = 0 is not surjective and neither is its pairing.

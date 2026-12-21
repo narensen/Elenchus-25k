@@ -1,0 +1,13 @@
+ID: bdf030f60d05afcf76a78b56-0
+Source: Mathlib/Data/Nat/Pairing.lean:114, Nat.pair_lt_pair_left
+  theorem pair_lt_pair_left {a₁ a₂} (b) (h : a₁ < a₂) : pair a₁ b < pair a₂ b
+Drop: h. Target: ∀ {a₁ a₂ : ℕ} (b : ℕ), Nat.pair a₁ b < Nat.pair a₂ b.
+Related: Nat.pair is the Cantor pairing (injective); companion lemma
+  pair_lt_pair_right in the same file.
+Inspected: the hypothesis is exactly strict monotonicity of the first coordinate;
+  with a₁ = a₂ the two sides are literally equal. Witness a₁ = a₂ = 0, b = 0 gives
+  pair 0 0 = 0, so 0 < 0 fails, and the deleted premise 0 < 0 fails too.
+Verified: solver/work/bdf030f60d05afcf76a78b56-0-check.lean compiles with the exact
+  replay meta-check (h removed, isDefEq against ¬ expected) and #print axioms gives
+  only propext for claim and joint.
+Outcome: BROKEN.

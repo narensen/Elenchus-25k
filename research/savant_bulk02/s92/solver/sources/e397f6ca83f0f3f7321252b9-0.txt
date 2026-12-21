@@ -1,0 +1,13 @@
+ID: e397f6ca83f0f3f7321252b9-0
+Source: Mathlib/NumberTheory/Padics/Measure/Monoid.lean:61
+  AbstractMeasure.convolveFunRight_eq_sum
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hf : ∀ x y, f (x * y) = ∑ i ∈ s, g i x * h i y
+Verdict: BROKEN. Witness s = empty, g = h = 0, nu = 1 (Dirac at 1), f = 1.
+Locators used in the proof:
+- Mathlib/NumberTheory/Padics/Measure/Monoid.lean:56  convolveFunRight_apply
+- Mathlib/NumberTheory/Padics/Measure/Monoid.lean:~95 convolveFunRight_one
+- Mathlib/Topology/Algebra/Monoid.lean:85  ContinuousMul (ULift M)
+- Mathlib/Topology/Algebra/Ring/Basic.lean:385  IsTopologicalRing (ULift R)
+Notes: RHS of the identity is the empty sum 0, LHS is convolveFunRight 1 1 = 1.
+The factorization hypothesis is what rewrites y |-> f (x*y) as a finite sum of products.

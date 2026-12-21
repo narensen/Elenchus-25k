@@ -1,0 +1,22 @@
+ID: 82d8bf32288251bfa8dbb964-0
+Source: Polynomial.Sequence.span
+File: Mathlib/Algebra/Polynomial/Sequence.lean, line 164
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Polynomial.Sequence.span
+Mutation: premise deletion of hCoeff : ∀ i, IsUnit (S i).leadingCoeff
+
+Relevant definitions inspected:
+- Polynomial.Sequence (Sequence.lean:45): structure with elems' : ℕ → R[X] and degree_eq' i : (elems' i).degree = i.
+- Polynomial.Sequence.span_degreeLT (Sequence.lean:96): span R (S '' Set.Iio m) = degreeLT R m under hCoeff.
+- Polynomial.Sequence.span (Sequence.lean:167): the source theorem, proved by reducing P modulo a finite initial segment.
+- Polynomial.coeff_monomial_apply (Basic.lean:513): coeff (monomial n a) m = if m = n then a else 0.
+- Ideal.mem_span_singleton / Submodule.span_le: used to identify the generated submodule.
+
+Verdict: BROKEN. Counterexample: R = ULift ℤ and S i = monomial i (up 2). Then deg S i = i.
+Every polynomial in span R (range S) has all coefficients divisible by up 2, but the
+polynomial monomial 0 1 has coefficient up 1 at 0, which is not divisible by up 2.
+Hence the span is not ⊤. The deleted premise fails at i = 0: leadingCoeff (S 0) = up 2,
+which is not a unit of ULift ℤ.
+
+Local check: claim and joint compile; #print axioms reports only propext, Classical.choice,
+Quot.sound.

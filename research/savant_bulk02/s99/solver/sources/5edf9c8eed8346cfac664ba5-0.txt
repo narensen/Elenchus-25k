@@ -1,0 +1,20 @@
+ID: 5edf9c8eed8346cfac664ba5-0
+Source: Mathlib/RingTheory/RingHom/Smooth.lean line 94
+Declaration: RingHom.Smooth.formallySmooth
+Signature: lemma formallySmooth {f : R →+* S} (hf : f.Smooth) : f.FormallySmooth
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: hf : f.Smooth
+Verdict: BROKEN (verified counterexample compiled with Lean)
+Mathematical status: not every ring hom is formally smooth. For a surjective f, S is formally
+  smooth over R iff ker(f) is idempotent. For Z → Z/4 the kernel is (4) with (4)^2 = (16) ≠ (4),
+  so there is no formal smoothness (concretely, the identity of Z/4 does not lift to Z/16 along
+  the square-zero extension with kernel (4)/(16)). Smoothness = formal smoothness + finite
+  presentation, so the same witness is not smooth either even though Z/4 is finitely presented
+  over Z.
+Counterexample: R = ULift.{u_3} Z, S = ULift.{u_4} (Z/4), f = Int.cast into S composed with the
+  ring equivalence ULift Z ≃+* Z. Then ker f = span {ULift.up 4}; idempotency would force
+  ULift.up 4 ∈ span {ULift.up 16}, i.e. 16 | 4 after applying ULift.down, impossible.
+Universe: refuted at arbitrary universes u_3, u_4.
+Lean: claim and joint compiled under the pinned toolchain in ~/ElenchusPilot.

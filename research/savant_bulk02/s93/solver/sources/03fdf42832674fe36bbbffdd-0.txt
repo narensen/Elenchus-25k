@@ -1,0 +1,15 @@
+ID: 03fdf42832674fe36bbbffdd-0
+Source: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean line 50 (cofan_inj_πSummand_eq_zero)
+Declaration: CategoryTheory.SimplicialObject.Splitting.cofan_inj_πSummand_eq_zero
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf  Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: ['h', 'B ≠ A']
+Target: ∀ {C : Type u_1} [inst : CategoryTheory.Category.{v_1, u_1} C] {X : CategoryTheory.SimplicialObject C} (s : X.Splitting)
+  [inst_1 : CategoryTheory.Limits.HasZeroMorphisms C] {Δ : SimplexCategoryᵒᵖ}
+  (A B : CategoryTheory.SimplicialObject.Splitting.IndexSet Δ),
+  CategoryTheory.CategoryStruct.comp ((s.cofan Δ).inj A) (s.πSummand B) = 0
+Notes: Splitting.cofan_inj_πSummand_eq_id gives inj A >> piSummand A = identity on the summand.
+Counterexample: C = ULift Bool modeled as a two-object category with a zero object and a
+one-dimensional Q-vector-space endomorphism object; X = constant simplicial object at V;
+N 0 = V, N (n+1) = 0. At Delta = op [[0]] the unique index has summand V and the composite is id V != 0.
+Pinned definitions inspected in Mathlib/AlgebraicTopology/SimplicialObject/Split.lean and
+Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean.

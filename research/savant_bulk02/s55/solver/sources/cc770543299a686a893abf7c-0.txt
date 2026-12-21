@@ -1,0 +1,9 @@
+ID: cc770543299a686a893abf7c-0 (single, Algebra)
+Source: Mathlib/Algebra/Homology/ComplexShapeSigns.lean:72, ComplexShape.next_π₁
+Pinned install: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Related definitions inspected:
+- ComplexShape structure, next, next_eq': Mathlib/Algebra/Homology/ComplexShape.lean (structure at line 66, next at 148, next_eq' at 152)
+- TotalComplexShape class (fields pi, eps1, eps2, rel1, rel2): Mathlib/Algebra/Homology/ComplexShapeSigns.lean:44
+- rel_π₁: same file, immediately before next_π₁
+Deletion: h : c₁.Rel i₁ i₁'
+Verdict: BROKEN. Counterexample: I1 = I2 = I12 = ULift Z; c1 and c2 empty shapes (Rel always False); c12 with Rel i j iff i.down = 0 and j.down = 1; total shape with pi constant 0. Then next (pi (0,0)) = next 0 = 1 != 0 = pi (0,0), already with i1 = i1' = 0. The deleted Rel is false at the witness.

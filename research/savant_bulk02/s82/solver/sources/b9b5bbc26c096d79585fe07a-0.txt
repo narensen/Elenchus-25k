@@ -1,0 +1,27 @@
+ID: b9b5bbc26c096d79585fe07a-0
+Source declaration: Algebra.norm_eq_prod_roots
+Source path: Mathlib/RingTheory/Norm/Transitivity.lean, line 250 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Drop: hF : ((minpoly K x).map (algebraMap K F)).Splits
+Target fragment: {x : L} : algebraMap K F (norm K x) = ((minpoly K x).aroots F).prod ^ finrank K⟮x⟯ L
+
+Definitions inspected (installed revision):
+- Mathlib/RingTheory/Norm/Transitivity.lean: norm_eq_norm_adjoin, norm_eq_one_of_not_module_finite, norm_eq_prod_roots (source lemma), IntermediateField.AdjoinSimple.norm_gen_eq_prod_roots.
+- Mathlib/RingTheory/Norm/Basic.lean: PowerBasis.norm_gen_eq_coeff_zero_minpoly, norm_eq_of_algEquiv, norm_eq_of_ringEquiv, norm_eq_of_equiv_equiv.
+- Mathlib/FieldTheory/Minpoly/Basic.lean: minpoly.algEquiv_eq, minpoly.aeval, minpoly.dvd.
+- Mathlib/RingTheory/AdjoinRoot.lean: AdjoinRoot.minpoly_root (line 785), AdjoinRoot.powerBasis, AdjoinRoot.aeval_eq, mk_self.
+- The local notation K⟮x⟯ is file-local in the source (IntermediateField.adjoin K {x}), so the manifest target is not standalone-elaborable without `open scoped IntermediateField`.
+
+Counterexample analysis (mathematical certificate):
+- Take K = ULift ℚ, L = AdjoinRoot (X^2 + 2) over ULift ℚ, F = ULift ℚ, x = AdjoinRoot.root (X^2 + 2).
+- minpoly K x = X^2 + 2 (monic irreducible, root by construction).
+- norm K x = (-1)^2 * coefficient 0 = 2 (PowerBasis.norm_gen_eq_coeff_zero_minpoly), and the algebra map to F preserves 2.
+- aroots F (X^2 + 2) = 0 because y^2 = -2 has no solution in ℚ (sq_nonneg), so the multiset product is 1 and the right side is 1^finrank = 1.
+- Hence 2 ≠ 1, the equality fails, and the deleted splitting hypothesis also fails (X^2 + 2 is irreducible over ℚ).
+- The three universes u_6 (L), u_7 (K), u_8 (F) are independent, so at least L must be placed at u_6 while K is ULift at u_7; the algebra K → L is then a ring equivalence composed with algebraMap, and norm/minpoly must be transported across it.
+
+Blocker (diagnostics):
+- Lifting only L with ULift.algebra fails because ULift.{u_6, u_7} L0 : Type (max u_6 u_7), not Type u_6.
+- Building L at u_6 with base ULift.{u_6} ℚ and connecting K by a RingEquiv works, but in the pinned toolchain the RingEquiv universe metavariables are re-generalized at each use of the abbreviation, so Algebra.norm_eq_of_ringEquiv and aeval transfer leave unresolved universe metavariables (`declaration contains universe level metavariables`).
+- Attempts: explicit universe applications on Algebra.norm, full type ascriptions of the RingEquiv, `RingHom.algebraMap_toAlgebra` rewriting, congrArg instead of rw. Partial file preserved in solver/attempts/b9b5bbc26c096d79585fe07a-0.lean.txt.
+- Next recovery action: state the counterexample with an explicit `RingEquiv`-free algebra tower (IsScalarTower) or prove the minpoly/norm transfer once as a general lemma with fully explicit universe binders, then replay.

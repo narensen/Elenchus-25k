@@ -1,0 +1,7 @@
+Source locator for fe1b69aaa236787d03976f6e-0
+- Upstream source: Mathlib/LinearAlgebra/ExteriorPower/BilinForm.lean, line 48, declaration LinearMap.BilinForm.exteriorPower_apply_basis_exteriorPower.
+- Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0. Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+- Original signature: public lemma exteriorPower_apply_basis_exteriorPower {ι : Type*} [LinearOrder ι] [Finite ι] (b c : Module.Basis ι R M) (hc : ∀ i, B (c i) = b.dualBasis i) (s : Set.powersetCard ι n) : B.exteriorPower n (c.exteriorPower n s) = (b.exteriorPower n).dualBasis s.
+- Deleted hypothesis: hc : ∀ i, B (c i) = b.dualBasis i.
+- Related installed declarations: LinearMap.BilinForm.exteriorPower (pairingDual R M n composed with map n B); LinearMap.BilinForm.bilinForm_ιMulti_ιMulti : B.exteriorPower n (ιMulti R n v) (ιMulti R n w) = (Matrix.of fun i j => B (v j) (w i)).det; exteriorPower.basis_apply : (Module.Basis.exteriorPower n b) s = exteriorPower.ιMulti_family R n b s; exteriorPower.pairingDual_apply_dualBasis_exteriorPower : pairingDual R M n (b.dualBasis.exteriorPower n s) = (b.exteriorPower n).dualBasis s; Module.Basis.dualBasis_apply_self.
+- Counterexample used: rank-one case ι = ULift Unit, n = 1, R and M both ULift ℚ, b = c = the singleton basis (value 1), B x y = 2 x y. Then B.exteriorPower 1 (b.exteriorPower 1 s) (b.exteriorPower 1 s) = 2 while (b.exteriorPower 1).dualBasis s (b.exteriorPower 1 s) = 1, and B (b i) is the form y ↦ 2y, which differs from b.dualBasis i.

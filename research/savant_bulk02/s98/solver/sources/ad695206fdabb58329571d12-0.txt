@@ -1,0 +1,18 @@
+Source: Mathlib/Algebra/GCDMonoid/FinsetLemmas.lean:30 (Finset.associated_lcm_prod)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Locators:
+- Mathlib/Algebra/GCDMonoid/FinsetLemmas.lean:30-34 -- source theorem and its proof via
+  Finset.lcm_dvd_prod and Finset.prod_dvd_of_isRelPrime.
+- Mathlib/Algebra/GCDMonoid/Finset.lean:59,75,83 -- lcm_empty/lcm_insert/lcm_singleton.
+- Mathlib/Algebra/GCDMonoid/Finset.lean -- Finset.lcm_dvd, Finset.dvd_lcm.
+- Mathlib/Algebra/GCDMonoid/Basic.lean:74-86,339-346 -- NormalizationMonoid and
+  NormalizedGCDMonoid fields (normUnit, gcd/lcm, normalize_gcd/lcm).
+- Mathlib/Algebra/GCDMonoid/Basic.lean:792-906 -- lcm lemmas (lcm_dvd, dvd_lcm_left...).
+- Mathlib/Algebra/Divisibility/Units.lean:152 -- definition of IsRelPrime.
+- Mathlib/Algebra/GCDMonoid/Nat.lean:53 -- StrongNormalizedGCDMonoid Nat.
+- Mathlib/Algebra/GroupWithZero/Associated.lean:30 -- Associated as existence of a unit.
+
+Counterexample: s = {ULift.up 0, ULift.up 1}, f = constant (ULift.up 2) in ULift Nat with the
+transported normalized GCD structure. lcm is associated to 2, product is 2*2 = 4, not
+associated; IsRelPrime 2 2 fails because 2 is a common divisor and not a unit.

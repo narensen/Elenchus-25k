@@ -1,0 +1,7 @@
+Source locator for c587988138abc367d5ae3245-0
+- Upstream source: Mathlib/Probability/Distributions/Binomial.lean, line 77, declaration ProbabilityTheory.ae_le_of_hasLaw_binomial.
+- Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0. Installed revision: 58e6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+- Original signature: lemma ae_le_of_hasLaw_binomial {X : Ω → ℕ} (hX : HasLaw X Bin(n, p) P) : ∀ᵐ ω ∂P, X ω ≤ n.
+- Deleted hypothesis: hX : HasLaw X Bin(n, p) P.
+- Relevant installed declarations: ProbabilityTheory.HasLaw (Mathlib/Probability/HasLaw.lean): structure with aemeasurable : AEMeasurable X P and map_eq : P.map X = μ; ProbabilityTheory.binomial n p := setBer(Iio n, p).map ncard; ProbabilityTheory.binomial_zero : Bin(0, p) = dirac 0; MeasureTheory.Measure.map_dirac; MeasureTheory.ae_dirac_eq : ae (dirac a) = pure a.
+- Counterexample used: Ω = ULift Unit with m = ⊤, P = dirac (up ()), n = 0, p = 0, X ≡ 1. Then the a.e. bound 1 ≤ 0 fails, and HasLaw X (binomial 0 p) P fails because P.map X = dirac 1 while binomial 0 p = dirac 0.

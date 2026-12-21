@@ -1,0 +1,16 @@
+ID: c186ee3048609375f43446d7-0
+Source declaration: Polynomial.natDegree_derivative_lt
+Source path: Mathlib/Algebra/Polynomial/Derivative.lean, line 174 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Drop: hp : p.natDegree ≠ 0
+Target fragment: {p : R[X]} : p.derivative.natDegree < p.natDegree
+
+Definitions inspected (installed revision):
+- Polynomial.natDegree : ℕ with natDegree_zero : natDegree 0 = 0, natDegree_one, natDegree_C.
+- Polynomial.derivative, derivative_zero, derivative_one (derivative of a constant is 0).
+- The source lemma at Mathlib/Algebra/Polynomial/Derivative.lean:174 is stated over {R : Type u} [Semiring R].
+
+Counterexample notes:
+- R = ULift.{u} ℕ (ULift.semiring is available), p = 1 (a constant polynomial).
+- p.derivative = 0 and natDegree 0 = 0 = natDegree 1, so natDegree derivative < natDegree p is 0 < 0, false; the deleted premise p.natDegree ≠ 0 is also false since natDegree 1 = 0.
+- The same failure occurs for p = 0 or any constant; the witness p = 1 is the simplest.

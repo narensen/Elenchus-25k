@@ -1,0 +1,23 @@
+ID: f91df90a8a8e1204287c2a75-0
+Declaration: Irreducible.natDegree_dvd_of_dvd_X_pow_card_pow_sub_X (Mathlib.FieldTheory.Finite.Extension)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/FieldTheory/Finite/Extension.lean
+Manifest source line: 162
+Installed line: 165
+Signature (installed): theorem natDegree_dvd_of_dvd_X_pow_card_pow_sub_X {n : ℕ}
+  (h : f ∣ X ^ Nat.card k ^ n - X) : f.natDegree ∣ n
+Dropped premise: h : f ∣ X ^ Nat.card k ^ n - X
+Target: ∀ {k : Type u_1} [inst : Field k] {f : Polynomial k}, Irreducible f →
+  ∀ {n : ℕ}, f.natDegree ∣ n
+
+Locators / notes:
+- Read the installed declaration at Mathlib/FieldTheory/Finite/Extension.lean:165 (namespace
+  Irreducible, variable hi : Irreducible f). The source splits on n = 0 and on k finite or
+  infinite, and over finite k uses the Frobenius/factorization of X ^ q ^ n - X.
+- Counterexample: k = ULift ℚ, f = X^2 + 1, n = 1. Irreducibility via
+  Polynomial.irreducible_of_degree_le_three_of_not_isRoot (degree 2, no root since x^2 + 1 ≠ 0
+  over ℚ, contradicted by nlinarith with sq_nonneg). natDegree = 2 does not divide 1.
+- Joint: Nat.card of an infinite type is 0, so the deleted premise reads X^2 + 1 ∣ 1 - X,
+  refuted by Polynomial.not_dvd_of_natDegree_lt (natDegree (1 - X) = 1 < 2).
+- Universes preserved: k stays at Type u_1 via ULift.

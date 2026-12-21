@@ -1,0 +1,21 @@
+Source: Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean:99
+(SSet.anodyneExtensions_pushoutObjObjι)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Locators:
+- Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean:99-109 --
+  source lemma with hypothesis hj : anodyneExtensions j.
+- Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean:76 -- anodyneExtensions
+  defined as (fibrations SSet).llp.
+- Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean:114-125 -- closure under
+  retracts and transfinite compositions.
+- Mathlib/CategoryTheory/Monoidal/Braided/PushoutObjObj.lean -- flipTensor.
+- Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackObjObj.lean:146-200 --
+  Functor.PushoutObjObj, ofHasPushout, ofIsInitialLeft (ι = (F.obj Y₁).map f₂).
+
+Attempted witness: i = initial map ∅ ⟶ Δ[0], j = fold Δ[0] ⊔ Δ[0] ⟶ Δ[0]. Then sq₁₂.ι is
+isomorphic to j, and j is not anodyne (it is not a monomorphism, while anodyne extensions are
+expected to be monos; or use the fibration Δ[1] ⟶ Δ[0]). Could not certify ¬ anodyneExtensions j
+in the pinned environment within budget: no KanComplex instance for Δ[1] and no
+anodyneExtensions ≤ monomorphisms lemma are available, and the MorphismProperty closure proof
+times out. Submitted UNSOLVED.

@@ -1,0 +1,29 @@
+ID: b22fb78aee6548b8b8957858-0
+Source: Mathlib/Algebra/Homology/HomologicalBicomplex.lean line 125 (pinned Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: HomologicalComplex₂.shape_f
+Signature: lemma shape_f (K : HomologicalComplex₂ C c₁ c₂) (i₁ i₁' : I₁)
+    (h : ¬ c₁.Rel i₁ i₁') (i₂ : I₂) : (K.d i₁ i₁').f i₂ = 0
+Deleted hypothesis: h : ¬ c₁.Rel i₁ i₁'
+
+Definitions inspected in the pinned file:
+- HomologicalComplex₂ C c₁ c₂ is HomologicalComplex (HomologicalComplex C c₂) c₁.
+- K.d i i' is the horizontal differential, a morphism K.X i ⟶ K.X i' of
+  homological complexes, and (K.d i i').f i₂ its component at i₂.
+- shape_f is proved by `rw [K.shape _ _ h, zero_f]`, i.e. the differential
+  vanishes on unrelated pairs by the shape field of the complex.
+- The public constructor ofGradedObject builds a bicomplex from a graded object,
+  horizontal and vertical differentials satisfying shape and commutativity axioms.
+
+Diagnosis: the deleted hypothesis is exactly what makes the horizontal differential
+zero. Without it, a bicomplex with a nonzero differential at a related pair refutes
+the mutation. One-object witness: C = ULift (SingleObj ℕ) with Hom = ULift ℕ
+(composed by multiplication, zero morphism = 0), I₁ = ULift Bool with
+c₁.Rel i j ↔ i = a ∧ j = b, I₂ = ULift PUnit with c₂ trivial, X constant at the
+unique object, d₁ = 1 on (a, b) and 0 elsewhere, d₂ = 0. All bicomplex axioms hold
+(the nonzero d₁ is not composable with itself because b ≠ a), and
+(K.d a b).f i₂ = 1 ≠ 0 while c₁.Rel a b holds.
+
+Checks: file /tmp/opencode/s58/t5final.lean compiled under
+`flock /tmp/elen-lean-2 lake env lean` in ~/ElenchusPilot (Lean 4.37.1, Mathlib
+58f6e1ab). theorem claim : ¬ target; theorem joint : ∃ C Category HasZeroMorphisms
+I₁ I₂ c₁ c₂ K i₁ i₁' i₂, (K.d i₁ i₁').f i₂ ≠ 0 ∧ c₁.Rel i₁ i₁'.

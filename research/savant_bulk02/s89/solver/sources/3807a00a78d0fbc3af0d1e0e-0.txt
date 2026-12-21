@@ -1,0 +1,26 @@
+Source notes for 3807a00a78d0fbc3af0d1e0e-0
+
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Declaration: List.injOn_insertIdx_index_of_notMem
+Module: Mathlib/Data/List/Lemmas.lean (line 28)
+Signature:
+  theorem injOn_insertIdx_index_of_notMem (l : List α) (x : α) (hx : x ∉ l) :
+      Set.InjOn (fun k => l.insertIdx k x) { n | n ≤ l.length }
+Context: variable {α β γ : Type*}, namespace List.
+
+Mutation: premise deletion of hx : x ∉ l.
+
+Locators consulted:
+- Mathlib/Data/List/Lemmas.lean lines 26-45: the declaration and its induction proof
+  (nil case via simp; cons case splits n and m and uses hx.left / Ne.symm hx.left).
+- List.insertIdx: Mathlib/Data/List/Basic.lean (insertIdx 0 a l = a :: l,
+  insertIdx (n+1) a [] = [], insertIdx (n+1) a (b :: l) = b :: insertIdx n a l).
+- Set.InjOn: Mathlib/Data/Set/Defs.lean (∀ a ∈ s, ∀ b ∈ s, f a = f b → a = b).
+
+Counterexample check: l = [x] with x = default : ULift Unit.
+  insertIdx 0 x [x] = [x, x] and insertIdx 1 x [x] = [x, x], while 0, 1 ≤ length [x] = 1
+  and 0 ≠ 1. Also x ∈ l, so the deleted premise fails.
+
+Local replay: passed the shard replay check (claim : ¬ target, joint with the same
+witness, axioms only propext, Classical.choice, Quot.sound).

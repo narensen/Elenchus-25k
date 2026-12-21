@@ -1,0 +1,11 @@
+id: 3778223e23ec8d040128c4d2-0
+source_id: 3778223e23ec8d040128c4d2
+manifest source: Mathlib/Algebra/Category/MonCat/FilteredColimits.lean:125, MonCat.FilteredColimits.colimitMulAux_eq_of_rel_right (rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed inspection: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Algebra/Category/MonCat/FilteredColimits.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+signature: theorem colimitMulAux_eq_of_rel_right {x y y' : Σ j, F.obj j} (hyy' : Types.FilteredColimit.Rel (F ⋙ forget MonCat) y y') : colimitMulAux.{v, u} F x y = colimitMulAux.{v, u} F x y'
+definition: colimitMulAux F x y = M.mk F ⟨IsFiltered.max x.fst y.fst, F.map (IsFiltered.leftToMax x.1 y.1) x.2 * F.map (IsFiltered.rightToMax x.1 y.1) y.2⟩
+definition: Types.FilteredColimit.Rel F x y = ∃ (k) (f : x.1 ⟶ k) (g : y.1 ⟶ k), F.map f x.2 = F.map g y.2 (Mathlib/CategoryTheory/Limits/Types/Filtered.lean:46)
+related: colimitMulAux_eq_of_rel_left (line 112), colimitMul (line 147), colimit_mul_mk_eq (line 168), Functor.ιColimitType_eq_iff_of_isFiltered (Mathlib/CategoryTheory/Limits/Types/ColimitTypeFiltered.lean:67)
+counterexample in draft: J = Discrete PUnit, F constant at (ULift) (ZMod 2) under multiplication, x = y = 1, y' = 0; then colimitMulAux x y = [1] ≠ [0] = colimitMulAux x y', and Rel y y' would force 1 = 0.
+dropped hypothesis: hyy' : Types.FilteredColimit.Rel (F ⋙ forget MonCat) y y'
+note: source revision and installed revision differ; all Lean checks run against installed revision above.

@@ -1,0 +1,7 @@
+Source locator for a82fe7633ff29ba0078ebb0f-0
+- Upstream source: Mathlib/Order/Filter/AtTopBot/Defs.lean, line 85, declaration Filter.atTop_eq_generate_of_forall_exists_le.
+- Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0. Installed revision: 58e6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+- Original signature: lemma atTop_eq_generate_of_forall_exists_le [Preorder α] {s : Set α} (hs : ∀ x, ∃ y ∈ s, x ≤ y) : (atTop : Filter α) = generate (Ici '' s).
+- Deleted hypothesis: hs : ∀ x, ∃ y ∈ s, x ≤ y (cofinality of s).
+- Relevant installed declarations: Filter.generate_empty : Filter.generate ∅ = ⊤ (Mathlib/Order/Filter/Basic.lean or similar); Filter.mem_top : s ∈ ⊤ ↔ s = univ; Filter.Ici_mem_atTop : Ici a ∈ (atTop : Filter α); Filter.mem_atTop_sets : s ∈ atTop ↔ ∃ a, ∀ b, a ≤ b → b ∈ s; ULift.up_le / ULift.up_lt in Mathlib/Order/ULift.lean.
+- Counterexample used: α = ULift ℕ, s = ∅. Then Ici '' ∅ = ∅ and generate ∅ = ⊤, whereas atTop ≠ ⊤ because Ici (up 5) ∈ atTop yet Ici (up 5) ≠ univ (up 0 ∉ Ici (up 5)). The deleted hypothesis fails since no y lies in ∅.

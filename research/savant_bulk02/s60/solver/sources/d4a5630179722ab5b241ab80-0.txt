@@ -1,0 +1,6 @@
+d4a5630179722ab5b241ab80-0
+source: Mathlib/LinearAlgebra/Basis/Flag.lean:69 (Module.Basis.self_mem_flag), installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dropped premise: h : i.castSucc < k
+relevant definitions: Module.Basis.flag b k = Submodule.span R (b '' {i | i.castSucc < k}) (Flag.lean:40); Module.Basis.flag_zero b : b.flag 0 = ⊥ (Flag.lean:44); Module.Basis.self_mem_flag_iff [Nontrivial R] : b i ∈ b.flag k ↔ i.castSucc < k (Flag.lean:74).
+counterexample used: n = 1, i = 0, k = 0, and a rank-one basis of a nontrivial free module over a field (ULift copies to preserve universes). b.flag 0 = ⊥ while b 0 is a nonzero basis vector, so b 0 ∉ b.flag 0. Also ¬ (0.castSucc < 0).
+local check: flock /tmp/elen-lean-0 lake env lean in ~/ElenchusPilot, claim : ¬ target and joint both compile.

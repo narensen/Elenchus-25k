@@ -1,52 +1,27 @@
 {
-  "updated": "Mon Dec 21 21:40:24 2026",
+  "updated": "Tue Dec 22 00:49:29 2026",
   "bulk02_sealed": {
     "PROVEN": 92,
-    "BROKEN": 139,
-    "UNSOLVED": 34
+    "BROKEN": 327,
+    "UNSOLVED": 76
   },
   "external_open": 1,
-  "local_running": [
-    "s49",
-    "s50",
-    "s51",
-    "s55",
-    "s56",
-    "s57",
-    "s58",
-    "s60",
-    "s62",
-    "s63",
-    "s64",
-    "s65",
-    "s66",
-    "s67",
-    "s68",
-    "s69",
-    "s70",
-    "s71",
-    "s72",
-    "s73",
-    "s74",
-    "s75",
-    "s76",
-    "s77",
-    "s78",
-    "s79"
-  ],
-  "remaining_unassigned": 20,
+  "local_running": [],
+  "remaining_unassigned": 0,
   "capacity": {
-    "epoch_ms": 1797869423199,
+    "epoch_ms": 1797880769153,
     "window_s": 300,
-    "sessions_seen": 28,
-    "messages_started": 357,
-    "completed_of_started": 334,
-    "p95_completed_seconds": 57.344,
-    "available_GiB": 6.1,
-    "memory_pressure_avg10": 3.0,
-    "memory_hold": true
+    "sessions_seen": 10,
+    "messages_started": 53,
+    "completed_of_started": 49,
+    "p95_completed_seconds": 86.828,
+    "available_GiB": 10.93,
+    "memory_pressure_avg10": 0.0,
+    "memory_hold": false
   },
-  "cooldown_until": 1797868439.4261782,
-  "provenance_errors": [],
+  "cooldown_until": 1797874082.5934167,
+  "provenance_errors": [
+    "research/savant_bulk02"
+  ],
   "held": []
 }

@@ -1,0 +1,10 @@
+# Source notes for 2b512ebf636bc98b856fbdc9-0 (UNSOLVED)
+- Pinned installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Source snapshot revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Source: Mathlib/CategoryTheory/Abelian/GrothendieckCategory/EnoughInjectives.lean:201, declaration CategoryTheory.IsGrothendieckAbelian.generatingMonomorphisms.top_mem_range
+- Signature: lemma top_mem_range (A₀ : Subobject X) {J : Type w} [LinearOrder J] [WellFoundedLT J] (hJ : HasCardinalLT (Subobject X) (Cardinal.mk J)) : ∃ j : J, supTransfiniteIterate (largerSubobject hG) j A₀ = ⊤
+- Definitions inspected:
+  - supTransfiniteIterate, Mathlib/Order/TransfiniteIteration.lean:50 (suprema at limit points; at an minimal j it returns i₀)
+  - largerSubobject, EnoughInjectives.lean:176; lt_largerSubobject, EnoughInjectives.lean:186
+  - HasCardinalLT and hasCardinalLT_iff_cardinal_mk_lt
+- Attempt/blocker: J = ULift.{w} Empty has LinearOrder and WellFoundedLT, so the existential conclusion is false. The remaining witness is C : Type u with Category.{v,u}, Abelian, separator, IsGrothendieckAbelian.{w,v,u} and a nontrivial Subobject for arbitrary independent u v w. ModuleCat.{v} Q is Type (v+1); ShrinkHoms needs LocallySmall.{v} on the source; no Mathlib instance combines all three universes. Constructing the terminal (zero) category manually with all these instances is the recovery path but exceeded the per-ID budget.

@@ -1,0 +1,24 @@
+ID: 090c7a6f8a64bc6b70d068d8-0
+Source: CategoryTheory.Limits.kernel_not_epi_of_ne_zero
+File: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean, line 522 (statement at 525)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: premise deletion, dropped w : f ≠ 0
+Target: ∀ {C : Type u} [Category.{v, u} C] [HasZeroMorphisms C] {X Y : C}
+  {f : X ⟶ Y} [HasKernel f], ¬Epi (kernel.ι f)
+
+Relevant definitions inspected:
+- kernel.ι (Kernels.lean:317): equalizer.ι f 0.
+- kernel.ι_zero_isIso (Kernels.lean:463): IsIso (kernel.ι (0 : X ⟶ Y)), proved by equalizer.ι_of_self.
+- kernelZeroIsoSource (Kernels.lean:474): kernel (0 : X ⟶ Y) ≅ X with hom = kernel.ι 0.
+- eq_zero_of_epi_kernel (Kernels.lean:467): Epi (kernel.ι f) → f = 0, the only place w is used.
+- CategoryTheory.Epi, Quiver.IsThin and the instance [Quiver.IsThin C] (f : X ⟶ Y) : Epi f
+  (Mathlib/CategoryTheory/Category/Basic.lean:392).
+
+Verdict: BROKEN.
+Counterexample: C is the one-object category with Hom X Y = PUnit.{v+1} (a thin category,
+objects ULift.{u} PUnit), f = 0 : X ⟶ X. Then kernel.ι f is an isomorphism by
+kernel.ι_zero_isIso, so it is an epimorphism. The dropped premise f ≠ 0 is false.
+Joint: same C, X = Y, f = 0, Epi (kernel.ι f) ∧ ¬ (f ≠ 0).
+Lean check: claim and joint compile; the kernel limit is built explicitly from
+KernelFork.ofι (𝟙 X) and KernelFork.IsLimit.ofId, and Epi comes from Quiver.IsThin.
+Axioms: claim and joint depend on propext, Classical.choice, Quot.sound only.

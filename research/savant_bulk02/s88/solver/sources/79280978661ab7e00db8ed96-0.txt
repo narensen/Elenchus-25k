@@ -1,0 +1,11 @@
+ID 79280978661ab7e00db8ed96-0
+Installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0.
+File: Mathlib/LinearAlgebra/BilinearForm/Isometry.lean, line 68.
+Declaration: LinearMap.BilinForm.Isometry.ext
+Dropped premise: h : ∀ x, f x = g x.
+Target: ∀ ... ⦃f g : B₁ →bᵢ B₂⦄, f = g.
+Inspection: Isometry extends a linear map with a form-preservation field; the source proof is DFunLike.ext with h. The deleted hypothesis is exactly the pointwise extensionality input.
+Verdict: BROKEN.
+Witness (claim, at arbitrary universes): R = ULift ℝ, M₁ = ULift ℝ, M₂ = ULift ℝ, B₁ = B₂ = 0 (zero bilinear form); f = Isometry.id 0, g = the isometry with underlying linear map m ↦ 2 • m.
+Both are isometries because the zero form makes the compatibility field vacuous. They differ at x = 1: f 1 = 1, g 1 = 2.
+Joint (universe 0): ∃ f g : (0 : BilinForm ℝ ℝ) →bᵢ 0, f ≠ g ∧ ¬ (∀ x, f x = g x); the same identity and doubling isometries.

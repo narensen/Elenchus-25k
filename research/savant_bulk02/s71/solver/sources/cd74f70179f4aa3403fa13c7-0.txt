@@ -1,0 +1,30 @@
+ID: cd74f70179f4aa3403fa13c7-0
+Source: Mathlib/Algebra/Homology/ExactSequenceFour.lean:119
+Declaration: CategoryTheory.ComposableArrows.IsComplex.mono_cokerToKer'
+Signature: lemma mono_cokerToKer' (hS' : (S.sc hS k).Exact) :
+    Mono (hS.cokerToKer' k hk cc kf hcc hkf)
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: hS', (S.sc hS k).Exact
+Target (mutated): ∀ {C : Type u_1} [inst : CategoryTheory.Category.{u_2, u_1} C] [inst_1 : CategoryTheory.Preadditive C] {n : ℕ}
+  {S : CategoryTheory.ComposableArrows C (n + 3)} (hS : S.IsComplex) (k : ℕ) (hk : k ≤ n)
+  (cc : CategoryTheory.Limits.CokernelCofork (S.map' k (k + 1) ⋯ ⋯))
+  (kf : CategoryTheory.Limits.KernelFork (S.map' (k + 2) (k + 3) ⋯ ⋯)) (hcc : CategoryTheory.Limits.IsColimit cc)
+  (hkf : CategoryTheory.Limits.IsLimit kf), CategoryTheory.Mono (hS.cokerToKer' k hk cc kf hcc hkf)
+
+Checked facts / locators:
+- ComposableArrows.IsComplex.cokerToKer is
+  hS.cokerToKer' k hk (CokernelCofork.ofπ _ (cokernel.condition _))
+    (KernelFork.ofι _ (kernel.condition _)) (cokernelIsCokernel _) (kernelIsKernel _)
+  (Mathlib/Algebra/Homology/ExactSequenceFour.lean:63).
+- ComposableArrows.IsComplex.cokerToKer_fac : coker.π ≫ f ≫ kernel.ι = S.map' (k+1) (k+2).
+- kernel.ι_of_zero, cokernel.π_of_zero : kernel.ι and coker.π are isos when the map is zero.
+- Mono.right_cancellation / Preadditive.mono_iff_cancel_zero.
+
+Attempted counterexample: C = ModuleCat ℤ, n = 0, k = 0,
+S = mk₃ (0 : K ⟶ K) (0 : K ⟶ K) (0 : K ⟶ K) with K = ModuleCat.of ℤ ℤ.
+Then S is a complex (hS0), all three map' are zero, coker d₀ and ker d₂ are isomorphic to K,
+and the induced cokerToKer' is the zero map from a nonzero object. Suppose it were Mono.
+Composing with kernel.ι (a mono) gives Mono 0, and cancel-zero yields cokernel.π = 0.
+As cokernel.π is an iso, the identity of its domain would be 0, contradicting the nonzero
+element 1 : ℤ. The final element-level transport did not elaborate within budget.
+Verdict: UNSOLVED (mathematically refutable, no certificate).

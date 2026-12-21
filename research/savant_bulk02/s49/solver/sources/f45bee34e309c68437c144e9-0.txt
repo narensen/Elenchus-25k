@@ -1,0 +1,16 @@
+ID: f45bee34e309c68437c144e9-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean line 134
+Declaration: SSet.Subcomplex.Pairing.RankFunction.subcomplex_le_filtration
+Signature: lemma subcomplex_le_filtration {j : ι} (c : f.Cell j) {i : ι} (h : j < i) :
+  (P.p c.s).val.subcomplex ≤ f.filtration i
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : j < i
+Verdict: UNSOLVED (no verified certificate within budget)
+Mathematical status: the premise is necessary. filtration i = A ⊔ ⨆ (j' < i) cells, so
+  for i ≤ j a cell of rank j is not contained in filtration i; Mathlib's
+  Cell.subcomplex_not_le_filtration shows the attached cell is excluded at its own rank.
+Obstacle: needed a concrete proper pairing with a rank function and a cell (e.g. on the
+  1-simplex with one vertex in the subcomplex); constructing and verifying this did not
+  fit the budget.

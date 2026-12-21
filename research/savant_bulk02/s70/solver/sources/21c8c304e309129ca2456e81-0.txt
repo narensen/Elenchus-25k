@@ -1,0 +1,18 @@
+ID: 21c8c304e309129ca2456e81-0
+Source: Mathlib/Geometry/Manifold/ChartedSpace.lean:653, ChartedSpaceCore.open_target
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original signature: theorem open_target (he : e ∈ c.atlas) : IsOpen e.target
+Dropped premise: he : e ∈ c.atlas
+Mutation target: ∀ {H : Type u} {M : Type u_2} [inst : TopologicalSpace H]
+  (c : ChartedSpaceCore H M) {e : PartialEquiv M H}, IsOpen e.target
+Verdict: BROKEN. Joint witness H = M = ULift ℝ (in universes u and u_2), usual topology,
+  c = core with atlas {e0} where e0 is the lift homeomorphism with source = target = univ,
+  e = same underlying map with source {ug (up 0)}, target {up 0}.
+Local check: target {up 0} not open via ULift.isOpen_iff and ¬ IsOpen {0} in ℝ;
+  e ∉ atlas since e.target = {up 0} ≠ univ = e0.target.
+  #print axioms claim/joint = [propext, Classical.choice, Quot.sound]; drop-check target ok.
+Locators: Mathlib/Topology/Constructions.lean:71 (ULift.topologicalSpace),
+  Mathlib/Topology/Constructions.lean:1391 (ULift.isOpen_iff),
+  Mathlib/Logic/Equiv/PartialEquiv.lean:119 (PartialEquiv structure), :148 (symm/trans).
+Notes: topology on H is a parameter; the core only constrains composites of atlas charts.
+  The singleton {0} is not open in ℝ because every ball around 0 contains ε/2.

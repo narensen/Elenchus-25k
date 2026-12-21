@@ -1,0 +1,16 @@
+ID: 0dedb491a5cd5bfc0aa9ad43-0
+Source: Mathlib/NumberTheory/NumberField/Completion/Ramification.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Locators:
+- Ramification.lean:108 `InfinitePlace.inertiaDeg : ℕ := if _ : w.LiesOver v then letI := algebraOfLiesOver v.val w.val; (⊥ : Ideal w.Completion).inertiaDeg v.Completion else 0`
+- Ramification.lean:119 `inertiaDeg_of_liesOver`
+- Ramification.lean:123 `inertiaDeg_eq_finrank [w.LiesOver v] : v.inertiaDeg w = Module.finrank v.Completion w.Completion`
+- Ramification.lean:132 `inertiaDeg_eq_one (hw : w ∈ unramifiedPlacesOver L v)`
+- Ramification.lean:138 `inertiaDeg_eq_two (hw : w ∈ ramifiedPlacesOver L v)`
+- Completion/InfinitePlace.lean: `ringEquivRealOfIsReal`, `ringEquivComplexOfIsComplex`, `Complex.finrank_real_complex`
+- RingTheory/RamificationInertia/Inertia.lean: `Ideal.inertiaDeg_bot_eq_finrank`
+
+Deleted premise: `hw : w ∈ unramifiedPlacesOver L v`.
+
+Mathematical counterexample: K := ℚ, L := ℚ(i) = AdjoinRoot (X^2+1), v := the unique (real) infinite place of ℚ, w := the complex infinite place of ℚ(i). Then w lies over v, w is complex and v is real, so w is ramified; inertiaDeg w = finrank ℝ ℂ = 2, not 1. Also w ∉ unramifiedPlacesOver L v.
+
+Lean formalization attempted: build ℚ(i) as AdjoinRoot (X^2+1), the embedding φ(root)=I, w = mk φ, v = mk (algebraMap ℚ ℂ); prove w complex, v real, w LiesOver v, then inertiaDeg = finrank ℝ ℂ = 2. Local pieces for a single field compiled, but the target requires K : Type u_1 and L : Type u_2 for rigid universes; lifting the fields to arbitrary universes via ULift or Pi types produced instance diamonds (Algebra ℚ K / FaithfulSMul K L / Field (PUnit → ℚ)) that did not resolve within the budget. No certificate was submitted.

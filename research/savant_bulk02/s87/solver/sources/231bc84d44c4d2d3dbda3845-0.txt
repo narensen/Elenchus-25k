@@ -1,0 +1,19 @@
+ID: 231bc84d44c4d2d3dbda3845-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/Simplices.lean:63
+Declaration: SSet.S.dim_eq_of_eq
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source manifest)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Inspected in the pinned checkout:
+- SSet.S is a sigma-like structure with fields {dim : ℕ} and simplex : X _⦋dim⦌.
+- dim_eq_of_eq is proved by congr(dim $h); dim_eq_of_mk_eq is derived from it.
+- SSet.stdSimplex.objEquiv identifies n-simplices of Δ[m] with morphisms ⦋n⦌ ⟶ ⦋m⦌.
+
+Verdict: BROKEN. In X = Δ[1] = stdSimplex.obj ⦋1⦌, take s = S.mk of the
+identity 1-simplex (objEquiv.symm 𝟙) with dim 1, and t = S.mk of the vertex
+objEquiv.symm (δ 0) with dim 0. Then s.dim = 1 ≠ 0 = t.dim and s ≠ t.
+
+Checks: compiled with flock /tmp/elen-lean-3 lake env lean; local replay of
+claim (¬ of the target with h dropped) and joint passed; prompt target
+elaboration passed; #print axioms only propext, Classical.choice, Quot.sound.

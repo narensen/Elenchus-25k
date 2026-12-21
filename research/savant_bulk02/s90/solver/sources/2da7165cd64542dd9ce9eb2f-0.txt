@@ -1,0 +1,29 @@
+ID: 2da7165cd64542dd9ce9eb2f-0
+Source: Mathlib/NumberTheory/ModularForms/JacobiTheta/OneVariable.lean:126
+Local name: continuousAt_jacobiTheta
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem continuousAt_jacobiTheta {τ : ℂ} (hτ : 0 < im τ) : ContinuousAt jacobiTheta τ
+
+Dropped hypothesis: hτ : 0 < im τ
+
+Verdict: BROKEN. Counterexample τ = 0: jacobiTheta 0 = 0 (divergent series, tsum = 0),
+while along τ = i/(n+1) → 0 the real part is at least 1, so jacobiTheta is not continuous
+at 0. Also ¬ (0 < (0 : ℂ).im).
+
+Definitions and lemmas inspected (pinned checkout):
+- Mathlib/NumberTheory/ModularForms/JacobiTheta/OneVariable.lean: jacobiTheta (tsum over
+  ℤ of cexp (π I n² τ)), jacobiTheta_eq_tsum_nat, hasSum_nat_jacobiTheta, norm_exp_mul_sq_le,
+  differentiableAt_jacobiTheta, continuousAt_jacobiTheta (target).
+- Mathlib/NumberTheory/ModularForms/JacobiTheta/TwoVariable.lean: jacobiTheta₂ (definition
+  used by jacobiTheta_eq_jacobiTheta₂).
+- Mathlib/Topology/Algebra/InfiniteSum: tsum_eq_zero_of_not_summable, re_tsum, tsum_nonneg.
+- Mathlib/Analysis/SpecificLimits/Basic: tendsto_one_div_add_atTop_nhds_zero_nat.
+- Mathlib/Analysis/Complex/Basic: Complex.ofReal_exp, Complex.I_mul_I, Complex.abs_re_le_norm.
+- Mathlib/Data/Real/Basic: Real.exp_pos.
+
+No external source was needed: convergence of the theta series on the upper half-plane and
+divergence on its boundary are standard, and the counterexample only uses positivity of the
+series terms at τ = it.

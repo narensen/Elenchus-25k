@@ -1,0 +1,187 @@
+import Mathlib
+set_option maxHeartbeats 1000000
+open Polynomial
+open scoped IntermediateField
+
+universe u_6 u_7 u_8
+
+noncomputable section
+
+private abbrev e : (ULift.{u_6, 0} ℚ) ≃+* (ULift.{u_7, 0} ℚ) :=
+  (ULift.ringEquiv.{0, u_6} (R := ℚ)).trans (ULift.ringEquiv.{0, u_7} (R := ℚ)).symm
+
+private abbrev ψ : (ULift.{u_7, 0} ℚ) →+* (ULift.{u_8, 0} ℚ) :=
+  (ULift.ringEquiv.{0, u_8} (R := ℚ)).symm.toRingHom.comp
+    (ULift.ringEquiv.{0, u_7} (R := ℚ)).toRingHom
+
+private instance : Algebra (ULift.{u_7, 0} ℚ) (ULift.{u_8, 0} ℚ) := ψ.toAlgebra
+
+private lemma fA_monic : (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]).Monic := by
+  change (X ^ 2 + C (2 : (ULift.{u_6, 0} ℚ))).Monic
+  exact monic_X_pow_add_C (n := 2) (a := (2 : (ULift.{u_6, 0} ℚ))) (by norm_num)
+
+private lemma fA_natDegree : (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]).natDegree = 2 := by
+  change (X ^ 2 + C (2 : (ULift.{u_6, 0} ℚ))).natDegree = 2
+  exact natDegree_X_pow_add_C
+
+private lemma fA_ne_zero : (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]) ≠ 0 := fA_monic.ne_zero
+
+private lemma fA_no_root : ∀ y : (ULift.{u_6, 0} ℚ), ¬ (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]).IsRoot y := by
+  intro y hy
+  have h : y.down ^ 2 + 2 = 0 := by
+    have := congrArg ULift.down hy
+    simpa [IsRoot] using this
+  nlinarith [sq_nonneg y.down]
+
+private lemma fA_irreducible : Irreducible (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]) := by
+  apply Polynomial.irreducible_of_degree_le_three_of_not_isRoot
+  · rw [fA_natDegree]
+    norm_num
+  · exact fA_no_root
+
+private instance : Fact (Irreducible (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) := ⟨fA_irreducible⟩
+
+private instance : Field (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) := AdjoinRoot.instField
+
+private lemma minpoly_A_x : minpoly (ULift.{u_6, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) = (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]) := by
+  have := AdjoinRoot.minpoly_root (K := (ULift.{u_6, 0} ℚ)) (f := (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) fA_ne_zero
+  simpa [fA_monic.leadingCoeff] using this
+
+private lemma norm_A_x : Algebra.norm.{u_6, u_6} (ULift.{u_6, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) = (2 : (ULift.{u_6, 0} ℚ)) := by
+  have hpb := Algebra.PowerBasis.norm_gen_eq_coeff_zero_minpoly
+    (AdjoinRoot.powerBasis (K := (ULift.{u_6, 0} ℚ)) (f := (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) fA_ne_zero)
+  rw [AdjoinRoot.powerBasis_gen, minpoly_A_x] at hpb
+  simpa [fA_natDegree, AdjoinRoot.powerBasis] using hpb
+
+private instance : Algebra (ULift.{u_7, 0} ℚ) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) :=
+  ((algebraMap (ULift.{u_6, 0} ℚ) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))).comp e.symm.toRingHom).toAlgebra
+
+private lemma fK_monic : (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).Monic := by
+  change (X ^ 2 + C (2 : (ULift.{u_7, 0} ℚ))).Monic
+  exact monic_X_pow_add_C (n := 2) (a := (2 : (ULift.{u_7, 0} ℚ))) (by norm_num)
+
+private lemma fK_no_root : ∀ y : (ULift.{u_7, 0} ℚ), ¬ (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).IsRoot y := by
+  intro y hy
+  have h : y.down ^ 2 + 2 = 0 := by
+    have := congrArg ULift.down hy
+    simpa [IsRoot] using this
+  nlinarith [sq_nonneg y.down]
+
+private lemma fK_irreducible : Irreducible (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]) := by
+  apply Polynomial.irreducible_of_degree_le_three_of_not_isRoot
+  · change (X ^ 2 + C (2 : (ULift.{u_7, 0} ℚ))).natDegree ∈ Finset.Icc 1 3
+    rw [natDegree_X_pow_add_C]
+    norm_num
+  · exact fK_no_root
+
+private lemma map_e_fA : (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]).map e.toRingHom = (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]) := by
+  simp [e]
+
+private lemma aeval_fK : aeval (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]) = 0 := by
+  have hpoly : (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]) = (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]).map (e : (ULift.{u_6, 0} ℚ) ≃+* (ULift.{u_7, 0} ℚ)).toRingHom := map_e_fA.symm
+  have hcomp : (algebraMap (ULift.{u_7, 0} ℚ) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))).comp (e : (ULift.{u_6, 0} ℚ) ≃+* (ULift.{u_7, 0} ℚ)).toRingHom = algebraMap (ULift.{u_6, 0} ℚ) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) := by
+    rw [RingHom.algebraMap_toAlgebra]
+    have hid : e.symm.toRingHom.comp e.toRingHom = RingHom.id (ULift.{u_6, 0} ℚ) :=
+      RingHom.ext fun a => rfl
+    exact (congrArg ((algebraMap (ULift.{u_6, 0} ℚ) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))).comp) hid).trans (RingHom.comp_id _)
+  rw [aeval_def, hpoly, eval₂_map, hcomp, ← aeval_def]
+  change aeval (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]) = 0
+  exact (AdjoinRoot.aeval_eq (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])).trans AdjoinRoot.mk_self
+
+private lemma minpoly_K_x : minpoly (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) = (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]) :=
+  (minpoly.eq_of_irreducible_of_monic fK_irreducible aeval_fK fK_monic).symm
+
+private lemma norm_K_x : Algebra.norm (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])) = (2 : (ULift.{u_7, 0} ℚ)) := by
+  have h := Algebra.norm_eq_of_ringEquiv
+    ((ULift.ringEquiv.{0, u_6} (R := ℚ)).trans (ULift.ringEquiv.{0, u_7} (R := ℚ)).symm)
+    (C := (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])))
+    (by
+      rw [RingHom.algebraMap_toAlgebra]
+      simp [RingHom.comp_assoc])
+    (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))
+  have h2 : ((ULift.ringEquiv.{0, u_6} (R := ℚ)).trans
+      (ULift.ringEquiv.{0, u_7} (R := ℚ)).symm) (2 : (ULift.{u_6, 0} ℚ)) = (2 : (ULift.{u_7, 0} ℚ)) := rfl
+  exact (h.symm.trans (congrArg ((ULift.ringEquiv.{0, u_6} (R := ℚ)).trans
+    (ULift.ringEquiv.{0, u_7} (R := ℚ)).symm) norm_A_x)).trans h2
+
+private lemma map_ψ_fK : (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).map ψ = (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]) := by
+  simp [ψ]
+
+private lemma fF_no_root : ∀ y : (ULift.{u_8, 0} ℚ), ¬ (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]).IsRoot y := by
+  intro y hy
+  have h : y.down ^ 2 + 2 = 0 := by
+    have := congrArg ULift.down hy
+    simpa [IsRoot] using this
+  nlinarith [sq_nonneg y.down]
+
+private lemma fF_ne_zero : (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]) ≠ 0 := by
+  have h := monic_X_pow_add_C (n := 2) (a := (2 : (ULift.{u_8, 0} ℚ))) (by norm_num)
+  exact h.ne_zero
+
+private lemma fF_irreducible : Irreducible (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]) := by
+  apply Polynomial.irreducible_of_degree_le_three_of_not_isRoot
+  · change (X ^ 2 + C (2 : (ULift.{u_8, 0} ℚ))).natDegree ∈ Finset.Icc 1 3
+    rw [natDegree_X_pow_add_C]
+    norm_num
+  · exact fF_no_root
+
+private lemma aroots_fK : (X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).aroots (ULift.{u_8, 0} ℚ) = 0 := by
+  rw [aroots_def]
+  change ((X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).map ψ).roots = 0
+  rw [map_ψ_fK]
+  exact (roots_eq_zero_iff_not_isRoot fF_ne_zero).mpr fF_no_root
+
+private lemma norm_x_F : algebraMap (ULift.{u_7, 0} ℚ) (ULift.{u_8, 0} ℚ) (Algebra.norm (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))) = (2 : (ULift.{u_8, 0} ℚ)) := by
+  rw [norm_K_x]
+  rfl
+
+private lemma two_ne_one_F : (2 : (ULift.{u_8, 0} ℚ)) ≠ 1 := by
+  decide
+
+private lemma not_splits_fF : ¬ (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]).Splits := by
+  intro h
+  have h1 := h.natDegree_le_one_of_irreducible fF_irreducible
+  have hdeg : (X ^ 2 + 2 : (ULift.{u_8, 0} ℚ)[X]).natDegree = 2 := by
+    change (X ^ 2 + C (2 : (ULift.{u_8, 0} ℚ))).natDegree = 2
+    exact natDegree_X_pow_add_C
+  rw [hdeg] at h1
+  norm_num at h1
+
+private lemma counter_concl :
+    ¬ (algebraMap (ULift.{u_7, 0} ℚ) (ULift.{u_8, 0} ℚ) (Algebra.norm (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))) =
+        ((minpoly (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))).aroots (ULift.{u_8, 0} ℚ)).prod ^
+          Module.finrank (↥(ULift.{u_7, 0} ℚ)⟮AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])⟯) (AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))) := by
+  rw [minpoly_K_x, aroots_fK, norm_x_F]
+  simp only [Multiset.prod_zero, one_pow]
+  exact two_ne_one_F
+
+private lemma counter_split : ¬ ((minpoly (ULift.{u_7, 0} ℚ) (AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]))).map (algebraMap (ULift.{u_7, 0} ℚ) (ULift.{u_8, 0} ℚ))).Splits := by
+  rw [minpoly_K_x]
+  change ((X ^ 2 + 2 : (ULift.{u_7, 0} ℚ)[X]).map ψ).Splits → False
+  rw [map_ψ_fK]
+  exact not_splits_fF
+
+private theorem counter :
+    ∃ (L : Type u_6) (K : Type u_7) (F : Type u_8) (_ : Field K) (_ : Field L) (_ : Algebra K L)
+      (_ : Field F) (_ : Algebra K F) (x : L),
+      ¬ (algebraMap K F (Algebra.norm K x) =
+          ((minpoly K x).aroots F).prod ^ Module.finrank (↥K⟮x⟯) L) ∧
+      ¬ ((minpoly K x).map (algebraMap K F)).Splits :=
+  ⟨(AdjoinRoot (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X])), (ULift.{u_7, 0} ℚ), (ULift.{u_8, 0} ℚ), inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
+    AdjoinRoot.root (X ^ 2 + 2 : (ULift.{u_6, 0} ℚ)[X]), counter_concl, counter_split⟩
+
+theorem claim : ¬ (∀ {L : Type u_6} {K : Type u_7} [inst : Field K] [inst_1 : Field L]
+    [inst_2 : Algebra K L] (F : Type u_8) [inst_3 : Field F] [inst_4 : Algebra K F] {x : L},
+    (algebraMap K F) ((Algebra.norm K) x) =
+      ((minpoly K x).aroots F).prod ^ Module.finrank (↥K⟮x⟯) L) := by
+  rintro h
+  obtain ⟨L, K, F, instK, instL, instKL, instF, instKF, x, hconcl, -⟩ := counter
+  exact hconcl (h (L := L) (K := K) (F := F) (x := x))
+
+theorem joint :
+    ∃ (L : Type u_6) (K : Type u_7) (F : Type u_8) (_ : Field K) (_ : Field L) (_ : Algebra K L)
+      (_ : Field F) (_ : Algebra K F) (x : L),
+      ¬ (algebraMap K F (Algebra.norm K x) =
+          ((minpoly K x).aroots F).prod ^ Module.finrank (↥K⟮x⟯) L) ∧
+      ¬ ((minpoly K x).map (algebraMap K F)).Splits :=
+  counter

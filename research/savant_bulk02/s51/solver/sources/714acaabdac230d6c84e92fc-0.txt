@@ -1,0 +1,18 @@
+ID: 714acaabdac230d6c84e92fc-0
+Source: Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Locators:
+- ContinuousCompMeasurePreserving.lean:48 `theorem compMeasurePreserving_continuous (hp : p ≠ ∞) : Continuous fun gf : Lp E p ν × {f : C(X, Y) // MeasurePreserving f μ ν} => compMeasurePreserving gf.2.val gf.2.property gf.1`
+- The proof uses `MeasureTheory.Lp.simpleFunc.dense hp` (density of simple functions, only for p ≠ ∞) and `isometry_compMeasurePreserving`.
+- LpSpace/Basic.lean:688 `def compMeasurePreserving`, :708 `isometry_compMeasurePreserving [Fact (1 ≤ p)]`, :716 `compMeasurePreserving_id_apply`.
+- LpSpace/Indicator.lean:110 `def indicatorConstLp`, :136-146 norm lemmas (including `norm_indicatorConstLp_top`), :177 `dist_indicatorConstLp_eq_norm`, :315 `indicatorConstLp_compMeasurePreserving`.
+- Measure of a shifted interval: `Real.volume_Ioo`.
+
+Deleted premise: `hp : p ≠ ∞`.
+Counterexample (p = ∞):
+- Take X = Y = a one-point product `PUnit → ℝ`, which is a copy of ℝ, with the product Lebesgue measure (the Lean code instantiates exactly this, using `PUnit.{u_1+1}` and `PUnit.{u_2+1}` to stay in the target universes).
+- g := indicatorConstLp ∞ (Ioo (-1) 0) 1, i.e. the class of the indicator of (-1,0).
+- f n := translation by (n:ℝ)⁻¹, and f 0 := translation by 0 (the identity shift).
+- Each f n is measure preserving; f n tends to f 0 in the compact-open topology, uniformly on all sets.
+- g ∘ f n is the indicator of (-1-(n)⁻¹, -(n)⁻¹), and g ∘ f 0 is the indicator of (-1,0).
+- Their symmetric difference contains the interval (-(n)⁻¹, 0), of positive Lebesgue measure, so the L^∞ distance is 1 (the norm of the indicator is 1).
+- Hence the image sequence does not converge to the image of the limit, so the two-variable composition map is not continuous at (g, f 0), while p = ∞ violates hp.

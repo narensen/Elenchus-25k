@@ -1,0 +1,17 @@
+ID: ffbd902515b8c0edfbd6036a-0
+Source: Mathlib/Order/Category/PartOrd.lean line 110
+Declaration: PartOrd.hom_ext
+Signature: lemma hom_ext {X Y : PartOrd} {f g : X ⟶ Y} (hf : f.hom = g.hom) : f = g
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: hf : f.hom = g.hom
+Verdict: BROKEN (verified counterexample compiled with Lean)
+Mathematical status: the premise is necessary. PartOrd.Hom is a one-field wrapper around an
+  OrderHom, so two parallel morphisms are equal iff their underlying monotone maps are equal.
+  Without that, parallel monotone maps can differ already on the two-element chain.
+Counterexample: X = Y = PartOrd.of (ULift.{u} (Fin 2)), f = 𝟙 X, g = the constant monotone map
+  at ULift.up 0. Both are monotone, but f (up 1) = up 1 ≠ up 0 = g (up 1). Hence f ≠ g and
+  f.hom ≠ g.hom.
+Universe: refuted at an arbitrary universe u.
+Lean: claim and joint compiled under the pinned toolchain in ~/ElenchusPilot.

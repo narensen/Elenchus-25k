@@ -1,0 +1,14 @@
+ID: 7144ddbbd94fa8d51dc501f2-0
+Declaration (source): Finset.dens_sdiff_add_dens_eq_dens
+Source locator: Mathlib/Data/Finset/Density.lean:165 (local name `dens_sdiff_add_dens_eq_dens`)
+Source signature: lemma dens_sdiff_add_dens_eq_dens (h : s ⊆ t) : dens (t \ s) + dens s = dens t
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Target (mutation): ∀ {α : Type u_2} [inst : Fintype α] {s t : Finset α} [inst_1 : DecidableEq α], (t \ s).dens + s.dens = t.dens
+Dropped premise: h
+Local checks: `Finset.dens (s : Finset α) : ℚ≥0 := s.card / Fintype.card α` (Data/Finset/Density.lean:72),
+`dens_disjUnion` (line 84), `dens_eq_card_div_card` (line 74).
+Witness: α = ULift Bool, s = univ, t = ∅; (t \ s).dens + s.dens = 0 + 1 = 1 ≠ 0 = t.dens.
+Joint witness: α = Bool, s = univ, t = ∅ with ¬ s ⊆ t.
+Verified with the pinned toolchain; claim target defeq check against the source declaration passed.

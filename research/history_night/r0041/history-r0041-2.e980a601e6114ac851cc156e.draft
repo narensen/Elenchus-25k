@@ -1,0 +1,8 @@
+{
+  "id": "e980a601e6114ac851cc156e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/72.lean#L120",
+  "status": "unresolved",
+  "statement": "Let AllowedSetSize k N be the largest cardinality of a subset s of {0,1,...,N-1}^2 such that no k distinct points of s are collinear in R^2. Then for every natural number N with 3 <= N <= 60, AllowedSetSize 3 N = 2*N. Equivalently, for each such N there is a set of 2N grid points with no three distinct points on a common line, matching the pigeonhole upper bound.",
+  "evidence": "Inspected research/history_night/r0041/source.lean: the definitions AllowedSet and AllowedSetSize (lines 47-56), the proved upper bound allowedSetSize_le (lines 58-81), NoKInLineFor (lines 83-85), and the theorem no_three_in_line_le (lines 119-123). The theorem body is `by sorry`; its docstring says that N <= 60 was verified with computers but gives no program, run log, certificate, or explicit point sets. The manifest entry has proof_links: [] and category: solved, which is metadata rather than a proof.",
+  "gap": "No verifiable proof or computational certificate is present in the pinned source. Establishing the claim would require either explicit 2N-point sets for every 3 <= N <= 60 together with a check that no three are collinear, or a verified exhaustive-search program together with a proof that it covers all N in that range. I did not reproduce or independently verify such a computation; the range N <= 60 and the equality cannot be inferred from the solved tag or the sorry."
+}

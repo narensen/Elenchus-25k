@@ -1,0 +1,30 @@
+Source notes for 860a289ab49ad54cabb37d6c-0
+
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Declaration: RightDerivMeasurableAux.B_mem_nhdsGT
+Module: Mathlib/Analysis/Calculus/FDeriv/Measurable.lean (line 461)
+Signature:
+  theorem B_mem_nhdsGT {K : Set F} {r s ε x : ℝ} (hx : x ∈ B f K r s ε) :
+      B f K r s ε ∈ 𝓝[>] x
+Context: section over {F : Type u} [NormedAddCommGroup F] [NormedSpace ℝ F].
+
+Mutation: premise deletion of hx : x ∈ B f K r s ε.
+
+Locators consulted:
+- Mathlib/Analysis/Calculus/FDeriv/Measurable.lean lines 430-459: definitions
+  A f L r ε = {x | ∃ r' ∈ Ioc (r/2) r, ∀ y ∈ Icc x (x+r'), ∀ z ∈ Icc x (x+r'),
+    ‖f z - f y - (z-y) • L‖ ≤ ε * r}
+  B f K r s ε = ⋃ L ∈ K, A f L r ε ∩ A f L s ε
+  and theorem A_mem_nhdsGT (hx : x ∈ A f L r ε) : A f L r ε ∈ 𝓝[>] x.
+- Lines 461-467: the declaration and proof of B_mem_nhdsGT
+  (extract L ∈ K with x ∈ A ... and filter_upwards with A_mem_nhdsGT).
+- Lines 469-470: measurableSet_B uses B_mem_nhdsGT via MeasurableSet.of_mem_nhdsGT.
+
+Counterexample check: K = ∅ gives B f K r s ε = ⋃ L ∈ ∅, ... = ∅, regardless of f, r, s, ε.
+  Taking x = 0, ∅ ∉ 𝓝[>] 0 because filters never contain the empty set.
+  The witness also violates the deleted premise: 0 ∉ ∅.
+  F is instantiated at ULift ℝ (isometric to ℝ) to keep the universe polymorphic.
+
+Local replay: passed the shard replay check (claim : ¬ target, joint with the same
+witness, axioms only propext, Classical.choice, Quot.sound).

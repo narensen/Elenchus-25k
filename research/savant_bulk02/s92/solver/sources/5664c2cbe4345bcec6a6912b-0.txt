@@ -1,0 +1,12 @@
+ID: 5664c2cbe4345bcec6a6912b-0
+Source: Mathlib/Geometry/Group/Growth/QuotientInter.lean:63
+  Finset.le_card_quotient_mul_sq_inter_subgroup
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hAsymm : A⁻¹ = A
+Verdict: BROKEN. Witness H = bottom, A = {m}, m of order 3 (ULift for the universe).
+Locators used in the proof:
+- Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean (scoped Pointwise npow/inv instances, lines ~700)
+- Mathlib/GroupTheory/Coset/Defs.lean:103  DecidableEq of cosets from DecidablePred
+- Mathlib/Algebra/Group/Subgroup/Defs.lean  Subgroup.mem_bot
+Notes: with A = {m}, #A = 1, one coset, A^2 ∩ H = empty when m^2 != 1.
+The symmetric hypothesis is what turns b^{-1}a into an element of A^2.

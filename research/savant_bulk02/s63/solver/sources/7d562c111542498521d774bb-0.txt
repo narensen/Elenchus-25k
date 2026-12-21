@@ -1,0 +1,20 @@
+Source: Mathlib/NumberTheory/LSeries/Convergence.lean, line 51, declaration
+LSeriesSummable_lt_re_of_abscissaOfAbsConv_lt_re
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1)
+
+Mutation: premise deletion of hs : abscissaOfAbsConv f < s.re.
+Dropped target: forall {f : Nat -> Complex} {s : Complex}, exists x : Real, x < s.re and LSeriesSummable f x.
+
+Local definitions and lemmas inspected (same revision):
+- Mathlib/NumberTheory/LSeries/Convergence.lean:30  LSeries.abscissaOfAbsConv (f : Nat -> Complex) : EReal
+- Mathlib/NumberTheory/LSeries/Convergence.lean:50  LSeriesSummable_of_abscissaOfAbsConv_lt_re
+- Mathlib/NumberTheory/LSeries/Convergence.lean:64  LSeriesSummable.abscissaOfAbsConv_le
+    (h : LSeriesSummable f s) : abscissaOfAbsConv f <= s.re
+- Mathlib/NumberTheory/LSeries/Dirichlet.lean:252  LSeries.abscissaOfAbsConv_one : abscissaOfAbsConv 1 = 1
+
+Verdict BROKEN. Counterexample f = 1 (constant), s = 0:
+- abscissaOfAbsConv 1 = 1, so the deleted premise reads 1 < 0, which is false;
+- if x < 0 were summable then abscissaOfAbsConv 1 <= x would give 1 <= x, contradicting x < 0.
+Lean check: claim and joint compiled with
+  flock /tmp/elen-lean-3 lake env lean (fresh file) in ~/ElenchusPilot
+No axioms beyond the standard three are used (proof is elementary, no Classical.choice beyond Mathlib defaults).

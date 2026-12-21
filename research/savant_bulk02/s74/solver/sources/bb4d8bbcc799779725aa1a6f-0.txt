@@ -1,0 +1,20 @@
+ID: bb4d8bbcc799779725aa1a6f-0
+source_id: bb4d8bbcc799779725aa1a6f
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+mathlib_file: Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean
+manifest_line: 202
+declaration: UpperHalfPlane.dist_of_re_eq
+signature: nonrec theorem dist_of_re_eq (h : z.re = w.re) : dist z w = dist (log z.im) (log w.im)
+actual_decl_line (pinned checkout): ~200 (docstring above)
+related_declarations:
+  - line 44: UpperHalfPlane.dist_eq : dist z w = 2 * arsinh (dist (z : ℂ) w / (2 * √(z.im * w.im)))
+  - dist_log_im_le : dist (log z.im) (log w.im) ≤ dist z w   (one-sided bound, no real-part hypothesis)
+  - im_le_im_mul_exp_dist : z.im ≤ w.im * Real.exp (dist z w)
+  - Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean line 44: UpperHalfPlane.I := ⟨Complex.I, _⟩
+  - Metric.lean ~line 115: MetricSpace instance on UpperHalfPlane (eq_of_dist_eq_zero via dist_eq)
+notes:
+  - Hyperbolic metric on the upper half-plane: ds² = (dx² + dy²)/y²; vertical distance is
+    |log(y1/y2)|, horizontal displacement strictly increases distance.
+  - Counterexample: z = I = i (re 0, im 1), w = ⟨1, 1⟩ = 1 + i (re 1, im 1).
+    RHS = dist (log 1) (log 1) = 0; LHS = dist I w > 0 because I ≠ w.
+  - Deleted premise z.re = w.re is false for this pair (0 ≠ 1).

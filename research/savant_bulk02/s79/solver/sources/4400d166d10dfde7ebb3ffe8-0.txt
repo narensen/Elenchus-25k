@@ -1,0 +1,25 @@
+ID: 4400d166d10dfde7ebb3ffe8-0
+Declaration (source): CategoryTheory.Functor.op_comp_isSheaf_of_preservesOneHypercovers
+Source locator: Mathlib/CategoryTheory/Sites/Continuous.lean:329 (local name `op_comp_isSheaf_of_preservesOneHypercovers`)
+Source signature: lemma op_comp_isSheaf_of_preservesOneHypercovers
+    [PreservesOneHypercovers.{w} F J K] [GrothendieckTopology.IsGeneratedByOneHypercovers.{w} J]
+    (P : Dᵒᵖ ⥤ A) (hP : Presheaf.IsSheaf K P) :
+    Presheaf.IsSheaf J (F.op ⋙ P)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Target (mutation): ∀ {C : Type u₁} [inst : CategoryTheory.Category.{v₁, u₁} C] {D : Type u₂} [inst_1 : CategoryTheory.Category.{v₂, u₂} D]
+  (F : CategoryTheory.Functor C D) {A : Type u} [inst_2 : CategoryTheory.Category.{t, u} A]
+  (J : CategoryTheory.GrothendieckTopology C) (K : CategoryTheory.GrothendieckTopology D)
+  [F.PreservesOneHypercovers J K] [J.IsGeneratedByOneHypercovers] (P : CategoryTheory.Functor Dᵒᵖ A),
+  CategoryTheory.Presheaf.IsSheaf J (F.op.comp P)
+Dropped premise: hP
+Local checks: `Presheaf.IsSheaf` (Sites/Sheaf.lean:74) is `∀ E, Presieve.IsSheaf J (P ⋙ coyoneda.obj (op E))`;
+`isSheaf_iff_isSheaf_of_type` (Sites/Sheaf.lean:382) bridges to `Presieve.IsSheaf` for Type-valued presheaves;
+`GrothendieckTopology.discrete` (Sites/Grothendieck.lean) has every sieve as a cover, and
+`instance : IsGeneratedByOneHypercovers.{max u v} J` (Hypercover/IsSheaf.lean:161) is supplemented with an
+empty 1-hypercover whose sieve is ⊥ (index types `ULift.{w} PEmpty`) so generation holds at the target's w.
+Witness: C = D = ULift (Fin 2) with discrete categories at the target universes, F and P constant at up 0,
+J = K = discrete, E = up 1, X = up 0, cover = empty sieve. Then Hom_A(E, P X) is empty, so the empty matching
+family has no amalgamation. Explicit_target only annotates the implicit universe `.{w}` on the two instance binders.
+Verified with the pinned toolchain; claim target defeq check against the source declaration passed.

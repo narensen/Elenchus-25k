@@ -1,0 +1,15 @@
+ID: 070793fc5edff6b58582a120-0
+Source declaration: Nat.count_le_setNCard
+Source path: Mathlib/SetTheory/Cardinal/NatCount.lean (manifest line 32)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed line 35)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: single-hypothesis deletion of `h : { k | p k }.Finite` (tier single, split sft)
+Locator: namespace Nat, variable {p : ℕ → Prop} [DecidablePred p] (n : ℕ). Related in the same section:
+  - count_le_cardinal (line 27): (count p n : Cardinal) ≤ Cardinal.mk { k | p k }
+  - count_le_setENCard (line 31): count p n ≤ Set.encard { k | p k }
+  - count_le_setNCard (line 35, the source)
+Check: Set.ncard is defined from encard by truncation to Nat, so an infinite set has ncard 0
+  (Set.Infinite.ncard). Nat.count p n counts { k < n | p k } (Nat.count_eq_card_filter_range).
+Witness: p = fun _ => True, n = 1. Nat.count_true gives count = 1; {k | True} = univ is infinite
+  in ℕ, so ncard = 0; 1 ≤ 0 is false.

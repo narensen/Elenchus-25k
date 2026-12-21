@@ -1,0 +1,1 @@
+{"id": "76208c869caa65b6287d0506-0", "verdict": "UNSOLVED", "target": "∀ {n : ℕ} {X : _root_.SSet} {i : Fin (n + 2)} {f g : (SSet.horn (n + 1) i).toSSet ⟶ X}, f = g", "reason": "Counterexample needs two distinct maps from a horn to a standard simplex at universe u; formalizing the standard-simplex vertex maps exceeded the five-minute per-item budget."}

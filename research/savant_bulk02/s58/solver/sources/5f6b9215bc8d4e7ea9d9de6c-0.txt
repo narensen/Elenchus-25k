@@ -1,0 +1,29 @@
+ID: 5f6b9215bc8d4e7ea9d9de6c-0
+Source: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean line 203 (pinned Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: _private.Mathlib.Topology.MetricSpace.GromovHausdorffRealized.0.GromovHausdorff.candidates_lipschitz
+Signature: private theorem candidates_lipschitz (fA : f ∈ candidates X Y) :
+    LipschitzWith (2 * maxVar X Y) f
+Deleted hypothesis: fA : f ∈ candidates X Y
+
+Definitions inspected in the pinned file:
+- ProdSpaceFun X Y := (X ⊕ Y) × (X ⊕ Y) → ℝ (private abbrev, line 62).
+- maxVar X Y : ℝ≥0 := 2 * ⟨diam univ_X, _⟩ + 1 + 2 * ⟨diam univ_Y, _⟩ (private def, line 70).
+- candidates X Y (public def, line 82): functions agreeing with the metrics on the
+  two summands, symmetric, triangle inequality, f (x, x) = 0, and f x y ≤ maxVar X Y.
+- The distance on X ⊕ Y is Metric.metricSpaceSum (local instance in the file), and the
+  product carries the max metric.
+
+Diagnosis: candidates is what makes the family equicontinuous with constant
+2 * maxVar (via candidates_dist_bound). Without the membership hypothesis f is an
+arbitrary function on the product and cannot be Lipschitz for any fixed constant.
+Witness: X = Y = ULift ℝ, p0 = (inl 0, inl 0), f p = (dist p p0)⁻¹. For
+d = (K + 1)⁻¹ with K = 2 * maxVar X Y, the point q = (inl d, inl 0) has dist q p0 = d,
+f q = d⁻¹ = K + 1, f p0 = 0, so Lipschitz would give K + 1 ≤ K * d * ... i.e.
+K + 1 ≤ K / (K + 1), impossible for K ≥ 0. The witness is also not in candidates:
+candidates requires f (inl 0, inl 2) = dist 0 2 = 2 while f there is (max 0 2)⁻¹ = 1/2.
+
+Checks: file /tmp/opencode/s58/t4g.lean compiled under
+`flock /tmp/elen-lean-2 lake env lean` in ~/ElenchusPilot (Lean 4.37.1, Mathlib
+58f6e1ab). theorem claim : ¬ explicit target; theorem joint : ∃ X Y metric
+instances f, ¬ LipschitzWith (myK X Y) f ∧ f ∉ GromovHausdorff.candidates X Y.
+myK X Y is the unfolded body of 2 * maxVar X Y, the constant in LipschitzWith.

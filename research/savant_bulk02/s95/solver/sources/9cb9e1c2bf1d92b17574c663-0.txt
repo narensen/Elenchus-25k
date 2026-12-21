@@ -1,0 +1,22 @@
+ID: 9cb9e1c2bf1d92b17574c663-0
+Shard: s95
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source locator: Mathlib/Combinatorics/Quiver/Schreier.lean, line 220
+Declaration: Quiver.SchreierGraph.exists_evalWord_of_mem_closure
+Signature: theorem exists_evalWord_of_mem_closure {g : M} (hg : g ∈ Subgroup.closure (Set.range ι)) :
+    ∃ w : List (S × Bool), evalWord ι w = g
+Mutation: delete hypothesis hg : g ∈ Subgroup.closure (Set.range ι)
+Verdict: BROKEN
+
+Notes:
+- evalWord ι w is defined as FreeGroup.lift ι (FreeGroup.mk w); evalWord_mem_closure shows
+  every word evaluates into Subgroup.closure (Set.range ι), and the source lemma is the converse.
+- Counterexample witness: M = Q^x (multiplicative units of Q), S = Empty, iota the empty map,
+  g = 2. The only word over an empty alphabet is [], evaluating to 1 != 2.
+- In the deleted-premise world the generated subgroup is trivial, so g = 2 is neither
+  representable by a word nor in Subgroup.closure (Set.range iota).
+- The claim proof instantiates at ULift.{u_1} Q^x and ULift.{u_2} Empty so it stays valid for
+  the arbitrary universes of the polymorphic target.
+- Joint witness uses the same data and proves both negations: no word represents 2, and
+  2 is not in the closure of the empty range.

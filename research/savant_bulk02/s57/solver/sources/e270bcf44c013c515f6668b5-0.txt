@@ -1,0 +1,23 @@
+ID: e270bcf44c013c515f6668b5-0
+Declaration: mem_of_mem_inf_left
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Source path: Mathlib/Order/Lattice/SetLike.lean
+Manifest source line: 49
+Signature (installed): theorem mem_of_mem_inf_left {x : B} (h : x ∈ p ⊓ q) : x ∈ p
+Hypotheses: h : x ∈ p ⊓ q
+Mutation: single premise deletion (h)
+Target: ∀ {A : Type u_1} {B : Type u_2} [inst : Membership B A] [inst_1 : SemilatticeInf A] [IsMemLE A B]
+  {p : A} {q : A} {x : B}, x ∈ p
+
+Relevant definitions inspected:
+- IsMemLE (Mathlib/Basic/SetLike/Basic.lean:228): class with le_iff_mem_imp_mem {S T : A} : S ≤ T ↔ ∀ ⦃x⦄, x ∈ S → x ∈ T.
+- mem_of_le_of_mem (SetLike/Basic.lean): the bridge used by the source.
+- mem_of_mem_inf_left (SetLike.lean:49): mem_of_le_of_mem inf_le_left h.
+- Membership (Lean core): class Membership (α : outParam Type) (γ : Type) with mem : γ → α → Prop.
+
+Verdict: BROKEN.
+Counterexample: A = Set (PUnit at u_1), B = PUnit at u_2, membership x ∈ p := the canonical point of
+  PUnit.{u_1+1} lies in p, IsMemLE holds via set inclusion. p = ∅, q = univ, x = ⟨⟩ gives x ∉ p
+  while x ∈ p ⊓ q is also false.
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

@@ -1,0 +1,15 @@
+ID: 886aa9d38fa61c0d9c4b5a85-0
+Source: Mathlib/Algebra/Polynomial/Derivation.lean:54, Polynomial.derivation_ext
+  theorem derivation_ext {D₁ D₂ : Derivation R R[X] A} (h : D₁ X = D₂ X) : D₁ = D₂
+Drop: h. Target: ∀ ... {D₁ D₂ : Derivation R R[X] A}, D₁ = D₂.
+Related: Polynomial.mkDerivation and mkDerivationEquiv (same file);
+  Module.AEval in Mathlib/Algebra/Polynomial/Module/AEval.lean;
+  ULift algebra instances Mathlib/Algebra/Algebra/Basic.lean:63,84.
+Inspected: an R-derivation on R[X] vanishes on constants and is determined by its value
+  at X (Leibniz + X generates R[X]). Counterexample at the exact universes:
+  R = ULift.{u_1} ℚ, A = ULift.{u_2} ℚ with R[X] acting by evaluation at 0
+  (Module.AEval), D₁ = 0 and D₂ = Polynomial.mkDerivation R 1, so D₂ X = 1 ≠ 0 = D₁ X.
+Verified: solver/work/886aa9d38fa61c0d9c4b5a85-0-check.lean compiles with the exact
+  replay meta-check (single premise h removed, isDefEq against ¬ expected) and
+  #print axioms gives only propext, Classical.choice, Quot.sound for claim and joint.
+Outcome: BROKEN.

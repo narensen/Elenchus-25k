@@ -1,0 +1,12 @@
+ID 84d588e447e5917c3c620145-0
+Installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0.
+File: Mathlib/Geometry/Convex/ConvexSpace/ModuleTopology.lean, line 36.
+Declaration: Convexity.StdSimplex.continuous_of_isAffineMap
+Dropped premise: hf : IsAffineMap R f (explicit binder).
+Target: every f : StdSimplex R ι → E is continuous (all typeclass assumptions retained).
+Inspection: the source proof builds the bundled AffineMap ⟨f, hf⟩ and applies continuous_of_affineMap; affineness is the only input beyond the typeclass structure. The topology on StdSimplex is the iSup of coinduced topologies along map f from finite simplices; for finite index types it is induced by the weight embedding (public lemma isEmbedding_toFun_comp_weights).
+Verdict: BROKEN.
+Witness (claim, at arbitrary universes): R = ULift ℝ, E = ULift ℝ, ι = ULift Bool, f x = if (x.weights (up false)).down = 0 then 0 else 1.
+Local instances: IsStrictOrderedRing (ULift ℝ) via Function.Injective.isStrictOrderedRing ULift.down; ConvexSpace.ofModule; IsModuleConvexSpace.of_module.
+Proof: the clamped path t ↦ duple true false (1 - clamp t) (clamp t) is continuous through the weight embedding. If f were continuous, the composition with this path would be continuous on [0,1] and take values 0 at t=0 and 1 at t=1, so the intermediate value theorem would give value 1/2; but every value of f is 0 or 1.
+Joint (universe 0): ∃ f : StdSimplex ℝ Bool → ℝ, ¬ Continuous f ∧ ¬ IsAffineMap ℝ f. Non-affineness: an affine map would satisfy f(midpoint) = midpoint of values; evaluating at the duple midpoint gives 1 = 1/2.

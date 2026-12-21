@@ -1,0 +1,17 @@
+ID: 4cbe38e3963469a1579e609f-0
+Source declaration: LaurentPolynomial.eq_of_infinite_smeval_eq
+Source path: Mathlib/Algebra/Polynomial/Laurent/Roots.lean (manifest line 48)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed line 51)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: single-hypothesis deletion of `h : {x : Sˣ | p.smeval x = q.smeval x}.Infinite`
+  (tier single, split sft)
+Locator: namespace LaurentPolynomial, variables {R S : Type*} [CommSemiring R] [CommRing S]
+  [IsDomain S] [Algebra R S] [FaithfulSMul R S]. Related in the same file:
+  - eq_zero_of_infinite_smeval_eq_zero (line 38)
+  - eq_of_infinite_smeval_eq (line 51, the source)
+Check: the source proof applies eq_zero_of_infinite_smeval_eq_zero to p - q after the injective
+  coefficient map AddMonoidAlgebra.mapRingHom ℤ (algebraMap R S).
+Witness: R = S = ULift.{u_1/u_2} ℤ with the ULift algebra structure and faithful smul; p = 0, q = 1.
+  smeval at the unit 1 gives 0 = 1 in ULift ℤ, impossible, so p ≠ q. The agreement set is
+  {x | 0 = 1} = ∅, which is finite, so the deleted premise fails at the same witness.

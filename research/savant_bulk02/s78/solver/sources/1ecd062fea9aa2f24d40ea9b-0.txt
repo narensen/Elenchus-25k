@@ -1,0 +1,22 @@
+ID: 1ecd062fea9aa2f24d40ea9b-0
+Source: ramificationIdx_pos_of_isDedekindDomain
+File: Mathlib/RingTheory/RamificationInertia/Ramification.lean, line 174
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Ideal.ramificationIdx_pos_of_isDedekindDomain
+Mutation: premise deletion of hp : p.map (algebraMap R S) ≠ ⊥
+
+Relevant definitions inspected:
+- Ideal.ramificationIdx (Ramification.lean:58): if q.IsPrime then (Module.length Sq (Sq ⧸ (q.under R).map (algebraMap R Sq))).toNat else 0, where Sq = Localization.AtPrime q.
+- Ideal.ramificationIdx_def (Ramification.lean:64) and Ideal.ramificationIdx_eq (Ramification.lean:138).
+- Ideal.ramificationIdx_pos_of_mem_minimalPrimes (Ramification.lean:146): positivity only needs q.LiesOver p and q.IsPrime; hp is used to put q in (p.map ...).minimalPrimes for the finiteness of the length.
+- Module.length_ne_top_iff (Mathlib/RingTheory/Length.lean:95): length ≠ ⊤ ↔ IsFiniteLength.
+- isArtinianRing_iff_isFiniteLength, isArtinianRing_iff_krullDimLE_zero, Ring.krullDimLE_zero_iff (Mathlib/RingTheory/HopkinsLevitzki.lean, KrullDimension/Basic.lean:104).
+- Localization.AtPrime.map_eq_maximalIdeal (Localization/AtPrime/Basic.lean).
+
+Verdict: BROKEN conceptually (not certified). Counterexample R = ULift ℚ, S = Polynomial (ULift ℚ), p = ⊥,
+q = (X). Sq = ℚ[X]_(X) is a one-dimensional local domain, so Module.length Sq Sq = ⊤
+and ramificationIdx = 0. The concrete non-Artinian core was checked in Lean
+(⊥ prime but not maximal, localization injective), but the universe-polymorphic
+assembly was not completed within budget.
+
+Local check: partial only; no certificate submitted.

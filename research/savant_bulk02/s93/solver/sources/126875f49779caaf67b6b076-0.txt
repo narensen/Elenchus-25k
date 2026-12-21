@@ -1,0 +1,13 @@
+ID: 126875f49779caaf67b6b076-0
+Source: Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean line 73 (ext)
+Declaration: WeakDual.CharacterSpace.ext
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf  Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: ['h', '∀ x, φ x = ψ x']
+Target: ∀ {𝕜 : Type u_1} {A : Type u_2} [inst : CommSemiring 𝕜] [inst_1 : TopologicalSpace 𝕜] [inst_2 : ContinuousAdd 𝕜]
+  [inst_3 : ContinuousConstSMul 𝕜 𝕜] [inst_4 : NonUnitalNonAssocSemiring A] [inst_5 : TopologicalSpace A]
+  [inst_6 : _root_.Module 𝕜 A] {φ ψ : ↑(WeakDual.characterSpace 𝕜 A)}, φ = ψ
+Notes: Mathlib WeakDual.characterSpace is a subtype of WeakDual k A (a type synonym of A ->L[k] k)
+consisting of nonzero multiplicative continuous linear functionals. The lemma is DFunLike.ext.
+Counterexample: k = ULift Q, A = ULift (Q x Q), characters are the two coordinate projections.
+Pinned definitions inspected in Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean
+and Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean.

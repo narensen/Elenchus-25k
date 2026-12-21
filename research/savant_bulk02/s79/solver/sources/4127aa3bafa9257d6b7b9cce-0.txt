@@ -1,0 +1,17 @@
+ID: 4127aa3bafa9257d6b7b9cce-0
+Declaration (source): Convexity.convexHull_mono
+Source locator: Mathlib/Geometry/Convex/Hull.lean:55 (local name `convexHull_mono`)
+Source signature: lemma convexHull_mono (hst : s ⊆ t) : convexHull R s ⊆ convexHull R t
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Target (mutation): ∀ {R : Type u_1} {X : Type u_2} [inst : Semiring R] [inst_1 : PartialOrder R] [inst_2 : IsStrictOrderedRing R]
+  [inst_3 : Convexity.ConvexSpace R X] {s t : Set X}, (Convexity.convexHull R) s ⊆ (Convexity.convexHull R) t
+Dropped premise: hst
+Local checks: `convexHull_empty` (Geometry/Convex/Hull.lean:70), `convexHull_univ` (line 85),
+`ConvexSpace.ofModule` / `convexSpaceSelf` (Geometry/Convex/ConvexSpace/Module.lean).
+Witness: R = X = ULift ℝ at the target universes, with the componentwise ordered-ring structure
+(IsOrderedAddMonoid, ZeroLEOneClass, IsStrictOrderedRing.of_mul_pos) and ConvexSpace from the module structure;
+s = univ, t = ∅; up 0 ∈ convexHull R univ but not in convexHull R ∅.
+Joint witness: s = univ, t = ∅ in ℝ with ¬ s ⊆ t.
+Verified with the pinned toolchain; claim target defeq check against the source declaration passed.

@@ -1,0 +1,12 @@
+ID: f4ecf46a2b24cffa00ed384d-0
+Declaration (source): Complex.mul_inv_cancel
+Source locator: Mathlib/Basic/Complex/Basic.lean:691 (local name `mul_inv_cancel`)
+Source signature: protected theorem mul_inv_cancel {z : ℂ} (h : z ≠ 0) : z * z⁻¹ = 1
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Target (mutation): ∀ {z : ℂ}, z * z⁻¹ = 1
+Dropped premise: h
+Local checks: `Complex.inv_zero` / `inv_zero : (0 : ℂ)⁻¹ = 0`, `zero_mul`, `zero_ne_one`.
+Witness: z = 0; 0 * 0⁻¹ = 0 ≠ 1. Joint witness: z = 0 satisfies ¬ (z ≠ 0) and z * z⁻¹ ≠ 1.
+Verified with the pinned toolchain; claim target defeq check against the source declaration passed.

@@ -1,0 +1,26 @@
+ID: b828bcae429f31fbb5834b08-0
+Source: Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean:84
+Declaration: SSet.finite_of_isPullback
+Signature: lemma finite_of_isPullback {t : X₁ ⟶ X₂} {l : X₁ ⟶ X₃} {r : X₂ ⟶ X₄} {b : X₃ ⟶ X₄}
+    (sq : IsPullback t l r b) [X₂.Finite] [X₃.Finite] : X₁.Finite
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: sq, IsPullback t l r b
+Target (mutated): ∀ {X₁ X₂ X₃ X₄ : _root_.SSet} {t : X₁ ⟶ X₂} {l : X₁ ⟶ X₃} {r : X₂ ⟶ X₄} {b : X₃ ⟶ X₄} [X₂.Finite] [X₃.Finite], X₁.Finite
+
+Checked facts / locators:
+- SSet.Finite : finitely many nondegenerate simplices, Finite.finite : Finite X.N
+  (Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean:36).
+- instance [X.Finite] (n : SimplexCategoryᵒᵖ) : Finite (X.obj n) (same file, line 79).
+- CategoryTheory.nerve C at ⦋0⦌ is ComposableArrows C 0, and nerveEquiv : ComposableArrows C 0 ≃ C
+  (Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean:36,78).
+- discreteEquiv : Discrete α ≃ α (Mathlib/CategoryTheory/Discrete/Basic.lean).
+- Infinite ℕ instance (Mathlib/Data/Fintype/EquivFin.lean:490).
+- SSet.Finite Δ[n] (Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean:735).
+
+Counterexample plan: X₁ = nerve (Discrete (ULift ℕ)), X₂ = X₃ = terminal SSet.
+The infinite part is checked: if X₁ were Finite, then X₁.obj 0 would be finite, and through
+nerveEquiv and discreteEquiv ℕ would be finite, contradicting Infinite ℕ.
+For the joint, choose a non-commuting square with X₄ = ⊤ ⊔ ⊤, r = coprod.inl, b = coprod.inr
+and t = l the map to the terminal object; then IsPullback (which extends CommSq) is false.
+The remaining terminal/finite API steps did not elaborate within budget.
+Verdict: UNSOLVED (mathematically refutable, partial certificate only).

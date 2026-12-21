@@ -1,0 +1,16 @@
+ID: 48293801555bbdfef66c5f68-0
+Declaration: SSet.chainComplex_hom_ext
+Source: Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean line 108
+Related definitions: SSet.chainComplex (line ~66), SSet.ιChainComplex (line ~78),
+SSet.isColimitChainComplexXCofan (line ~100): (X.chainComplex R).X n is the coproduct of
+X _⦋n⦌ copies of R, with coprojections X.ιChainComplex.
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: dropped hypothesis h : ∀ x, X.ιChainComplex x ≫ f = X.ιChainComplex x ≫ g
+Verdict: UNSOLVED
+Why: mathematically false at small universes (C = ModuleCat Z, X = standard 0-simplex,
+n = 0, T = (X.chainComplex R).X 0, f = 0, g = 1), but the target is universe-polymorphic in
+u v w and a counterexample cannot exist when w > v: for a nonzero R the coproduct injections
+of an index type alpha : Type w give an injection alpha -> Hom(R, P) : Type v. No honest
+universe-polymorphic certificate was completed within budget.

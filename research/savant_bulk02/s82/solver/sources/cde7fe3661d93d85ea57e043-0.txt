@@ -1,0 +1,19 @@
+ID: cde7fe3661d93d85ea57e043-0
+Source declaration: GenLoop.apply_inl_apply_inr_eq_of_mem_boundary_sum
+Source path: Mathlib/Topology/Homotopy/HomotopyGroup.lean, line 178 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Drop: hy : y ∈ Cube.boundary (M ⊕ N)
+Target fragment: (p : Ω^ M (Ω^ N X x) const) {y : I^(M ⊕ N)} : p (y ∘ Sum.inl) (y ∘ Sum.inr) = x
+
+Definitions inspected (installed revision):
+- Mathlib/Topology/Homotopy/HomotopyGroup.lean:51-99: I^N is scoped notation for N → I; Cube.boundary N := {y | ∃ i, y i = 0 ∨ y i = 1}; GenLoop N X x := {p : C(I^N, X) | ∀ y ∈ Cube.boundary N, p y = x}.
+- GenLoop.instFunLike, GenLoop.const, GenLoop.const_apply: GenLoop.const t = x.
+- Cube.boundary_sum_iff: y ∈ boundary (M ⊕ N) ↔ y ∘ Sum.inl ∈ boundary M ∨ y ∘ Sum.inr ∈ boundary N (used by the source proof).
+- The source proof splits on the boundary disjunct: on the M side p (y ∘ inl) = const, on the N side the inner loop's boundary property applies.
+
+Counterexample notes:
+- All three index/space types are universe-lifted: N = ULift.{u_1} Empty, M = ULift.{u_3} Empty, X = ULift.{u_2} ℝ with ULift.topologicalSpace; x = ULift.up 0.
+- Both cubes are function spaces out of empty types, i.e. singletons, so Cube.boundary M and Cube.boundary N are empty.
+- p is the constant map to the inner loop whose value is the constant map ULift.up 1; all boundary conditions are vacuous.
+- y is any map M ⊕ N → I (all coordinates 1/2). It is not in the boundary because M ⊕ N has no elements.
+- Evaluation (p (y ∘ inl)) (y ∘ inr) reduces to ULift.up 1, which differs from x = ULift.up 0; both the conclusion and the deleted membership premise fail.

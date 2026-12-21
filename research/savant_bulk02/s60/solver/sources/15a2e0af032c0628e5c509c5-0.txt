@@ -1,0 +1,6 @@
+15a2e0af032c0628e5c509c5-0
+source: Mathlib/Order/Preorder/Finite.lean:103 (Set.infinite_of_forall_exists_lt), installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dropped premise: h : ∀ a, ∃ b ∈ s, b < a
+retained binders: {α : Type u_2} [Preorder α] {s : Set α} [Nonempty α]
+counterexample used: α = ULift.{u_2} ℕ (nonempty preorder, universe-preserving), s = ∅. s is finite so ¬ s.Infinite, and no b lies in ∅ so the dropped premise is false too.
+local check: flock /tmp/elen-lean-0 lake env lean in ~/ElenchusPilot, claim : ¬ target and joint both compile.

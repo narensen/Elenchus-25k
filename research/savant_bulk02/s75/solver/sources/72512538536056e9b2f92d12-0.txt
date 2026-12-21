@@ -1,0 +1,29 @@
+Source audit for 72512538536056e9b2f92d12-0
+==========================================
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Primary declaration
+-------------------
+Mathlib/GroupTheory/Perm/ViaEmbedding.lean:35
+  theorem viaEmbedding_apply_of_notMem (x : β) (hx : x ∉ Set.range ι) :
+      e.viaEmbedding ι x = x
+
+Relevant surrounding declarations (same file)
+---------------------------------------------
+- viaEmbedding e ι := extendDomain e (ofInjective ι.toFun ι.inj')
+- viaEmbedding_apply (x : α): e.viaEmbedding ι (ι x) = ι (e x)
+- viaEmbeddingHom : Perm α →* Perm β, with viaEmbeddingHom_apply and
+  viaEmbeddingHom_injective.
+The paper ``extendDomain`` is the noncomputable extension of a permutation by
+the identity outside the subtype.
+
+Counterexample data
+-------------------
+- α = ULift.{u_1} (Fin 2), β = ULift.{u_2} (Fin 2).
+- ι : α ↪ β, ι a = ULift.up a.down (injective since ULift.down is).
+- e = Equiv.swap (ULift.up 0) (ULift.up 1), a permutation exchanging two points.
+- x = ι (ULift.up 0) = ULift.up 0 : β.
+- e (ULift.up 0) = ULift.up 1, so by viaEmbedding_apply
+  (e.viaEmbedding ι) x = ι (ULift.up 1) ≠ ι (ULift.up 0) = x.
+- The deleted premise fails: x ∈ Set.range ι (witness ULift.up 0).

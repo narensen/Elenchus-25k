@@ -1,0 +1,19 @@
+ID: b005b4ac0adddac04cce0bb0-0
+Source declaration: ContinuousAlternatingMap.hasBasis_nhds_zero_of_basis
+Source path: Mathlib/Topology/Algebra/Module/Alternating/Topology.lean (manifest line 159)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed line 162)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: single-hypothesis deletion of `h : (𝓝 (0 : F)).HasBasis p b` (tier single, split sft)
+Locator: namespace ContinuousAlternatingMap, variables [NormedField 𝕜] [AddCommGroup E]
+  [Module 𝕜 E] [TopologicalSpace E] [AddCommGroup F] [Module 𝕜 F] [TopologicalSpace F]
+  [IsTopologicalAddGroup F]. Related in the same file:
+  - hasBasis_nhds_zero_of_basis (line 162, the source)
+  - hasBasis_nhds_zero (line 170): the special case h = Filter.basis_sets
+  - isEmbedding_toContinuousMultilinearMap and instIsTopologicalAddGroup (lines 140-155)
+Note: the printed target drops the type ascription of `0`; the standalone version needs
+  `(nhds (0 : E [⋀^ι]→L[𝕜] F))`, hence the explicit_target.
+Witness: 𝕜 = ULift.{u_1} ℝ (normed field induced from ℝ along ULift.down), ι = ULift.{u_2} PUnit,
+  E = F = ULift PUnit, ι' = ULift.{u_5} PUnit, p = fun _ => True, b = fun _ => ∅.
+  The index ({0}, ()) is admissible: {0} is von Neumann bounded (subsingleton), p holds.
+  Then {f | MapsTo f {0} ∅} = ∅ since 0 ∈ {0}, so ∅ would be a neighborhood of 0.

@@ -1,0 +1,18 @@
+Source: Mathlib/NumberTheory/NumberField/Cyclotomic/Galois.lean (pinned 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 110: theorem mem_zpowers_galEquivZMod_of_mem_stabilizer {sigma : Gal(K/Q)} (hsigma : sigma in stabilizer Gal(K/Q) P) :
+    galEquivZMod n K sigma in Subgroup.zpowers (ZMod.unitOfCoprime p hn)
+- line 62: noncomputable abbrev galEquivZMod : Gal(K/Q) ~=* (ZMod n)^x
+- line 65: galEquivZMod_apply_of_pow_eq
+- line 135: galEquivZMod_stabilizer
+Related:
+- Subgroup.zpowers, Subgroup.zpowers_eq_bot (Mathlib/Algebra/Group/Subgroup/ZPowers/Basic.lean:130)
+- Ideal.exists_maximal_ideal_liesOver_of_isIntegral (Mathlib/RingTheory/Ideal/GoingUp.lean:350)
+- Int.ideal_span_isMaximal_of_prime (Mathlib/RingTheory/Ideal/Int.lean:36)
+Mathematical counterexample (not formalized within budget):
+  n = 3, K = CyclotomicField 3 Q, p = 7, hn : 7.Coprime 3, P any maximal ideal of RingOfIntegers K over (7).
+  (ZMod 3)^x = {1, 2}; unitOfCoprime 7 hn = 1 since 7 = 1 mod 3, so zpowers = {1}.
+  sigma := (galEquivZMod 3 K).symm (2 : (ZMod 3)^x) has galEquivZMod sigma = 2, not in {1}.
+Blocker: K must live at an arbitrary universe u_1. The only cyclotomic construction is at Type 0;
+  ULift transport of Field/NumberField/IsCyclotomicExtension/RingOfIntegers/Galois data was not completed.
+Next recovery action: prove IsCyclotomicExtension {3} Q (ULift (CyclotomicField 3 Q)) from the adjoin-root
+  definition transported along ULift.ringEquiv, then show galEquivZMod commutes with the ULift equivalence.

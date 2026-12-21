@@ -1,0 +1,24 @@
+ID: 78a1542e3ff053ea5c52cff7-0
+Source: hasSum_eulerFunction_pentagonal
+File: Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean, line 114
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: premise deletion, dropped hx : ‖x‖ < 1
+Target: ∀ {R : Type u_1} [NormedCommRing R] [NormOneClass R] [CompleteSpace R] {x : R},
+  HasSum (fun k => ↑↑k.negOnePow * x ^ pentagonal k) (eulerFunction x)
+
+Relevant definitions inspected:
+- eulerFunction (EulerFunction.lean:~87): ∑' n, pentagonalSeries.coeff n * x ^ n.
+- pentagonal (Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean:33): (k * (3*k-1) / 2).toNat, k : ℤ.
+- HasSum over ℤ, Summable.tendsto_cofinite_zero (additive form of
+  Multipliable.tendsto_cofinite_one, Mathlib/Topology/Algebra/InfiniteSum/Group.lean:367 and
+  NatInt.lean:302): a summable family tends to zero along the cofinite filter.
+- Int.abs_negOnePow (Mathlib/Algebra/Ring/NegOnePow.lean:82): |n.negOnePow| = 1.
+
+Verdict: BROKEN.
+Counterexample: R = ULift.{u_1} ℝ, x = ULift.up 1. Then ‖x‖ = 1, so the deleted premise is
+false. The terms are ↑↑k.negOnePow * 1 ^ pentagonal k with norm 1 for every k, so they cannot
+tend to 0 along cofinite; a HasSum would force that convergence. Hence no HasSum.
+Joint: same R and x, ¬ HasSum ... ∧ ¬ (‖x‖ < 1).
+Lean check: claim and joint compile. The proof uses Summable.tendsto_cofinite_zero, then
+eventually_cofinite to turn the norm bound into a finite-complement set, which is univ.
+Axioms: claim and joint depend on propext, Classical.choice, Quot.sound only.

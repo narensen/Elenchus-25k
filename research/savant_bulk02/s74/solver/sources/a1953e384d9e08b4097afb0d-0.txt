@@ -1,0 +1,21 @@
+ID: a1953e384d9e08b4097afb0d-0
+source_id: a1953e384d9e08b4097afb0d
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+mathlib_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
+manifest_line: 69
+declaration: WithZeroTopology.Iio_mem_nhds_zero
+signature: theorem Iio_mem_nhds_zero (hγ : γ ≠ 0) : Iio γ ∈ 𝓝 (0 : Γ₀)
+actual_decl_line (pinned checkout): 72
+related_declarations:
+  - line 62: WithZeroTopology.nhds_zero : 𝓝 (0 : Γ₀) = ⨅ γ ≠ 0, 𝓟 (Iio γ)
+  - line 67: WithZeroTopology.hasBasis_nhds_zero : (𝓝 (0 : Γ₀)).HasBasis (fun γ : Γ₀ => γ ≠ 0) Iio
+  - line 77: WithZeroTopology.nhds_zero_of_units (γ : Γ₀ˣ) : Iio ↑γ ∈ 𝓝 (0 : Γ₀)
+  - line 80: WithZeroTopology.tendsto_zero
+  - line 90: WithZeroTopology.nhds_of_ne_zero
+notes:
+  - The topology is a scoped instance (namespace WithZeroTopology, priority 100), defined as
+    nhdsAdjoint 0 (⨅ γ ≠ 0, 𝓟 (Iio γ)). Standalone elaboration needs `open WithZeroTopology`.
+  - LinearOrderedCommMonoidWithZero extends OrderBot, so 0 is the least element and Iio 0 = ∅.
+  - The deleted hypothesis hγ : γ ≠ 0 is exactly the basis index condition in hasBasis_nhds_zero.
+  - Counterexample for the mutation: γ = 0. Any neighbourhood of 0 contains 0 (mem_of_mem_nhds),
+    but 0 ∉ Iio 0 because 0 < 0 is impossible (lt_irrefl).

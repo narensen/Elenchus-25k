@@ -1,0 +1,16 @@
+ID: a10258cf4cd6a784bd14102d-0
+Declaration (source): rank_dual_eq_card_dual_of_aleph0_le_rank'
+Source locator: Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean:101 (local name `rank_dual_eq_card_dual_of_aleph0_le_rank'`)
+Source signature: theorem rank_dual_eq_card_dual_of_aleph0_le_rank' {V : Type*} [AddCommGroup V] [Module K V]
+    (h : ℵ₀ ≤ Module.rank K V) : Module.rank Kᵐᵒᵖ (V →ₗ[K] K) = #(V →ₗ[K] K)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Target (mutation): ∀ {K : Type u} [inst : DivisionRing K] {V : Type u_1} [inst_1 : AddCommGroup V] [inst_2 : _root_.Module K V],
+  Module.rank Kᵐᵒᵖ (V →ₗ[K] K) = Cardinal.mk (V →ₗ[K] K)
+Dropped premise: h
+Local checks: `Module.rank` of a subsingleton module is 0; `Cardinal.mk` of an inhabited subsingleton is 1;
+`Cardinal.aleph0_pos : 0 < ℵ₀`.
+Witness: K = ULift ℚ, V = ULift PUnit (zero module). The dual V →ₗ[K] K is a singleton, so rank = 0 but
+cardinality = 1. Joint witness: V = PUnit over ℚ with ¬ (ℵ₀ ≤ Module.rank ℚ V), using aleph0_pos.
+Verified with the pinned toolchain; claim target defeq check against the source declaration passed.

@@ -1,0 +1,20 @@
+ID: e3b62539f8aa4b3d80089f37-0
+Shard: s95
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source locator: Mathlib/MeasureTheory/Group/Integral.lean, line 118
+Declaration: MeasureTheory.integral_eq_zero_of_mul_left_eq_neg
+Signature: theorem integral_eq_zero_of_mul_left_eq_neg [IsMulLeftInvariant μ]
+    (hf' : ∀ x, f (g * x) = -f x) : ∫ x, f x ∂μ = 0
+Mutation: delete hypothesis hf' : ∀ x, f (g * x) = -f x
+Verdict: BROKEN
+
+Notes:
+- Source proof: from hf' and integral_mul_left_eq_self, the integral equals its own negative;
+  HasUniqueDiv E (torsion-free over R) forces it to be zero.
+- Witness: G = PUnit (trivial group), E = ULift R, mu = Dirac at the unique point (left invariant),
+  f = constant 1, g = unique point. Integral over Dirac = f point = 1 != 0.
+- The deleted premise also fails: 1 != -1.
+- IsMulLeftInvariant for Dirac on the trivial group is proved by `⟨fun g => by simp⟩`.
+- Exact target isDefEq check against the source declaration (drop hf', claim : ¬ expected)
+  passed under a local run_meta script.

@@ -1,0 +1,8 @@
+source: Combinatorics.Subspace.apply_inr
+path: Mathlib/Combinatorics/HalesJewett.lean:137
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source) / 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+signature: lemma apply_inr (h : l.idxFun i = Sum.inr e) : l x i = x e
+drop: h : l.idxFun i = Sum.inr e
+verdict: BROKEN. Witness eta = ULift Unit, alpha = ULift Bool, iota = ULift Bool, l.idxFun (up true) = inl (up true), l.idxFun (up false) = inr (up ()); x constant up false, i = up true, e = up ().
+l x i = up true != up false = x e. properness holds at coordinate false.
+universe note: eta : Type u_5, alpha : Type u_6, iota : Type u_7 preserved with ULift.

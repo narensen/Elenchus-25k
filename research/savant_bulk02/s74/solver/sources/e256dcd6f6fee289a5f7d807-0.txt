@@ -1,0 +1,23 @@
+ID: e256dcd6f6fee289a5f7d807-0
+source_id: e256dcd6f6fee289a5f7d807
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+mathlib_file: Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean
+manifest_line: 131
+declaration: CategoryTheory.nerve.ext_of_isThin
+signature: lemma ext_of_isThin [Quiver.IsThin C] {n : SimplexCategoryᵒᵖ} {x y : (nerve C).obj n}
+    (h : x.obj = y.obj) : x = y
+actual_decl_line (pinned checkout): ~130 (attribute @[ext] directly above)
+related_declarations:
+  - line 36: CategoryTheory.nerve (C) : SSet.{max u v} with obj Δ := ComposableArrows C (Δ.unop.len)
+  - line 78: CategoryTheory.nerveEquiv : ComposableArrows C 0 ≃ C
+  - Mathlib/CategoryTheory/Thin.lean: Quiver.IsThin is the abbrev ∀ a b, Subsingleton (a ⟶ b);
+    thin_category builds Category from CategoryStruct + IsThin; functor_thin : Quiver.IsThin (D ⥤ C)
+  - Mathlib/CategoryTheory/ComposableArrows/Basic.lean line 69: abbrev ComposableArrows (n : ℕ) := Fin (n + 1) ⥤ C
+notes:
+  - The source proof is ComposableArrows.ext (by simp [h]) (by subsingleton): h closes the object-part
+    goals and thinness closes the morphism-part goals.
+  - Counterexample: C = ULift.{u} (Fin 2) with Hom a b := ULift.{v} PUnit (thin indiscrete category),
+    n = op ⦋0⦌, x = ComposableArrows.mk₀ a, y = ComposableArrows.mk₀ b for a = up 0 ≠ up 1 = b.
+    x.obj = y.obj is false because the object part at the unique object of [0] is a resp. b.
+  - Thinness does not make the nerve subterminal: the two-object indiscrete category is thin but
+    has two distinct 0-simplices.

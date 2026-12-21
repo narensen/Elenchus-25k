@@ -1,0 +1,12 @@
+ID: da70fbfe9e88c5b34887efbc-0
+Source: Mathlib/LinearAlgebra/Matrix/Determinant/Misc.lean:28
+  Matrix.submatrix_succAbove_det_eq_negOnePow_submatrix_succAbove_det
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hv : ∑ j, M j = 0
+Verdict: BROKEN. Witness n = 1, M = !![1; 0], j1 = 0, j2 = 1, R = ULift (ZMod 2).
+Locators used in the proof:
+- Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean  Matrix.det_fin_one
+- Mathlib/Data/Matrix/Notation.lean  matrix notation !![...]
+- Mathlib/Algebra/Module/Pi.lean  Pi.add_apply / Finset.sum_apply for the row-sum evaluation
+Notes: for n = 1 the two minors are the two entries b and a; the identity reads
+b = -a, which is exactly the row-sum condition a + b = 0. M = (1;0) has row sum 1 != 0.

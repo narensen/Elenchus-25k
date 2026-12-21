@@ -1,0 +1,20 @@
+ID: 7557eedada649382095c88d5-0
+Source: Mathlib/Topology/ContinuousMap/CompactlySupported.lean:718
+Declaration: CompactlySupportedContinuousMap.nnrealPart_neg_eq_zero_of_nonneg
+Signature: lemma nnrealPart_neg_eq_zero_of_nonneg {f : C_c(α, ℝ)} (hf : 0 ≤ f) : (-f).nnrealPart = 0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: hf, 0 ≤ f
+Target (mutated): ∀ {α : Type u_2} [inst : TopologicalSpace α] {f : CompactlySupportedContinuousMap α ℝ}, (-f).nnrealPart = 0
+
+Checked facts / locators:
+- CompactlySupportedContinuousMap.nnrealPart_apply : f.nnrealPart x = Real.toNNReal (f x).
+- Real.toNNReal_of_nonneg / Real.toNNReal_eq_zero_iff : toNNReal 1 = 1 and toNNReal of a
+  nonpositive number is 0.
+- The order on C_c(α, ℝ) is the pointwise order (instance partialOrder, line 474).
+- HasCompactSupport.of_compactSpace : in a compact space every function has compact support
+  (Mathlib/Topology/Algebra/Support.lean:377).
+- ULift (Fin 1) is compact and lives in the target universe.
+
+Counterexample: α = ULift (Fin 1), f = constant -1. Then (-f).nnrealPart is the constant 1,
+which is nonzero, while 0 ≤ f fails at every point.
+Verdict: BROKEN.

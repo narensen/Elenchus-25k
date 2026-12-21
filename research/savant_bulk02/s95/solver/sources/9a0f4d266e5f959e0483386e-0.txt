@@ -1,0 +1,26 @@
+ID: 9a0f4d266e5f959e0483386e-0
+Shard: s95
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source locator: Mathlib/Topology/Sheaves/Functors.lean, line 52
+Declaration: TopCat.Sheaf.pushforward_sheaf_of_sheaf
+Signature: theorem pushforward_sheaf_of_sheaf {F : X.Presheaf C} (h : F.IsSheaf) :
+    (f _* F).IsSheaf
+Mutation: delete hypothesis h : F.IsSheaf
+Verdict: BROKEN
+
+Notes:
+- TopCat.Presheaf.id_pushforward : pushforward C (𝟙 X) = 𝟭 (X.Presheaf C), definitionally rfl.
+  So with f = identity the conclusion becomes F.IsSheaf for an arbitrary presheaf F.
+- Non-sheaf witness: S = one-point space, C = ULift Bool with Hom A B := ULift.{v} (Bool → Bool)
+  (a custom Category.{v,u} instance), F = constant presheaf at ULift.up true.
+- F is not a sheaf: the empty sieve on the empty open set is covering
+  (Opens.mem_grothendieckTopology is vacuous at the bottom open), and the sheaf condition
+  through coyoneda gives unique amalgamation of the empty family in F(⊥).
+  Every element of F(⊥) = ULift (Bool → Bool) is an amalgamation, but ULift.up id and
+  ULift.up not are distinct (evaluate at true), contradiction.
+- The raw manifest target does not elaborate standalone (universe level of `F : TopCat.Presheaf C X`
+  and of X Y : TopCat is not determined). explicit_target supplies TopCat.{w} and
+  TopCat.Presheaf.{w, v, u}; prompt-style elaboration checked with exit 0.
+- Exact target isDefEq check against the source declaration (drop h, claim : ¬ expected)
+  passed under a local run_meta script; claim and joint are axiom-clean.

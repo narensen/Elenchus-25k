@@ -1,0 +1,4 @@
+Source: Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean, line 160, `SSet.horn.hom_ext'`.
+Signature: lemma hom_ext' {i : Fin (n + 2)} {f g : (Λ[n + 1, i] : SSet) ⟶ X} (h : ∀ (j : Fin (n + 2)) (hj : j ≠ i), horn.ι i j hj ≫ f = horn.ι i j hj ≫ g) : f = g.
+Mutation: delete h. Target: ∀ ... {f g : (Λ[n + 1, i] : SSet) ⟶ X}, f = g.
+Status: UNSOLVED within budget. The mutation is false: for n = 0 the horn is a point, and maps from it to Δ[1] are its two vertices. A complete Lean counterexample requires building the two standard-simplex maps at universe u, which exceeded the budget.

@@ -1,0 +1,21 @@
+ID: df10d7278019e0ed18132b8a-0
+Source: Northcott.exists_min_image
+File: Mathlib/Order/Northcott.lean, line 50
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: premise deletion, dropped hs : s.Nonempty
+Target: ∀ {α : Type u_1} {β : Type u_2} (h : α → β) [inst : LinearOrder β]
+  [Northcott h] (s : Set α), ∃ a ∈ s, ∀ a' ∈ s, h a ≤ h a'
+
+Relevant definitions inspected:
+- Northcott (Northcott.lean:37): class with finite_le : ∀ b, {a | h a ≤ b}.Finite.
+- Northcott.exists_min_image (Northcott.lean:50): uses hs to obtain a starting point a₁ and then
+  Set.exists_min_image on {a | h a ≤ h a₁} ∩ s.
+- Set.exists_min_image (Mathlib/Order/Set/...): minimum of a finite nonempty set.
+
+Verdict: BROKEN.
+Counterexample: α = ULift.{u_1} Unit, β = ULift.{u_2} Unit, h the unique map, s = ∅. Northcott h
+holds because α is finite, and LinearOrder β holds. But no a belongs to ∅. The dropped premise
+s.Nonempty is false.
+Joint: same α, β, h, s, ¬ (∃ a ∈ s, ∀ a' ∈ s, h a ≤ h a') ∧ ¬ s.Nonempty.
+Lean check: claim and joint compile; Northcott is discharged by Set.toFinite and emptiness by
+Set.not_nonempty_empty. Axioms: claim and joint depend on propext, Classical.choice, Quot.sound.

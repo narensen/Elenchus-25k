@@ -1,0 +1,22 @@
+Source: Mathlib/AlgebraicGeometry/Sites/BigZariski.lean:104
+(AlgebraicGeometry.preservesLimitsOfShape_discrete_of_isSheaf_zariskiTopology)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Locators:
+- Mathlib/AlgebraicGeometry/Sites/BigZariski.lean:50-58 -- zariskiPretopology,
+  zariskiTopology = grothendieckTopology IsOpenImmersion.
+- Mathlib/AlgebraicGeometry/Sites/BigZariski.lean:104-125 -- source theorem and its proof:
+  preservesLimitsOfShape_of_discrete, Presieve.preservesProduct_of_isSheafFor, the bottom
+  sieve (`(⊥_ Scheme).bot_mem_grothendieckTopology`) and the sigma open cover.
+- Mathlib/AlgebraicGeometry/Sites/Pretopology.lean:64 -- bot_mem_grothendieckTopology
+  (empty scheme, empty sieve).
+- Mathlib/CategoryTheory/Sites/SheafOfTypes.lean:75 -- Presieve.IsSheaf.
+- Mathlib/CategoryTheory/Sites/IsSheafFor.lean:462 -- Presieve.IsSheafFor (unique amalgamation).
+- Mathlib/CategoryTheory/Sites/IsSheafFor.lean:385 -- FamilyOfElements.IsAmalgamation.
+- Mathlib/CategoryTheory/Limits/Preserves/Basic.lean -- PreservesLimit.preserves : Nonempty
+  (IsLimit (F.mapCone c)).
+
+Counterexample: F = constant functor at ULift Bool, ι = PEmpty (empty shape). The empty
+limit is terminal, so preservation would make ULift Bool terminal; identity and negation are
+two distinct endomorphisms. F is not a sheaf because the empty sieve on the empty scheme is
+covering and the empty family has every element as an amalgamation, forcing a subsingleton.

@@ -1,0 +1,17 @@
+ID: 170d92a7e5ebd464b0cecc2a-0
+Source: Mathlib/RingTheory/Localization/Finiteness.lean, line 95
+  (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Lean 4.37.1)
+Declaration: multiple_mem_span_of_mem_localization_span {R : Type u_1} [CommSemiring R]
+  (M : Submonoid R) (R' : Type u_3) [CommSemiring R'] [Algebra R R'] {N : Type u_5}
+  [AddCommMonoid N] [Module R N] [Module R' N] [IsScalarTower R R' N] [IsLocalization M R']
+  (s : Set N) (x : N) (hx : x ∈ Submodule.span R' s) : ∃ (t : M), t • x ∈ Submodule.span R s
+Deleted hypothesis: hx : x ∈ Submodule.span R' s
+Related declarations: Submodule.mem_span_finite_of_mem_span, Submodule.span_mono,
+  IsLocalization.eq_iff_exists, IsLocalization.finsetIntegerMultiple,
+  IsLocalization.isLocalization_of_algEquiv (Mathlib/RingTheory/Localization/Basic.lean:331).
+Local check: at arbitrary universes take R = R' = N = ULift ℚ (with the algebra x ↦ up x.down,
+  a localization at the unit submonoid), M = IsUnit.submonoid R, s = ∅, x = up 1.
+  Then span_R ∅ = span_R' ∅ = 0, so x violates the deleted hypothesis; and for every t : M,
+  t • x = up t.down is a nonzero unit, so t • x ∉ span_R ∅, violating the conclusion.
+Verdict: BROKEN (counterexample M = units, s = ∅, x = 1).

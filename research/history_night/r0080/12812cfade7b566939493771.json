@@ -1,0 +1,13 @@
+{
+  "id": "12812cfade7b566939493771",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/835.lean#L163",
+  "status": "unresolved",
+  "statement": "For every k \u2208 \u2115 with 3 \u2264 k \u2264 8, k + 1 < \u03c7(J(2k,k)), where J(2k,k) is the Johnson graph whose vertices are the k-element subsets of a 2k-element set and where two vertices are adjacent when they meet in exactly k\u22121 elements.",
+  "evidence": "Read manifest.json and source.lean lines 161-166: theorem chromaticNumber_johnson_2k_k_lower_bound (manifest line 163), proof `sorry`, docstring pointing to https://aeb.win.tue.nl/graphs/Johnson.html. The same statement is duplicated as johnsonGraph_2k_k_chromaticNumber_known_cases at source lines 117-124 (manifest line 121, a different ID). I fetched https://aeb.win.tue.nl/graphs/Johnson.html: its table gives \u03c7(J(8,4)) = 6 and \u03c7(J(12,6)) \u2208 {8,9}, hence both exceed k+1 for k = 4,6, and the page also records the general lower bound \u03c7(J(n,m)) \u2265 n\u2212m+1 and the constant-weight-code interpretation of the independence number. I fetched https://www.erdosproblems.com/835, which states the problem is false for 3 \u2264 k \u2264 8 and records Ma\u2013Tang's theorem for k not of the form p\u22121 with p prime.",
+  "gap": "Only the cases k=4 and k=6 (k+1 = 5,7 prime) are missing. For odd k the Steiner-system double count (written out in the drafts for 5ace5b9756258d2a7d96aa61 and c54053d046438c60381e97d9) proves k+1 < \u03c7; for k=8, k+1 = 9 is composite and the Ma\u2013Tang obstruction (draft for 63691a8675d81d02c9919429) proves it. For k=4,6 a (k+1)-colouring would be a large set of Steiner systems S(k\u22121,k,2k) (SQS(8) for k=4, S(5,6,12) for k=6), and excluding those requires design non-existence results. Brouwer's table asserts the values but I could not obtain or verify a self-contained proof for these two cases.",
+  "job": "history-r0080-3",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f01673dbf5bb6e0eafe4ffdb82a34259a690d2b936b160a85549a284fe1899d6"
+}

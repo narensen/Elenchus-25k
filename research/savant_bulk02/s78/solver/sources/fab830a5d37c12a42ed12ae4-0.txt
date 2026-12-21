@@ -1,0 +1,21 @@
+ID: fab830a5d37c12a42ed12ae4-0
+Source: Rep.to_Module_monoidAlgebra_map_aux
+File: Mathlib/RepresentationTheory/Rep/Iso.lean, line 72
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: Rep.to_Module_monoidAlgebra_map_aux
+Mutation: premise deletion of w : ∀ g : G, f.comp (ρ g) = (σ g).comp f
+
+Relevant definitions inspected:
+- MonoidAlgebra.lift (Mathlib/Algebra/MonoidAlgebra/Lift.lean): the k-algebra hom k[G] →ₐ[k] A induced by a monoid hom G →* A.
+- MonoidAlgebra.lift_single: lift F (single g a) = a • F g, so the value at a basis element is the action of F g.
+- Module.End / LinearMap: V →ₗ[k] V is a k-algebra, so MonoidAlgebra.lift k (V →ₗ[k] V) G ρ is the algebra action attached to ρ.
+- The source proof uses w exactly through `congrm $(w g) x` on basis elements.
+
+Verdict: BROKEN. Counterexample: k = ULift ℚ, G = ULift ℕ (multiplicative),
+V = W = ULift ℚ, ρ = 1 (trivial action), σ(n) = n • 1, f = up ∘ down (the canonical
+linear equivalence), r = single 2 1, x = 1. Then lift ρ r x = 1 while lift σ r (f x) = 2,
+so the two sides are up 1 and up 2, which are different. The deleted premise fails at
+g = 2: f.comp (ρ 2) = 1 but (σ 2).comp f = 2 • 1.
+
+Local check: claim and joint compile; #print axioms reports only propext, Classical.choice,
+Quot.sound.

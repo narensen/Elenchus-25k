@@ -1,0 +1,13 @@
+ID: b8c33514f18dc0672e8cc319-0
+Declaration: Submonoid.isMulCommutative_closure
+Source: Mathlib/GroupTheory/Submonoid/Centralizer.lean line 99
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: dropped hypothesis hcomm : s.Pairwise Commute
+Verdict: BROKEN
+Counterexample: M = ULift (FreeMonoid Bool), s = {ULift.up (FreeMonoid.of true), ULift.up (FreeMonoid.of false)}.
+The two generators lie in Submonoid.closure s but do not commute:
+their products' toList are [true, false] vs [false, true]. Hence the closure is not IsMulCommutative,
+and s.Pairwise Commute fails since the two distinct generators do not commute.
+Axioms of claim and joint: propext, Classical.choice, Quot.sound.

@@ -1,0 +1,6 @@
+s68 item d8a4c2eaa5c5e3729912099e-0
+source: Mathlib/LinearAlgebra/Matrix/Vec.lean:131 (manifest revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, Lean v4.37.1 (leanprover/lean4:v4.37.1)
+declaration: Matrix.kronecker_mulVec_vec_of_commute
+dropped premise: hB : forall x i j, Commute x (B i j)
+local checks: counterexample with R = ULift (Matrix (Fin 2) (Fin 2) Int), all index types ULift (Fin 1), A = E10, X = 1, B = E01. The single summand is evaluated after giving the product index type a local Unique instance; both sides reduce to single 0 0 1 = single 1 1 1, refuted at entry (0,0). Verified under flock /tmp/elen-lean-0 with lake env lean.

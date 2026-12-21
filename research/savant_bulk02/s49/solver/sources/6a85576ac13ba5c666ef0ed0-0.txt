@@ -1,0 +1,17 @@
+ID: 6a85576ac13ba5c666ef0ed0-0
+Source: Mathlib/AlgebraicGeometry/Cover/Directed.lean line 75
+Declaration: AlgebraicGeometry.Scheme.Cover.exists_of_f_eq_f
+Signature: lemma exists_of_f_eq_f {i j : 𝒰.I₀} (xi : 𝒰.X i) (xj : 𝒰.X j)
+  (h : 𝒰.f i xi = 𝒰.f j xj) : ∃ (k : 𝒰.I₀) (fi : k ⟶ i) (fj : k ⟶ j) (xk : 𝒰.X k),
+  𝒰.trans fi xk = xi ∧ 𝒰.trans fj xk = xj
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : 𝒰.f i xi = 𝒰.f j xj
+Verdict: UNSOLVED (no verified certificate within budget)
+Mathematical status: the premise is necessary. From trans_map, any witness satisfies
+  𝒰.f i xi = 𝒰.f k xk = 𝒰.f j xj, so two points in the same cover piece with distinct
+  images refute the target.
+Obstacle: needed a locally directed scheme cover in the exact target universes
+  (Scheme.{u}, index Type u_1, Category.{v_1, u_1}) with two distinct points of Spec ℤ;
+  constructing and verifying this in Lean did not fit the budget.

@@ -1,0 +1,27 @@
+ID: 642066895d06876a6d246726-0
+Shard: s95
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source locator: Mathlib/Geometry/Manifold/Riemannian/Basic.lean, line 392
+Declaration: eventually_riemannianEDist_lt (root namespace, file opens Manifold)
+Signature: lemma eventually_riemannianEDist_lt (x : M) {c : ℝ≥0∞} (hc : 0 < c) :
+    ∀ᶠ y in 𝓝 x, riemannianEDist I x y < c
+Mutation: delete hypothesis hc : 0 < c
+Verdict: BROKEN
+
+Notes:
+- riemannianEDist is a nonnegative ENNReal-valued distance; riemannianEDist_self
+  (Mathlib/Geometry/Manifold/Riemannian/PathELength.lean:322) gives edist x x = 0.
+- With c = 0 the eventual inequality fails at y = x: 0 < 0 is false, and every
+  neighbourhood of x contains x (Filter.Eventually.self_of_nhds).
+- Witness construction in the claim uses PUnit in each universe: E = PUnit.{u_1+1}
+  (trivial normed space), H = PUnit.{u_2+1}, M = PUnit.{u_3+1}, discrete charted-space
+  structure from ChartedSpace.ofDiscreteTopology, and a ModelWithCorners H -> E built with
+  ModelWithCorners.ofTargetUniv. Riemannian bundle data is trivial since all fibers are
+  subsingletons; IsManifold follows from isManifold_of_contDiffOn.
+- The raw manifest target does not elaborate standalone: the lambdas `fun x => TangentSpace I x`
+  need the base-point annotation `fun x : M => ...`, and the scoped Bundle instances need
+  `open Bundle`. The record supplies explicit_target with both annotations and code that opens
+  Bundle. prompt_replay-style elaboration was checked locally with exit 0.
+- The exact target isDefEq check against the source declaration (drop hc, claim : ¬ expected)
+  passed under a local run_meta script.

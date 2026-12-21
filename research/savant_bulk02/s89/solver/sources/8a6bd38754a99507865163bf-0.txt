@@ -1,0 +1,40 @@
+Source notes for 8a6bd38754a99507865163bf-0
+
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Declaration: IntermediateField.finInsepDegree_le_of_left_le
+Module: Mathlib/FieldTheory/SeparableClosure.lean (line 464)
+Signature:
+  lemma finInsepDegree_le_of_left_le {E₁ E₂ : IntermediateField F K} (H : E₁ ≤ E₂)
+      [Module.Finite E₁ K] : finInsepDegree E₂ K ≤ finInsepDegree E₁ K
+Context: namespace IntermediateField, section Tower (F, K fields with Algebra F K).
+
+Mutation: premise deletion of H : E₁ ≤ E₂.
+
+Locators consulted:
+- Mathlib/FieldTheory/SeparableClosure.lean lines 270-296: definitions
+  sepDegree F E = Module.rank F (separableClosure F E),
+  insepDegree F E = Module.rank (separableClosure F E) E,
+  finInsepDegree F E = finrank (separableClosure F E) E,
+  and instance NeZero (finInsepDegree F E) under FiniteDimensional F E.
+- Lines 425-427: finInsepDegree_top.
+- Lines 455-468: finInsepDegree_top_le_finInsepDegree_of_isScalarTower and
+  finInsepDegree_le_of_left_le (declaration + proof via IntermediateField.inclusion H).
+- Mathlib/FieldTheory/SeparableClosure.lean lines 480-490: Algebra.IsSeparable.finInsepDegree_eq.
+- Mathlib/FieldTheory/PurelyInseparable/Basic.lean lines 184-195:
+  separableClosure.eq_bot_of_isPurelyInseparable, separableClosure.eq_bot_iff;
+  lines 428-434: IsPurelyInseparable.insepDegree_eq and finInsepDegree_eq.
+- Mathlib/FieldTheory/PurelyInseparable/PerfectClosure.lean lines 207-215:
+  IntermediateField.isPurelyInseparable_adjoin_simple_iff_pow_mem.
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean lines 30-42 and 165-175:
+  RatFunc.adjoin_X, IntermediateField.adjoin_X, finrank_eq_max_natDegree
+  (Module.finrank K⟮f⟯ K⟮X⟯ = max f.num.natDegree f.denom.natDegree).
+
+Counterexample check: F = ULift F₂, K = RatFunc (ULift F₂) = F(X), E₂ = F(X^2),
+  E₁ = ⊤. finInsepDegree E₂ K = 2 (K/E₂ purely inseparable, [K:E₂] = 2 from
+  finrank_eq_max_natDegree for f = X^2), finInsepDegree E₁ K = 1. So the conclusion
+  says 2 ≤ 1. Also E₁ ≤ E₂ would force E₂ = ⊤ and [K:E₂] = 1, contradiction,
+  so the deleted premise fails.
+
+Local replay: passed the shard replay check (claim : ¬ target, joint with the same
+witness, axioms only propext, Classical.choice, Quot.sound).

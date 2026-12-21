@@ -1,0 +1,16 @@
+ID: 9798478bb155cc03231ec9f3-0
+Source declaration: Mathlib.Meta.NormNum.isNat_abs_nonneg
+Source path: Mathlib/Tactic/NormNum/Abs.lean (manifest line 23)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed line 26)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: single-hypothesis deletion of `pa : IsNat a na` (tier single, split sft)
+Locator: namespace Mathlib.Meta.NormNum, in a public meta section. Related:
+  - IsNat structure: Mathlib/Tactic/NormNum/Result.lean line 137, field out : a = n
+  - isNat_abs_nonneg (line 26, the source): IsNat a na → IsNat |a| na
+  - isNat_abs_neg (line 32): IsInt a (.negOfNat na) → IsNat |a| na
+Check: IsNat a na is a certificate that a is the numeral na (out : a = ↑na). The source proof
+  rewrites with pa.out and Nat.abs_cast. Without pa nothing links a and na.
+Witness: α = ULift.{u_1} ℤ, a = ULift.up (-1), na = 0. |a| = ULift.up 1, and IsNat |a| 0 would
+  force (1 : ℤ) = 0. The IsOrderedRing instance on ULift ℤ is pulled back along ULift.down with
+  Function.Injective.isOrderedRing; Ring and Lattice instances are the ULift ones.

@@ -1,0 +1,9 @@
+id: c4e76ee84560ff548b47e467-0
+source_id: c4e76ee84560ff548b47e467
+manifest source: Mathlib/RingTheory/WittVector/StructurePolynomial.lean:204, aeval_rename_expand_wittPolynomial (rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed inspection: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/RingTheory/WittVector/StructurePolynomial.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+signature: theorem aeval_rename_expand_wittPolynomial (Φ : MvPolynomial idx ℤ) (n : ℕ) (IH : ∀ m : ℕ, m < n + 1 → map (Int.castRingHom ℚ) (wittStructureInt p Φ m) = wittStructureRat p (map (Int.castRingHom ℚ) Φ) m) : aeval (fun b => rename (fun i => (b, i)) (expand p (W_ ℤ n))) Φ = aeval (fun i => expand p (wittStructureInt p Φ i)) (W_ ℤ n)
+dropped hypothesis: IH (the rational-cast compatibility of wittStructureInt)
+downstream facts: map_wittStructureInt (line 289) and wittStructureInt_prop (line 315) are PROVED USING the source lemma (map_wittStructureInt via C_p_pow_dvd_aeval_rename_wittPolynomial_sub_sum -> aeval_rename_expand_wittPolynomial); hence using them to prove the target is circular.
+verdict: UNSOLVED (target true, but only circular certificates available within budget)
+note: source revision and installed revision differ; all Lean checks run against installed revision above.

@@ -1,0 +1,22 @@
+ID: efbbd44453c1bd87f92bd111-0
+Source declaration: ProbabilityTheory.Kernel.ae_eq_of_compProd_eq
+Source path: Mathlib/Probability/Kernel/CompProdEqIff.lean, line 38 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Drop: h : mu ⊗ₘ κ = mu ⊗ₘ η
+Target fragment: [IsFiniteMeasure μ] [IsFiniteKernel κ] [IsFiniteKernel η] : κ =ᵐ[μ] η
+
+Definitions inspected (installed revision):
+- Mathlib/Probability/Kernel/Defs.lean: Kernel α β is α → Measure β (DFunLike), IsFiniteKernel κ : Prop (every κ a is a finite measure), instance IsFiniteKernel.isFiniteMeasure a : IsFiniteMeasure (κ a), instance (priority 100) IsFiniteKernel.isSFiniteKernel.
+- Mathlib/Probability/Kernel/Basic.lean line 199: instance const.instIsFiniteKernel {μβ : Measure β} [IsFiniteMeasure μβ] : IsFiniteKernel (const α μβ); line 285 ff: restrict/comapRight/piecewise instances.
+- isFiniteKernel_zero α β : IsFiniteKernel 0 (used explicitly in the proof).
+- MeasureTheory.Measure.compProd μ κ : Measure (α × β) for μ : Measure α, κ : Kernel α β, requiring [SFinite μ] [IsSFiniteKernel κ] for its notation/application lemmas; Measure.compProd_apply: (μ ⊗ₘ κ) s = ∫⁻ a, (κ a) (Prod.mk a ⁻¹' s) ∂μ for measurable s.
+- MeasureTheory.ae_dirac_eq [MeasurableSingletonClass α] (a : α) : ae (dirac a) = pure a; Measure.dirac_apply'.
+- Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean: class CountableOrCountablyGenerated α β (retained instance in the target).
+
+Counterexample notes:
+- Work at the target's universes with α = β = ULift Unit: ULift.instMeasurableSpace, instMeasurableSingletonClassOfMeasurableEq, instCountableULift and MeasurableSpace.instCountableOrCountablyGeneratedOfCountablyGenerated are all available.
+- Witnesses: μ = dirac (ULift.up ()), κ = 0 (zero kernel), η = const _ (dirac (ULift.up ())).
+- IsFiniteMeasure μ: Measure.dirac.instIsFiniteMeasure. IsFiniteKernel κ: isFiniteKernel_zero. IsFiniteKernel η: const.instIsFiniteKernel.
+- Conclusion fails: (⇑κ =ᵐ[μ] ⇑η) reduces by ae_dirac_eq to 0 = dirac (up ()) as measures on ULift Unit; applying both sides to Set.univ gives 0 = 1, contradiction (dirac_apply' at univ).
+- Deleted premise fails: μ ⊗ₘ κ = μ ⊗ₘ η would imply the false a.e. equality by the source declaration itself (modus tollens), and directly the total masses are 0 and 1. The joint theorem uses the source lemma for this step.
+- No necessity claim is inferred from proof use: necessity is witnessed by the joint statement with the same witnesses.

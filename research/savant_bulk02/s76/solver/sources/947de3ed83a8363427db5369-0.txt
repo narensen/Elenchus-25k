@@ -1,0 +1,8 @@
+source_id: 947de3ed83a8363427db5369
+path: Mathlib/Order/FixedPoints/Kleene.lean
+line: 27
+local_name: lfp_eq_sSup_iterate
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+signature: theorem lfp_eq_sSup_iterate (h : ωScottContinuous f) :
+    f.lfp = ⨆ n, f^[n] ⊥

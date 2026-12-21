@@ -1,0 +1,11 @@
+# Source notes for bf4cd069d92f005b2c828e30-0
+- Pinned installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Source snapshot revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Source: Mathlib/Algebra/Order/CauSeq/Completion.lean:399, declaration CauSeq.le_lim
+- Signature: theorem le_lim {f : CauSeq α abs} {x : α} (h : CauSeq.const abs x ≤ f) : x ≤ lim f
+- Definitions inspected:
+  - CauSeq: Mathlib/Algebra/Order/CauSeq/Basic.lean:157, subtype of ℕ → β with IsCauSeq abv
+  - CauSeq.IsComplete: Mathlib/Algebra/Order/CauSeq/Completion.lean:289, class saying every Cauchy sequence has a limit
+  - CauSeq.lim: Mathlib/Algebra/Order/CauSeq/Completion.lean:304, noncomputable choice of limit
+  - CauSeq.lim_const: Completion.lean:320; CauSeq.const_le: Basic.lean:698
+- Authoritative reasoning: no external source needed. The dropped hypothesis is a comparison premise; with f = const 0 and x = 1 the conclusion becomes 1 ≤ 0. The counterexample lives in ULift ℝ so that it inhabits the statement's universe parameter.

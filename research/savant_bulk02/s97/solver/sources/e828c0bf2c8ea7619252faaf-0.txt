@@ -1,0 +1,7 @@
+source: Mathlib/RingTheory/Unramified/LocalRing.lean line 264 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+local_name: Localization.exists_awayMap_bijective_of_localRingHom_bijective
+used locators:
+- Localization.localRingHom, Localization.awayMap, IsLocalization.Away.map
+- Ideal.FG, RingHom.ker, Algebra.FiniteType.out
+- Mathlib/RingTheory/Unramified/LocalRing.lean: exists_awayMap_injective_of_localRingHom_injective (uses hRS to pick a finite generating set s of the kernel and m i with algebraMap R (Localization.AtPrime p) (m i) = 0)
+status: no certificate completed within budget; the finite-generation hypothesis is used to build the single r from a finite product over generators of the kernel.

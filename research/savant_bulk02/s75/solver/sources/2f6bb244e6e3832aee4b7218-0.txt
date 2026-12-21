@@ -1,0 +1,30 @@
+Source audit for 2f6bb244e6e3832aee4b7218-0
+==========================================
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Primary declaration
+-------------------
+Mathlib/FieldTheory/ChevalleyWarning.lean:177
+  theorem char_dvd_card_solutions {f : MvPolynomial σ K}
+      (h : f.totalDegree < Fintype.card σ) :
+      p ∣ Fintype.card { x : σ → K // eval x f = 0 }
+
+Relevant surrounding declarations (same file)
+---------------------------------------------
+- char_dvd_card_solutions_of_sum_lt: the family version, with
+  (∑ i, (f i).totalDegree) < Fintype.card σ.
+- char_dvd_card_solutions_of_fintype_sum_lt: the Fintype-indexed version.
+Both are stated over a finite field K of characteristic p, finitely many
+variables σ, and a finite family of polynomials.
+
+Counterexample data
+-------------------
+- K = ULift.{u_1} (ZMod 2): Fintype, Field, DecidableEq, and CharP K 2 hold.
+- σ = ULift.{u_2} Empty: Fintype and DecidableEq hold.
+- p = 2, f = 0.
+- The type ULift Empty -> ULift (ZMod 2) has a unique element (the empty
+  function), so {x // eval x 0 = 0} is a singleton and has cardinality 1.
+- 2 does not divide 1.
+- The deleted hypothesis fails: (0 : MvPolynomial σ K).totalDegree = 0 and
+  Fintype.card σ = 0, so 0 < 0 is false.

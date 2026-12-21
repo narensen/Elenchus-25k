@@ -1,0 +1,10 @@
+ID: a679bc814b3cbed462e8f6f8-0 (single, RingTheory)
+Source: Mathlib/RingTheory/IsGaloisGroup/Defs.lean:113, IsGaloisGroup.of_ringEquiv
+Pinned install: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Related definitions inspected:
+- IsGaloisGroup class: Mathlib/RingTheory/IsGaloisGroup/Defs.lean (fields faithful, commutes, isInvariant)
+- Algebra.IsInvariant: Mathlib/RingTheory/Invariant/Defs.lean
+- IsGaloisGroup.of_ringHom_surjective: same file, just above of_ringEquiv
+Deletion: he : forall a, algebraMap A' B (e a) = algebraMap A B a
+Verdict: BROKEN. Counterexample: trivial group; B = A = Z[X] with identity algebra map; A' = Z[X] with the augmentation X |-> 0; e = identity ring equivalence. IsGaloisGroup holds for A (fixed ring of trivial action is B and identity is onto) and fails for A' (X is fixed but not in the augmentation image). he fails at X.
+Universes: all types instantiated with ULift at u_1..u_4.

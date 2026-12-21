@@ -1,0 +1,8 @@
+{
+  "id": "262ad4191824123652a1dd2e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L99",
+  "status": "unresolved",
+  "statement": "Let G be a finite simple graph on n vertices that is 3-connected with minimum degree δ(G) ≥ (n+6)/4. Let C be a longest cycle of G. Then every path P in G − V(C) has at most 2 vertices, i.e. |V(P)| + 1 ≤ 3.",
+  "evidence": "Read research/history_night/r0052/manifest.json (entry: name bondy_conjecture.variants.three, line 99, category solved, proof_links: none) and research/history_night/r0052/source.lean lines 96-105 (declaration ends in 'sorry' at line 105; the docstring only says 'The case k = 3 is proved'). Fetched https://arxiv.org/abs/2606.03696 and its HTML full text: the introduction says Bondy's conjecture 'was proved for k ≤ 3 and remains open in general for k ≥ 4 (see, for example, [33])', where [33] is K. Ozeki, M. Tsugaki, T. Yamashita, On relative length of longest paths and cycles, J. Graph Theory 62 (2009) 279-291. No proof is present in any source I inspected.",
+  "gap": "No proof is available: the pinned source ends in 'sorry', the manifest lists no certificate for this ID, and the only reference I could identify (Ozeki-Tsugaki-Yamashita 2009) I could not access or verify. The k=3 case is a deep research result; I could not reconstruct a rigorous argument for 3-connected graphs with δ ≥ (n+6)/4 in this session. Missing evidence: an inspectable proof of the k=3 case to check step by step."
+}

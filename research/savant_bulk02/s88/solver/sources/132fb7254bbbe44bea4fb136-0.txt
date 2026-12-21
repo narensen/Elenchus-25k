@@ -1,0 +1,11 @@
+ID 132fb7254bbbe44bea4fb136-0
+Installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0.
+File: Mathlib/MeasureTheory/Integral/BoundedContinuousFunction.lean, line 156.
+Declaration: BoundedContinuousFunction.tendsto_integral_of_forall_limsup_integral_le_integral
+Dropped premise: h : ∀ f : X →ᵇ ℝ, 0 ≤ f → L.limsup (fun i ↦ ∫ x, f x ∂(μs i)) ≤ ∫ x, f x ∂μ.
+Target: for all bounded continuous f, Tendsto (fun i ↦ ∫ f ∂μs i) L (𝓝 (∫ f ∂μ)).
+Inspection: the source proof uses h as the only control identifying the limit measure μ; μ and μs are arbitrary probability measures.
+Verdict: BROKEN.
+Witness (claim, at arbitrary universes): X = ULift (Fin 2) (discrete, compact), ι = ULift ℕ, L = atTop, μ = Dirac (up 0), μs i = Dirac (up 1), f = indicator of {up 1} (bounded continuous via mkOfCompact).
+Integrals: ∫ f ∂μs i = f 1 = 1 for all i; ∫ f ∂μ = f 0 = 0. The constant net 1 does not tend to 0.
+Joint (universe 0): the same data on Fin 2, and additionally 0 ≤ f while limsup of the integrals is 1 > 0 = ∫ f ∂μ, so the deleted hypothesis fails too.

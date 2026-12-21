@@ -1,0 +1,15 @@
+ID: 142ef250c353ff8ce5094752-0
+Source: Mathlib/GroupTheory/Subgroup/Simple.lean:81
+  IsSimpleGroup.isSimpleGroup_of_surjective
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: hf : Function.Surjective f
+Verdict: BROKEN. Witness G = A5 (simple), H = Multiplicative (ZMod 4), f = trivial hom.
+Locators used in the proof:
+- Mathlib/GroupTheory/Subgroup/Simple.lean:40  class IsSimpleGroup
+- Mathlib/GroupTheory/Subgroup/Simple.lean:59  Subgroup.Normal.eq_bot_or_eq_top
+- Mathlib/GroupTheory/Subgroup/Simple.lean:93  MulEquiv.isSimpleGroup
+- Mathlib/GroupTheory/Subgroup/Simple.lean:98  MulEquiv.isSimpleGroup_congr
+- Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean:200 alternatingGroup.isSimpleGroup
+- Mathlib/Algebra/Group/ULift.lean:79  MulEquiv.ulift
+Notes: Z/4 has normal subgroup of order 2; A5 is simple; trivial hom is not surjective.
+Surjectivity is what identifies a normal subgroup of H with the image of its preimage.

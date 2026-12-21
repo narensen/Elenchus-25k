@@ -1,0 +1,23 @@
+Source: Mathlib/Topology/MetricSpace/Thickening.lean, line 153, declaration Metric.ball_subset_thickening
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1)
+
+Mutation: premise deletion of hx : x ∈ E.
+Dropped target: forall {X : Type u} [PseudoMetricSpace X] {x : X} {E : Set X} (δ : Real),
+  Metric.ball x δ ⊆ Metric.thickening δ E.
+
+Local definitions and lemmas inspected (same revision):
+- Mathlib/Topology/MetricSpace/Thickening.lean:82  thickening_empty (δ) : thickening δ (empty) = empty
+- Mathlib/Topology/MetricSpace/Thickening.lean:146 mem_thickening_iff {E x} : x ∈ thickening δ E ↔ ∃ z ∈ E, dist x z < δ
+- Mathlib/Topology/MetricSpace/Thickening.lean:153 ball_subset_thickening (hx : x ∈ E) (δ) : ball x δ ⊆ thickening δ E
+
+Verdict BROKEN. Counterexample: X = Real, x = 0, E = empty, δ = 1.
+- 0 ∈ ball 0 1 since dist 0 0 = 0 < 1;
+- thickening 1 empty = empty, so 0 is not in the thickening;
+- the deleted premise 0 ∈ empty is false.
+Claim at universe u uses X = ULift.{u} Real so it stays in the same universe.
+
+Lean check: claim and joint compiled with
+  flock /tmp/elen-lean-3 lake env lean (fresh file) in ~/ElenchusPilot
+Also checked: example : ¬ (forall {X : Type u} [PseudoMetricSpace X] {x : X} {E : Set X} (δ : Real),
+  Metric.ball x δ ⊆ Metric.thickening δ E) := claim.
+No axioms beyond the standard three.

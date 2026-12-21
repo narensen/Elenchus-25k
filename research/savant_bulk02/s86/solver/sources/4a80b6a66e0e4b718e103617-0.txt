@@ -1,0 +1,11 @@
+ID: 4a80b6a66e0e4b718e103617-0
+Source: Mathlib/Logic/Equiv/Finset.lean, line 95 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Lean 4.37.1)
+Declaration: Denumerable.isChain_cons_raise'_of_lt (l : List ℕ) {m n : ℕ} (h : m < n) :
+  List.IsChain (fun x1 x2 => x1 < x2) (m :: Denumerable.raise' l n)
+Deleted hypothesis: h : m < n
+Related definitions: Denumerable.raise' (Mathlib/Logic/Equiv/Finset.lean line 74),
+  Denumerable.isChain_raise' (line 90), Denumerable.isChain_cons_raise' (line 95).
+Local check: raise' [0] 0 = [0], so with m = 1, n = 0 the list is [1, 0] and the chain
+  relation requires 1 < 0, which is false; the deleted premise 1 < 0 is false too.
+Verdict: BROKEN (counterexample l = [0], m = 1, n = 0).

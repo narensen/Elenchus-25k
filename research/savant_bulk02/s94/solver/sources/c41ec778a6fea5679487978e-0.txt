@@ -1,0 +1,4 @@
+Source: Mathlib/NumberTheory/ModularForms/DedekindEta.lean, line 64, `ModularForm.multipliable_one_sub_pow` (manifest source id c41ec778a6fea5679487978e, revision 3b556f81..., installed 58f6e1ab...).
+Signature: lemma multipliable_one_sub_pow {q : ℂ} (hq : ‖q‖ < 1) : Multipliable fun n : ℕ ↦ 1 - q ^ (n + 1).
+Mutation: delete hq.
+Result: BROKEN. Witness q = 2. Local check: in ~/ElenchusPilot under leanprover/lean4:v4.37.1, the record's code compiles and proves ¬ Multipliable (fun n => 1 - 2^(n+1)) using boundedness of the Finset partial products against ‖∏_{k<n}‖ ≥ 2^n - 1. No placeholders, no custom axioms.

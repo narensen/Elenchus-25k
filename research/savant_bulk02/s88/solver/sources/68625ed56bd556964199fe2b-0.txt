@@ -1,0 +1,11 @@
+ID 68625ed56bd556964199fe2b-0
+Installed Mathlib revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf; manifest source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0.
+File: Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean, line 241.
+Declaration: ProbabilityTheory.Kernel.compProd_fst_borelMarkovFromReal_eq_comapRight_compProd
+Dropped premise: hη : (fst (map κ (Prod.map id (embeddingReal Ω)))) ⊗ₖ η = map κ (Prod.map id (embeddingReal Ω)).
+Target: fst κ ⊗ₖ borelMarkovFromReal Ω η = comapRight (fst (map κ (Prod.map id (embeddingReal Ω))) ⊗ₖ η) (MeasurableEmbedding.id.prodMap (measurableEmbedding_embeddingReal Ω)).
+Inspection: in the source proof hη is used essentially to obtain the almost-everywhere condition η (a,t) (range e)ᶜ = 0 under fst κ a, which is what makes borelMarkovFromReal agree with the plain comap along e. Without it, borelMarkovFromReal falls back to a piecewise deterministic kernel when η puts mass outside range e, while the right-hand side still pulls back the untruncated kernel.
+Verdict: UNSOLVED within budget.
+Why not BROKEN: a counterexample is expected (take Ω with range e not all of ℝ, η = Dirac y with y ∉ range e, κ = Dirac), but formalizing it needs the comapRight/compProd/borelMarkovFromReal API and the noncomputable embeddingReal range facts; this could not be verified in the per-item budget.
+Why not PROVEN: the statement is not derivable without hη; no proof was found.
+No record was overwritten.

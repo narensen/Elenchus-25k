@@ -1,0 +1,19 @@
+ID: fc9a4dc50dcdd3afdfabc8f2-0
+Source: Mathlib/Data/List/GetD.lean line 71
+Declaration: List.getD_append
+Signature: theorem getD_append (l l' : List α) (d : α) (n : ℕ) (h : n < l.length) :
+  (l ++ l').getD n d = l.getD n d
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : n < l.length
+Verdict: BROKEN (verified counterexample compiled with Lean)
+Mathematical status: the premise is necessary. For n ≥ l.length the left side reads
+  l'.getD (n - l.length) d while the right side is the default d, so the two differ as soon
+  as the appended list has an entry different from d at that position.
+Counterexample: l = [], l' = [1], d = 0, n = 0. Then (l ++ l').getD 0 0 = 1 ≠ 0 = l.getD 0 0,
+  and ¬ (0 < l.length) holds. Joint witness records both failures.
+Universe: the refutation is made at an arbitrary universe u using ULift.{u} ℕ for α.
+Lean: private claim `¬ (∀ {α : Type u} (l l' : List α) (d : α) (n : ℕ), ...)` and joint
+  `∃ (l l' : List (ULift.{u} ℕ)) (d : ULift.{u} ℕ) (n : ℕ), ...` compiled under the pinned
+  toolchain in ~/ElenchusPilot.

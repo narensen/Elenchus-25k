@@ -1,0 +1,21 @@
+Source locator: Mathlib/RingTheory/OreLocalization/Ring.lean, theorem universalHom_unique
+(inside the UMP section for Semiring), installed revision
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest source revision
+3b556f815b813d7d43e156c4ffc2c07abb413ce0, line 165).
+
+Inspected definitions:
+- OreLocalization.universalHom f fS hf : the universal ring hom R[S^-1] →+* T.
+- OreLocalization.universalHom_commutes : universalHom (numeratorHom r) = f r.
+- OreLocalization.universalHom_apply : universalHom (r /ₒ s) = (fS s)⁻¹ * f r.
+- OreLocalization.oreSetBot : OreSet (⊥ : Submonoid R).
+
+Deletion checked: huniv : ∀ r, φ (numeratorHom r) = f r. Counterexample: R = ULift ℚ[x]
+(at universe u_1), S = ⊥ = {1}, T = ULift ℚ (at universe u_3). With S trivial every ring hom
+g : R →+* T extends to φ = universalHom g 1, and φ (numeratorHom X) = g X. Taking
+f = eval 1 and g = eval 2 gives φ (numeratorHom X) = 2 while universalHom f ... gives 1,
+so φ ≠ universalHom f fS hf and the deleted premise fails (φ does not agree with f on R).
+The retained premises (Semiring R, OreSet S, Semiring T, f, fS, hf) all hold.
+
+Local checks: standalone file compiles under the pinned toolchain in ~/ElenchusPilot with
+flock /tmp/elen-lean-1. #print axioms claim and joint:
+[propext, Classical.choice, Quot.sound]. No sorry, no custom axioms.

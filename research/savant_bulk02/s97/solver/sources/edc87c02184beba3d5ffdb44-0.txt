@@ -1,0 +1,8 @@
+source: Mathlib/AlgebraicTopology/SimplicialSet/StdSimplexOne.lean line 55 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+local_name: SSet.stdSimplex.objMk₁_of_le_castSucc
+used locators:
+- SSet.stdSimplex.objMk₁ (definition: objMk {toFun j := if j.castSucc < i then 0 else 1})
+- SSet.stdSimplex.objMk₁_apply : dsimp% objMk₁ i j = if j.castSucc < i then 0 else 1
+- SSet.stdSimplex.objMk₁_apply_eq_zero_iff : dsimp% objMk₁ i j = 0 ↔ j.castSucc < i
+- SSet.stdSimplex.objMk₁_apply_eq_one_iff : dsimp% objMk₁ i j = 1 ↔ i ≤ j.castSucc
+witness: n=0, i=1 : Fin 2, j=0 : Fin 1 (j.castSucc = 0 < 1 = i, so value 0; 0 ≠ 1 in Fin 2)

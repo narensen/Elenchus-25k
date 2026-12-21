@@ -1,0 +1,32 @@
+ID: 1c5722a5f2a72bb0e357ecfc-0
+Declaration: FirstOrder.Language.distinctConstantsTheory_mono
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Source path: Mathlib/ModelTheory/Syntax.lean
+Manifest source line: 890
+Signature (installed): theorem distinctConstantsTheory_mono {s t : Set α} (h : s ⊆ t) :
+  L.distinctConstantsTheory s ⊆ L.distinctConstantsTheory t
+Hypotheses: h : s ⊆ t
+Mutation: single premise deletion (h)
+Target: ∀ {L : FirstOrder.Language} {α : Type u'} {s t : Set α},
+  L.distinctConstantsTheory s ⊆ L.distinctConstantsTheory t
+
+Relevant definitions inspected:
+- distinctConstantsTheory (Syntax.lean:880): the image of s × s ∩ diagonalᶜ under
+  (a, b) ↦ ¬(c_a = c_b), a theory over L[[α]].
+- monotone_distinctConstantsTheory (Syntax.lean:892): the bundled monotonicity.
+- Language.con (Syntax.lean): the constant symbol of L[[α]] attached to a : α.
+- Set.mem_diagonal_iff: (a, b) ∈ diagonal α ↔ a = b.
+
+Verdict: BROKEN.
+Counterexample: L a language with constants, α = ULift Bool (nontrivial), s = univ, t = ∅.
+  ¬(c_false = c_true) lies in distinctConstantsTheory univ but distinctConstantsTheory ∅ = ∅,
+  while univ ⊄ ∅.
+
+DEFECT IN SUBMITTED RECORD: the code field was truncated before `theorem joint`
+(extraction error). The submitted file is preserved unchanged (never overwrite submitted records).
+A corrected, locally replay-verified draft is saved next to this note:
+  1c5722a5f2a72bb0e357ecfc-0.repair.lean  (claim with explicit FirstOrder.Language.{u, v} and joint)
+  1c5722a5f2a72bb0e357ecfc-0.repair.json  (full corrected record for coordinator use)
+The corrected draft passes replay_mathlib.py in a temporary copy (5/5 shard check).
+Axioms from #print axioms: propext, Classical.choice, Quot.sound (allowed set).

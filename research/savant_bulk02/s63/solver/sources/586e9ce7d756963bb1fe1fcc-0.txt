@@ -1,0 +1,41 @@
+Source: Mathlib/RingTheory/Noetherian/Basic.lean, line 102, declaration isNoetherian_of_injective
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1)
+
+Mutation: premise deletion of hf : Function.Injective f.
+Dropped target (universes u_1 u_2 u_3 u_4):
+  forall {R : Type u_1} {S : Type u_2} {M : Type u_3} {P : Type u_4}
+    [Semiring R] [Semiring S] [AddCommMonoid M] [AddCommMonoid P]
+    [Module R M] [Module S P] [IsNoetherian S P]
+    {σ : R →+* S} {σ' : S →+* R} [RingHomInvPair σ σ'] [RingHomInvPair σ' σ]
+    (f : M →ₛₗ[σ] P), IsNoetherian R M
+
+Local definitions and lemmas inspected (same revision):
+- Mathlib/RingTheory/Noetherian/Basic.lean:102 isNoetherian_of_injective
+    (uses LinearEquiv.ofInjective f hf and Noetherian submodule instance)
+- Mathlib/RingTheory/Noetherian/Basic.lean:95  isNoetherian_submodule'
+- Mathlib/RingTheory/Noetherian/Basic.lean:121 isNoetherian_of_finite
+- Mathlib/RingTheory/Noetherian/Basic.lean:125 IsNoetherian.finite
+- Mathlib/RingTheory/Finiteness/Cardinality.lean:102 Module.not_finite_of_infinite_basis
+- Mathlib/LinearAlgebra/Finsupp/VectorSpace.lean:122 Finsupp.basisSingleOne : Basis ι R (ι →₀ R)
+- Mathlib/Algebra/Module/PUnit.lean:73 instance module [Semiring R] : Module R PUnit
+- Mathlib/Algebra/Module/ULift.lean:152 module, :159 module', :170 moduleEquiv
+- Mathlib/Algebra/Ring/CompTypeclasses.lean:106 RingHomInvPair.ids
+
+Verdict BROKEN. Counterexample (claim, universe-polymorphic):
+  R = ULift.{u_1} Int, S = ULift.{u_2} Int, M = ULift.{u_3} (Nat →₀ Int),
+  P = ULift.{u_4} PUnit, σ and σ' lifted identity ring homs (RingHom.ulift), f = 0.
+- IsNoetherian S P holds since P is finite (isNoetherian_of_finite).
+- f is not injective: 0 and the single-basis element of M are distinct and both map to 0.
+- IsNoetherian R M fails: submodules over ULift Int are order-isomorphic to submodules over Int
+  (private def submoduleULiftOrderIso), and ULift (Nat →₀ Int) is linearly equivalent to
+  Nat →₀ Int, which has an infinite basis, so it is not finitely generated.
+Joint statement at universe 0: same witnesses with R = S = Int, M = Nat →₀ Int, P = PUnit.
+
+Lean check: claim and joint compiled with
+  flock /tmp/elen-lean-3 lake env lean (fresh file) in ~/ElenchusPilot
+Also checked: example : ¬ (forall {R : Type u_1} ... , IsNoetherian R M) := claim
+  (the exact negated target elaborates).
+The target itself contains Type u_1 ... u_4, so standalone elaboration needs
+  universe u_1 u_2 u_3 u_4
+in scope, as in the code.
+No axioms beyond the standard three.

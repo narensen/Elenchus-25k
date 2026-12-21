@@ -1,0 +1,24 @@
+ID: aa705ee718a189eeae3234c2-0
+Declaration: Finsupp.sum_smul_index (Mathlib.Data.Finsupp.SMul)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/Data/Finsupp/SMul.lean
+Manifest source line: 178
+Installed line: 181
+Signature (installed): theorem sum_smul_index [MulZeroClass R] [AddCommMonoid M] {g : α →₀ R}
+  {b : R} {h : α → R → M} (h0 : ∀ i, h i 0 = 0) :
+  (b • g).sum h = g.sum fun i a => h i (b * a)
+Dropped premise: h0 : ∀ i, h i 0 = 0
+Target: ∀ {α : Type u_1} {M : Type u_3} {R : Type u_6} [inst : MulZeroClass R]
+  [inst_1 : AddCommMonoid M] {g : α →₀ R} {b : R} {h : α → R → M},
+  (b • g).sum h = g.sum fun i a => h i (b * a)
+
+Locators / notes:
+- Read the installed declaration at Mathlib/Data/Finsupp/SMul.lean:181; its proof is
+  Finsupp.sum_mapRange_index h0.
+- Counterexample: α = ULift PUnit, R = M = ULift ℕ, g = single () 1, b = 0,
+  h = fun _ _ => 1. Left side: (0 • g).sum h = 0.sum h = 0 (Finsupp.sum_zero_index).
+  Right side: sum over support {()} of h () 0 = 1, so 1. Finsupp.sum is unfolded and the
+  support rewritten with Finsupp.support_single (value 1 ≠ 0).
+- Joint: the same witness has h () 0 = 1 ≠ 0, so the deleted premise is false too.
+- Universes preserved: α at u_1, M at u_3, R at u_6 via ULift.

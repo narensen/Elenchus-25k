@@ -1,0 +1,4 @@
+Source: Mathlib/Geometry/Manifold/Algebra/LeftInvariantDerivation.lean, line 83, `LeftInvariantDerivation.ext`.
+Signature: theorem ext (h : ∀ f, X f = Y f) : X = Y.
+Mutation: delete h. Target: ∀ ... {X Y : LeftInvariantDerivation I G}, X = Y.
+Status: UNSOLVED within budget. The mutation is mathematically false (left-invariant derivations are the Lie algebra, usually nonzero; e.g. x d/dx on smooth functions of the multiplicative reals is a nonzero left-invariant derivation). A complete Lean counterexample needs a concrete nonzero left-invariant derivation plus the manifold pullback API, which did not fit the five-minute per-item budget.

@@ -1,0 +1,8 @@
+ID: 2ae22f863a31954b43627571-0 (single, Tactic)
+Source: Mathlib/Tactic/Ring/Basic.lean:538, Mathlib.Tactic.Ring.of_lift
+Pinned install: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Related definitions inspected:
+- CSLift class (injective lift): Mathlib/Tactic/Ring/Basic.lean, just above
+- CSLiftVal class (b = lift a, with default low-priority instance CSLiftVal a (lift a))
+Deletion: h : a' = b'
+Verdict: BROKEN. Counterexample: alpha = beta = ULift Nat with the identity lift; a = a' = 0, b = b' = 1. Both CSLiftVal hypotheses hold definitionally, but 0 != 1. The deleted equation a' = b' is the only link between the lifted values.

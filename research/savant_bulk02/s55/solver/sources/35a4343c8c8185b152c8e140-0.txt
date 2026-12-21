@@ -1,0 +1,11 @@
+ID: 35a4343c8c8185b152c8e140-0 (single, AlgebraicTopology)
+Source: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean:36, AlgebraicTopology.DoldKan.P_is_eventually_constant
+Pinned install: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Related definitions inspected:
+- P: Mathlib/AlgebraicTopology/DoldKan/Projections.lean:49 (P 0 = id, P (q+1) = P q >>> (id + Hσ q))
+- HigherFacesVanish: Mathlib/AlgebraicTopology/DoldKan/Faces.lean:50
+- HigherFacesVanish.comp_Hσ_eq: Faces.lean:69; comp_Hσ_eq_zero: Faces.lean:138
+- PInfty_f: PInfty.lean, use of P_is_eventually_constant in the definition of PInfty
+Deletion: hqn : n <= q
+Verdict: BROKEN. Counterexample: q = 0, n = 1. A one-object preadditive category with object type ULift PUnit (universe u_1) and endomorphism ring ULift Z (universe v_1), and the constant simplicial object at the unique object. Then P 0.f 1 = 1 while P 1.f 1 = 1 + (Hσ 0).f 1 = 1 - δ₁σ₀ = 0 because all faces and degeneracies are identities. Note 1 <= 0 is false.
+Code note: explicit_target adds the type ascription ((P (q+1)).f n : X _⦋n⦌ ⟶ X _⦋n⦌) on the left; the raw target does not elaborate standalone because P's implicit C cannot be inferred before the ascription is seen (the original Mathlib statement also carries this ascription).

@@ -1,0 +1,6 @@
+Source: Mathlib/FieldTheory/Laurent.lean:39 (RatFunc.taylor_mem_nonZeroDivisors)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Inspected: Polynomial.taylor_zero, Polynomial.C_mul, mem_nonZeroDivisors_iff, nonZeroDivisors.
+Notes: dropped hp : p ∈ R[X]⁰. Counterexample R = ULift (ZMod 4) (universe u), r = 0,
+p = C (up 2): taylor 0 p = p, p ≠ 0 and p * p = C (up 2 * up 2) = 0, so p is a zero divisor.
+Submitted as BROKEN with claim and joint.

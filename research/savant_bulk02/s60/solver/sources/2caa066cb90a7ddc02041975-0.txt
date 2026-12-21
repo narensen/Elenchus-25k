@@ -1,0 +1,6 @@
+2caa066cb90a7ddc02041975-0
+source: Mathlib/Probability/Kernel/Composition/Lemmas.lean:123 (MeasureTheory.Measure.compProd_map), installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dropped premise: hf : Measurable f
+counterexample used: α = ULift Unit with ⊤, β = ULift Bool with ⊥, γ = ULift Bool with ⊤, f : β → γ the canonical bijection (ULift.up ∘ ULift.down), μ = dirac (), κ = Kernel.const α (dirac true).
+why false: ProbabilityTheory.Kernel.map is defined in Mathlib/Probability/Kernel/Composition/MapComap.lean:64 as the zero kernel when f is not measurable, while Measure.map (Mathlib/MeasureTheory/Measure/Map.lean:98) is a Dirac mass for non-a.e.-measurable f and a nonzero measure otherwise. Hence the left side is μ ⊗ₘ 0 = 0, while the right side has total mass 1.
+local check: flock /tmp/elen-lean-0 lake env lean in ~/ElenchusPilot, claim : ¬ target and joint both compile.

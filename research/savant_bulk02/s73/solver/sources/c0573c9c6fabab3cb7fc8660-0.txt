@@ -1,0 +1,18 @@
+Source locator: Mathlib/Probability/Kernel/Composition/ParallelComp.lean,
+lemma lintegral_parallelComp_symm, installed revision
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest source revision
+3b556f815b813d7d43e156c4ffc2c07abb413ce0, line 124).
+
+Inspected definitions:
+- parallelComp_apply : (κ ∥ₖ η) ac = κ ac.1 ×ₘ η ac.2 (product measure).
+- MeasureTheory.lintegral_prod_symm (f) (hf : AEMeasurable f (μ.prod ν)).
+- MeasureTheory.lintegral_prod_le : the unconditional inequality
+  ∫⁻ z, f z ∂(μ.prod ν) ≤ ∫⁻ x, ∫⁻ y, f (x, y) ∂ν ∂μ for arbitrary f.
+- lintegral of an arbitrary function is the supremum over simple functions below it,
+  so for an indicator it is the corresponding inner measure.
+
+Deletion checked: hg : Measurable g. It is not derivable from IsSFiniteKernel and is
+used only as hg.aemeasurable. No formal counterexample was produced: a strict gap needs a
+non-measurable set whose sections have positive inner measure while the product set has
+inner measure zero (Sierpiński-type construction), which is outside the per-item budget.
+Status: UNSOLVED, no Lean certificate.

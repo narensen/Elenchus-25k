@@ -1,0 +1,5 @@
+Source: Mathlib/FieldTheory/SplittingField/Construction.lean:66 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Polynomial.factor_dvd_of_not_isUnit {f : K[X]} (hf1 : ¬IsUnit f) : factor f ∣ f
+Definitions: factor (line 54) is `if H : ∃ g, Irreducible g ∧ g ∣ f then Classical.choose H else X`.
+Counterexample: K = ULift.{v} ℚ (Field instance from Mathlib/Algebra/Field/ULift.lean:56), f = 1. factor 1 = X and X ∤ 1.
+Local check: /tmp/opencode/t4.lean compiles with the pinned toolchain under flock /tmp/elen-lean-0.

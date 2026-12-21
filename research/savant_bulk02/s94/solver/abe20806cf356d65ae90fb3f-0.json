@@ -1,0 +1,1 @@
+{"id": "abe20806cf356d65ae90fb3f-0", "verdict": "UNSOLVED", "target": "∀ {R : Type u} [inst : CommRing R] {M N : CoalgCat R} (f g : M ⟶ N), f = g", "reason": "Counterexample needs a coalgebra with two distinct coalgebra endomorphisms and universe-polymorphic Coalgebra/CoalgHom compatibility proofs; not completed within the five-minute per-item budget."}

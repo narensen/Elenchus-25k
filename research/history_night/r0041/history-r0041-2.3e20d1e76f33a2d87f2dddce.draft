@@ -1,0 +1,8 @@
+{
+  "id": "3e20d1e76f33a2d87f2dddce",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/72.lean#L127",
+  "status": "unresolved",
+  "statement": "Let AllowedSetSize k N be the largest cardinality of a subset s of {0,1,...,N-1}^2 such that no k distinct points of s are collinear in R^2. Then for all natural numbers k and N with 10^37 < k and k <= N, AllowedSetSize k N = (k-1)*N. Equivalently, for each such k and N there is a subset of the N by N grid of size (k-1)N containing no k distinct collinear points, so the pigeonhole upper bound is attained.",
+  "evidence": "Inspected research/history_night/r0041/source.lean lines 125-130. The theorem no_k_in_line_big is stated with hypotheses h : 10^37 < k and hN : k <= N and body `by sorry`. Its docstring attributes the result to Grebennikov and Kwan [GK2025], citing https://arxiv.org/abs/2510.17743, but the pinned source contains no proof, theorem number, page reference, or proof_links entry. I also inspected the surrounding definitions of AllowedSet, AllowedSetSize, NoKInLineFor, and the proved upper bound allowedSetSize_le at lines 47-85.",
+  "gap": "The claim is a cited published theorem, but the pinned source only records the citation and a sorry. I did not verify the exact statement, theorem number, or proof in [GK2025], nor the specific constant 10^37 or the hypothesis N >= k. A proof draft would require reconstructing the paper's construction and its collision estimates for k-tuples on lines, which is not possible from the information in the assigned source alone; the solved category is not evidence of the result."
+}

@@ -1,0 +1,13 @@
+ID: a2d060ddc58e391a314c5897-0
+Source: Mathlib/NumberTheory/Transcendental/Liouville/LiouvilleNumber.lean, line 100
+  (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Lean 4.37.1)
+Declaration: LiouvilleNumber.remainder_lt' (n : ℕ) {m : ℝ} (m1 : 1 < m) :
+  remainder m n < (1 - 1 / m)⁻¹ * (1 / m ^ (n + 1)!)
+Deleted hypothesis: m1 : 1 < m
+Related definitions: LiouvilleNumber.remainder (line 69) := fun m k => ∑' i, 1 / m ^ (i + (k + 1))!;
+  LiouvilleNumber.remainder_lt (the weaker estimate, requires 1 < m).
+Local check: at m = 0 every term is 1 / 0 ^ k = 0, so remainder 0 n = 0, while
+  (1 - 1/0)⁻¹ * (1 / 0 ^ (n+1)!) = 1 * 0 = 0, so the strict inequality 0 < 0 fails;
+  the deleted premise 1 < 0 also fails.
+Verdict: BROKEN (counterexample n = 0, m = 0).

@@ -1,0 +1,20 @@
+ID: 408b6273ec504d79e722deb0-0
+Source: spectrum_subset_unitary_of_mem_unitary
+File: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean, line 54
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover-community/mathlib4, toolchain leanprover/lean4:v4.37.1)
+Local name: spectrum_subset_unitary_of_mem_unitary
+Mutation: premise deletion of hu : u ∈ unitary A
+
+Relevant definitions inspected:
+- unitary (Mathlib/Algebra/Star/Unitary.lean:37): submonoid of elements U with star U * U = 1 and U * star U = 1.
+- CStarRing.norm_coe_unitary (Basic.lean:259): for U : unitary E, ‖(U : E)‖ = 1.
+- spectrum.norm_eq_one_of_unitary (Spectrum.lean:94): z in spectrum of a unitary has ‖z‖ = 1.
+- ContinuousMap.spectrum_eq_range (Topology/ContinuousMap/Units.lean:112): spectrum 𝕜 f = range f for f : C(X, 𝕜).
+- IsStarNormal.instContinuousFunctionalCalculus: CFC exists for normal elements of a C*-algebra.
+
+Verdict: BROKEN. Counterexample: A = C(ULift PUnit, ℂ) and u = const 2. The spectrum of u
+is range u = {2}, and 2 is not in unitary ℂ: if it were, its norm as a unitary would be 1,
+whereas ‖2‖ = 2. The deleted premise fails since u * star u = const 4 ≠ 1.
+
+Local check: claim and joint compile; #print axioms reports only propext, Classical.choice,
+Quot.sound.

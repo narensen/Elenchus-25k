@@ -1,0 +1,38 @@
+Source audit for 12c141b3ba02166f7e9cbe98-0
+==========================================
+Pinned Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Primary declaration
+-------------------
+Mathlib/NumberTheory/ModularForms/ArithmeticSubgroups.lean:175
+  lemma isArithmetic_conj_of_mem {K H : Subgroup (GL (Fin 2) ℝ)}
+      [K.IsArithmetic] [H.IsArithmetic] {r : GL (Fin 2) ℝ} (hr : r ∈ H) :
+      (ConjAct.toConjAct r • K).IsArithmetic
+
+Relevant surrounding declarations (same file)
+---------------------------------------------
+- class IsArithmetic (𝒢 : Subgroup (GL (Fin 2) ℝ)) : Prop where
+    is_commensurable : Commensurable 𝒢 𝒮ℒ           (line 129)
+  where 𝒮ℒ is the image of SL(2, ℤ) in GL(2, ℝ).
+- IsArithmetic.finiteIndex_comap, IsArithmetic.isFiniteRelIndex,
+  IsArithmetic.inter, IsArithmetic.detOnePart, IsArithmetic.discreteTopology.
+- instance HasDetPlusMinusOne (line 148): elements of an arithmetic group have
+  determinant ±1.
+- The source proof uses
+  Subgroup.exists_pow_mem_of_relIndex_ne_zero and
+  conjAct_pointwise_smul_eq_self (H.le_normalizer hr).
+
+Attempted refutation (not completed within the item budget)
+-----------------------------------------------------------
+Witness choice: K = H = 𝒮ℒ and r = diagonal (√2, 1) in GL(2, ℝ).
+- r ∉ H: det r = √2 is not ±1, while HasDetPlusMinusOne forces det = ±1
+  for elements of an arithmetic group. This part is cheap.
+- The hard part is ¬ (ConjAct.toConjAct r • K).IsArithmetic. Assuming it is
+  arithmetic gives relIndex (𝒮ℒ) K' ≠ 0, hence a power
+  g^n ∈ 𝒮ℒ ⊓ K' for g = r u r⁻¹, u = !![1,1;0,1] ∈ 𝒮ℒ. But
+  g^n = !![1, n√2; 0, 1], and elements of 𝒮ℒ are images of integer matrices,
+  so their entries are integers; n√2 is not an integer for n ≠ 0. Closing this
+  requires the ConjAct membership API, entry integrality for mapGL images,
+  the unipotent power computation and irrationality of √2, which exceeded the
+  five-minute per-item budget.

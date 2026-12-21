@@ -1,0 +1,19 @@
+ID: 4365f38b3958dfe746c7036b-0
+Source: Mathlib/Order/Filter/Pointwise.lean:601
+Declaration: Filter.mul_top_of_one_le
+Signature: theorem mul_top_of_one_le (hf : 1 ≤ f) : f * ⊤ = ⊤
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Drop: hf, 1 ≤ f
+Target (mutated): ∀ {α : Type u_2} [inst : Monoid α] {f : Filter α}, f * ⊤ = ⊤
+
+Checked facts / locators:
+- Filter.bot_mul : ⊥ * g = ⊥ (Mathlib/Order/Filter/Pointwise.lean:316).
+- Filter.mem_bot / principal_empty : ⊥ = 𝓟 ∅, so every set belongs to ⊥.
+- Filter.pure_neBot : NeBot (pure a); Filter.mem_pure : s ∈ pure a ↔ a ∈ s.
+- Filter order is reverse inclusion of set collections (le_def), so h : 1 ≤ ⊥ is applied to
+  ∅ ∈ ⊥ and yields ∅ ∈ 1.
+- ULift ℕ supplies a monoid at every universe.
+
+Counterexample: α = ULift ℕ, f = ⊥. Then ⊥ * ⊤ = ⊥ ≠ ⊤, and ¬ 1 ≤ ⊥ (otherwise 1 = ⊥,
+but ∅ ∈ ⊥ and ∅ ∉ 1 = pure 1).
+Verdict: BROKEN.

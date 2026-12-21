@@ -1,0 +1,8 @@
+Source: Mathlib/Analysis/Calculus/LineDeriv/Measurable.lean:110 (aestronglyMeasurable_lineDeriv_uncurry)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Inspected: lineDeriv definition (Basic.lean:115, deriv of t ↦ f (x + t • v) at 0, zero fallback),
+measurable_lineDeriv_uncurry and stronglyMeasurable_lineDeriv_uncurry (they use hf : Continuous f).
+Notes: for E = ℝ the uncurried lineDeriv is Borel for every f because x ↦ lineDeriv f x 1 is the
+1-dimensional derivative of f, and a derivative is Baire class one on its domain; so a simple
+counterexample needs dim E ≥ 2 and a nonmeasurable derivative-type map, which was not certified.
+No certificate produced.

@@ -1,0 +1,7 @@
+source: banach_steinhaus
+path: Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean:37
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source) / 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+signature: theorem banach_steinhaus {iota} [CompleteSpace E] {g : iota -> E ->SL[s12] F} (h : forall x, exists C, forall i, ||g i x|| <= C) : exists C', forall i, ||g i|| <= C'
+drop: h
+verdict: UNSOLVED. Mathematically false (take E = F = R, g n = n • id: pointwise h holds only at x = 0 trivially but operator norms are unbounded; actually h fails at x != 0, and the conclusion fails). Formal counterexample requires NontriviallyNormedField on a type at an arbitrary universe; Mathlib has no instance on ULift R, and a local construction did not close within budget.
+attempt: solver/failures/5dceb0c3cfe5a470c5299efa-0-attempt.lean (does not compile)

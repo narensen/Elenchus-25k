@@ -1,0 +1,20 @@
+ID: 93c60ee8615db67b71c62529-0
+Source: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean:155
+Declaration: Complex.tan_sub'
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source manifest)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Inspected in the pinned checkout:
+- tan is sin / cos with total division, so tan is 0 at its poles (junk values).
+- tan_sub' derives from tan_sub with the Or.inl branch of the non-pole hypothesis.
+- Complex.ofReal_tan transports Real tan values to ℂ; Real.tan_pi_div_two = 0,
+  Real.tan_pi_div_four = 1.
+
+Verdict: BROKEN. Take x = π/2 and y = π/4 in ℂ. Then x - y = π/4,
+LHS = tan(π/4) = 1, while RHS = (0 - 1)/(1 + 0·1) = -1. The deleted hypothesis
+fails at x = π/2 (k = 0).
+
+Checks: compiled with flock /tmp/elen-lean-3 lake env lean; local replay of
+claim (¬ of the target with h dropped) and joint passed; prompt target
+elaboration passed; #print axioms only propext, Classical.choice, Quot.sound.

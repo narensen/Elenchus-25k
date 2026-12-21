@@ -1,0 +1,14 @@
+ID: ed1355974c31f80568baa71b-0
+Source: Mathlib/GroupTheory/Submonoid/Inverses.lean:79, Submonoid.leftInv_leftInv_eq
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original signature: theorem leftInv_leftInv_eq (hS : S ≤ IsUnit.submonoid M) : S.leftInv.leftInv = S
+Dropped premise: hS : S ≤ IsUnit.submonoid M
+Mutation target: ∀ {M : Type u_1} [Monoid M] (S : Submonoid M), S.leftInv.leftInv = S
+Verdict: BROKEN. Joint witness M = ULift ℕ (multiplication), S = ⊤.
+  (⊤).leftInv = units = {1}; (⊤).leftInv.leftInv = {1} ≠ ⊤; ¬ ⊤ ≤ IsUnit.submonoid since 2 is not a unit.
+Local check: membership gives 2 * y.down = 1 in ℕ, refuted by omega; unit of up 2 gives
+  2 * (↑u⁻¹).down = 1 via Units.mul_inv and congrArg ULift.down.
+  #print axioms claim/joint = [propext, Classical.choice, Quot.sound]; drop-check target ok.
+Locators: Mathlib/GroupTheory/Submonoid/Inverses.lean:62-89 (leftInv, leftInv_leftInv_le,
+  leftInv_leftInv_eq), :117 (leftInv_le_isUnit), :142 (leftInvEquiv).
+Notes: leftInv.leftInv ≤ S holds unconditionally; hS supplies x⁻¹ ∈ S.leftInv for x ∈ S.

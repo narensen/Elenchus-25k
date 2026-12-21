@@ -1,0 +1,17 @@
+Source: Mathlib/Algebra/Order/Archimedean/Defs.lean (pinned 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 49: theorem exists_lt_pow {a : R} (ha : 1 < a) (b : R) : ∃ n : Nat, b < a ^ n
+- line ~32: class MulArchimedean (R) [CommMonoid R] [PartialOrder R] : Prop with arch : ∀ (x : R) {y : R}, 1 < y -> ∃ n : Nat, x <= y ^ n
+- instances: Mathlib/Algebra/Order/Archimedean/Basic.lean (Nonneg, NNRat, Units, WithZero, OrderDual), Mathlib/Algebra/Order/Archimedean/Submonoid.lean
+- MulLeftStrictMono is the abbrev CovariantClass M M (· * ·) (· < ·) in Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean:179
+Authoritative reference: the archimedean property for ordered monoids.
+Mutation: drop ha. Counterexample R = ULift Unit (subsingleton order), a = b = (): all retained hypotheses hold vacuously, but no n has () < ()^n.
+
+CORRECTION NOTE (solver self-check after submission; submitted record is preserved unchanged):
+The submitted record declares `universe u`, but the pinned source declaration uses universe
+parameter name `u_1`. replay_mathlib.py compares the claim type against the source type with
+universe level parameters compared by name, so the submitted record fails isDefEq ("target
+mismatch"). Renaming the universe parameter to `u_1` (replacing every `Type u` and `ULift.{u}`
+by `Type u_1` and `ULift.{u_1}`) was verified to pass replay_mathlib.py on a copy, with
+'claim' and 'joint' depending only on [propext, Classical.choice, Quot.sound]. The record in
+solver/ must NOT be edited in place; a reviewer correction with the renamed universe is the
+recovery action.

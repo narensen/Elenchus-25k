@@ -1,0 +1,13 @@
+Source: Mathlib/AlgebraicGeometry/Morphisms/UniversallyOpen.lean (pinned 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 104: lemma isOpenMap_of_generalizingMap [LocallyOfFinitePresentation f] (hf : GeneralizingMap f) : IsOpenMap f
+- line ~107 proof reduces to Spec S -> Spec R and uses PrimeSpectrum.isOpenMap_comap_of_hasGoingDown_of_finitePresentation
+- line 127: Algebra.HasGoingDown.iff_generalizingMap_primeSpectrumComap
+- line 131: lemma Flat.generalizingMap [Flat f] : GeneralizingMap f
+- line 144: instance UniversallyOpen.of_flat
+Related definitions:
+- Topology.Inseparable.GeneralizingMap (Mathlib/Topology/Inseparable.lean:366) := Relation.Fibration (· ⤳ ·) (· ⤳ ·) f
+- Relation.Fibration (Mathlib/Logic/Relation.lean:195)
+- PrimeSpectrum.le_iff_specializes (Mathlib/RingTheory/Spectrum/Prime/Topology.lean:810)
+- LocallyOfFinitePresentation.SpecMap_iff (Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.lean:68)
+Authoritative reference: Stacks Project tag 01U1 (generalizing morphisms locally of finite presentation are open).
+Mutation: drop hf. Counterexample: f = Spec.map psi where psi : ULift Z -> ULift (ZMod 2) is reduction mod 2; image is the closed point (2) of Spec Z, which is not open, and the generic point (0) generalizes it without a lift, so f is not generalizing either. Replay-validated against the pinned declaration.

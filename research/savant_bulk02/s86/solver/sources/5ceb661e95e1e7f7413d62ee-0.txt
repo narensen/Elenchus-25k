@@ -1,0 +1,14 @@
+ID: 5ceb661e95e1e7f7413d62ee-0
+Source: Mathlib/Topology/Algebra/ContinuousAffineMap.lean, line 69
+  (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (Lean 4.37.1)
+Declaration: ContinuousAffineMap.ext {f g : P →ᴬ[R] Q} (h : ∀ x, f x = g x) : f = g
+Deleted hypothesis: h : ∀ x, f x = g x
+Related definitions: ContinuousAffineMap (structure extending AffineMap with continuity),
+  ContinuousAffineMap.const (line 125), ContinuousAffineMap.congr_fun (line 75),
+  DFunLike.ext / DFunLike.coe_injective.
+Local check: at each universe, take R = ULift.{u_1} ℤ, V = ULift.{u_2} ℤ, W = ULift.{u_3} ℤ,
+  P = ULift.{u_4} ℤ, Q = ULift.{u_5} ℤ with addition-lifted AddTorsor instances;
+  f = const 0 and g = const 1 are distinct (evaluate at ULift.up 0: 0 ≠ 1) and differ pointwise,
+  so both the conclusion f = g and the deleted premise ∀ x, f x = g x fail.
+Verdict: BROKEN (witness constant affine maps 0 and 1).

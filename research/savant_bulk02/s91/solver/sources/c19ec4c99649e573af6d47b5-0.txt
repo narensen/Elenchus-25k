@@ -1,0 +1,19 @@
+ID: c19ec4c99649e573af6d47b5-0
+Source: Mathlib/CategoryTheory/Bicategory/Adjunction/Mate.lean:555, conjugateEquiv_comm
+  theorem conjugateEquiv_comm {α : l₂ ⟶ l₁} {β : l₁ ⟶ l₂} (βα : β ≫ α = 𝟙 _) :
+    conjugateEquiv adj₁ adj₂ α ≫ conjugateEquiv adj₂ adj₁ β = 𝟙 _
+Drop: βα. Target: same conclusion for arbitrary α, β.
+Related: conjugateEquiv (line 396), conjugateEquiv_apply' (line 407),
+  conjugateEquiv_comp, conjugateEquiv_id; Bicategory universes
+  Mathlib/CategoryTheory/Bicategory/Basic.lean:67 (objects u, 1-morphisms v,
+  2-morphisms w); InducedBicategory (Bicategory/InducedBicategory.lean);
+  MonoidalSingleObj (Bicategory/SingleObj.lean:54).
+Inspected: the mutation is false in a one-object bicategory from a monoidal category
+  with adjunctions 𝟙 ⊣ 𝟙 and non-invertible endo 2-cells α, β of 𝟙: conjugate α ≫
+  conjugate β = β' * α' * ... reduces to a product a*a ≠ 1, and β ≫ α = a*a ≠ 1.
+  A certificate must match the replayed rigid universes u v w. I built a strict
+  monoidal category at exactly those universes (objects at v, morphisms ULift ℕ at w)
+  in solver/work/c19ec4c99649e573af6d47b5-0-draft.lean (MonoidalCategory part
+  compiles), but the final mate computation in the induced bicategory did not
+  elaborate within budget. No certificate is claimed.
+Outcome: UNSOLVED.

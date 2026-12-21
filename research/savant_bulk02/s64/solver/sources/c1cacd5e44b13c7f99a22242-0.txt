@@ -1,0 +1,17 @@
+ID: c1cacd5e44b13c7f99a22242-0
+Source: Mathlib/Geometry/Manifold/Instances/Icc.lean (manifest line 198)
+Installed mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Installed locators:
+- line 201, lemma mfderivWithin_projIcc_one {z : ℝ} (hz : z ∈ Icc x y) :
+    mfderiv[Icc x y] (Set.projIcc x y h.out.le) z 1 = 1
+  (proof: change _ = oneTangentSpaceIcc _; congr; simp [projIcc_of_mem h.out.le hz])
+- line 64, @[no_expose] def oneTangentSpaceIcc {x y : ℝ} [h : Fact (x < y)] (z : Icc x y) :
+    TangentSpace (𝓡∂ 1) z := mfderiv[Icc x y] (Set.projIcc x y h.out.le) z 1
+- line 68, instance One (TangentSpace (𝓡∂ 1) z) with one := oneTangentSpaceIcc z
+- line 223, lemma mfderiv_subtypeVal_Icc_one (z : Icc x y) :
+    mfderiv (𝓡∂ 1) 𝓘(ℝ) (Subtype.val : Icc x y → ℝ) z 1 = 1
+Supporting definitions consulted:
+- Mathlib/Geometry/Manifold/MFDeriv/Defs.lean line 340: mfderivWithin unfolds to (if MDifferentiableWithinAt then cast ∘ fderivWithin ... ∘ cast else 0).
+- Mathlib/Geometry/Manifold/MFDeriv/Basic.lean line 683: HasMFDerivWithinAt.mfderivWithin_eq_zero.
+- Mathlib/Analysis/Calculus/FDeriv/Basic.lean line 387: fderivWithin_zero_of_notMem_closure.
+Counterexample check: x = 1, y = 2, z = 0. Since 0 ∉ Icc 1 2 and Icc 1 2 is closed, Icc 1 2 =ᶠ[𝓝 0] ∅, so mfderiv[Icc 1 2] (projIcc 1 2 ·) 0 = mfderiv[∅] ... 0 = 0. Evaluated at 1 this is 0, while the right side is the unit tangent vector at projIcc 1 2 0, which is nonzero by mfderiv_subtypeVal_Icc_one. Hence 0 = 1 would follow.

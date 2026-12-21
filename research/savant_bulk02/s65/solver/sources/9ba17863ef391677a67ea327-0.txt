@@ -1,0 +1,7 @@
+Source locator for 9ba17863ef391677a67ea327-0
+- Upstream source: Mathlib/NumberTheory/LSeries/Deriv.lean, line 85, declaration LSeries_deriv.
+- Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0. Installed revision: 58e6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed checkout: 58e6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+- Original signature: lemma LSeries_deriv {f : ℕ → ℂ} {s : ℂ} (h : abscissaOfAbsConv f < s.re) : deriv (LSeries f) s = -LSeries (logMul f) s.
+- Deleted hypothesis: h : abscissaOfAbsConv f < s.re.
+- Relevant installed definitions: LSeries f s = ∑' n, LSeries.term f s n with LSeries.term f s 0 = 0 and LSeries.term f s n = f n / n ^ s for n ≠ 0 (Mathlib/NumberTheory/LSeries/Basic.lean:73,163); LSeriesSummable f s = Summable (term f s); LSeries.abscissaOfAbsConv f : EReal is the infimum of absolute convergence (Convergence.lean:32); LSeries.logMul f n = log n * f n (Deriv.lean:43).
+- Analysis: if LSeries(logMul f) s is summable then LSeries f s is summable and the equality follows by termwise differentiation; if not, the right-hand side is 0 (tsum of a non-summable family). LSeries f vanishes on the open half-plane below the abscissa, so any failure requires the boundary case Re s = abscissa with both series summable at s and the value of LSeries f nonzero, which needs a very slowly decaying coefficient sequence. No Lean proof or compact counterexample was completed within the item budget.

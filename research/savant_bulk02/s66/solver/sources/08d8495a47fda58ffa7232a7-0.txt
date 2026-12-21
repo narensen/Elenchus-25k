@@ -1,0 +1,14 @@
+ID: 08d8495a47fda58ffa7232a7-0
+Source declaration: Polynomial.Chebyshev.T_eval_zero_of_even
+Source path: Mathlib/RingTheory/Polynomial/Chebyshev.lean (manifest line 193)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed line 193)
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: single-hypothesis deletion of `hn : Even n` (tier single, split sft)
+Locator: namespace Polynomial.Chebyshev, section variable (R) [CommRing R]. Related in the same file:
+  - T_eval_zero (line 180): (T R n).eval 0 = if Even n then (n / 2).negOnePow else 0
+  - T_eval_zero_of_even (line 193, the source)
+  - T_eval_two_mul_zero (line 196): (T R (2 * n)).eval 0 = n.negOnePow
+  - T_eval_zero_of_odd (line 199): (T R n).eval 0 = 0 when Odd n
+Check: Int.negOnePow : ℤ → ℤˣ := fun n => (-1) ^ n, so (n/2).negOnePow is always a unit.
+Witness: R = ULift.{u_1} ℤ, n = 1. T_1 = X, eval 0 = 0, while (1/2 : ℤ) = 0 and (-1)^0 = 1.

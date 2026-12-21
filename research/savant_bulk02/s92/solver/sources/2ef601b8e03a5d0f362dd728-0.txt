@@ -1,0 +1,15 @@
+ID: 2ef601b8e03a5d0f362dd728-0
+Source: Mathlib/FieldTheory/PurelyInseparable/PerfectClosure.lean:277
+  IntermediateField.adjoin_simple_eq_adjoin_pow_expChar_pow_of_isSeparable
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Dropped premise: ha : IsSeparable F a
+Verdict: BROKEN. Witness F = ULift F2, E = ULift F2(X), a = up X, q = 2, n = 1.
+Locators used in the proof:
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:30  RatFunc.adjoin_X
+- Mathlib/FieldTheory/RatFunc/IntermediateField.lean:167 RatFunc.finrank_eq_max_natDegree
+- Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean:65  IntermediateField.mem_adjoin_simple_iff
+- Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean:  IntermediateField.adjoin_simple_le_iff
+- Mathlib/Algebra/Polynomial/AlgebraMap.lean:513 Polynomial.map_aeval_eq_aeval_map
+- Mathlib/FieldTheory/RatFunc/Basic.lean: num_algebraMap, denom_algebraMap, num/denom API
+Notes: coefficient projection ULift F2 -> F2 plus ULift(X) -> X reduces the lifted
+equality to X in F2⟮X^2⟯, contradicted by finrank 2 = [F2(X) : F2(X^2)].

@@ -1,0 +1,19 @@
+ID: 4bba6b5cb45079bdbd7d9d59-0
+Source: Mathlib/MeasureTheory/Covering/Differentiation.lean:271,
+  VitaliFamily.exists_measurable_supersets_limRatio
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original signature: theorem exists_measurable_supersets_limRatio {p q : ℝ≥0∞} (hpq : p < q) :
+  ∃ a b, MeasurableSet a ∧ MeasurableSet b ∧ {x | v.limRatio ρ x < p} ⊆ a ∧
+    {x | q < v.limRatio ρ x} ⊆ b ∧ μ (a ∩ b) = 0
+Dropped premise: hpq : p < q
+Mutation target: ∀ ... {p q}, ∃ a b, ... (see manifest lean.target)
+Verdict: BROKEN. Joint witness α = PUnit, μ = ρ = dirac unit, v with setsAt = {univ},
+  p = 2, q = 0. filterAt x = 𝓟 {univ}, limRatio = 1, both threshold sets = univ,
+  so a = b = univ and μ(a∩b) = 1 ≠ 0; also ¬ 2 < 0.
+Local check: unitV covering field verified; limRatio = 1 via Tendsto.limUnder_eq;
+  #print axioms claim/joint = [propext, Classical.choice, Quot.sound]; drop-check target ok.
+Locators: Mathlib/MeasureTheory/Covering/VitaliFamily.lean:212-230 (filterAt),
+  Mathlib/Order/Filter/SmallSets.lean:143 (smallSets_top),
+  Mathlib/MeasureTheory/Covering/Differentiation.lean:97 (limRatio), :274 (theorem).
+Notes: explicit_target replaces the scoped notation ℝ≥0∞ by ENNReal so it elaborates
+  standalone; the raw target needs `open scoped ENNReal`.

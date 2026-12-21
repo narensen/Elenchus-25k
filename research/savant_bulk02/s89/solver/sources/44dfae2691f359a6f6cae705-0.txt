@@ -1,0 +1,29 @@
+Source notes for 44dfae2691f359a6f6cae705-0
+
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Declaration: SimpleGraph.Partition.partOfVertex_ne_of_adj
+Module: Mathlib/Combinatorics/SimpleGraph/Partition.lean (line 91)
+Signature:
+  theorem partOfVertex_ne_of_adj {v w : V} (h : G.Adj v w) :
+      P.partOfVertex v ≠ P.partOfVertex w
+Context: namespace SimpleGraph.Partition, {V : Type u} {G : SimpleGraph V}, (P : G.Partition).
+
+Mutation: premise deletion of h : G.Adj v w.
+
+Locators consulted:
+- Mathlib/Combinatorics/SimpleGraph/Partition.lean lines 51-66: structure Partition
+  (parts : Set (Set V), isPartition : Setoid.IsPartition parts,
+   independent : ∀ s ∈ parts, IsAntichain G.Adj s).
+- Lines 82-93: noncomputable def partOfVertex (v : V) : Set V :=
+  Classical.choose (P.isPartition.2 v), partOfVertex_mem, mem_partOfVertex,
+  and the declaration partOfVertex_ne_of_adj.
+- Lines 130-134: instance Inhabited (Partition G) via G.selfColoring.toPartition.
+- SimpleGraph loopless field: G.Adj v v is always False (Mathlib/Combinatorics/SimpleGraph/Basic.lean).
+
+Counterexample check: v = w. Then P.partOfVertex v = P.partOfVertex w is rfl, and the
+  deleted premise fails since a simple graph has no loops. Formal witness:
+  V = ULift Unit, G = ⊥, P = default, v = w = default.
+
+Local replay: passed the shard replay check (claim : ¬ target, joint with the same
+witness, axioms only propext, Classical.choice, Quot.sound).

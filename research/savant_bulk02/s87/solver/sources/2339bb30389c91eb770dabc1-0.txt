@@ -1,0 +1,23 @@
+ID: 2339bb30389c91eb770dabc1-0
+Source: Mathlib/CategoryTheory/GradedObject.lean:67
+Declaration: CategoryTheory.GradedObject.hom_ext
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source manifest)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Inspected in the pinned checkout:
+- GradedObject β C is the type synonym β → C.
+- Its category is CategoryTheory.pi, so a morphism f : X ⟶ Y is a dependent
+  family of morphisms f x : X x ⟶ Y x and equality is componentwise.
+- uliftCategory supplies a category structure at arbitrary object/hom universes.
+
+Verdict: BROKEN. At arbitrary universes take the one-object category on
+M = ULift ℕ (multiplication), lift it to C = ULift (SingleObj M), take
+β = ULift Unit and X = Y constant at the unique object. The endomorphisms
+f = 1 and g = 2 are distinct parallel morphisms and differ at the unique
+component. (They satisfy the target's retained data but not the deleted
+componentwise equality.)
+
+Checks: compiled with flock /tmp/elen-lean-3 lake env lean; local replay of
+claim (¬ of the target with h dropped) and joint passed; prompt target
+elaboration passed; #print axioms only propext, Classical.choice, Quot.sound.

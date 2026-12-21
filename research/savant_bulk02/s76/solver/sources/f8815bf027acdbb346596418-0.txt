@@ -1,0 +1,8 @@
+source_id: f8815bf027acdbb346596418
+path: Mathlib/Probability/Kernel/Disintegration/CondCDF.lean
+line: 301
+local_name: setIntegral_condCDF
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+signature: theorem setIntegral_condCDF (ρ : Measure (α × ℝ)) [IsFiniteMeasure ρ] (x : ℝ) {s : Set α}
+    (hs : MeasurableSet s) : ∫ a in s, condCDF ρ a x ∂ρ.fst = ρ.real (s ×ˢ Iic x)

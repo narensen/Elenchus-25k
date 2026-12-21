@@ -1,0 +1,4 @@
+Source: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean:452 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: ContMDiffMap.mdifferentiable' (f : C^n⟮I, M; I', M'⟯) (hn : n ≠ 0) : MDiff ⇑f
+Counterexample idea: n = 0, M = M' = ℝ with 𝓘(ℝ, ℝ), f x = |x|; MDiff would imply DifferentiableAt ℝ (|·|) 0, refuted by Mathlib/Analysis/Calculus/FDeriv/Norm.lean:51 (not_differentiableAt_norm_zero).
+Blocker: the target is universe-polymorphic in seven binders and ULift ℝ lacks a NontriviallyNormedField instance; see the UNSOLVED reason.

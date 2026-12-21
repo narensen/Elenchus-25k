@@ -1,0 +1,23 @@
+ID: 95b0f39e3a103b2184e1344b-0
+Source: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean:203
+Local name: Polynomial.coeff_hermite_of_even_add
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem coeff_hermite_of_even_add {n k : ℕ} (hnk : Even (n + k)) :
+    coeff (hermite n) k = (-1) ^ ((n - k) / 2) * (n - k - 1)‼ * Nat.choose n k
+
+Dropped hypothesis: hnk : Even (n + k)
+
+Verdict: BROKEN. Counterexample n = 1, k = 0: hermite 1 = X, so coeff 0 = 0, while the
+right side is (-1)^0 * 0‼ * choose 1 0 = 1. And n + k = 1 is odd.
+
+Definitions and lemmas inspected (pinned checkout):
+- Mathlib/RingTheory/Polynomial/Hermite/Basic.lean: hermite_zero, hermite_one
+  (hermite 1 = X), coeff_hermite_succ_zero, coeff_hermite_succ_succ, coeff_hermite_of_lt,
+  coeff_hermite_self, coeff_hermite_of_odd_add, coeff_hermite_explicit,
+  coeff_hermite_of_even_add (target), coeff_hermite (the if-then-else combination).
+
+No external source was needed: H_1 = X and the parity structure of Hermite polynomials
+is elementary.

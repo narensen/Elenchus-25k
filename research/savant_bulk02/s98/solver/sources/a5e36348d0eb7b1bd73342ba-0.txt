@@ -1,0 +1,20 @@
+Source: Mathlib/Analysis/CStarAlgebra/Extreme.lean:91
+(_private.Mathlib.Analysis.CStarAlgebra.Extreme.0.eq_zero_of_mem_extremePoints_unitClosedBall)
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (installed 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+
+Locators:
+- Mathlib/Analysis/CStarAlgebra/Extreme.lean:91-95 -- source private theorem
+  eq_zero_of_mem_extremePoints_unitClosedBall, hypothesis
+  hx : x ∈ extremePoints ℝ (closedBall 0 1).
+- Mathlib/Analysis/Convex/Extreme.lean:74 -- def Set.extremePoints.
+- Mathlib/Analysis/Convex/Extreme.lean:141 -- mem_extremePoints.
+- Mathlib/Analysis/Convex/Segment.lean:59 -- openSegment (∃ a b, 0 < a ∧ 0 < b ∧ a + b = 1 ∧ ...).
+- Mathlib/Analysis/Normed/Algebra/... -- ContinuousLinearMap CStarAlgebra instance on E →L[ℂ] E for a
+  Hilbert space E.
+- Mathlib/Topology/MetricSpace/... -- Metric.mem_closedBall, dist_eq_norm.
+
+Counterexample: A = E →L[ℂ] E with E = EuclideanSpace ℂ (ULift.{u_1} Unit), which is a
+NonUnitalCStarAlgebra in universe u_1. x = 0, b = 1. The expression factors as
+(1 - x * star x) * b * (1 - star x * x) and equals 1 at these values, so it is nonzero.
+0 is not extreme in the closed unit ball because 0 = (1 + (-1)) / 2 with both 1 and -1 of
+norm 1.

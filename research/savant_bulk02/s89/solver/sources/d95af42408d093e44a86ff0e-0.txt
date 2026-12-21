@@ -1,0 +1,28 @@
+Source notes for d95af42408d093e44a86ff0e-0
+
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Declaration: geom_sum_Ico_mul
+Module: Mathlib/Algebra/Ring/GeomSum.lean (line 290)
+Signature:
+  lemma geom_sum_Ico_mul (x : R) {m n : ℕ} (hmn : m ≤ n) :
+      (∑ i ∈ Finset.Ico m n, x ^ i) * (x - 1) = x ^ n - x ^ m
+Context: section over {R : Type u} [Ring R].
+
+Mutation: premise deletion of hmn : m ≤ n.
+
+Locators consulted:
+- Mathlib/Algebra/Ring/GeomSum.lean lines 288-292: the declaration and its proof
+  (rw [sum_Ico_eq_sub _ hmn, sub_mul, geom_sum_mul, geom_sum_mul, sub_sub_sub_cancel_right]).
+- Mathlib/Algebra/Ring/GeomSum.lean lines 294-296: companion geom_sum_Ico_mul_neg,
+  which carries the same hmn hypothesis.
+- Finset.Ico: Mathlib/Order/Interval/Finset.lean; Ico m n = {i | m ≤ i ∧ i < n},
+  empty when n ≤ m (Finset.Ico_eq_empty_of_le).
+
+Counterexample check: R = ℤ, x = 2, m = 2, n = 1.
+  Finset.Ico 2 1 = ∅ (since 1 ≤ 2), so the sum is 0 and the left side is 0.
+  Right side: 2 ^ 1 - 2 ^ 2 = 2 - 4 = -2.
+  0 ≠ -2 in ℤ. The witness also violates the deleted premise: ¬ (2 ≤ 1).
+
+Local replay: passed the shard replay check (claim : ¬ target, joint with the same
+witness, axioms only propext, Classical.choice, Quot.sound).

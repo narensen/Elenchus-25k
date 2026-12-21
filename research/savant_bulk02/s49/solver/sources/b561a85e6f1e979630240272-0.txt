@@ -1,0 +1,23 @@
+ID: b561a85e6f1e979630240272-0
+Source: Mathlib/Algebra/Homology/HomotopyCategory/HomComplexInduction.lean line 53
+Declaration: CochainComplex.HomComplex.Cochain.InductionUp.sequence_eqUpTo
+Signature: lemma sequence_eqUpTo (n₁ n₂ : ℕ) (h : n₁ ≤ n₂) :
+    (sequence φ x₀ n₁).val.EqUpTo (sequence φ x₀ n₂).val (p₀ + n₁)
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : n₁ ≤ n₂
+Verdict: BROKEN
+Witness: C is a preadditive category in Type u with hom types in Type v and a single
+  object whose endomorphism ring is ULift ℚ (built as ULift of SingleObj (ULift ℚ),
+  with Preadditive transferred along ULift.downFunctor). K = L is the complex
+  concentrated in that object with zero differentials, d = 0. δ is the cochain
+  supported at degree 0 with δ.v 0 0 = 𝟙. X n = Set.univ, φ 0 x = x + δ and
+  φ n x = x for n ≥ 1, p₀ = -1, x₀ = 0, n₁ = 1, n₂ = 0.
+Reason: hφ holds (at n = 0 only degrees p ≤ -1 are tested, where δ vanishes; for
+  n ≥ 1 the step is the identity), but the conclusion EqUpTo at p₀ + n₁ = 0 fails in
+  degree 0, where sequence 1 = δ = 𝟙 and sequence 0 = 0. The deleted hypothesis
+  1 ≤ 0 is false.
+Local replay: scripts/replay_mathlib.py ok=true (claim type matches the source type
+  with h removed; claim and joint axioms ⊆ {propext, Classical.choice, Quot.sound});
+  scripts/prompt_replay.py ok=true with explicit_target.

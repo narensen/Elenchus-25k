@@ -1,0 +1,12 @@
+id: 09dbf5b5101014c0117edaa3-0
+source_id: 09dbf5b5101014c0117edaa3
+declaration: isClosed_fixedPoints
+locator: Mathlib/Dynamics/FixedPoints/Topology.lean:41 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+related definitions inspected:
+- Function.fixedPoints / Function.IsFixedPt (Mathlib.Dynamics.FixedPoints.Defs)
+- isClosed_eq (Mathlib.Topology.Separation.Hausdorff): equalizer of two continuous maps into a T2 space is closed
+- t2_iff_isClosed_diagonal: Hausdorff iff the diagonal is closed
+- Metric.continuousAt_iff, ULift.dist_eq, ULift.isOpen_iff in the local environment
+mutation: drop hf : Continuous f. Target: ∀ {α} [TopologicalSpace α] [T2Space α] {f : α → α}, IsClosed (fixedPoints f).
+verdict: BROKEN. Witness α = ULift.{u} ℝ, f x = if x.down = 0 then ⟨1⟩ else x: fixedPoints f = {x | x.down ≠ 0} is not closed (its complement is the non-open singleton {0}), and f is not continuous at ⟨0⟩.

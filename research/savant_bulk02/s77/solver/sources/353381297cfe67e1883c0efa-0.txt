@@ -1,0 +1,7 @@
+Source: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean line 50 (pinned installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: AlgebraicTopology.DoldKan.homotopyPToId_eventually_constant {q n : ℕ} (hqn : n < q) :
+  ((homotopyPToId X (q + 1)).hom n (n + 1) : X _⦋n⦌ ⟶ X _⦋n + 1⦌) = (homotopyPToId X q).hom n (n + 1)
+Proof uses hσ'_eq_zero hqn on the relation c.Rel (n+1) n; the condition n < q makes hσ q (n+1) = 0.
+Analysis of the deletion: at q = 0, n = 0, P 0 = 𝟙 by P_zero, homotopyPToId X 0 = Homotopy.refl so its (0,1) component is 0,
+while homotopyPToId X 1 at (0,1) contains (P 0).f 1 ≫ (homotopyHσToZero 0).hom 0 1; for a constant simplicial object on a nonzero module this is ±𝟙, in particular nonzero (partial Lean check).
+The statement is thus expected to be BROKEN, but a complete universe-polymorphic certificate (with the required Preadditive structure on ULift/ULiftHom carriers) was not completed within the item budget.

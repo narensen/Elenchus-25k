@@ -1,0 +1,6 @@
+s68 item 589d29ead18edfb55cf13161-0
+source: Mathlib/MeasureTheory/SpecificCodomains/Pi.lean:48 (manifest revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, Lean v4.37.1
+declaration: MeasureTheory.eval_integral
+dropped premise: hf : forall i, Integrable (f . i) mu
+local checks: X = ULift Real with mu = Measure.map ULift.up volume, iota = ULift (Fin 2), E i = ULift Real; f x 0 = indicator (0,1] 1 x and f x 1 = 1. Coordinate 1 is not integrable on the infinite measure, so f is not integrable and the left side is 0 by integral_undef; the right side at 0 is integral of the indicator = 1 via integral_map, ULift linear isometry and Real.volume_Ioc. Verified under lean lock 0.

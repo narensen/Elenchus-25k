@@ -1,0 +1,25 @@
+ID: bb0fcdc554eeef5ff5b7e0ec-0
+Declaration: MvPolynomial.eq_of_eval_eq_on_gl (Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.MvPolynomial)
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Source path: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/MvPolynomial.lean
+Manifest source line: 32
+Installed line: 35
+Signature (installed): theorem eq_of_eval_eq_on_gl {m k : Type*} [Fintype m] [DecidableEq m]
+  [Field k] [Infinite k] {p q : MvPolynomial (m × m) k}
+  (h : ∀ g : Matrix.GeneralLinearGroup m k,
+    MvPolynomial.eval (fun ij : m × m => (g : Matrix m m k) ij.1 ij.2) p =
+    MvPolynomial.eval (fun ij : m × m => (g : Matrix m m k) ij.1 ij.2) q) : p = q
+Dropped premise: h (evaluation agreement on GL)
+Target: ∀ {m : Type u_1} {k : Type u_2} [Fintype m] [DecidableEq m] [inst : Field k] [Infinite k]
+  {p q : MvPolynomial (m × m) k}, p = q
+
+Locators / notes:
+- Read the installed declaration at Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/MvPolynomial.lean:35.
+  Its proof multiplies p - q by the generic determinant Matrix.mvPolynomialX m m k, uses
+  MvPolynomial.funext on all matrices, and Matrix.det_mvPolynomialX_ne_zero.
+- Counterexample: m = ULift PUnit, k = ULift ℚ, p = 0, q = 1. Since m × m is a singleton,
+  MvPolynomial (m × m) k is a nontrivial polynomial ring, so 0 ≠ 1.
+- Joint: the same witness fails the deleted hypothesis: at g = 1 both evaluations are 0 and 1,
+  so 0 ≠ 1 (MvPolynomial.eval is a ring hom, so simp closes h 1 to 0 = 1).
+- Universes preserved: m at u_1 and k at u_2 via ULift.

@@ -1,0 +1,13 @@
+ID: 989e3cfe7e9b35576135a2a9-0
+Declaration: List.foldl_eq_foldr_of_commute
+Source: Mathlib/Data/List/Fold.lean line 69
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: dropped hypothesis ha : ∀ x, f a x = f x a
+Verdict: BROKEN
+Counterexample: α = ULift (ℕ → ℕ), f p q = ULift.up (p.down ∘ q.down) (associative),
+a = ULift.up (fun n => n + 1), l = [ULift.up (fun n => 2 * n)].
+foldl f a l = a ∘ x evaluates at 0 to 1; foldr f a l = x ∘ a evaluates at 0 to 2.
+Also a ∘ x ≠ x ∘ a at 1 (3 vs 4), which negates the dropped premise.
+Axioms of claim and joint: propext.

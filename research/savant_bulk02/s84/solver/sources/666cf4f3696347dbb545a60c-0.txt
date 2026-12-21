@@ -1,0 +1,9 @@
+id: 666cf4f3696347dbb545a60c-0
+source_id: 666cf4f3696347dbb545a60c
+manifest source: Mathlib/Logic/Function/CompTypeclasses.lean:64, CompTriple.comp_apply (rev 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed inspection: ~/ElenchusPilot/.lake/packages/mathlib/Mathlib/Logic/Function/CompTypeclasses.lean (installed rev 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+class: class CompTriple {M N P : Type*} (φ : M → N) (ψ : N → P) (χ : outParam (M → P)) : Prop where comp_eq : ψ.comp φ = χ
+signature: lemma comp_apply {M N P : Type*} {φ : M → N} {ψ : N → P} {χ : M → P} (h : CompTriple φ ψ χ) (x : M) : ψ (φ x) = χ x
+related: CompTriple.comp (line 58), CompTriple.comp_inv (line 61), Function.comp_apply
+dropped hypothesis: h : CompTriple φ ψ χ
+note: source revision and installed revision differ; all Lean checks run against installed revision above.

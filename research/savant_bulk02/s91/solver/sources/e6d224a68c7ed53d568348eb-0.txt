@@ -1,0 +1,18 @@
+ID: e6d224a68c7ed53d568348eb-0
+Source: Mathlib/Combinatorics/SimpleGraph/Matching.lean:302,
+  SimpleGraph.ConnectedComponent.even_card_of_isPerfectMatching
+  lemma even_card_of_isPerfectMatching [Fintype V] [DecidableEq V]
+    [DecidableRel G.Adj] (c : ConnectedComponent G) (hM : M.IsPerfectMatching) :
+    Even (Fintype.card c.supp)
+Drop: hM. Target: ∀ ... (c : ConnectedComponent G), Even (Fintype.card c.supp).
+Related: IsPerfectMatching := IsMatching ∧ IsSpanning (Matching.lean:234);
+  ConnectedComponent.supp (Connectivity/Connected.lean:617), ncard_supp (:653).
+Inspected: a perfect matching saturates every vertex inside its component, pairing it,
+  which forces even component cardinality. Counterexample at the exact universes:
+  V = ULift.{u_1} PUnit, G = ⊥, M = ⊥, c = default. The component support is the
+  whole vertex type, Fintype.card = 1 (odd), and ⊥ is not spanning, hence not a
+  perfect matching.
+Verified: solver/work/e6d224a68c7ed53d568348eb-0-check.lean compiles with the exact
+  replay meta-check (hM removed, isDefEq against ¬ expected) and #print axioms gives
+  only propext, Classical.choice, Quot.sound for claim and joint.
+Outcome: BROKEN.

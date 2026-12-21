@@ -1,0 +1,11 @@
+id: 9bfc0067b0230748eb17e6ec-0
+source_id: 9bfc0067b0230748eb17e6ec
+declaration: CategoryTheory.Limits.SequentialProduct.functorObj_eq_pos
+locator: Mathlib/CategoryTheory/Limits/Shapes/SequentialProduct.lean:36 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+related definitions inspected:
+- functorObj (SequentialProduct.lean): fun n => ∏ᶜ (fun m => if m < n then M m else N m)
+- functorObj_eq_neg: the complementary case ¬(m < n), value N m
+- dite_eq_left / dite_eq_right (Mathlib.Logic.Basic)
+mutation: drop h : m < n. Target: (fun i => if i < n then M i else N i) m = M m.
+verdict: BROKEN. Witness C = ULift ℕ, M ≡ 0, N ≡ 1, n = m = 0: LHS = N 0 = 1 ≠ 0 = M 0, and ¬ 0 < 0.

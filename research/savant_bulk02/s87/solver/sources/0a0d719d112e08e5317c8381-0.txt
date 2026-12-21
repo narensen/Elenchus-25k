@@ -1,0 +1,18 @@
+ID: 0a0d719d112e08e5317c8381-0
+Source: Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean:62
+Declaration: pentagonal_neg_lt_pentagonal_add_one
+Revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source manifest)
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Inspected in the pinned checkout:
+- pentagonal k : ℕ is (k * (3k - 1) / 2).toNat.
+- two_mul_natCast_pentagonal: 2 * (pentagonal k : ℤ) = k * (3k - 1).
+
+Verdict: BROKEN. 2(pentagonal(k+1) - pentagonal(-k)) = 4k + 2, so the
+inequality needs k ≥ 0. At k = -1: pentagonal 1 = 1 and pentagonal 0 = 0,
+so 1 < 0 is false, and 0 ≤ -1 is false.
+
+Checks: compiled with flock /tmp/elen-lean-3 lake env lean; local replay of
+claim (¬ of the target with h dropped) and joint passed; prompt target
+elaboration passed; #print axioms only propext, Classical.choice, Quot.sound.

@@ -1,0 +1,22 @@
+ID: 3dc591e06e804330febfeae5-0
+Shard: s95
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Source locator: Mathlib/NumberTheory/ModularForms/EisensteinSeries/UniformConvergence.lean, line 58
+Declaration: EisensteinSeries.eisensteinSeries_tendstoLocallyUniformlyOn
+Signature: lemma eisensteinSeries_tendstoLocallyUniformlyOn {k : ℤ} {N : ℕ} (hk : 3 ≤ k)
+    (a : Fin 2 → ZMod N) : TendstoLocallyUniformlyOn ... Filter.atTop {z : ℂ | 0 < z.im}
+Mutation: delete hypothesis hk : 3 ≤ k
+Status: UNSOLVED (budget expired, no certificate)
+
+Analysis:
+- eisSummand k v z = (v 0 * z + v 1) ^ (-k) (Defs.lean:187), so at k = 0 every summand is 1
+  and the partial sums are (s.card : C) over s : Finset (gammaSet N 1 a).
+- For N = 1, a = 0, gammaSet 1 1 0 = {v : Fin 2 -> Z | gcd (v 0) (v 1) = 1} is infinite.
+- eisensteinSeries a 0 is the tsum of the constant family, and the claimed locally uniform
+  convergence would give a pointwise limit of (s.card : C) at z = I; a convergent net in C is
+  bounded, while Finset.card is unbounded on an infinite type. So the statement is false.
+- Not formalized within budget: the pointwise-limit projection of TendstoLocallyUniformlyOn,
+  boundedness of convergent nets in C, evaluation of the k = 0 tsum, and infinitude of gammaSet.
+- The source theorem requires hk for convergence: the summand bound uses |z| ^ (-k) summability,
+  which needs 2 < k.

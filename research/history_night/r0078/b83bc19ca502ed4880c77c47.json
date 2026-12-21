@@ -1,0 +1,18 @@
+{
+  "id": "b83bc19ca502ed4880c77c47",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/698.lean#L64",
+  "status": "proof_draft",
+  "statement": "For all n, i, j \u2208 \u2115 with 1 \u2264 i < j \u2264 n/2, C(n,i)/C(j,i) \u2264 gcd(C(n,i), C(n,j)) and 2^i \u2264 C(n,i)/C(j,i), where C is the binomial coefficient and the quotients are real numbers. Lean form: theorem erdos_698.variants.erdos_szekeres (n i j : \u2115) (hi : 1 \u2264 i) (hij : i < j) (hj : j \u2264 n / 2) : (n.choose i : \u211d) / (j.choose i : \u211d) \u2264 (Nat.gcd (n.choose i) (n.choose j) : \u211d) \u2227 (2 : \u211d) ^ i \u2264 (n.choose i : \u211d) / (j.choose i : \u211d). This is a variant of erdos_698 giving the elementary Erd\u0151s\u2013Szekeres lower bound.",
+  "evidence": "Read the pinned source lines 64-108: erdos_698.variants.erdos_szekeres has a complete proof (no sorry) using Nat.choose_mul, Nat.gcd_mul_right and an induction for 2^k\u00b7C(j,k) \u2264 C(n,k). I checked each step by hand, including 2j \u2264 n from j \u2264 n/2 and the final divisions by C(j,i) > 0.",
+  "locator": "Pinned source FormalConjectures/ErdosProblems/698.lean, lines 64-108, theorem erdos_698.variants.erdos_szekeres, with the complete proof at lines 69-108.",
+  "argument": "Let g = gcd(C(n,i), C(n,j)); from j \u2264 n/2 we have 2j \u2264 n, and from i < j \u2264 n we have C(j,i) > 0. The identity C(n,j)\u00b7C(j,i) = C(n,i)\u00b7C(n-i,j-i) holds (count j-subsets of an n-set by their intersection with a fixed i-subset). Multiplying by C(j,i) and using gcd(a,b)\u00b7c = gcd(ac,bc): g\u00b7C(j,i) = gcd(C(n,i)\u00b7C(j,i), C(n,j)\u00b7C(j,i)). The first argument is divisible by C(n,i); the second equals C(n,i)\u00b7C(n-i,j-i), also divisible by C(n,i). Hence C(n,i) | g\u00b7C(j,i), and since C(j,i) > 0, C(n,i)/C(j,i) \u2264 g. For the second inequality, show 2^k\u00b7C(j,k) \u2264 C(n,k) for all k \u2264 j by induction. For k = 0 it reads 1 \u2264 1. For the step, (k+1)\u00b7C(n,k+1) = (n-k)\u00b7C(n,k) and (k+1)\u00b7C(j,k+1) = (j-k)\u00b7C(j,k); since 2j \u2264 n gives 2(j-k) \u2264 n-k, 2^{k+1}\u00b7C(j,k+1)\u00b7(k+1) = 2^k\u00b7C(j,k)\u00b72(j-k) \u2264 C(n,k)\u00b7(n-k) = C(n,k+1)\u00b7(k+1), and cancel k+1 > 0. At k = i this is 2^i\u00b7C(j,i) \u2264 C(n,i), i.e. 2^i \u2264 C(n,i)/C(j,i) after dividing by C(j,i) > 0.",
+  "method": "Divisibility identity C(n,j)\u00b7C(j,i) = C(n,i)\u00b7C(n-i,j-i) combined with gcd(a,b)\u00b7c = gcd(ac,bc), plus an induction on descending products for the 2^k growth comparison.",
+  "hypotheses": "hi : 1 \u2264 i is unused; the source notes the argument does not need it and the statement stays true for i = 0. i < j is needed so that C(j,i) > 0 and division by it is legitimate. j \u2264 n/2 gives 2j \u2264 n, used in the induction step 2(j-k) \u2264 n-k. Nothing else is assumed about n.",
+  "intuition": "C(n,i)/C(j,i) is the product over k < i of (n-k)/(j-k); when j \u2264 n/2 each factor is at least 2. The divisibility identity shows the gcd must absorb the whole quotient C(n,i)/C(j,i), so the gcd is at least that quotient, and the quotient is at least 2^i. This is Erd\u0151s and Szekeres' original observation that the gcd is always > 1.",
+  "exercise": "Derived exercise: show gcd(C(n,i), C(n,j)) \u2265 2 for all 1 \u2264 i < j \u2264 n/2. Solution: by the theorem, gcd(C(n,i), C(n,j)) \u2265 C(n,i)/C(j,i) \u2265 2^i \u2265 2 since i \u2265 1.",
+  "job": "history-r0078-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ad9d22adf14ec81aaf69b97da52bc3744c3941dcadef8c33de460c754edf1cd6"
+}

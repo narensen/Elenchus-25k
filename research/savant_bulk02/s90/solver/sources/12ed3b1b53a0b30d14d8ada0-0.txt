@@ -1,0 +1,32 @@
+ID: 12ed3b1b53a0b30d14d8ada0-0
+Source: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean:146
+Local name: nullMeasurableSet_of_tendsto_indicator
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma nullMeasurableSet_of_tendsto_indicator [NeBot L] {μ : Measure α}
+    (As_mble : ∀ i, NullMeasurableSet (As i) μ)
+    (h_lim : ∀ᵐ x ∂μ, ∀ᶠ i in L, x ∈ As i ↔ x ∈ A) :
+    NullMeasurableSet A μ
+
+Dropped hypothesis: h_lim : ∀ᵐ x ∂μ, ∀ᶠ i in L, x ∈ As i ↔ x ∈ A
+
+Verdict: BROKEN. Counterexample: α = PUnit.{u_3+1} × Bool with MeasurableSpace ⊥,
+A = {(unit, true)}, As i = ∅ for all i, ι = PUnit.{u_4+1}, L = ⊤ (a NeBot countably
+generated filter), μ = dirac x + dirac y with x = (unit, true), y = (unit, false).
+As_mble holds, but A is a.e. equal to neither ∅ nor univ, the only measurable sets, while
+the a.e. convergence fails at x (x ∈ A but x ∉ As i for every i, and μ {x} ≠ 0).
+
+Definitions and lemmas inspected (pinned checkout):
+- Mathlib/MeasureTheory/Measure/NullMeasurable.lean: NullMeasurableSet (defined through
+  EventuallyMeasurableSet), MeasurableSet.nullMeasurableSet, nullMeasurableSet_empty,
+  NullMeasurableSet.exists_measurable_superset_ae_eq.
+- Mathlib/MeasureTheory/MeasurableSpace/Defs.lean:432: MeasurableSpace.measurableSet_bot_iff
+  (MeasurableSet[⊥] s ↔ s = ∅ ∨ s = univ).
+- Mathlib/MeasureTheory/Measure/Dirac/Def.lean: Measure.dirac, dirac_apply_of_mem.
+- Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean + IsAddApply: add_apply for sums of
+  measures.
+- Mathlib/Order/Filter/Basic.lean: eventuallyEqSet_iff, eventually_false_iff_eq_bot.
+- Mathlib/MeasureTheory/Measure/AE.lean: MeasureTheory.ae_iff.
+- Filter instances: isCountablyGenerated_top, instNeBotTop for ⊤, atTop_neBot.

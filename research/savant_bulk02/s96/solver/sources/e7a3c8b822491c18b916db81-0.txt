@@ -1,0 +1,11 @@
+# Source notes for e7a3c8b822491c18b916db81-0
+- Pinned installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Source snapshot revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Source: Mathlib/Topology/Instances/TrivSqZeroExt.lean:133, declaration hasSum_inl
+- Signature: theorem hasSum_inl [AddCommMonoid R] [AddCommMonoid M] {f : α → R} {a : R} (h : HasSum f a) : HasSum (fun x ↦ inl (f x)) (inl a : tsze R M)
+- Definitions inspected:
+  - TrivSqZeroExt (tsze) and inl, Mathlib/Algebra/TrivSqZeroExt/Basic.lean
+  - fst_inl (Basic.lean:120), inl_injective (Basic.lean:165), inl_zero (Basic.lean:308)
+  - HasSum.unique, Mathlib/Topology/Algebra/InfiniteSum/Defs.lean (uniqueness in T2 spaces)
+  - hasSum_zero
+- Authoritative reasoning: no external source needed. With f = 0 and a = 1, the conclusion inl 1 = 0 contradicts inl_injective and one_ne_zero.

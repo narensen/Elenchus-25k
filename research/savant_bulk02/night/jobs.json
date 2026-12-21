@@ -263,5 +263,126 @@
     "tries": 1,
     "model": "opencode-go/subq-savant-1.4-free",
     "started": 1797869362.4068449
+  },
+  "s80": {
+    "id": "night-s80-3a848a5154d045ae8dda26935669be05",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869606.2270372
+  },
+  "s81": {
+    "id": "night-s81-8558f1cc8c514ec395edb34c2860e517",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869728.7134848,
+    "error": "night-s81-8558f1cc8c514ec395edb34c2860e517-1.log"
+  },
+  "s82": {
+    "id": "night-s82-f39c008784d64620a28f8b8c852891f1",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869728.7134848
+  },
+  "s83": {
+    "id": "night-s83-4fc0efb1ce8a43148855eee86cffcdbc",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869789.2554853
+  },
+  "s84": {
+    "id": "night-s84-be3aac66896b44bf943d47801a9030fe",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869789.2554853
+  },
+  "s85": {
+    "id": "night-s85-76b042b3da6148cf98e4954c09d99f49",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797869971.658902
+  },
+  "s86": {
+    "id": "night-s86-a71e67ac94bf4ef99c09750a770a83bf",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870032.852378
+  },
+  "s87": {
+    "id": "night-s87-c1ab2f7af1404b2393a4d112684fb388",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870154.372403
+  },
+  "s88": {
+    "id": "night-s88-c5ec16bb4828494e9d7910523215ec28",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870275.9133446
+  },
+  "s89": {
+    "id": "night-s89-0566a6500ef54865a8f3faa634f98d0d",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870275.9133446
+  },
+  "s90": {
+    "id": "night-s90-1c24f1ad3f8c49deb525539c50590d59",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870336.7992125
+  },
+  "s91": {
+    "id": "night-s91-368c0d65079a4065bb635ef025622e44",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870336.7992125
+  },
+  "s92": {
+    "id": "night-s92-9f8323cfef6d46c49eda9b446c9a9966",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870518.87369
+  },
+  "s93": {
+    "id": "night-s93-e89177ad309749adaeb536e60442c788",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870518.87369
+  },
+  "s94": {
+    "id": "night-s94-c032b9bc3e42404abbc4bb6343a78523",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870579.749965
+  },
+  "s95": {
+    "id": "night-s95-bf035fb323d240699c881449cf70aeca",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870701.1060116
+  },
+  "s96": {
+    "id": "night-s96-a3ac348604c7458d96b4839d14b3cefb",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870761.8220448
+  },
+  "s97": {
+    "id": "night-s97-1d0b7207e22643179715aa2a10f0c31a",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870882.7615669
+  },
+  "s98": {
+    "id": "night-s98-c4b32ea899ca49829ea88044e6f2f309",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797870943.2194667
+  },
+  "s99": {
+    "id": "night-s99-f688fa8334294bc191b3eee2f841b63f",
+    "tries": 1,
+    "model": "opencode-go/subq-savant-1.4-free",
+    "started": 1797871064.0853348
   }
 }

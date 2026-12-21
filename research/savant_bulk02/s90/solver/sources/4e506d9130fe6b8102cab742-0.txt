@@ -1,0 +1,41 @@
+ID: 4e506d9130fe6b8102cab742-0
+Source: Mathlib/Geometry/Euclidean/Volume/MeasureSimplex.lean:130
+Local name: Affine.Simplex.volume_eq_volume_real_closedInterior
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+theorem volume_eq_volume_real_closedInterior [MeasurableSpace V] [BorelSpace V]
+    [FiniteDimensional ℝ V] (hn : finrank ℝ V = n) (s : Simplex ℝ V n) :
+    s.volume = MeasureTheory.MeasureSpace.volume.real s.closedInterior
+
+Dropped hypothesis: hn : finrank ℝ V = n
+
+Verdict: BROKEN. Counterexample V = ℝ (or WithLp 2 (PUnit × ℝ) for the universe-polymorphic
+refutation), n = 0, s = mkOfPoint 0. LHS = μHE[0].real closedInterior = 1, RHS = volume.real {0} = 0,
+and finrank ℝ ℝ = 1 ≠ 0.
+
+Definitions and lemmas inspected (pinned checkout):
+- Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean: structure Affine.Simplex, mkOfPoint,
+  range_mkOfPoint_points, closedInterior (setInterior (Icc 0 1)),
+  closedInterior_subset_affineSpan.
+- Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean:136: affineSpan_singleton.
+- Mathlib/Geometry/Euclidean/Volume/MeasureSimplex.lean:122-134:
+  volume_eq_euclideanHausdorffMeasure_real_closedInterior,
+  euclideanHausdorffMeasure_closedInterior_real_eq_one,
+  volume_eq_volume_real_closedInterior.
+- Mathlib/Geometry/Euclidean/Volume/Measure.lean:189-198:
+  EuclideanSpace.euclideanHausdorffMeasure_eq_volume,
+  InnerProductSpace.euclideanHausdorffMeasure_eq_volume (μHE[finrank ℝ V] = volume).
+- Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean:138-158:
+  measureSpaceOfInnerProductSpace (canonical volume on a finite-dimensional inner product
+  space with MeasurableSpace and BorelSpace) and IsAddHaarMeasure volume.
+- Mathlib/MeasureTheory/Group/Measure.lean:946-967: IsHaarMeasure.nullSingletonClass /
+  IsAddHaarMeasure version: a Haar measure on a group with non-isolated zero is null on
+  singletons; its docstring notes this covers additive Haar measure on nontrivial
+  finite-dimensional real vector spaces.
+- Mathlib/MeasureTheory/Measure/Typeclasses/NullSingletonClass.lean:31-34:
+  class NullSingletonClass, measure_singleton.
+
+No external source was needed: the computation is elementary (0-dimensional Hausdorff measure
+of a point is 1, Lebesgue measure of a point in a positive-dimensional space is 0).

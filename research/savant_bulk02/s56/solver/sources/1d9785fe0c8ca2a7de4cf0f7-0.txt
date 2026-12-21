@@ -1,0 +1,16 @@
+ID: 1d9785fe0c8ca2a7de4cf0f7-0
+Source: Mathlib/Geometry/Euclidean/Volume/Measure.lean, line 233 (revision 3b556f8), local name
+  AffineSubspace.euclideanHausdorffMeasure_preimage_coe_of_subset
+Installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1ab (same declaration)
+Scope: premise deletion of ht : t ⊆ s. Verdict: BROKEN.
+Counterexample: V = P = PUnit (realizes the universe binders u_3, u_4), s = ⊥ = ∅, t = {p}, d = 0.
+  Subtype.val ⁻¹' {p} = ∅ (p ∉ ⊥), so LHS = μHE[0] ∅ = 0.
+  RHS = μHE[0] {p} = μH[0] {p} = 1 (euclideanHausdorffMeasure_zero + hausdorffMeasure_zero_singleton).
+  Dropped premise fails: p ∉ ⊥, so {p} ⊄ ⊥.
+Retained assumptions: the typeclass binders and d : ℕ, s, t.
+Facts used: AffineSubspace.bot_coe, MeasureTheory.measure_empty, hausdorffMeasure_zero_singleton,
+  euclideanHausdorffMeasure_zero, AffineSubspace.notMem_bot.
+Note: explicit_target is the same target with `(Subtype.val : s → P)` ascribed; the raw printed
+  target leaves the Subtype predicate implicit and does not elaborate standalone.
+Independent compile: yes, Lean 4.37.1 + Mathlib 58f6e1ab; #print axioms claim/joint only
+  propext, Classical.choice, Quot.sound.

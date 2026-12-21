@@ -1,0 +1,10 @@
+# Source notes for 2dbe01f378962461b7a4afca-0
+- Pinned installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+- Source snapshot revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+- Source: Mathlib/AlgebraicGeometry/Gluing.lean:478, declaration AlgebraicGeometry.Scheme.hom_ext_of_forall
+- Signature: lemma hom_ext_of_forall {X Y : Scheme} (f g : X ⟶ Y) (H : ∀ x : X, ∃ U : X.Opens, x ∈ U ∧ U.ι ≫ f = U.ι ≫ g) : f = g
+- Definitions inspected:
+  - AlgebraicGeometry.Scheme and Scheme.Opens, Mathlib/AlgebraicGeometry/Scheme.lean
+  - Spec functor and Spec.map_inj, Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean:539
+  - ULift.ringEquiv, Mathlib/Algebra/Ring/ULift.lean
+- Authoritative reasoning: no external source needed. Spec (ULift (Q x Q)) carries the nontrivial automorphism induced by swapping the two idempotents; the local-agreement hypothesis is equivalent to equality of morphisms by the source theorem plus the trivial direction U = top.

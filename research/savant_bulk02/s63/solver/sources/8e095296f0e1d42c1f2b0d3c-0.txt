@@ -1,0 +1,23 @@
+Source: Mathlib/Order/Category/DistLat.lean, line 117, declaration DistLat.hom_ext
+  (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, toolchain leanprover/lean4:v4.37.1)
+
+Mutation: premise deletion of hf : f.hom = g.hom.
+Dropped target: forall {X Y : DistLat} {f g : X ⟶ Y}, f = g.
+
+Local definitions inspected (same revision):
+- Mathlib/Order/Category/DistLat.lean:41  structure DistLat (carrier : Type*, DistribLattice carrier)
+- Mathlib/Order/Category/DistLat.lean:57  structure Hom (X Y : DistLat) with field hom' : LatticeHom X Y
+- Mathlib/Order/Category/DistLat.lean:75  instance ConcreteCategory DistLat (LatticeHom . .)
+- Mathlib/Order/Category/DistLat.lean:82  abbrev Hom.hom (f : Hom X Y) := ConcreteCategory.hom f
+- Mathlib/Order/Category/DistLat.lean:125 lemma ext (w : forall x, f x = g x) : f = g
+- Mathlib/Order/Hom/Lattice.lean:67 structure LatticeHom extends SupHom, InfHom
+
+Verdict BROKEN. Counterexample: X = Y = DistLat.of (ULift Bool) (lifted to the statement's universe),
+f = ofHom (LatticeHom.id _), g = ofHom (constant bottom). Both preserve sup and inf; they differ at
+ULift.up true (f gives up true, g gives up false), hence f != g and f.hom != g.hom.
+Joint statement at universe 0 with X = Y = DistLat.of Bool.
+
+Lean check: claim and joint compiled with
+  flock /tmp/elen-lean-3 lake env lean (fresh file) in ~/ElenchusPilot
+Also checked: example : ¬ (forall {X Y : DistLat} {f g : X ⟶ Y}, f = g) := claim.
+No axioms beyond the standard three.

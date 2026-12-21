@@ -1,0 +1,16 @@
+Source locator: Mathlib/NumberTheory/Harmonic/Int.lean, lemma harmonic_pos,
+installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (manifest source revision
+3b556f815b813d7d43e156c4ffc2c07abb413ce0, line 23).
+
+Inspected definitions:
+- harmonic n = sum over Finset.range n of 1/(i+1) in ℚ (Mathlib/NumberTheory/Harmonic/Defs).
+- harmonic_pos proof: unfold harmonic; rw [← Finset.nonempty_range_iff] at Hn; positivity.
+
+Deletion checked: Hn : n ≠ 0. Counterexample n = 0: range 0 is empty, so harmonic 0 = 0,
+and 0 < 0 is false. The deleted premise fails at n = 0, all retained premises hold
+(there are none besides n : ℕ), and the conclusion is false. For n ≠ 0 the range is
+nonempty and every summand 1/(i+1) is positive, so the source lemma holds.
+
+Local checks: standalone file compiles under the pinned toolchain in ~/ElenchusPilot with
+flock /tmp/elen-lean-1. #print axioms claim and joint:
+[propext, Classical.choice, Quot.sound]. No sorry, no custom axioms.

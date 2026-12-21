@@ -1,0 +1,5 @@
+Source: Mathlib/Order/Filter/AtTopBot/ModEq.lean line 34 (pinned installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+Declaration: Nat.frequently_mod_eq {d n : ℕ} (h : d < n) : ∃ᶠ m in atTop, m % n = d
+Proof uses Nat.frequently_modEq (h.ne_bot) and Nat.mod_eq_of_lt h.
+Counterexample: d = 1, n = 1. For every m, m % 1 = 0, so m % 1 = 1 never holds, in particular not frequently.
+The dropped hypothesis d < n fails: ¬ 1 < 1.

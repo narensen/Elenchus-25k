@@ -1,0 +1,20 @@
+ID: 8f27d6f8cadc9a081e7f196e-0
+Source: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean:847,
+  LinearMap.nondegenerate_toLinearMap₂'_of_det_ne_zero'
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (toolchain leanprover/lean4:v4.37.1)
+Original signature: theorem nondegenerate_toLinearMap₂'_of_det_ne_zero' (h : M.det ≠ 0) :
+  (Matrix.toLinearMap₂' R M).Nondegenerate (S₁ := R) (S₂ := R)
+Dropped premise: h : M.det ≠ 0
+Mutation target: ∀ {R : Type u_1} {n : Type u_11} [inst : CommRing R] [inst_1 : DecidableEq n]
+  [inst_2 : Fintype n] [IsDomain R] {M : Matrix n n R},
+  ((Matrix.toLinearMap₂' R) M).Nondegenerate
+Verdict: BROKEN. Joint witness R = ULift ℤ, n = ULift (Fin 1), M = 0.
+  B_0 = 0 on the nontrivial module n → R, constant-one vector is orthogonal to all,
+  so SeparatingLeft fails; det 0 = 0.
+Local check: toLinearMap₂' 0 = 0 by ext/simp; apply h1.1 to the constant-one vector;
+  congrArg ULift.down gives (1:ℤ) = 0, norm_num. #print axioms claim/joint =
+  [propext, Classical.choice, Quot.sound]; drop-check target ok.
+Locators: Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean:529 (SeparatingLeft),
+  :544 (SeparatingRight), :548 (Nondegenerate); Matrix/SesquilinearForm.lean:830-850.
+Notes: explicit_target needed because S₁ S₂ of Matrix.toLinearMap₂' are not determined by
+  the raw target alone; the source supplies (S₁ := R) (S₂ := R).

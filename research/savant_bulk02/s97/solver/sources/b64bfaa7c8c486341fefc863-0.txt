@@ -1,0 +1,8 @@
+source: Mathlib/CategoryTheory/FiberedCategory/Fibered.lean line 127 (installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+local_name: CategoryTheory.Functor.IsFibered.isStronglyCartesian_of_exists_isCartesian
+used locators:
+- Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean: class Functor.IsCartesian (universal_property over φ' lifting the same f)
+- Mathlib/CategoryTheory/FiberedCategory/Cartesian.lean: class Functor.IsStronglyCartesian (universal_property' over g ≫ f)
+- Mathlib/CategoryTheory/FiberedCategory/HomLift.lean: IsHomLift, domain_eq, codomain_eq
+- Mathlib/CategoryTheory/Category/Preorder.lean: Preorder.smallCategory, homOfLE, leOfHom, Monotone.functor
+counterexample sketch (verified at Type 0): thin categories with objects a' over R', a over R, b over S; a' -> b, a -> b, no a' -> a; φ : a -> b cartesian but not strongly cartesian because g : R' -> R and φ' : a' -> b have no lift a' -> a over g; the deleted hypothesis h fails at a with f = g since every object over R' lacks a map to a.

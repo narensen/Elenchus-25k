@@ -1,0 +1,19 @@
+ID: fc69cf140fbeb278ffd69491-0
+Source: Mathlib/MeasureTheory/Integral/Lebesgue/Norm.lean line 40
+Declaration: MeasureTheory.lintegral_eNorm_of_nonneg
+Signature: theorem lintegral_eNorm_of_nonneg {f : α → ℝ} (h_nonneg : 0 ≤ f) :
+  ∫⁻ x, ‖f x‖ₑ ∂μ = ∫⁻ x, .ofReal (f x) ∂μ
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h_nonneg : 0 ≤ f (pointwise nonnegativity)
+Verdict: BROKEN (verified counterexample compiled with Lean)
+Mathematical status: the premise is sufficient but not necessary. For f(x) ≥ 0 the integrands
+  ‖f x‖ₑ and ENNReal.ofReal (f x) coincide; for f(x) < 0 the left integrand is ofReal(-f x) > 0
+  while the right one is 0. The two lintegrals agree exactly when f ≥ 0 μ-a.e.
+Counterexample: α = ULift.{u} Unit with μ = Measure.dirac (ULift.up ()), f ≡ -1.
+  Left side: ∫⁻ ‖-1‖ₑ ∂dirac = 1. Right side: ∫⁻ ofReal(-1) ∂dirac = 0.
+  Also 0 ≤ f fails at the unique point since -1 < 0.
+Universe: refuted at an arbitrary universe u with ULift.{u} Unit.
+Lean: claim and joint compiled under the pinned toolchain in ~/ElenchusPilot; the equality
+  is discharged by simp with ENNReal.ofReal_of_nonpos.

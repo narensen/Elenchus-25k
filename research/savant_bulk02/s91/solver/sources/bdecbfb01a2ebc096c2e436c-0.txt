@@ -1,0 +1,14 @@
+ID: bdecbfb01a2ebc096c2e436c-0
+Source: Mathlib/SetTheory/Ordinal/Univ.lean:183, Cardinal.small_of_lift_mk_le_lift
+  theorem small_of_lift_mk_le_lift {α : Type u} {c : Cardinal.{v}}
+    (hα : lift.{v} #α ≤ lift.{u} c) : Small.{v} α
+Drop: hα. Target: ∀ {α : Type u} {c : Cardinal.{v}}, Small.{v} α.
+Related: Mathlib/Logic/Small/Defs.lean:79 small_self (Small.{v} α for α : Type v),
+  :123 not_small_type (¬ Small.{u} (Type max u v)).
+Inspected: Small is Nonempty (α ≃ Shrink α); for u ≤ v every α : Type u is already a
+  type in Type v, so the mutated statement is true there, while at u = v+1 it is false
+  at α = Type v. The replay keeps the source's rigid universe parameters u v, so no
+  uniform proof or refutation exists. Local work file:
+  solver/work/bdecbfb01a2ebc096c2e436c-0.lean (replay isDefEq attempt: target mismatch),
+  solver/work/bdecbfb01a2ebc096c2e436c-0-why.lean (refutation at u = v+1 compiles).
+Outcome: UNSOLVED.

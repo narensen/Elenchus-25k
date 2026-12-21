@@ -1,0 +1,29 @@
+ID: 915dfc0991fd9dbb79bc2b57-0
+source_id: 915dfc0991fd9dbb79bc2b57
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+mathlib_file: Mathlib/CategoryTheory/Monoidal/CommComon_.lean
+manifest_line: 81
+declaration: CategoryTheory.CommComon.hom_ext
+signature: lemma hom_ext {A B : CommComon C} (f g : A ⟶ B) (h : f.hom.hom = g.hom.hom) : f = g
+actual_decl_line (pinned checkout): 84
+context (line 35): variable {C : Type u₁} [Category.{v₁} C] [MonoidalCategory.{v₁} C] [BraidedCategory.{v₁} C]
+related_declarations:
+  - CommComon_.lean line 39: structure CommComon (C) where X : C; [comon : ComonObj X]; [comm : IsCommComonObj X]
+  - CommComon_.lean line 71: Category (CommComon C) induced from Comon C
+  - CommComon_.lean line 93: forget₂Comon : CommComon C ⥤ Comon C
+  - Comon_.lean line 46: class ComonObj (X : C) with counit, comul, counit_comul, comul_counit, comul_assoc
+  - Comon_.lean line 81: class IsComonHom (f : M ⟶ N) : Prop with hom_counit, hom_comul
+  - Comon_.lean line 149: structure Hom (M N : Comon C) where hom : M.X ⟶ N.X; [isComonHom_hom]
+  - Comon_.lean line 462: class IsCommComonObj (X : C) [ComonObj X] with comul_comm : Δ ≫ (β_ X X).hom = Δ
+  - Monoidal/Braided/Basic.lean line 49: class BraidedCategory
+  - Monoidal/Category.lean line 167: class MonoidalCategory
+notes:
+  - The target is mathematically false for general C. For example in C = ModuleCat ℝ, the
+    polynomial coalgebra A = ℝ[t] with comul(t) = t ⊗ 1 + 1 ⊗ t and counit(t) = 0 is a
+    cocommutative comonoid, and t ↦ t and t ↦ 0 are two distinct comonoid endomorphisms.
+  - No certificate was produced: the target's universes u₁ (object universe) and v₁ (hom universe)
+    are independent, and Mathlib's braided monoidal categories either live at fixed universes or one
+    universe above their objects (ModuleCat R : Type (max u (v+1)), Type u : Type (u+1), functor
+    categories), so a standalone refutation at arbitrary u₁, v₁ would require hand-building a
+    braided monoidal category (objects ULift.{u₁}, homs ULift.{v₁}) plus a comonoid counterexample.
+    That exceeded the item budget. Submitted as UNSOLVED, not as a false claim.

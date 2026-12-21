@@ -1,0 +1,8 @@
+source_id: 3fe0bc064c07876cd9c4712c
+path: Mathlib/RingTheory/Binomial.lean
+line: 425
+local_name: choose_zero_pos
+source_revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+installed_revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+signature: theorem choose_zero_pos (R) [NonAssocRing R] [Pow R ℕ] [NatPowAssoc R] [BinomialRing R]
+    {k : ℕ} (h_pos : 0 < k) : choose (0 : R) k = 0

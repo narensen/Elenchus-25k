@@ -1,0 +1,6 @@
+443fb2122bd445741c42f4fb-0
+source: Mathlib/MeasureTheory/Group/IntegralConvolution.lean:43 (MeasureTheory.integral_mconv), installed revision 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+dropped premise: hf : Integrable f (μ ∗ₘ ν)
+status: UNSOLVED within budget.
+why false without hf: both sides are junk values when the relevant functions are not integrable (integral_undef gives 0), and the two junk conventions do not agree. Counterexample sketch: M = ℝ × ℝ (additive), μ = volume on [0,1] × {0}, ν = volume on {0} × [0,1], f (a,b) = (a²-b²)/(a²+b²)². Then μ ∗ₘ ν = volume on [0,1]², f is not integrable there (behaves like 1/r² near the origin), so the left side is 0; the inner integral is ∫_0^1 (a²-b²)/(a²+b²)² db = 1/(1+a²) (antiderivative b/(a²+b²)), so the right side is ∫_0^1 da/(1+a²) = π/4 ≠ 0.
+related facts inspected: MeasureTheory.integrable_mconv_iff (same file, line 37) requires AEStronglyMeasurable f (μ ∗ₘ ν); MeasureTheory.integral_mconv itself is proved via integral_map and integral_prod.

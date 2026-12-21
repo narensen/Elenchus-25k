@@ -1,0 +1,6 @@
+Source: Mathlib/RepresentationTheory/Rep/Basic.lean (pinned 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 932: lemma free_ext (f g : free k G α ⟶ A) (h : ∀ i : α, f.hom (single i (.single 1 1)) = g.hom (single i (.single 1 1))) : f = g
+- line 919: abbrev free : Rep k G := Rep.of (Representation.free k G α)
+- line 931: abbrev freeLiftLEquiv : (free k G α ⟶ A) ≃ₗ[k] (α → A)
+- Representation.free and freeLift in Mathlib/RepresentationTheory/Basic.lean (~line 719)
+Mutation: drop h. Counterexample k = ULift Q, G = ULift Unit, α = ULift Unit, A = free k G α, f = 0, g = id; the basis vector single () (single 1 1) is nonzero and the two maps differ on it.

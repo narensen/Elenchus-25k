@@ -1,0 +1,17 @@
+Source: Mathlib/RingTheory/PowerSeries/Order.lean (pinned 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf)
+- line 221: theorem le_order_pow_of_constantCoeff_eq_zero (n : Nat) (hf : phi.constantCoeff = 0) : n <= (phi ^ n).order
+- line ~205: theorem le_order_pow (phi : R[[X]]) (n : Nat) : n • order phi <= order (phi ^ n)
+- line ~215: theorem one_le_order_iff_constCoeff_eq_zero : 1 <= phi.order <-> phi.constantCoeff = 0
+- line 348: theorem order_one : order (1 : R[[X]]) = 0
+Authoritative reference: Bourbaki, Algèbre commutative, or any standard treatment of the order of a power series; the order is the multiplicity at 0 and is additive on products in an integral domain.
+Mutation: drop hf. Counterexample phi = 1, n = 1: order (1^1) = 0 < 1, while constantCoeff 1 = 1 != 0.
+
+CORRECTION NOTE (solver self-check after submission; submitted record is preserved unchanged):
+The submitted record declares `universe u`, but the pinned source declaration uses universe
+parameter name `u_1`. replay_mathlib.py compares the claim type against the source type with
+universe level parameters compared by name, so the submitted record fails isDefEq ("target
+mismatch"). Renaming the universe parameter to `u_1` (replacing every `Type u` and `ULift.{u}`
+by `Type u_1` and `ULift.{u_1}`) was verified to pass replay_mathlib.py on a copy, with
+'claim' and 'joint' depending only on [propext, Classical.choice, Quot.sound]. The record in
+solver/ must NOT be edited in place; a reviewer correction with the renamed universe is the
+recovery action.

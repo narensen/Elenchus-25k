@@ -1,0 +1,34 @@
+ID: 1258a3f70dc3c6026e465fc6-0
+Source: SmoothBumpCovering.embeddingPiTangent_ker_mfderiv
+File: Mathlib/Geometry/Manifold/WhitneyEmbedding.lean, line 95
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (leanprover/lean4:v4.37.1)
+Mutation: premise deletion, dropped hx : x ∈ s
+Target: ∀ {ι : Type uι} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {H : Type uH} [TopologicalSpace H] {I : ModelWithCorners ℝ E H}
+  {M : Type uM} [TopologicalSpace M] [ChartedSpace H M] [IsManifold I (↑⊤) M] [T2Space M]
+  [Fintype ι] {s : Set M} (f : SmoothBumpCovering ι I M s) (x : M),
+  (↑(mfderiv% ⇑(SmoothBumpCovering.embeddingPiTangent✝ f) x)).ker = ⊥
+
+Relevant definitions inspected:
+- SmoothBumpCovering (Mathlib/Geometry/Manifold/PartitionOfUnity.lean:111): c, toFun, c_mem',
+  locallyFinite', eventuallyEq_one'.
+- embeddingPiTangent (WhitneyEmbedding.lean:56): val x i = (f i x • extChartAt I (f.c i) x, f i x),
+  a subtype C^∞⟮I, M; 𝓘(ℝ, ι → E × ℝ), ι → E × ℝ⟯ = {g : M → ι → E × ℝ // CMDiff ∞ g}, so the
+  coercion ⇑ is exactly the function fun x i => (f i x • extChartAt I (f.c i) x, f i x).
+- The declaration is private in the installed olean (manifest name
+  _private.Mathlib.Geometry.Manifold.WhitneyEmbedding.0.SmoothBumpCovering.embeddingPiTangent...),
+  so the explicit target uses the underlying function value instead of the inaccessible name.
+- IsOpenEmbedding.singletonChartedSpace and IsOpenEmbedding.isManifold_singleton
+  (Mathlib/Geometry/Manifold/IsManifold/Basic.lean ~995-1010).
+- ModelWithCorners.ofTargetUniv (IsManifold/Basic.lean:192).
+
+Verdict: BROKEN.
+Counterexample: M = ULift.{uM} ℝ, H = ULift.{uH} ℝ, E = ULift.{uE} ℝ, I the lift identity
+ModelWithCorners (toFun and invFun both ULift.up ∘ ULift.down, source = target = univ),
+ι = PEmpty.{uι+1}, s = ∅, f the vacuous SmoothBumpCovering (no index), x = 0. The codomain
+ι → E × ℝ is a singleton, so the mfderiv is a linear map into a subsingleton and its kernel is ⊤,
+not ⊥. The dropped premise x ∈ s is false since s = ∅.
+Joint: same data, ¬ (ker = ⊥) ∧ ¬ x ∈ s.
+Lean check: claim and joint compile under lock 1; kernel = ⊤ is proved by Submodule.eq_top_iff'
+and the top/bottom distinction by Nontrivial (TangentSpace I x) and bot_lt_top. Axioms: claim and
+joint depend on propext, Classical.choice, Quot.sound only.

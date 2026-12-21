@@ -1,0 +1,27 @@
+ID: 46f0098633bd0ce231987d9e-0
+Source: Mathlib/GroupTheory/QuotientGroup/UnitsModPow.lean:89
+Local name: Units.ModPow.subsingleton_of_forall_exists_pow
+Installed Mathlib revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+
+Original signature:
+lemma subsingleton_of_forall_exists_pow (h : ∀ u : αˣ, ∃ w : αˣ, u = w ^ n) :
+    Subsingleton (ModPow α n)
+
+Dropped hypothesis: h : ∀ u : αˣ, ∃ w : αˣ, u = w ^ n
+
+Verdict: BROKEN. Counterexample α = ℝ (ULift ℝ for the universe-polymorphic refutation),
+n = 2: the unit -1 is not a square in ℝˣ, so -1 and 1 are distinct classes in
+ℝˣ/(ℝˣ)². The same witness makes the dropped hypothesis false.
+
+Definitions and lemmas inspected (pinned checkout):
+- Mathlib/GroupTheory/QuotientGroup/UnitsModPow.lean: Units.ModPow is by definition
+  αˣ ⧸ (powMonoidHom n).range; mk_eq_one_iff, mk_eq_mk_iff, congr, piEquiv,
+  subsingleton_of_forall_exists_pow (target).
+- Mathlib/Algebra/Group/ULift.lean: ULift.mul, MulEquiv.ulift (ULift α ≃* α).
+- Mathlib/Algebra/Group/Units/Defs.lean: Units, Units.val_pow_eq_pow_val.
+- Mathlib/Logic/Equiv/Defs.lean: Equiv.subsingleton (e : α ≃ β) [Subsingleton β] →
+  Subsingleton α.
+
+No external source was needed: the computation is elementary (a real square is
+nonnegative, so -1 is not a square in ℝˣ).

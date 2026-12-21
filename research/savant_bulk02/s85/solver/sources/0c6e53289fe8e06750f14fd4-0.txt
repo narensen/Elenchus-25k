@@ -1,0 +1,16 @@
+ID: 0c6e53289fe8e06750f14fd4-0
+Declaration: CategoryTheory.ObjectProperty.trW_of_unop
+Source: Mathlib/CategoryTheory/Triangulated/Opposite/Subcategory.lean line 62 (lemma trW_of_unop)
+Definition of trW: Mathlib/CategoryTheory/Triangulated/Subcategory.lean line 449
+  P.trW f := ∃ Z g h, Triangle.mk f g h ∈ distTriang C ∧ P Z
+Related: Triangle.isZero3_iff_isIso1 in Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
+  (IsZero T.obj3 ↔ IsIso T.mor1); IsTriangulated class at Subcategory.lean line 177.
+Source revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Mutation: dropped hypothesis hf : P.unop.trW f.unop
+Verdict: UNSOLVED
+Why: mathematically false (P := the zero object property is triangulated, and P.trW f implies
+IsIso f, so a non-invertible f refutes it), but a formal certificate needs a pretriangulated
+category at arbitrary universes u_1 v_1, an IsTriangulated instance for the zero property and a
+nonzero object. Not completed within budget; left UNSOLVED rather than guessed.

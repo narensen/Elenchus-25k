@@ -1,0 +1,21 @@
+ID: 15893de7e51918a6babb76f3-0
+Source: Mathlib/NumberTheory/NumberField/Units/Basic.lean line 253
+Declaration: NumberField.Units.torsion_eq_zpowers_neg_one_of_nrRealPlaces_pos
+Signature: theorem torsion_eq_zpowers_neg_one_of_nrRealPlaces_pos (h : 0 < nrRealPlaces K) :
+  torsion K = Subgroup.zpowers (-1)
+Revision (manifest): 3b556f815b813d7d43e156c4ffc2c07abb413ce0
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Toolchain: leanprover/lean4:v4.37.1
+Dropped premise: h : 0 < NumberField.InfinitePlace.nrRealPlaces K
+Verdict: BROKEN (verified counterexample compiled with Lean)
+Mathematical status: the premise is sufficient but not necessary. A real embedding sends every
+  root of unity to ±1, so torsion K ⊆ {±1} = zpowers(-1); without a real place the torsion can
+  be larger. The witness K = Q(ζ₄) contains a primitive 4th root ζ with ζ² ≠ 1, so ζ ∈ torsion
+  but ζ ∉ zpowers(-1) (every power of -1 squares to 1).
+Counterexample: K = CyclotomicField.{u} 4 (ULift.{u} ℚ) with ζ = IsCyclotomicExtension.zeta 4 _ K
+  and hζ : IsPrimitiveRoot ζ 4. Then hζ.toInteger is a unit of 𝓞 K with inverse its cube,
+  hζ.toInteger ^ 4 = 1, and hζ.toInteger ^ 2 ≠ 1. Also nrRealPlaces K = 0 because
+  IsPrimitiveRoot.nrRealPlaces_eq_zero_of_two_lt applies with 2 < 4.
+Universe: refuted at an arbitrary universe u; the base field is ULift.{u} ℚ and
+  NumberField (ULift ℚ) is derived from NumberField ℚ via NumberField.of_module_finite.
+Lean: claim and joint compiled under the pinned toolchain in ~/ElenchusPilot.

@@ -1,0 +1,4 @@
+Source: Mathlib/Algebra/Category/CoalgCat/Basic.lean, line 96, `CoalgCat.hom_ext`.
+Signature: lemma hom_ext {M N : CoalgCat.{v} R} (f g : M ⟶ N) (h : f.toCoalgHom = g.toCoalgHom) : f = g.
+Mutation: delete h. Target: ∀ ... (f g : M ⟶ N), f = g.
+Status: UNSOLVED within budget. The mutation is false: one needs a coalgebra carrying two distinct coalgebra endomorphisms (for example monoid-algebra endomorphisms induced by different monoid endomorphisms). Formalizing such a witness, its Coalgebra instance and the CoalgHom compatibility, in the universe-polymorphic setting, exceeded the budget.

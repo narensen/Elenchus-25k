@@ -1,0 +1,8 @@
+source: TwoSidedIdeal.mem_sup_left
+path: Mathlib/RingTheory/TwoSidedIdeal/Lattice.lean:32
+revision: 3b556f815b813d7d43e156c4ffc2c07abb413ce0 (source) / 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (installed)
+signature: lemma mem_sup_left {I J : TwoSidedIdeal R} {x : R} (h : x ∈ I) : x ∈ I ⊔ J
+drop: h : x ∈ I
+verdict: BROKEN. Witness R = ULift Z, I = J = bottom, x = up 1. Bottom ideal is {0}; 1 is nonzero.
+relevant lemmas: TwoSidedIdeal.mem_bot, le_sup_left, TwoSidedIdeal.mem_sup.
+universe note: R : Type u_1 preserved with ULift.{u_1} Z.

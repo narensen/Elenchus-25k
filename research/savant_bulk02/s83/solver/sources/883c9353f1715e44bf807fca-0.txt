@@ -1,0 +1,11 @@
+id: 883c9353f1715e44bf807fca-0
+source_id: 883c9353f1715e44bf807fca
+declaration: Option.map₂_map_left_comm
+locator: Mathlib/Data/Option/NAry.lean:151 (source revision 3b556f815b813d7d43e156c4ffc2c07abb413ce0)
+installed: ~/ElenchusPilot/.lake/packages/mathlib @ 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf, leanprover/lean4:v4.37.1
+related definitions inspected:
+- Option.map₂ (Mathlib.Data.Option.Basic): none if either argument is none, otherwise f applied to both values
+- Option.map_map / Option.map_mul: functoriality of Option.map
+- symmetric variants map_map₂_distrib_left, map_map₂_right_comm, map_map₂_distrib (same file)
+mutation: drop h_left_comm : ∀ a b, f (g a) b = g' (f' a b). Target: map₂ f (a.map g) b = (map₂ f' a b).map g'.
+verdict: BROKEN. Witness a = b = some (), f ≡ up true, f' ≡ up false, g ≡ up (), g' = fun d => up d.down: LHS = some (up true) ≠ some (up false) = RHS, and h_left_comm fails.

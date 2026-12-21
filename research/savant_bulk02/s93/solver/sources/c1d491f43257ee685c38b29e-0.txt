@@ -1,0 +1,8 @@
+ID: c1d491f43257ee685c38b29e-0
+Source: Mathlib/Data/Nat/Choose/Central.lean line 72 (centralBinom_lt_four_pow)
+Declaration: Nat.centralBinom_lt_four_pow
+Installed revision: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf  Toolchain: leanprover/lean4:v4.37.1
+Dropped hypothesis: ['h', 'n ≠ 0']
+Target: ∀ {n : ℕ}, n.centralBinom < 4 ^ n
+Notes: Counterexample n = 0: Nat.centralBinom 0 = 1 and 4^0 = 1, so 1 < 1 fails.
+Pinned definitions inspected in Mathlib/Data/Nat/Choose/Central.lean.

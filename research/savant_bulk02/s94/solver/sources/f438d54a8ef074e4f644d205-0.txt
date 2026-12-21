@@ -1,0 +1,4 @@
+Source: Mathlib/Topology/Order/CountableSeparating.lean, line 69, `Filter.EventuallyEq.of_forall_eventually_le_iff` (manifest source id f438d54a8ef074e4f644d205, revision 3b556f81..., installed 58f6e1ab...).
+Signature: lemma of_forall_eventually_le_iff (h : ∀ x, ∀ᶠ a in l, f a ≤ x ↔ g a ≤ x) : f =ᶠ[l] g.
+Mutation: delete h.
+Result: BROKEN. Witness X = ℝ, α = ℕ, l = atTop, f = 0, g = 1. The deleted premise fails at x = 0 and the conclusion f =ᶠ g fails. The record's code compiles under the pinned toolchain and proves the negation at arbitrary universes using ULift ℝ with the transferred order topology.
