@@ -1,0 +1,13 @@
+{
+  "id": "c663a653e8494261fde59e15",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1057.lean#L104",
+  "status": "unresolved",
+  "statement": "Let C(x) := #{n in N : n <= x and n is a Carmichael number}, viewed as a real number. The claim is: for all sufficiently large real x, C(x) > x^0.33336704 (real power). A Carmichael number is a composite squarefree n with p - 1 | n - 1 for every prime p | n. This is the formal-conjectures variant erdos_1057.variants.harman_lower_bound; since 0.33336704 > 2/7 = 0.285714..., it is stronger than erdos_1057.variants.agp_lower_bound and also implies erdos_1057.variants.agp_infinite. It is a lower bound toward the open main question C(x) = x^{1-o(1)}.",
+  "evidence": "Read research/history_night/r0870/source.lean lines 101-107 (declaration erdos_1057.variants.harman_lower_bound). Fetched https://www.erdosproblems.com/1057: it attributes C(x) > x^0.33336704 to Harman [Ha08], Int. J. Number Theory (2008) 241-248, but gives no proof. Fetched https://arxiv.org/html/2612.25606v2: it does not discuss Harman's bound. The local reference cache research/history_night/r0870/references/history-r0870-1/ is empty, and Harman's paper (Watt's mean value theorem and Carmichael numbers) was not accessible as readable text in this environment.",
+  "gap": "No proof text was inspected. Precise mathematical obstacle: the exponent 0.33336704 is a numerical output of Harman's argument, which combines Watt's mean value theorem for exponential sums over primes with sieve weights in the AGP-type construction of Carmichael numbers; certifying it requires reproducing the analytic estimate with its explicit constants and the subsequent optimization, none of which can be checked without the paper. The journal article is not locally available and was not obtainable as text. Attribution on a problem page is not a proof, and I do not infer the result from a 'solved' tag; the sibling AGP bounds are also unverified here.",
+  "job": "history-r0870-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "eebd51261f481827a6b35db9109179db287970800498a902eb449bc4b62c7d18"
+}

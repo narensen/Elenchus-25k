@@ -1,0 +1,8 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "packet_sha256": "510a1bcd15a35b8959341393d8a1c750560ea28ee3e272b331063aa32a150443",
+  "provider": "opencode",
+  "registered": 1797925684,
+  "revision": null,
+  "task": "local:opencode:elenchus-ds-b008-6ce69af9bff3f298209da1b3-rewrite"
+}

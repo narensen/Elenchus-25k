@@ -1,0 +1,13 @@
+{
+  "id": "2adb6073ec0f9d3036e0a595",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1062.lean#L82",
+  "status": "unresolved",
+  "statement": "For n\u2208\u2115, let f(n) be the largest cardinality of a subset A\u2286{1,...,n} such that for every a\u2208A there is at most one b\u2208A\u2216{a} with a dividing b. Then, for all sufficiently large n, 0.6725\u00b7n\u2264f(n)\u22640.6736\u00b7n, where the constants and inequalities are interpreted in \u211d.",
+  "evidence": "Read research/history_night/r1465/source.lean lines 80-85: `Erdos1062.erdos_1062.variants.lebensold_bounds` is tagged solved, but its proof is `sorry`. Fetched https://doi.org/10.1002/sapm1977563291 (a bibliographic record only) and the MaRDI record Q4143384 at https://portal.mardi4nfdi.de/wiki/A_Divisibility_Problem; the zbMATH review there says the paper decomposes {1,...,n} into divisibility chains and obtains 0.6725n\u2264max|Q|\u22640.6736n for sufficiently large n. I did not access the article itself, so I inspected no proof lines and could not check the constants.",
+  "gap": "The full four-page article is not available here; only its abstract and review summary were inspected. Missing are the precise chain decomposition, the optimization yielding 0.6725 and 0.6736, the proof that both inequalities hold eventually (and any threshold), and an independent check of the constants. A refereed citation is strong historical evidence but is not a proof I can reproduce, and the pinned Lean declaration ends in `sorry`; obtain and audit the paper or a detailed independent exposition before marking the bracket proved.",
+  "job": "history-r1465-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a9f73312971fe58720167e0009bcbda0d6def28524b512f6b1271b20db44d45d"
+}

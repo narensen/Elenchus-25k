@@ -1,0 +1,18 @@
+{
+  "id": "8907486e4ffaaebcc65e9dec",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/112970.lean#L74",
+  "status": "proof_draft",
+  "statement": "Let a : \u2115 \u2192 \u2115 be the generalized Stern sequence A112970: a(0) = 1, a(1) = 1, a(2k+1) = a(k) for k \u2265 0, and a(2k) = a(k) + a(k\u22122) for k \u2265 1, with a(m) = 0 for m < 0. Then for every n \u2208 \u2115, a(2^n) = a(2^(n+1) + 1).",
+  "evidence": "Read the target in the pinned source research/history_night/r1329/source.lean lines 69-78 (OeisA112970.conjecture1). Read the local copy of the linked proof, research/history_night/r1329/references/history-r1329-1/2d09789b8369a38cf795563ca9d1fa2391a58c2b8d06e60d8aa97bbb9ae9dd62.txt (original https://raw.githubusercontent.com/KitaKen1/oeis-a112970-formal-conjectures/71ae72f443bd9bee7d958f0a19d9f9ec5ab82af5/lean/OeisA112970FC.lean): lemma a_odd at lines 18-24 and theorem conjecture1_solved at lines 43-46. Checked the identity by hand from the recurrence: n = 0 gives a(1) = a(3) = 1, n = 1 gives a(2) = a(5) = 1, n = 2 gives a(4) = a(9) = 2, n = 3 gives a(8) = a(17) = 3. No Lean compilation was run in this job; the Lean proof was read, not machine-verified.",
+  "locator": "KitaKen1/oeis-a112970-formal-conjectures, lean/OeisA112970FC.lean, theorem conjecture1_solved (lines 43-46) using lemma a_odd (lines 18-24); local copy research/history_night/r1329/references/history-r1329-1/2d09789b8369a38cf795563ca9d1fa2391a58c2b8d06e60d8aa97bbb9ae9dd62.txt; original URL https://raw.githubusercontent.com/KitaKen1/oeis-a112970-formal-conjectures/71ae72f443bd9bee7d958f0a19d9f9ec5ab82af5/lean/OeisA112970FC.lean",
+  "argument": "Fix n \u2208 \u2115 and put k = 2^n. Then 2^(n+1) + 1 = 2\u00b72^n + 1 = 2k + 1 is odd and at least 3. The odd branch of the recurrence gives a(2k+1) = a(k), that is, a(2^(n+1)+1) = a(2^n). This holds for every n, including n = 0, where it reads a(3) = a(1) and both sides are 1 by the base values and the odd branch at 3. The even branch is never used.",
+  "method": "Direct instantiation of the odd branch a(2k+1) = a(k) at k = 2^n; equivalently, a is constant along the dyadic ray 2^n, 2^(n+1)+1, 2^(n+2)+3, \u2026",
+  "hypotheses": "n is an arbitrary natural number; no inequality on n is needed because 2^(n+1)+1 \u2265 3 > 1, so the odd branch always applies. The claim concerns the specific sequence defined by the recurrence above. It is the equality half of the OEIS comment a(2^n) = a(2^(n+1)+1) = A033638(n); the value half is a separate target and is not used here.",
+  "intuition": "In binary the odd branch deletes a trailing 1. The number 2^(n+1)+1 is 2^n shifted left once with a 1 appended, so deleting that 1 returns 2^n; the sequence cannot distinguish the two indices.",
+  "exercise": "Derived exercise: show that for all n, j \u2208 \u2115, a(2^n) = a(2^j\u00b7(2^n+1) \u2212 1). Solution: induction on j. For j = 0 it is trivial. For the step, 2^(j+1)(2^n+1) \u2212 1 = 2(2^j(2^n+1) \u2212 1) + 1 is odd, so the odd branch gives a(2^(j+1)(2^n+1) \u2212 1) = a(2^j(2^n+1) \u2212 1) = a(2^n) by the induction hypothesis. The case j = 1 is exactly the target.",
+  "job": "history-r1329-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "29a61b6f827e033e7db285f008b315aeaba0c9c16e0a6a8e367d69b70dcc634a"
+}

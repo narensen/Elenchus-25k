@@ -1,0 +1,13 @@
+{
+  "id": "1a216cdbe3e96c8cf4938dfb",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/190969.lean#L83",
+  "status": "unresolved",
+  "statement": "Let a : \u2115 \u2192 \u2124 be defined by a(0)=0, a(1)=1 and a(n+2)=5a(n+1)\u22128a(n). For an odd prime p (p prime, p \u2260 2), let S(p)=\u03a3_{k=0}^{p\u22121} a(4k)\u00b7C(2k,k)^3\u00b7(\u22124096)^{\u2212k}, where C(2k,k) is the central binomial coefficient and (\u22124096)^{\u2212k} is the inverse of (\u22124096)^k in Z/p^3Z. If p \u2261 1, 2 or 4 (mod 7), then S(p) \u2261 0 (mod p^3).",
+  "evidence": "Read research/history_night/r1332/source.lean lines 78-88 (conjecture_2) and lines 59-76 (sMod and conjecture_1). Inspected OEIS A190969 at https://oeis.org/A190969: the comment by Zhi-Wei Sun dated Mar 13 2013 states exactly these two congruences for S(p). Inspected Z.-W. Sun, Open conjectures on congruences, Nanjing Univ. J. Math. Biquarterly 36 (2019), Conjecture 96 at http://maths.nju.edu.cn/~zwsun/191o.pdf (also http://maths.nju.edu.cn/~zwsun/SunConj.pdf): the p^3 split-prime case is still listed as an open conjecture, together with related v_{4k}(5,8) and weighted congruences. Inspected the general Lucas-sequence congruence paper arXiv:1610.03384 (Supercongruences involving Lucas sequences). The source's cited arXiv:1211.1588 is about prime representations and does not state or prove this supercongruence in the version inspected. The Palomar record PALOMAR-2026-12-04-000075 v1 (https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000075-v1.json) describes a Lean 4 formalization of the statement; I did not independently verify it and do not treat it as a human-readable mathematical proof.",
+  "gap": "No independently checkable proof was found. The OEIS entry and Sun's 2019 collection only state the conjecture; the only proof artifact located is the Lean formalization cited by Palomar (multiple files, roughly 560 KB of Lean source), whose correctness I cannot independently establish here. The precise mathematical obstacle is to prove the p^3 congruence for the Lucas-weighted hypergeometric sum, which requires a p-adic Clausen\u2013Legendre lift together with a CM computation over Q(\u221a\u22127); no published human-readable argument for this Lucas-weighted sum was located.",
+  "job": "history-r1332-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601"
+}

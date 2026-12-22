@@ -1,0 +1,18 @@
+{
+  "id": "956eb3d56eaefe77908ab73d",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/602.lean#L448",
+  "status": "disproof_draft",
+  "statement": "The claim 'for every type \u03b1, every index type I and every pairwise disjoint family A : I \u2192 Set \u03b1 there is a 2-colouring f : \u03b1 \u2192 Fin 2 such that no A i is monochromatic' is false. Equivalently: \u00ac \u2200 {\u03b1 I : Type} (A : I \u2192 Set \u03b1), (\u2200 i j, i \u2260 j \u2192 Disjoint (A i) (A j)) \u2192 HasPropertyB I A.",
+  "evidence": "Read research/history_night/r1277/source.lean in full (472 lines). The proposition disjoint_without_infinite_claim is defined at lines 436-439, and its disproof declaration is at lines 448-450 with a complete tactic proof at lines 451-471; the assigned URL fragment #L448 matches. I checked the counterexample and the monochromaticity of singletons directly.",
+  "locator": "FormalConjectures/ErdosProblems/602.lean, declaration disjoint_without_infinite_claim.disproof, statement lines 448-450, proof lines 451-471; the disproved proposition is defined at lines 436-439 (pinned commit c22ff4f30473e4e396a5c7acafea00fee4ae8fac).",
+  "argument": "Counterexample: \u03b1 = \u2115, I = Fin 2, A 0 = {0} and A 1 = {1}. The family is pairwise disjoint: for i \u2260 j in Fin 2 the sets {0} and {1} are disjoint. Suppose f : \u2115 \u2192 Fin 2 were a colouring with no monochromatic A i. For A 0 = {0}, monochromaticity means \u2200 x \u2208 {0}, \u2200 y \u2208 {0}, f x = f y; taking x = y = 0 this is f 0 = f 0, which holds. Hence {0} is monochromatic under every f, contradicting the requirement for i = 0. Therefore no such f exists and HasPropertyB (Fin 2) A fails.",
+  "method": "Explicit finite counterexample together with the observation that a singleton is vacuously monochromatic: the only pair of elements in a singleton is (x, x).",
+  "hypotheses": "Only pairwise disjointness is assumed; the missing hypothesis is infiniteness of the A i, and the counterexample uses finite singletons. This shows that the infiniteness hypothesis in erdos_602.variants.disjoint is load-bearing, not technical. Note also that a member A i = \u2205 destroys Property B, since IsMonochromatic f \u2205 holds vacuously for every f.",
+  "intuition": "Disjointness is a compatibility condition that lets independent colour choices coexist; it says nothing about whether a set has enough points to receive two colours. A one-point set is monochromatic no matter what, so the naive relaxation fails for the most trivial reason.",
+  "exercise": "Derived exercise: show that a pairwise disjoint family (A i) has Property B if and only if every A i has at least two elements. Solution: if A i = \u2205 or A i = {x}, then IsMonochromatic f (A i) holds for every f, so no colouring works. Conversely, if every A i has two distinct elements a_i, b_i, colour all b_i with 1 and everything else with 0; disjointness gives a_i \u2260 b_j for every j, so a_i receives 0 while b_i receives 1, making every A i non-monochromatic.",
+  "job": "history-r1277-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "20e72b084e7e2352d75963452a916f43e7e0ed13e2b5f1078ef709021ebad91b"
+}

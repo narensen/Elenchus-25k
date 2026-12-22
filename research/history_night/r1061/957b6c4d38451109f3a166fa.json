@@ -1,0 +1,18 @@
+{
+  "id": "957b6c4d38451109f3a166fa",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/PropertyB.lean#L66",
+  "status": "proof_draft",
+  "statement": "Let m(n) be the least number of edges in a finite n-uniform hypergraph that does not have Property B, where Property B means that the vertex set admits a 2-coloring for which every edge contains vertices of both colors. Then m(1) = 1.",
+  "evidence": "Read research/history_night/r1061/source.lean lines 1-145. Lines 44-55 define IsCounterexample, counterexampleSizes and propertyBNumber as the sInf of edge counts of finite n-uniform hypergraphs without Property B. Lines 57-63 prove ne_zero_of_mem_counterexampleSizes. Lines 66-71 give a complete Lean proof of propertyBNumber_one, not a sorry: the witness is the 1-uniform hypergraph on one vertex with the single edge {0}, and the lower bound uses the nonzero lemma.",
+  "locator": "research/history_night/r1061/source.lean, theorem propertyBNumber_one at lines 66-71 (proof lines 68-71), with the supporting lemma ne_zero_of_mem_counterexampleSizes at lines 57-63.",
+  "argument": "Upper bound: take v=1 and A : Fin 1 -> Finset (Fin 1) to be the constant edge {0}. Every edge has cardinality 1, and any 2-coloring of the single vertex makes {0} monochromatic, so this hypergraph has no Property B. Hence 1 is in counterexampleSizes 1 and m(1), being their infimum, is at most 1. Lower bound: if 0 were in counterexampleSizes 1, say witnessed by A : Fin 0 -> Finset (Fin v), then the image family is empty; the empty family has Property B (any coloring works), contradicting the definition of IsCounterexample. Thus every member of counterexampleSizes 1 is nonzero, so every member is at least 1. The set is nonempty because of the one-edge witness, so its infimum is at least 1. Therefore m(1)=1.",
+  "method": "Unwind the sInf definition, exhibit a one-edge obstruction, and use the fact that an empty edge family is always 2-colorable to rule out zero. The source Lean proof packages the lower bound as ne_zero_of_mem_counterexampleSizes and then uses Nat.sInf_mem and Nat.one_le_iff_ne_zero.",
+  "hypotheses": "The hypergraph is finite and exactly 1-uniform, so every edge is a singleton. Property B is ordinary 2-colorability of the vertex set with no monochromatic edge. The argument does not depend on the number of vertices, and isolated vertices are harmless.",
+  "intuition": "A singleton edge can never be bichromatic: it contains only one vertex, so it receives only one color. Conversely, with no edges there is nothing to obstruct a coloring. Thus the first obstruction appears at exactly one edge.",
+  "exercise": "Derived exercise: prove m(1) >= 1 directly from the definition, without using Nat.sInf. Solution: suppose m=0 is a counterexample size. Then there is a finite 1-uniform family A with no Property B and no edges at all. Its image family is empty. Color every vertex red; an empty family has no monochromatic edge, so it has Property B, contradiction. Hence no counterexample has zero edges, and the one-edge example gives m(1)=1.",
+  "job": "history-r1061-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "759be3756f477a5ff061cf66efa613c61c422e3078c42b28fe791aa5115120e6"
+}

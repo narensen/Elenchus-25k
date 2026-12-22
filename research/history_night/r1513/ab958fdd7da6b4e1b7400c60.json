@@ -1,0 +1,18 @@
+{
+  "id": "ab958fdd7da6b4e1b7400c60",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/399.lean#L54",
+  "status": "disproof_draft",
+  "statement": "Over the natural numbers: there exist n, x, y, k \u2208 \u2115 with 1 < x\u00b7y and 2 < k such that n! = x^k + y^k or n! + y^k = x^k. This is the negation of Erd\u0151s problem 399, which asks whether n! = x^k \u00b1 y^k has no solutions in \u2115 with xy > 1 and k > 2; the '\u2212' branch is written n! + y^k = x^k because subtraction on \u2115 truncates.",
+  "evidence": "Read the pinned local copy research/history_night/r1513/source.lean (lines 43-57) of FormalConjectures/ErdosProblems/399.lean at commit c22ff4f. Recomputed the witness arithmetic by hand: 10! = 3628800, 48^4 = 5308416, 36^4 = 1679616, 5308416 - 1679616 = 3628800; also 48^4 - 36^4 = (48^2-36^2)(48^2+36^2) = 1008\u00b73600 = 12^4\u00b7175. No external primary source was consulted.",
+  "locator": "FormalConjectures/ErdosProblems/399.lean, declaration erdos_399 (pinned file lines 54-57; local copy source.lean lines 43-57), proof term at line 57: exact \u27e810, 48, 36, 4, by decide\u27e9; pinned commit c22ff4f30473e4e396a5c7acafea00fee4ae8fac.",
+  "argument": "Take n = 10, x = 48, y = 36, k = 4. Then x\u00b7y = 1728 > 1 and k = 4 > 2. Compute 48^4 - 36^4 = (48^2 - 36^2)(48^2 + 36^2) = (2304 - 1296)(2304 + 1296) = 1008 \u00b7 3600 = 3628800, and 10! = 10\u00b79\u00b78\u00b77\u00b76\u00b75\u00b74\u00b73\u00b72\u00b71 = 3628800. Therefore 10! + 36^4 = 48^4, which is the second disjunct n! + y^k = x^k with (n,x,y,k) = (10,48,36,4). Independent prime-factorisation check: 10! = 2^8\u00b73^4\u00b75^2\u00b77 (v2 = 5+2+1 = 8, v3 = 3+1 = 4, v5 = 2, v7 = 1), while 12^4 = 2^8\u00b73^4 and 4^4 - 3^4 = 256 - 81 = 175 = 5^2\u00b77, so 48^4 - 36^4 = 12^4(4^4 - 3^4) = 2^8\u00b73^4\u00b75^2\u00b77 = 10!. Hence the claimed existential statement is true and the no-solution conjecture is false.",
+  "method": "Explicit counterexample: exhibit the four witnesses and verify the closed arithmetic identity. The Lean proof is by decide on the closed existential after the witnesses are supplied; no analytic or sieve machinery is used.",
+  "hypotheses": "The restrictions xy > 1 and k > 2 are the non-triviality conditions of the original problem: xy = 1 forces x = y = 1 (e.g. 2! = 1^3 + 1^3), and k \u2264 2 admits solutions such as 2! = 1^2 + 1^2 and 6! = 12^2 + 24^2. The witness has xy = 1728 and k = 4. It is not coprime (gcd(48,36) = 12) and uses k = 4, which is exactly the exponent excluded in the Erd\u0151s-Obl\u00e1th coprime variant, so there is no conflict with that theorem.",
+  "intuition": "Since 48 = 12\u00b74 and 36 = 12\u00b73, the difference is 12^4(4^4 - 3^4) = 12^4\u00b7175. The common factor 12^4 = 2^8\u00b73^4 already carries the entire 2-part and 3-part of 10!, and 175 = 5^2\u00b77 supplies exactly the remaining primes. So the identity reflects the coincidence 10!/12^4 = 175 = 4^4 - 3^4: a factorial whose excess over a fourth power of a highly composite number is a small fourth-power difference.",
+  "exercise": "Derived exercise: explain why this witness does not contradict the coprime variant erdos_399.variants.erdos_oblath. Solution: that theorem assumes x.Coprime y, but gcd(48,36) = 12 \u2260 1 (48 = 12\u00b74, 36 = 12\u00b73, gcd(4,3) = 1), and it also assumes k \u2260 4 while here k = 4; both hypotheses fail, so the example evades the theorem rather than contradicting it.",
+  "job": "history-r1513-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e304fedaa708500efac38a8bbebcf773a0589061babdf127f0aae4f97bba8992"
+}

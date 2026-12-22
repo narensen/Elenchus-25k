@@ -1,0 +1,9 @@
+{
+  "decision": "pass",
+  "argument": "The statement matches the source: A_r is the filtered open interval between consecutive primes, 'card ≥ 1' is A_r ≠ ∅, and HasDensity 0 is N(R)/R → 0. The proof is correct: with x = p_R, t = log x, G = t^2, telescoping gives Σ_{r<R} g_r = x - 2, hence #{r < R : g_r ≥ G} ≤ x/G. A witness in a gap with g_r < G is G-smooth, and disjoint gaps make witnesses injective, so those indices number at most Ψ(x,G). Rankin's bound Ψ(x,y) ≤ x^σ Π_{p≤y}(1-p^{-σ})^{-1} with σ = 1 - 1/log y is valid; p^{-σ} ≤ e/p, and (3-e)p^2 - 3p + 1 > 0 for p ≥ 11 gives (1-p^{-σ})^{-1} ≤ (1-1/p)^{-3}, so Mertens gives the product ≤ C₁(log y)^3. With y = t^2, log y = 2L, x^σ = x exp(-t/(2L)) ≤ x/t^2 for t ≥ 4L^2, so Ψ ≤ C₂ x L^3/t^2. Then N(R) = O(x L^3/t^2) and, by PNT, R ~ x/t, so N(R)/R = O(L^3/t) → 0. Correct.",
+  "method": "Correct: split indices by gap size; wide gaps telescope; short gaps reduce to G-smooth witnesses; Rankin's moment bound at σ = 1 - 1/log G; Mertens' product theorem; PNT to convert x to R.",
+  "hypotheses": "Correct: Lean's nth prime is zero-indexed; the r = 0 interval is empty; every m in the interval is composite so maxPrimeFac is meaningful; the smoothness threshold varies with r but the uniform consequence 'witness implies G-smooth' is enough; only density zero for 'at least one witness' is claimed, not the open 'two witnesses infinitely often' question.",
+  "intuition": "Accurate: few gaps can be wide because gaps telescope, a narrow gap cannot hide a witness with a large prime factor, and Rankin's exponential saving x^{1-1/log G} beats the (log log x)^3 cost of the Euler product.",
+  "exercise": "Correct. With G = exp(sqrt t), the same split gives x/G + Ψ(x,G), and Rankin with log G = sqrt t gives Ψ ≤ C' x t^{3/2} e^{-sqrt t}; the total is o(x/t), and dividing by R ~ x/t gives O(t^{5/2} e^{-sqrt t}) → 0. The parameters σ = 1 - 1/sqrt t and y = G are applied correctly.",
+  "issues": []
+}

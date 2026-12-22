@@ -1,0 +1,16 @@
+{
+  "id": "bab9723b688e342bd0014450",
+  "input_sha256": "b2313163e788336971d000261c6c330dda8d77c3273eb77853e453bedbdba5a3",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate addresses exactly the assigned positive theorem Erdos367.erdos_367.variants.k_le_two in FormalConjectures/ErdosProblems/367.lean, not its negation or any sibling declaration. It includes all natural k <= 2, explicitly covering k = 0, 1, and 2.",
+    "evidence": "Direct inspection of source.lean confirms the definition of Erdos367.B at lines 38-39, the explanatory docstring at lines 65-68, and the exact declaration at lines 69-73. The candidate correctly identifies the Lean expression as a Big-O statement at the atTop filter on natural numbers and makes no Lean verification claim.",
+    "logic": "For every m >= 1, the defining factors of B 2 m are pairwise coprime prime powers occurring to exponent at least 2, so B 2 m divides m and 1 <= B 2 m <= m. For k <= 2 and n >= 1, restricting to the k-element interval gives a product at most B 2 n times B 2 (n+1), hence at most n(n+1) <= 2 n^2. Nonnegativity makes absolute values redundant, and the equality of (n : Real) ^ (2 : Real) with n^2 for natural n gives the required eventual norm bound with constant 2. The n = 0 boundary case is correctly excluded by the eventual atTop filter.",
+    "dependencies": "The argument depends only on the pinned definition of B, unique prime factorization, elementary interval inclusion, and positivity of B 2 m for m >= 1. It does not use any unproved sibling theorem, conditional ABC result, computational verification, or external source assertion.",
+    "views": "The method, hypotheses, intuition, and derived exercise are mathematically accurate. In particular, the exercise's strict-constant-1 counterexample is valid: Pell solutions x_j + y_j sqrt(8) = (3 + sqrt(8))^j give n_j = 8 y_j^2 and n_j + 1 = x_j^2, with B 2(n_j) = n_j and B 2(n_j + 1) = n_j + 1, so the product exceeds n_j^2 while n_j tends to infinity. The first exercise part follows from n(n+1)/n^2 = 1 + 1/n.",
+    "formatting": "The candidate has the required proof_draft structure, nonempty explanatory fields, display and inline mathematics in appropriate delimiters, and an accurate locator naming the pinned module and declaration. Its statement is explicitly identified as positive rather than negated.",
+    "family": "The theorem belongs to FormalConjectures/ErdosProblems/367.lean and is a solved elementary variant concerning k <= 2. The candidate neither claims the stronger general k result nor solves the k >= 3 or higher-full-part siblings; it only notes why a three-term bound is where the simple two-factor estimate stops.",
+    "rights": "The source header, source.lean lines 1-14, places the Formal Conjectures material under Apache License 2.0. The candidate adds an elementary mathematical draft rather than reproducing external copyrighted text, and it does not assert formal certification. Reuse of the source should preserve its copyright and license notice. No unresolved licensing check was identified for this research note."
+  },
+  "issues": []
+}

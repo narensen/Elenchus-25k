@@ -1,0 +1,18 @@
+{
+  "id": "c27b81d181fbec5e8eb0a9af",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/84.lean#L134",
+  "status": "disproof_draft",
+  "statement": "There is no real c>0 such that, for every integer N>=2 and every f:N->Z that is +/-1 on {1,...,N}, (1+c)N^2 <= integral from 0 to 1 of |sum_{n=1}^N f(n)e(n theta)|^4 dtheta.",
+  "evidence": "Read research/history_night/r1492/source.lean lines 119-137 (the declaration green_84.variants.golay at line 134 and the surrounding merit-factor discussion) together with the assigned manifest row. Inspected the OpenAI preprint Asymptotically minimal maxima of real Littlewood polynomials (September 23, 2026), specifically equation (44), Corollary 8.1 and its proof, from the pinned GitHub PDF text referenced at source.lean line 37.",
+  "locator": "FormalConjectures/GreensOpenProblems/84.lean:134, declaration Green84.green_84.variants.golay; mathematical source OpenAI, Asymptotically minimal maxima of real Littlewood polynomials (preprint, 2026), equation (44) and Corollary 8.1, at the pinned GitHub URL in source.lean line 37.",
+  "argument": "For a sign word f on [N], let C_u=sum_{j=1}^{N-u} f(j)f(j+u) for 1<=u<=N-1. Expanding |sum f(j)e(j theta)|^2 and using orthogonality gives integral_0^1 |sum f(j)e(j theta)|^4 dtheta = N^2 + 2 sum_{u=1}^{N-1} C_u^2. The merit factor is F(f)=N^2/(2 sum C_u^2), so the integral equals N^2(1+1/F(f)). Corollary 8.1 of the preprint proves that max_f F(f) tends to infinity as N tends to infinity through all integer lengths. Given c>0, choose N with 1/max_f F(f)<c and choose f attaining the maximum. Then the integral is N^2(1+1/F(f)) < (1+c)N^2, so the displayed universal inequality fails for this c. Since c was arbitrary, no positive c satisfies the statement.",
+  "method": "Circle Parseval/orthogonality; expansion of the fourth moment in terms of aperiodic autocorrelations; the merit-factor identity; all-length unbounded merit factors deduced from the preprint's maximum-modulus estimate m_N -> 1.",
+  "hypotheses": "N>=2 and f is +/-1 on all N positions; the same c must work for every N and every sign word. The argument refutes each fixed c by choosing a larger length and a sign word. It gives no rate of divergence and no explicit word, since the preprint's choices are existential.",
+  "intuition": "The fourth moment measures how far |sum f(j)e(j theta)| is from its average sqrt(N). A uniform relative gap (1+c) would force the autocorrelation energy, equivalently the merit factor, to stay bounded. The preprint constructs words whose maximum modulus is (1+o(1))sqrt(N), so their merit factors are unbounded and every fixed gap is eventually impossible.",
+  "exercise": "Derived exercise: check the endpoint N=1 and explain why the formal statement starts at N=2. Solution: for N=1 the Fourier sum has modulus 1, so the integral of its fourth power is 1=N^2, and (1+c)N^2>1 for every c>0; thus N=1 would make the inner universal inequality automatically false for every c. The conjecture is only meaningful for N>=2.",
+  "job": "history-r1492-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a43afedb9b0e8668d0ac11051f8f0c912fc5a032e855efefe234728ede9884f0"
+}

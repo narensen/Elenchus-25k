@@ -1,0 +1,13 @@
+{
+  "id": "dce9f9ffd7f2c1918085ddbe",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/750.lean#L159",
+  "status": "unresolved",
+  "statement": "For every eps : NNReal with eps > 0 there are a type V and a simple graph G on V such that G.chromaticNumber = top and for every m >= 1 and every S subset of V with exactly m elements there is I subset of S that is independent in G and satisfies m/2 - eps*m <= |I| (nonnegative real arithmetic). This is the Erdos Problem 750 independence bound for the fixed linear function f(m) = eps*m. It is a special case (an instance) of the main statement with f(m) = eps*m, which does tend to infinity, so it is logically weaker than theorem erdos_750; it does not imply it.",
+  "evidence": "Read the pinned statement in source.lean (sha256 5537f3d2...), lines 155-167, including the docstring saying this was conjectured by Erdos in [Er69b] and follows from Erdos-Hajnal-Szemeredi [EHS82]. The only proof link is the Palomar registry entry https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000030; no local copy was provided, and a registry entry is metadata, not a proof text, so no proof was inspected. I did not construct an independent proof: the iterated generalized Mycielskian analysis in the sibling note for 04ca5a1b... only yields the statement if the generalized Mycielski chromatic lower bound holds, and I could not prove or verify that bound. I also could not inspect [EHS82] itself.",
+  "gap": "Missing evidence: an accessible proof. Neither the registry entry nor [EHS82] was available to me, and I could not reconstruct a construction of a graph with infinite chromatic number in which every m-vertex subgraph has an odd-cycle transversal of size at most 2*eps*m. The precise obstacle is the same as in the main row: the only mechanism I can analyse (iterated generalized Mycielskians with fast-growing parameters, whose local odd-cycle structure is controlled by the level-0 layers) requires the unproved lower bound chi(M_s(H)) >= chi(H)+1 for large s in order to keep the chromatic number growing.",
+  "job": "history-r0683-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "5537f3d2d953335946f831a07bda96a8859ff45bfb566f96f530d907609c11fd"
+}

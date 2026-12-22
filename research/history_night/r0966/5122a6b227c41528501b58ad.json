@@ -1,0 +1,18 @@
+{
+  "id": "5122a6b227c41528501b58ad",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/121.lean#L75",
+  "status": "proof_draft",
+  "statement": "Let F_k(N) be the size of the largest A subset of {1,...,N} such that the product of no k distinct elements of A is a perfect square. Then it is not true that for every k >= 1, F_{2k+1}(N) is asymptotic to N as N tends to infinity. In fact k = 2 already fails, because 2*2+1 = 5 and F_5(N) is not asymptotic to N.",
+  "evidence": "Read research/history_night/r0966/source.lean lines 44-79 (definition of F, erdos_121 and erdos_121.variants.odd) and read the assigned reference copy research/history_night/r0966/references/history-r0966-1/cd05ec4a2e3834e2bf69f495d1663d73c8a3cdf7a676b7784cd4cb47b0be129b.txt lines 36-98, which proves the positive-density gap for every k >= 4 (so in particular for k = 5). Fetched https://www.erdosproblems.com/121, which records Tao's theorem for k >= 4 and the separate Erd\u0151s-S\u00f3s-S\u00e1rk\u00f6zy result F_3(N) = (1-o(1))N. The reference file does not itself address k = 3. I did not inspect ErdosProblems.Erdos121.Core, so extremalSize = F is assumed rather than verified.",
+  "locator": "Assigned reference copy cd05ec4a2e3834e2bf69f495d1663d73c8a3cdf7a676b7784cd4cb47b0be129b.txt, theorem Erdos121.erdos_121 at lines 84-92 (and erdos_121_five at lines 76-82); upstream https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos121.lean#L87. Tao's paper is arXiv:2405.11610 (2024).",
+  "argument": "Take k = 2, so 2k+1 = 5 and k >= 1. By the k = 5 case of Tao's theorem (see the entry for erdos_121) there are c > 0 and N0 with F_5(N) <= (1-c)N for N >= N0; hence F_5(N)/N does not tend to 1, i.e. F_5(N) is not asymptotic to N. A universal statement fails as soon as one instance fails, so not (for all k >= 1, F_{2k+1} ~ N), which is the target. The witness has to be k >= 2: for k = 1 we have F_3(N) ~ N by the Erd\u0151s-S\u00f3s-S\u00e1rk\u00f6zy theorem, so k = 1 is not a counterexample.",
+  "method": "Negation of a universal statement: instantiate at k = 2 and use the k = 5 positive-density gap. The assigned reference proves the general bound for all k >= 4, which covers 2k+1 for every k >= 2.",
+  "hypotheses": "The target quantifies over k in the naturals with 1 <= k; the k >= 4 hypothesis of Tao's theorem is met by 5 = 2*2+1. Since the conclusion is a negation of a universal, a single counterexample suffices and no assertion about k = 1 is made (it is in fact true). The transfer from extremalSize to F is not verified locally.",
+  "intuition": "The odd-k conjecture F_{2k+1} = (1-o(1))N was the natural generalization of the k = 5 question. Tao's theorem excludes every k >= 4 at once, so the first odd case beyond the known F_3 ~ N, namely k = 2 giving F_5, is already false.",
+  "exercise": "Derived exercise: show that not (F_5 ~ N) implies not (for all k >= 1, F_{2k+1} ~ N). Solution: 5 = 2*2+1 and 2 >= 1, so k = 2 is a counterexample to the universal claim.",
+  "job": "history-r0966-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "88586d6fab942c6bd27cb540b4067ef9a47d0454523e43dcbf3ad7f222667cfc"
+}

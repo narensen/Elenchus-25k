@@ -1,0 +1,39 @@
+{
+  "budget_seconds": 600,
+  "feedback": {
+    "answer": "research/history_audit/v1/b004/7f1d27dcf7c44e3bec968d42/rewrite/answer.json",
+    "result": "research/history_audit/v1/b004/7f1d27dcf7c44e3bec968d42/rewrite/result.json",
+    "sha256": "7cf58f10e776860df1b59eee6c3a4e7034d69e3e1c8f0b1138924de5dbe6af84"
+  },
+  "id": "7f1d27dcf7c44e3bec968d42",
+  "input": "research/history_night/r0057/7f1d27dcf7c44e3bec968d42.json",
+  "input_sha256": "ed2238bf365a311575bbacfb2825937dd50c9c78731303b84e5219c9060ae549",
+  "instructions": "scripts/HISTORY_WORKER.md",
+  "instructions_sha256": "9276bf932c448a123e3d5a4b7d82ebf5e8ac04b77c9a07b57eab606e5e375054",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "output": "research/history_audit/v1/b004/7f1d27dcf7c44e3bec968d42/repair/answer.json",
+  "provider": "opencode",
+  "record": {
+    "baseline_text_match": false,
+    "family": "FormalConjectures/WrittenOnTheWallII/GraphConjecture100.lean",
+    "file": "research/history_night/r0057/7f1d27dcf7c44e3bec968d42.json",
+    "id": "7f1d27dcf7c44e3bec968d42",
+    "job": "history-r0057-2",
+    "line": 80,
+    "module": "r0057",
+    "name": "conjecture100",
+    "original_model": "opencode-go/subq-savant-1.4-free",
+    "recovery": null,
+    "route": "rewrite",
+    "same_statement": [],
+    "sha256": "ed2238bf365a311575bbacfb2825937dd50c9c78731303b84e5219c9060ae549",
+    "source": "research/history_night/r0057/source.lean",
+    "source_sha256": "fb3b19e7c5d8bafc5fc5f62b3ef99279a8909470949ee4dd034beaeee60a58d3",
+    "statement_sha256": "dcaac3e329ca3b4ab9553c91d59eb8c4746e6928709026f49c1d94febf5dc08a",
+    "status": "proof_draft",
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/WrittenOnTheWallII/GraphConjecture100.lean#L80"
+  },
+  "split": "research_only",
+  "stage": "repair",
+  "training_eligible": false
+}

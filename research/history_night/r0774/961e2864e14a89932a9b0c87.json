@@ -1,0 +1,13 @@
+{
+  "id": "961e2864e14a89932a9b0c87",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L40",
+  "status": "unresolved",
+  "statement": "\u03b6(5) = \u2211_{n=1}^{\u221e} n^{-5} is irrational: there exists a real number x such that x is irrational and \u03b6(5) = x. In Lean: \u2203 x, Irrational x \u2227 riemannZeta 5 = x.",
+  "evidence": "Read the assigned source research/history_night/r0774/source.lean lines 32-45: the theorem is tagged 'category research solved' with formal_proof links to mo271/formal-conjectures and mo271/Zeta5, and its tactic body is 'sorry'. Read both local reference copies under research/history_night/r0774/references/history-r0774-1/: 74ce7199613e25a6725674f74b7115126209705005d8efad70fa34b41632a828.txt lines 27-39, where RiemannZetaValues.irrational_five is closed by Apery.irrational_five, and e2c92d4eb7b3872b21acb5f2fed6a662b4f3a06cde7839ae5be829e4eb7d3531.txt lines 1-29 (Apery/Main.lean), where Apery.irrational_five follows from Apery.main_estimate and Apery.irrational_of_eventually_exists_int_poly with an integer-polynomial criterion; its header asserts dependence only on propext, Classical.choice and Quot.sound. I did not build or run Lean, and I saw no proof text for main_estimate nor the preprint [Fa26].",
+  "gap": "The only support is the 2026 preprint [Fa26] (Zenodo record 22826419, cited in source.lean lines 36-37), which is not available locally and which I could not inspect or verify, plus a Lean development I cannot execute in this environment; a formal_proof link and a solved tag are metadata, not a checked proof. \u03b6(5) irrationality is not a consequence of accepted literature I can check: the proved general facts are that infinitely many odd \u03b6-values are irrational (Rivoal 2000) and that at least one of \u03b6(5),\u03b6(7),\u03b6(9),\u03b6(11) is irrational (Zudilin 2001). The missing evidence is an independently checkable proof of Apery.main_estimate. Note \u03b6(5) is the n=2 case of the same file's open theorem irrational_odd (source.lean lines 68-74), and a verified proof of it would immediately settle job ba2e462df55659a664926802.",
+  "job": "history-r0774-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "352059cb0d2814258280382e5ca5f38d62dba6228eb7cf4d79554778d1319bfb"
+}

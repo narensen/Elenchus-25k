@@ -1,0 +1,13 @@
+{
+  "id": "54cc5231afcc59ad7f3f13f6",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/724.lean#L148",
+  "status": "unresolved",
+  "statement": "For every natural number n with n \u2265 7, the maximum number maxMOLS n of mutually orthogonal Latin squares of order n satisfies 2 \u2264 maxMOLS n; that is, for every order n \u2265 7 there exist at least two pairwise orthogonal Latin squares.",
+  "evidence": "Read research/history_night/r1099/source.lean as data: lines 145\u2013151 contain the assigned declaration Erdos724.erdos_724.variants.bose_parker_shrikhande and its proof body is exactly sorry. The header comments at lines 28\u201330 cite [BPS60], Bose, Shrikhande and Parker, Further results on the construction of mutually orthogonal Latin squares and the falsity of Euler's conjecture, Canadian J. Math. (1960), 189\u2013203, but no copy is present locally and research/history_night/r1099/references/history-r1099-1 is empty. The same file contains an explicit orthogonal pair of order 10 (lines 73\u2013117) which covers only n = 10. I did not access the paper or run any code.",
+  "gap": "Missing evidence: the Bose\u2013Shrikhande\u2013Parker construction itself (or a checked exposition with theorem and page numbers), which I have not inspected. Precise obstacle: the statement is a major 1960 theorem. MacNeish's product construction already yields maxMOLS n \u2265 min(p_i^{a_i} \u2212 1) over the prime factorization n = \u220f p_i^{a_i}, which is at least 2 for every n \u2265 7 with n not \u2261 2 (mod 4) (the factor 2 appears with exponent \u2265 2 when 4 | n, and the least prime factor is odd otherwise). Thus only n \u2261 2 (mod 4), n \u2265 10, is genuinely missing, and there the factorization contains 2 exactly once, so MacNeish gives only 1. Resolving that class needs the BPS pairwise-balanced-design and direct-product construction plus finite exceptional cases, which cannot be reproduced rigorously from memory and without the primary text.",
+  "job": "history-r1099-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ee87e21756d1059816f1fdf3eeccea45c1334123aa0307b0450ffd44583f6255"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "5996808b59c285b263593f1e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L100",
+  "status": "unresolved",
+  "statement": "The bound n \u2264 8 is sharp (Del Pino\u2013Kowalczyk\u2013Wei): for every n \u2265 9 the De Giorgi conclusion fails, i.e. there exists u : \u211d\u207f \u2192 \u211d that is C\u00b2, bounded, satisfies \u0394u + u \u2212 u\u00b3 = 0 at every point and has \u2202\u2081u(x) > 0 for every x, yet some level set u\u207b\u00b9{y} (y in the range of u) is not an affine subspace of \u211d\u207f of dimension n \u2212 1. Formally: n \u2265 9 \u2192 \u00ac(DeGiorgi_conclusion n). This is a negation of the conjecture, not a proof of it.",
+  "evidence": "Read the pinned source research/history_night/r0684/source.lean, lines 97\u2013102: `DeGiorgi_ge_nine (hn : n \u2265 9) : \u00ac(DeGiorgi_conclusion n)`, tagged [category research solved, AMS 35], proof `sorry`. The header (lines 25 and 48\u201349) says the condition n \u2264 8 is sharp and cites Del Pino\u2013Kowalczyk\u2013Wei, Annals of Mathematics 174 (2011) 1485\u20131569, DOI 10.4007/annals.2011.174.3.3, with no theorem number. I also inspected the arXiv abstract (arXiv:0806.3141, revised 2009): starting from a Bombieri\u2013De Giorgi\u2013Giusti minimal graph that is not a hyperplane, the authors prove that for small \u03b1 > 0 there is a bounded solution u_\u03b1 with \u2202u_\u03b1 > 0 resembling tanh(t/\u221a2), where t is a signed distance to the blown-up graph, and this is a counterexample to De Giorgi's conjecture. The full text (85 pages) was not inspected and no local reference copy exists.",
+  "gap": "A disproof needs an actual bounded monotone solution in \u211d\u2079 with a non-planar level set; the known construction is an 85-page gluing and Lyapunov\u2013Schmidt reduction whose spectral analysis makes dimension 9 the threshold, and I could not verify any of its steps from the source or the abstract. What I did verify myself is a reduction: n > 9 follows from n = 9, since extending a counterexample u\u2089 by u\u2099(x\u2081,\u2026,x\u2099) = u\u2089(x\u2081,\u2026,x\u2089) keeps every hypothesis (the Laplacian, boundedness and \u2202\u2081u are unchanged) while each level set L becomes L \u00d7 \u211d^{n\u22129}, which is affine of dimension n \u2212 1 exactly when L is affine of dimension 8, and is non-affine when L is. Hence the whole row hinges on the n = 9 construction, which is the missing evidence.",
+  "job": "history-r0684-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6"
+}

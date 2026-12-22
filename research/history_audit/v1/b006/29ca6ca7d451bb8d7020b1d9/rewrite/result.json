@@ -1,0 +1,26 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "9234ed4ab6a6faa3f73195a6b987a383b35d51f52980ecee662956e1931eda4d",
+  "error": "KaTeX parse error: Expected 'EOF', got '#' at position 6: A(x)=#̲{(a,b):1≤a≤b≤⌊x…\n",
+  "math_spans": 0,
+  "output_sha256": "d5b6005f2565a248a58f9452013cd8cbc6ca1ccf5ee7ea3aa3f939586a467204",
+  "receipt": {
+    "answer_sha256": "d5b6005f2565a248a58f9452013cd8cbc6ca1ccf5ee7ea3aa3f939586a467204",
+    "attempt": "elenchus-ds-b006-29ca6ca7d451bb8d7020b1d9-rewrite-001",
+    "exit": {
+      "ended": 1797924315.08583,
+      "rc": 0
+    },
+    "log_sha256": "c6deba1c0535da4d4cd12047afb8680668806f1773115a51227a66465cac2037",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "bf4f2feeb569d626a7520a19e34f1654b2e00338ab9639cfbcd20bcf0e5ca34b",
+    "revision": null,
+    "session": "ses_d635f9390ffeRXZjj5kHZC291y",
+    "task": "local:opencode:elenchus-ds-b006-29ca6ca7d451bb8d7020b1d9-rewrite"
+  }
+}

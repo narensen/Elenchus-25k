@@ -1,0 +1,13 @@
+{
+  "id": "b0af4793f70b892d4fc08e82",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/5.lean#L154",
+  "status": "unresolved",
+  "statement": "For every \u03b2 : Fin 9 \u2192 \u211d with 0 \u2264 \u03b2 i for all i and \u03b2 monotone, there are i < j with \u03b2 j \u2212 \u03b2 i \u2208 limitPointSet. In plain terms: for any nine nonnegative reals \u03b2_1 \u2264 \u03b2_2 \u2264 ... \u2264 \u03b2_9, at least one of the differences \u03b2_j \u2212 \u03b2_i (1 \u2264 i < j \u2264 9) is a finite limit point of the normalised prime gaps d_n/log n.",
+  "evidence": "Read research/history_night/r1400/source.lean lines 146-157 (docstring and declaration of erdos_5.variants.banks_freiberg_maynard) and lines 56-72 for the normalisation. Retrieved by web search the full text of W. Banks, T. Freiberg and J. Maynard, On limit points of the sequence of normalized prime gaps, arXiv:1404.5094v2, Theorem 1.1 (p. 2), stated for L = limit points of d_n/log p_n, and the erdosproblems.ai wiki card for that theorem. I did not read the proof (Section 6, p. 24 per the card).",
+  "gap": "Only the statement was read. Per the erdosproblems.ai source card and a public reduction summary (lefttosolve2/open-math-agents), the proof is a Section 6 deduction from two deep inputs: a Maynard-Tao sieve with a modified Bombieri-Vinogradov theorem (Theorem 4.3(i) together with Theorem 4.2) and an Erd\u0151s-Rankin-type covering construction of an admissible tuple (Lemma 5.2). I cannot reproduce or check those sieve estimates, and the theorem already implies \u03bb([0,T]\u2229S) \u2265 (1\u2212o(1))T/8 (BFM Corollary 1.2), so it has no elementary proof. Missing evidence: a line-by-line audit of Section 6 and of its sieve inputs; the transfer to limitPointSet also uses log p_n/log n \u2192 1 (source.lean:67-70).",
+  "job": "history-r1400-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "3cb1d3bbc43704ffe4664bd0b35c479868ca875ff77da1eab18f848924cf6462"
+}

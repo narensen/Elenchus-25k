@@ -1,0 +1,16 @@
+{
+  "id": "a1fcca00a1b6ac9ecca71bd3",
+  "input_sha256": "3b54b03b4a9090621e34841f7bf3805e304cc8d88b8f7bd5d63139e65802b91a",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate preserves the exact positive theorem at FormalConjectures/Wikipedia/SidorenkoConjecture.lean lines 538-542, with no outer negation, no added nonemptiness assumption, and the edge exponent e(K22)=4. It explicitly treats the empty host type, where both normalized densities are 0.",
+    "evidence": "Direct inspection of the pinned source confirms the declaration SidorenkoConjecture.sidorenko_K22, its closed proof body through line 646, and the cited auxiliary declarations around lines 268-512. The candidate does not merely cite the source: it independently derives N=sum degrees, M=sum squared common-neighbor counts, S=sum degree squares, and e(K22)=4.",
+    "logic": "For n>0 the chain is correct: N=sum d(a), S=sum |N(b0) intersect N(b1)|=sum d(a)^2, N^2≤nS, S^2≤n^2 M, hence N^4≤n^4 M. Dividing by n^8>0 gives (N/n^2)^4≤M/n^4, exactly t(K2,G)^4≤t(K22,G). The empty case 0^4≤0 is valid.",
+    "dependencies": "The proof uses only finite simple-graph symmetry, the degree-sum identity, product decomposition of homomorphisms from K22, double counting, and two discrete Cauchy-Schwarz inequalities. It does not depend on any unproved general sibling declaration or on the false universal form of Sidorenko's conjecture.",
+    "views": "The method, hypotheses, intuition, and derived exercise are accurate. In the P3 exercise, degrees are (1,2,1), N=4, S=6, M=8, and the bounds 16≤18, 36≤72 and 256≤648 give 256/6561≤8/81 as stated. The equality discussion is appropriately asymptotic and is not used in the proof.",
+    "formatting": "The candidate JSON has the required proof-draft keys with nonempty string values, status proof_draft is appropriate because the assigned proposition is not negated, and paired math delimiters and escapes are well formed. The review output copies the review packet's own id and input_sha256.",
+    "family": "This is the K22, equivalently C4 or the s=t=2 complete-bipartite, special case. The source also lists a general complete-bipartite sibling, an even-cycle sibling, and the false universal conjecture; none is needed to establish this specific theorem.",
+    "rights": "The pinned source carries a 2026 Formal Conjectures Authors copyright and Apache License 2.0 header at lines 1-15. Reuse or redistribution of source portions must retain the applicable notice and attribution. No unresolved licensing obstacle appears for the mathematical review note; formal certification is a separate process not claimed here."
+  },
+  "issues": []
+}

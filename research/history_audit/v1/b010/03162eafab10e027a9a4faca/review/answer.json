@@ -1,0 +1,16 @@
+{
+  "id": "03162eafab10e027a9a4faca",
+  "input_sha256": "8dc5757434bfc808b9a8e94714b7489b12c34944557ac9dd761e7f365590185c",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate states the positive inequality appearing in the assigned declaration `SidorenkoConjecture.sidorenko_K2` at lines 252-260 of FormalConjectures/Wikipedia/SidorenkoConjecture.lean. The source theorem has no outer negation, and the candidate correctly retains only the assumptions of finite W, decidable equality, a simple graph G, and decidable adjacency. It does not substitute the global negated Sidorenko conjecture or any sibling case.",
+    "evidence": "The candidate cites the primary source path, commit c22ff4f30473e4e396a5c7acafea00fee4ae8fac, the attribute and declaration region lines 251-260, and the exact auxiliary facts used at line 259. Inspection of source.lean confirms the complete tactic proof with no `sorry`. The direct combinatorial calculation e(K_2) = 1 independently supports the key reduction.",
+    "logic": "Write x for the real value `homDensity (completeGraph (Fin 2)) G`. Since the complete graph on two vertices has exactly one unordered edge, e(K_2) = 1. Therefore the left side is x^1 = x and the asserted inequality is x ≤ x, which is reflexive. This remains valid for every finite W, including an empty W, because no contradiction or nonnegativity assumption is needed and the exponent is explicitly one; there is no 0^0 boundary case involved.",
+    "dependencies": "The only nontrivial source dependency is the edge count `(completeGraph (Fin 2)).edgeFinset.card = 1`, established in the module using `SimpleGraph.card_edgeFinset_completeGraph_fin` and `Nat.choose_self`. The remaining step uses `pow_one` and reflexivity of the real order. No unproved or external mathematical assertion is used by the candidate's argument.",
+    "views": "The method, hypotheses, intuition, and derived exercise are mathematically accurate. The exercise correctly uses hom(K_2,G) = 2|E(G)|, yielding densities (n-1)/n for K_n, 0 for the empty graph, and d/n for a d-regular graph, and in each case the inequality holds with equality because the exponent is one.",
+    "formatting": "The candidate uses paired dollar delimiters for inline mathematical expressions and backticks for Lean names and formulas. The copied Lean statement matches the source declaration. Quantifiers, powers, the exponent-one case, and the inequality direction are unambiguous and correct.",
+    "family": "The candidate belongs to the assigned FormalConjectures/Wikipedia/SidorenkoConjecture.lean family. Its declaration `sidorenko_K2` is the positive K_2 base case and is distinct from the global negated `sidorenko_conjecture`, the graphon variants, K_{2,2}, trees, and other sibling results. No duplicate claim or unsupported sibling dependency is introduced.",
+    "rights": "The pinned source header identifies Apache License 2.0. The candidate supplies a short mathematical note rather than a substantial redistribution of the source, and it records no external source requiring an unresolved licensing check. This pass concerns the mathematical research note only; redistribution permission and formal Lean certification remain separate matters."
+  },
+  "issues": []
+}

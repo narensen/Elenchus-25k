@@ -1,0 +1,39 @@
+{
+  "budget_seconds": 600,
+  "feedback": {
+    "answer": "research/history_audit/v1/b006/7ccbfded8866b1803892b2ad/review/answer.json",
+    "result": "research/history_audit/v1/b006/7ccbfded8866b1803892b2ad/review/result.json",
+    "sha256": "05b46b2be5f4ddfc5336922be8a865bcc5f71421a0144d8b549c46be865a2abf"
+  },
+  "id": "7ccbfded8866b1803892b2ad",
+  "input": "research/history_audit/v1/b006/7ccbfded8866b1803892b2ad/rewrite/answer.json",
+  "input_sha256": "b77ee17108a8ddef93f1f26cd352d5a16d443202f6a0715ed09e16688c42dfc3",
+  "instructions": "scripts/HISTORY_WORKER.md",
+  "instructions_sha256": "9276bf932c448a123e3d5a4b7d82ebf5e8ac04b77c9a07b57eab606e5e375054",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "output": "research/history_audit/v1/b006/7ccbfded8866b1803892b2ad/repair/answer.json",
+  "provider": "opencode",
+  "record": {
+    "baseline_text_match": false,
+    "family": "FormalConjectures/ErdosProblems/306.lean",
+    "file": "research/history_night/r0109/7ccbfded8866b1803892b2ad.json",
+    "id": "7ccbfded8866b1803892b2ad",
+    "job": "history-r0109-1",
+    "line": 59,
+    "module": "r0109",
+    "name": "erdos_306.variants.integer_three_primes",
+    "original_model": "opencode-go/subq-savant-1.4-free",
+    "recovery": null,
+    "route": "rewrite",
+    "same_statement": [],
+    "sha256": "924bad71e2ff4c34063fd7dcdd190f84e26554e31d053f841f9363eef99d3d57",
+    "source": "research/history_night/r0109/source.lean",
+    "source_sha256": "7a5d90ac5eef16085ff86291dd44002583ec7ddfabf1631cc0e76d4bf3479a89",
+    "statement_sha256": "ab9064e877c3456f9488bfa07c62b168d3e939beae7c4a55497fadad4008ce18",
+    "status": "proof_draft",
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/306.lean#L59"
+  },
+  "split": "research_only",
+  "stage": "repair",
+  "training_eligible": false
+}

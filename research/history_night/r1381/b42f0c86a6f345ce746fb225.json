@@ -1,0 +1,13 @@
+{
+  "id": "b42f0c86a6f345ce746fb225",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1046.lean#L92",
+  "status": "unresolved",
+  "statement": "For every monic f \u2208 \u2102[X]: if the closed unit lemniscate E = {z \u2208 \u2102 : |f(z)| \u2264 1} is connected, then 2 \u2264 Metric.ediam E, where Metric.ediam E is the diameter of E (supremum of pairwise distances, valued in \u211d\u22650\u221e).",
+  "evidence": "Read research/history_night/r1381/source.lean lines 47-47 (closedLemniscate) and 83-95: the theorem erdos_1046.variants.diameter is annotated '@[category research solved, question, AMS 30]' with an empty proof-link list and body 'sorry'. Its docstring (lines 84-91) states the EHP conjecture (diameter at least 2), claims connectedness is not needed, and sketches a capacity argument: cap({|f| \u2264 1}) = 1 for monic f of degree n \u2265 1 [Ra95, Theorem 5.2.5] and P\u00f3lya's inequality cap(E) \u2264 (1/2)diam(E) [BPS02, (1.2)], hence diam \u2265 2. I did not inspect Ransford's book or the Barnard\u2013Pearce\u2013Solynin paper, and no Lean proof of this statement exists in the local reference file (which ends at line 336 with erdos_1046 only). No checking was performed by me.",
+  "gap": "No proof is available to check. The pinned declaration ends in 'sorry' with no proof link, so the only evidence is the docstring sketch, and a 'solved' tag with no proof is not evidence of a solution. Carrying the sketch out would need two facts I could not inspect: (a) cap({|f| \u2264 1}) = 1 for monic f of degree n \u2265 1 (Ra95, Theorem 5.2.5); a Green's-function argument (g = (1/n)\u00b7log|f| is harmonic off E with g(z) = log|z| + o(1) at infinity) makes this plausible, but I have not verified the capacity conventions; (b) P\u00f3lya's inequality cap(E) \u2264 diam(E)/2 for compact E, which is not a trivial consequence of monotonicity of capacity (a set of diameter d need not lie in a disc of radius d/2, e.g. three points of an equilateral triangle), so it requires P\u00f3lya's 1928 argument, which I could not read. Without (a) and (b) I have no rigorous lower bound on ediam; note also that the connectedness hypothesis is not needed in the sketch, and the degree-0 case (f = 1, E = \u2102, ediam = \u22a4) is trivial, so the content is entirely in n \u2265 1.",
+  "job": "history-r1381-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ed1a1dc37ab753c3341ef18ec945b8148be48d693d78bd179a7b31e2f3ba82fe"
+}

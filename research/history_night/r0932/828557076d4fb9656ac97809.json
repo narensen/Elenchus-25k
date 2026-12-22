@@ -1,0 +1,18 @@
+{
+  "id": "828557076d4fb9656ac97809",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/265100.lean#L143",
+  "status": "proof_draft",
+  "statement": "For every m \u2208 \u2115: if m is a block number (1 \u2264 m, C(m) \u2261 0 (mod 3), C(m-1) \u2262 0 (mod 3)) then 3m-1 is a block number (1 \u2264 3m-1, C(3m-1) \u2261 0 (mod 3), C(3m-2) \u2262 0 (mod 3)), where C is the Catalan number and subtraction is in \u2115.",
+  "evidence": "Read the pinned source research/history_night/r0932/source.lean (lines 1-177): OeisA265100.conjecture_2 is at lines 143-147 and its proof is `sorry`; IsBlockNumber is defined at line 102. Fetched https://oeis.org/A265100: its comments state Conjecture 2 verbatim and give no proof. Fetched the arXiv abstract page math/0407326 (Deutsch-Sagan); the paper text was not retrievable, so nothing in it was personally checked. The argument below is derived from the carry criterion for Conjecture 5, which I proved independently (sibling job 1b4e8f83689ecb80321c900c). Did not open the palomar-registry proof link and did not run Lean.",
+  "locator": "research/history_night/r0932/source.lean:143-147 = FormalConjectures/OEIS/265100.lean:143-147, declaration OeisA265100.conjecture_2 (statement only; proof is sorry). OEIS A265100 comment section at https://oeis.org/A265100, personally fetched (Conjecture 2 stated, no proof). Deutsch-Sagan arXiv:math/0407326: not personally checked.",
+  "argument": "Assume m is a block number: m \u2265 1, 3 | C(m), 3 \u2224 C(m-1). By the carry criterion (3 | C(x) iff x and x+1 both have a base-3 digit 2; proved in sibling job 1b4e8f83689ecb80321c900c), m and m+1 have a 2, and m-1 has no 2 (otherwise m-1 and m would both have a 2 and 3 | C(m-1)). Set x = 3m-1 = 3(m-1)+2; since m \u2265 1, x \u2265 2 and the subtraction is exact. The base-3 expansion of x is that of m-1 followed by the digit 2, so x has a 2, and x+1 = 3m has the expansion of m followed by 0, which has a 2 because m does; by the criterion 3 | C(x). For the non-divisibility, 3m-2 = 3(m-1)+1 has the expansion of m-1 followed by 1, hence no digit 2; since x = 3m-1 does have a 2, the criterion gives 3 \u2224 C(3m-2). Finally 3m-1 \u2265 2 \u2265 1. Hence 3m-1 is a block number.",
+  "method": "Two-position shift in base 3 (3y is the expansion of y followed by 0; 3y+j is y followed by the digit j) plus the carry criterion applied to m, m-1, 3m-1 and 3m-2; no use of Conjecture 1 is needed.",
+  "hypotheses": "IsBlockNumber m includes m \u2265 1, which matters because subtraction on \u2115 is truncated (for m = 0, 3m-1 = 0 and 3m-2 = 0). The two divisibility conditions are used through the criterion; the conclusion is derived from Conjecture 5 and does not assume Conjecture 2.",
+  "intuition": "Multiplying by 3 appends a zero in base 3, so 3m-2 ends in 1 and 3m-1 ends in 2. The block hypothesis says m-1 is 2-free; after the shift 3m-2 inherits that 2-freeness, while 3m-1 and 3m end in a 2. So a new block starts at 3m-1. On A265100 indices this is the map 9q+5 \u2192 9(3q+1)+5, i.e. q \u2192 3q+1 on 2-free numbers, the standard generation of A005836.",
+  "exercise": "Derived exercise (not from the source): iterate the map twice starting from 5 and identify the results in A265100. Solution: 5 \u2192 14 \u2192 41; 14 = a(2) with b(2) = 1 and 41 = a(4) with b(4) = 4, matching q \u2192 3q+1 applied twice: 0 \u2192 1 \u2192 4.",
+  "job": "history-r0932-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "51f663e4bc95b118d186e9a405a0768ca246d3a6e345a474c3cb802d2b9d88a1"
+}

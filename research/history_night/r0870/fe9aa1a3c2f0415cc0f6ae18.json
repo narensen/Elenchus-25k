@@ -1,0 +1,13 @@
+{
+  "id": "fe9aa1a3c2f0415cc0f6ae18",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1057.lean#L88",
+  "status": "unresolved",
+  "statement": "Let C(x) := #{n in N : n <= x and n is a Carmichael number}, viewed as a real number. The claim is C(x) -> +infinity as x -> +infinity; equivalently, for every real M there is x_M such that C(x) > M for all x >= x_M, and in particular there are infinitely many Carmichael numbers. (A Carmichael number is a composite squarefree n such that p - 1 | n - 1 for every prime p | n.) This is the formal-conjectures variant erdos_1057.variants.agp_infinite.",
+  "evidence": "Read research/history_night/r0870/source.lean lines 85-91 (declaration erdos_1057.variants.agp_infinite). Fetched https://www.erdosproblems.com/1057: it attributes C(x) -> infinity, and in fact C(x) > x^{2/7} for large x, to Alford, Granville and Pomerance [AGP94], citing Ann. of Math. (2) 139 (1994) 703-722, but gives no proof. Fetched https://arxiv.org/html/2612.25606v2: its introduction cites [AGP94] for the first proof that there are infinitely many Carmichael numbers, again without proof. The local reference cache research/history_night/r0870/references/history-r0870-1/ is empty, and the primary AGP paper was not accessible as readable text in this environment.",
+  "gap": "No proof text was inspected. Precise mathematical obstacle: by Korselt's criterion, C(x) -> infinity requires constructing infinitely many squarefree n with p - 1 | n - 1 for every prime p | n; this is the Alford-Granville-Pomerance theorem, and no elementary proof is known (infinitude was open before 1994). The AGP argument is a long sieve-plus-combinatorics construction (primes in arithmetic progressions with p-1 smooth, plus a selection of a subset of primes whose product is 1 modulo a fixed lcm L), and its constants cannot be certified from metadata. Note this is the weakest member of the AGP family: it is implied by erdos_1057.variants.agp_lower_bound (C(x) > x^{2/7}), which is also unresolved here, so it cannot be discharged through an unverified sibling. Attribution alone is not proof.",
+  "job": "history-r0870-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "eebd51261f481827a6b35db9109179db287970800498a902eb449bc4b62c7d18"
+}

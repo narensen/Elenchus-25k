@@ -1,0 +1,13 @@
+{
+  "id": "e6d35887905d5d323e72ec85",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/111.lean#L123",
+  "status": "unresolved",
+  "statement": "There exist a vertex type V and a simple graph G on V with chromaticCardinal(G) = \u2135\u2081 and h_G(n) = O(n^{3/2}) as n \u2192 \u221e, i.e. there are C > 0 and N with h_G(n) \u2264 C\u00b7n^{3/2} for all n \u2265 N, where h_G(n) = sup { bipartiteDistance(G.induce S) : S \u2286 V, Set.ncard S = n } and bipartiteDistance(H) is the least number of edges whose deletion from H leaves a bipartite graph.",
+  "evidence": "Read source.lean lines 118-128. Fetched https://www.erdosproblems.com/111 on 2026-12-22: it attributes the construction to Erd\u0151s-Hajnal-Szemer\u00e9di [EHS82], saying there is a G with chromatic number \u2135\u2081 and h_G(n) \u226a n^{3/2}. The secondary report https://www.erdosproblemaday.com/report/111 (2026-07-26) says EHS Theorem 3(a), reduced to Theorem 3.A, proves h_{W\u2080(\u03c9,2)}(n) < 2n^{3/2} for the ordered 2-shift graph W\u2080(\u03c9,2), and that all infinite shift versions have the same finite defect profile. The EHS82 scan was not retrievable: webfetch failed for users.renyi.hu/~p_erdos/1982-11.pdf and for the EMIS mirror ftp.gwdg.de/pub/EMIS/classics/Erdos/cit/pdf/50105033.pdf. The erdosproblems.ai library card for the paper (fetched) summarizes Theorem 3/3.A as: for every \u03ba \u2265 \u03c9 some G has \u03c7(G) > \u03ba and f\u00b3_G(n) \u2264 2n^{3/2}, and f\u00b3_{G\u2080(\u03c9,2)}(n) \u2264 2n^{3/2}.",
+  "gap": "Need a complete and checkable proof of EHS82 Theorem 3/3.A, i.e. h_{G\u2080(\u03c9,2)}(n) \u2264 2n^{3/2}, plus a verified argument that a witness has chromatic cardinal exactly \u2135\u2081 rather than merely > \u03ba: the accessible secondary sources give \u03c7(G) > \u03ba, and the exact chromatic number of ordered shift graphs depends on cardinal arithmetic I could not settle from the sources I read. I could reproduce neither the n^{3/2} upper bound nor the exact chromatic number myself.",
+  "job": "history-r1101-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "c78422fc0e97931a28206afd4b60de10249f0a01dfad0d84d1d121b6a6f5d460"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "993a358d26d9c2ba385ee274",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/436.lean#L98",
+  "status": "unresolved",
+  "statement": "\u039b(3,2) = 77: there is P such that every prime p \u2265 P has some r \u2264 77 for which r and r+1 are both nonzero cubic residues modulo p, and r(3,2,p) = 77 for infinitely many primes p; equivalently the limsup over primes of r(3,2,p) is 77. Here r(3,2,p) is the least r \u2265 1 such that r and r+1 are both nonzero cubes in ZMod p. For p \u2261 1 (mod 3) the cubic residues form a subgroup of index 3 of (Z/pZ)*; for p \u2261 2 (mod 3) every nonzero residue is a cube. This is the special case k = 3 of the pair question of Erd\u0151s 436.",
+  "evidence": "Read the pinned source lines 97-100: the declaration is sorry-closed, tagged solved, with a Palomar registry link and no proof in the file. Fetched https://www.erdosproblems.com/436, which says 'A similar argument of Dunton [Du65] proves \u039b(3,2)=77'. I checked by hand only that the statement is not vacuous: for p = 13 the cubic residue group is {1, 5, 8, 12}, which contains no two consecutive integers, so r(3,2,13) = \u22a4 (finitely many such small primes do not affect the limsup). I did not read Dunton's paper, I did not run the finite search, and I did not verify the Palomar formal proof.",
+  "gap": "Exact value not independently verified. The claim is equivalent to: every completely multiplicative c: \u2115 \u2192 Z/3 has some n \u2264 77 with c(n) = c(n+1) = 0, and some such c (realizable as a cubic-residue coset map for infinitely many primes by cubic reciprocity and Chebotarev) has no such n \u2264 76. Verifying this by hand requires an exhaustive case analysis over the 3^21 character assignments to the 21 primes \u2264 77 (or Dunton's equivalent residue-class computation), which this job cannot execute or certify (no shell, no delegation), and the primary source (M. Dunton, Bounds for pairs of cubic residues, Proc. Amer. Math. Soc. 16 (1965) 330-332) was not inspected. The solved tag and the sorry in the pinned file are not evidence of a proof.",
+  "job": "history-r1112-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "6fd58530b10a6802046459b635979c8b602ed20770703b1f1f86774b23e8bc97"
+}

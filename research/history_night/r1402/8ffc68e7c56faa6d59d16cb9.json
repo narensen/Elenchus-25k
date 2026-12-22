@@ -1,0 +1,13 @@
+{
+  "id": "8ffc68e7c56faa6d59d16cb9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/291.lean#L120",
+  "status": "unresolved",
+  "statement": "Assume h_indep: the real numbers 1/log p, over all primes p, are linearly independent over Q (a consequence of Schanuel's conjecture). Then limsup_{N} (1/N) * #{n in [1,N] : gcd(a_n, L_n) > 1} = 1, i.e. the set of n with gcd(a_n, L_n) > 1 has upper density 1, where L_n = lcm(1,...,n) and a_n = sum_{k=1}^{n} L_n/k.",
+  "evidence": "Read the pinned source research/history_night/r1402/source.lean lines 115-126: declaration erdos_291.variants.wu_yan at line 121 with hypothesis h_indep and proof sorry. Retrieved and read the full text of Wu and Yan, On the denominators of harmonic numbers IV, C. R. Math. Acad. Sci. Paris 360 (2022) 53-57, DOI 10.5802/crmath.282, via web search on 2026-12-22. Its Theorem 2 states upper density 1 under Conjecture 1 (Q-linear independence of 1/log q for distinct primes), which is h_indep, and v_n = L_n/gcd(a_n, L_n) shows the paper's set {n : v_n < L_n} equals {n : gcd(a_n, L_n) > 1}. I checked the proof's interval inclusion and found the issue recorded in gap, so I do not certify the proof.",
+  "gap": "The proof of Theorem 2 (pp. 55-57) asserts ((p_i-1)p_i^(s_i-1), p_i^(s_i)) is contained in L for every i = 2,...,k. For p_i = 2 this fails as stated: with s_i = 4 and n = 9 in (8,16), H_9 = 7129/2520 has v_2 = -3 = -(s_i-1), so p_i^(s_i-1) = 8 divides v_n = L_9 = 2520 and 9 is not in L. The p_2 = 2 interval covers a_1 - a_2 = 1/2 of the counting range, and I could not extract from the paper a repair that still yields upper density 1. A second unstated point: the Kronecker step needs Q-independence of {1, log p_2/log p_3, ..., log p_2/log p_k}; this does follow from Conjecture 1 (a rational relation whose coefficient sum c_i/log p_i is nonzero would put 1/log p_2 in the Q-span of 1/log p_i for i >= 3, while if that sum is zero then all c_i = 0 and then c_0 = 0), but the paper does not spell it out. The remaining estimates were read but not line-checked.",
+  "job": "history-r1402-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f0ec2a956c203762e073d42dd513a78dd368a960f6fed64c985f2332bd9295e1"
+}

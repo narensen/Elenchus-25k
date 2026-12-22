@@ -1,0 +1,8 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "packet_sha256": "fe3cc9afa08f121cdcee2a9c3b30b916c33e296ba58214d8e8b90356e9703d3a",
+  "provider": "opencode",
+  "registered": 1797918054,
+  "revision": null,
+  "task": "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-f9c25c-repair"
+}

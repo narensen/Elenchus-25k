@@ -1,0 +1,52 @@
+{
+  "assigned": 2,
+  "counts": {
+    "reviewed_note": 2
+  },
+  "dispositions": {
+    "b7a53283959cbbb41414e04e": {
+      "chain": {
+        "recover": "3891ac1e68faa2c495f93498915ea16acf97d72a4dc4c388cae499133aaddd08",
+        "review": "d7841dea616de3d6a575579665f96ef183422b44b09988de1df619e063ecc8c1"
+      },
+      "path": "research/history_audit/v1/b001/b7a53283959cbbb41414e04e/recover/answer.json",
+      "sha256": "3503a48a383844df45703f3c2d64cf12700f28e8cae09fd4d32be741ee5ac50e",
+      "stage": "review",
+      "statement_sha256": "ef045aba163c4d0f802d109e3e2f4fd642a60ebb557926285a971353f6d24fba",
+      "status": "reviewed_note",
+      "tasks": [
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-b7a532-recover",
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-b7a532-review"
+      ]
+    },
+    "f9c25c83c56074fcd955bed6": {
+      "chain": {
+        "repair": "cbbb7f2fb8e1eb919e347edbfec3b2bfb72edf2fa5f20c811129380065b0b0ee",
+        "review": "5963d48f85ae8553e41dd9f463412aafeb5ff4121aa98c86d884fb6b5aea33cc",
+        "review2": "b362306b63e4273b3559dd09a9d1cb16c0f036766572f6fef4e39a24589fdd22",
+        "rewrite": "a40175658ca5402ac401e8132508439933d6a2cf641887e3c42fee42ddd2cde0"
+      },
+      "path": "research/history_audit/v1/b001/f9c25c83c56074fcd955bed6/repair/answer.json",
+      "sha256": "30dd3eb9f5479e12d542541c889d32649442e0db8e9ff1d9a83f547badf7e9b4",
+      "stage": "review2",
+      "statement_sha256": "51d48c89d559819f3a12199e39425914b752da6339c6b7827551e5e4ce848171",
+      "status": "reviewed_note",
+      "tasks": [
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-f9c25c-rewrite",
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-f9c25c-review",
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-f9c25c-repair",
+        "node:delegated-task:command%3Amcp%3A320db944-3e48-44ed-a956-bcde098a818d%3Adelegate-task%3Ahistory-v1-b001-f9c25c-review2"
+      ]
+    }
+  },
+  "manifest_sha256": "8ed38f79c47adf634c227e45ecfb02d7315368a766a076c82ad8e0378f179b3f",
+  "outcomes": {
+    "recover/proof_draft": 1,
+    "rewrite/proof_draft": 1
+  },
+  "plan_sha256": "4ba6a0065c588bc8047bb70a45a22cc99ab1257ef4f7f6dbf3e466f570195cfa",
+  "repaired": 1,
+  "split": "research_only",
+  "training_eligible": false,
+  "verified_training_additions": 0
+}

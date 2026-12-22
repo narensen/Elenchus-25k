@@ -1,0 +1,18 @@
+{
+  "id": "44123b0ef7eaac0705b33a4b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/686.lean#L103",
+  "status": "proof_draft",
+  "statement": "There exist natural numbers k \u2265 2, n and m with m \u2265 n + k such that 9 = \u220f_{i=1}^{k}(m+i) / \u220f_{i=1}^{k}(n+i).",
+  "evidence": "Read the pinned local source research/history_night/r1346/source.lean (sha256 edca997d47e3773a0b623d923582e2fb10ca61ecb42b7d330c7ae1650d72d9f6) lines 98-109: declaration erdos_686.variants.nine is marked solved and its Lean proof (lines 107-109) exhibits k = 3, n = 11, m = 25. I recomputed by hand: 26\u00b727\u00b728 = 19656, 12\u00b713\u00b714 = 2184 and 2184\u00b79 = 19656; also 25 \u2265 11+3 = 14. The factorization 26\u00b727\u00b728/(12\u00b713\u00b714) = (2\u00b713\u00b73\u00b3\u00b72\u00b2\u00b77)/(2\u00b2\u00b73\u00b713\u00b72\u00b77) = 3\u00b2 = 9 confirms the cancellation. No Lean run was performed.",
+  "locator": "research/history_night/r1346/source.lean, declaration erdos_686.variants.nine, lines 103-109 (witness at lines 107-109).",
+  "argument": "Take k = 3, n = 11, m = 25. Then k \u2265 2 and m = 25 \u2265 14 = n+k. Moreover \u220f_{i=1}^{3}(m+i) = 26\u00b727\u00b728 = 19656 and \u220f_{i=1}^{3}(n+i) = 12\u00b713\u00b714 = 2184, and 19656 = 9\u00b72184, so the quotient equals 9. This proves the existential statement by an explicit admissible witness.",
+  "method": "Explicit witness plus exact arithmetic: exhibit one admissible triple (k, n, m) and check the identity by factorizing 26\u00b727\u00b728 = 2\u00b713\u00b73\u00b3\u00b72\u00b2\u00b77 and 12\u00b713\u00b714 = 2\u00b2\u00b73\u00b713\u00b72\u00b77. The common factor 2\u00b2\u00b713\u00b72\u00b77\u00b73 cancels, leaving 3\u00b2 = 9.",
+  "hypotheses": "Only k \u2265 2, n, m \u2208 \u2115 and m \u2265 n+k are needed; the denominator is a product of positive integers. The statement concerns the single value N = 9; it says nothing about the general square variant (the source's square statement at line 50 is marked open), even though 9 is a square.",
+  "intuition": "The quotient of two blocks of k consecutive integers is a ratio of falling factorials, roughly ((m+1)/(n+1))^k for large shifts. To represent 9 = 3\u00b2 one wants the prime content of the numerator to exceed the denominator's by exactly two factors of 3; the block 26,27,28 has 27 = 3\u00b3 while 12,13,14 contains only 3\u00b9, and all other primes match (13, 2\u00b2, 2, 7), giving exactly 3\u00b2. Such coincidences are why individual values can be settled while the general problem is open.",
+  "exercise": "Derived exercise: show that 9 is not representable with k = 2, so the witness with k = 3 is minimal. Solution: suppose 9(n+1)(n+2) = (m+1)(m+2) with n, m \u2265 0. Since t \u21a6 (t+1)(t+2) is increasing on t \u2265 0 and (3n+3)(3n+4) = 9n\u00b2+21n+12 < 9n\u00b2+27n+18 = 9(n+1)(n+2) = (3n+4)(3n+5) - 2 < (3n+4)(3n+5), the target lies strictly between two consecutive values of the product, so no m exists.",
+  "job": "history-r1346-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "edca997d47e3773a0b623d923582e2fb10ca61ecb42b7d330c7ae1650d72d9f6"
+}

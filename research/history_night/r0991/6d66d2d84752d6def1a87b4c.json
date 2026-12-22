@@ -1,0 +1,14 @@
+{
+  "id": "6d66d2d84752d6def1a87b4c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RamseyNumbers.lean#L150",
+  "status": "unresolved",
+  "statement": "R(3,7) = 23, i.e. SimpleGraph.classicalRamsey 3 7 = 23: every simple graph on 23 vertices contains a triangle or an independent set of size 7, and there is a simple graph on 22 vertices containing neither a triangle nor an independent set of size 7 (equivalently every triangle-free graph on 23 vertices has an independent set of size 7, and some triangle-free graph on 22 vertices has none).",
+  "evidence": "I read the pinned local copy research/history_night/r0991/source.lean, lines 149-152: `theorem ramsey_number_three_seven : R(3, 7) = 23 := by sorry`, with no formal_proof link. The proof body is sorry, so nothing about the value is taken from the file. No local reference copy existed for this job and I fetched no external source. The only content I can vouch for is the hand analysis in partial_results, which does not reach 23.",
+  "gap": "Neither bound is established here. (i) Upper bound R(3,7) \u2264 23: the recursion gives n \u2264 R(3,6) + 6, so n \u2264 25 from the only bound I proved (R(3,6) \u2264 19), and n \u2264 24 if one accepts the unproved value R(3,6) = 18. Even in the latter case the parity trick fails: on 24 vertices the recursion forces every degree to be 6, and 24\u00b76 is even, so there is no handshake contradiction; one must further analyse 6-regular triangle-free graphs on 24 vertices (each G \u2212 N[v] being a 17-vertex triangle-free graph with \u03b1 \u2264 5), and one must also exclude 23 vertices with degrees in {5,6}. I did not carry out this case analysis. (ii) Lower bound R(3,7) \u2265 23: it needs an explicit triangle-free graph on 22 vertices with independence number 6, which I could not construct and verify by hand. I therefore make no claim about the value 23 beyond partial_results.",
+  "partial_results": "Proved by hand: R(3,3) \u2264 6, R(3,4) \u2264 9, R(3,5) \u2264 14, R(3,6) \u2264 19 (each by the recursion 'triangle-free G with \u03b1(G) \u2264 k\u22121 satisfies d(v) \u2264 k\u22121 and |V(G)| \u2264 R(3,k\u22121) + d(v) for every v', with the handshake lemma closing k = 4 and k = 6). Applying it with k = 7: if G is triangle-free on n vertices with \u03b1 \u2264 6, then every degree is at most 6 and n \u2264 R(3,6) + d(v) \u2264 19 + 6 = 25, so R(3,7) \u2264 25. Conditionally, if R(3,6) = 18 held, the same step would give n \u2264 24 and, on 24 vertices, force a 6-regular graph (144 as degree sum, no parity obstruction), while on 23 vertices it would only force every degree to be at least 5.",
+  "job": "history-r0991-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7e312c73bcda47a0e576b8c39460bd6e0c6962cf567be48be67df4713b395666"
+}

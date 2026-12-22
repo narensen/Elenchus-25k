@@ -1,0 +1,13 @@
+{
+  "id": "8cc8eff783a75810824e52bb",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/919.lean#L117",
+  "status": "unresolved",
+  "statement": "If there is a simple graph G on \u03c9\u2082\u00b2 (\u03c9\u2082\u00d7\u03c9\u2082 in lexicographic order) with \u03c7(G)=\u2135\u2082 such that every induced subgraph on a vertex set of order type <\u03c9\u2082\u00b2 has chromatic number \u2264\u2135\u2080, then there is a simple graph G' on \u03c9\u2082\u00b2 with \u03c7(G')=\u2135\u2081 such that every induced subgraph on a vertex set of order type <\u03c9\u2082\u00b2 has chromatic number \u2264\u2135\u2080.",
+  "evidence": "Read research/history_night/r1491/source.lean lines 114-126: the docstring ('A positive answer to the \u2135\u2082 question gives a positive answer to the \u2135\u2081 question') and the Lean statement Erdos919.erdos_919.variants.aleph_2_imp_aleph_1 (proof `sorry`, formal_proof link to the Palomar record). Fetched the Palomar record PALOMAR-2026-11-01-000003-v1.json: aleph_2_imp_aleph_1 is one of four listed theorem names, the abstract states the formalization proves 'that the aleph_2 question implies the aleph_1 question', and the record documents a Lean proof (mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679, repository mnn31/erdos-919-palomar) that I did not and cannot check. Fetched https://www.erdosproblems.com/919 for context. references/history-r1491-1 is empty, so there is no local copy of the proof.",
+  "gap": "The intended derivation is: from the \u2135\u2082 question obtain the first question of 918 by iff_erdos_918_i; that gives the right-hand side of aleph_1_iff since \u2135\u2082>\u2135\u2080; then apply aleph_1_iff. This needs the two equivalences, which I could not verify (see the notes for ce405d2a3761e16e6f67d00c and 57bd85802bb5b4399d39eda7). I also found no direct construction of G' from G: every induced subgraph of G on a set of type <\u03c9\u2082\u00b2 is only countably chromatic, and I cannot show that G has an edge-subgraph (or any other modification) with chromatic number exactly \u2135\u2081 that keeps the \u2135\u2080 bound on lesser types. The Palomar Lean proof is unavailable locally and cannot be counted as verification under this task's rules.",
+  "job": "history-r1491-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f48f67ff4a1c28f8aa9b7f3a9648e971783a87f6a0ffc58474bdfc46c6b26257"
+}

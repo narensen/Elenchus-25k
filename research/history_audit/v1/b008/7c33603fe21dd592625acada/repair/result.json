@@ -1,0 +1,29 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "7a18e41d6a28fc928647aae8bb2e2f0ee93b43979ffeec85ca29c278f990ebb4",
+  "error": "KaTeX parse error: Double subscript at position 6: iInf₂_̲le\n",
+  "math_spans": 0,
+  "output_sha256": "f5690c8e885270f268f5b18821f4fa52a304cca7ce859a86e3fd455ff2b46c50",
+  "receipt": {
+    "answer_sha256": "f5690c8e885270f268f5b18821f4fa52a304cca7ce859a86e3fd455ff2b46c50",
+    "attempt": "elenchus-ds-b008-7c33603fe21dd592625acada-repair-001",
+    "exit": {
+      "ended": 1797927866.8672814,
+      "rc": 0
+    },
+    "log_sha256": "11762aa892843518e10ec1725d70db88acf366093d52539da76c4ac126c64c3a",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "1a3fc7b9855bbb51685d907ebf7f5c0d6f73bee7781b8f750a1fea695fbee5da",
+    "revision": null,
+    "session": "ses_d632638bcffeyQqi8nzBsIZ9pO",
+    "task": "local:opencode:elenchus-ds-b008-7c33603fe21dd592625acada-repair"
+  }
+}

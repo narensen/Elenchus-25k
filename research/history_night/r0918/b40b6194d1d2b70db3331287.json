@@ -1,0 +1,18 @@
+{
+  "id": "b40b6194d1d2b70db3331287",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/375.lean#L59",
+  "status": "proof_draft",
+  "statement": "Let Erdos375Prop denote Grimm's conjecture (for every n \u2265 1 and k, if n+1, \u2026, n+k are all composite then there are distinct primes q_1, \u2026, q_k with q_i | n+i). The row asserts: Erdos375Prop implies that eventually, for every n : \u2115, the open integer interval (n^2, (n+1)^2) contains a prime, i.e. \u2203 p : \u2115, n^2 < p \u2227 p < (n+1)^2 \u2227 p prime.",
+  "evidence": "Read research/history_night/r0918/source.lean lines 58-62: the declaration has a complete Lean proof (no sorry), `fun hp => LegendreConjecture.bounded_gap_legendre (erdos_375.variants.bounded_gap hp)`, so it reduces to the bounded_gap row plus the Wikipedia/LegendreConjecture lemma. I checked the elementary interval argument by hand (see argument) and the erdosproblems.com/375 remark that Grimm would resolve Legendre's conjecture. No further primary source is needed beyond the gap bound.",
+  "locator": "source.lean lines 58-62 (proof on line 62); mathematical input: the gap bound of the bounded_gap row (arXiv:1306.0765v1, Theorem 3, \u03b3 = 1/2 \u2212 1/390) plus the interval estimate verified in `argument`.",
+  "argument": "Assume Erdos375Prop and let \u03b3 = 1/2 \u2212 1/390. By the bounded_gap row there is N_0 such that for every prime p \u2265 N_0 the next prime q satisfies q \u2212 p < p^\u03b3. Fix n with n^2 \u2265 N_0 and let p be the largest prime \u2264 n^2 (it exists since n^2 \u2265 2). Since p \u2264 n^2 < q = p + (q \u2212 p), we have p \u2265 n^2 \u2212 (q \u2212 p) > n^2 \u2212 p^\u03b3, hence q < n^2 + p^\u03b3 \u2264 n^2 + (n^2)^\u03b3 = n^2 + n^{2\u03b3}. As \u03b3 < 1/2, n^{2\u03b3} < 2n+1 for all large n, so n^2 < q < n^2 + 2n + 1 = (n+1)^2. Thus q is a prime in (n^2, (n+1)^2) for every large n.",
+  "method": "Combine the gap bound with an interval squeeze: the successor of the largest prime below n^2 overshoots n^2 by at most the maximal gap p^\u03b3 = o(n), while the distance to the next square is 2n+1.",
+  "hypotheses": "Grimm's conjecture is assumed; the conclusion is only eventual in n because the gap bound and n^{2\u03b3} < 2n+1 hold for large n. The statement is over n : \u2115, so the interval (n^2, (n+1)^2) is an interval of integers.",
+  "intuition": "Consecutive squares are 2n+1 apart, while gaps between primes near n^2 are about n^{1\u22122/390} = o(n). So the prime just below n^2 must be followed by another prime well before the next square.",
+  "exercise": "Derived exercise: show that already a gap bound p_{i+1} \u2212 p_i < p_i^{1/2} suffices for asymptotic Legendre. Solution: redo the argument with \u03b3 = 1/2: q < n^2 + n < n^2 + 2n + 1 = (n+1)^2 for every n \u2265 1, so a prime lies in (n^2, (n+1)^2) for all large n (indeed for all n \u2265 n_0).",
+  "job": "history-r0918-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e970d42dbe891d16212159646c9973b35bffac079409fa777534e4c865d95b7b"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c50dc94c0a9cb19b7e6d5c6b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1119.lean#L58",
+  "status": "unresolved",
+  "statement": "Let m be a cardinal with \u2135\u2080 < m < c = 2^\u2135\u2080, and let F be a set of entire functions \u2102 \u2192 \u2102 such that for every z\u2080 \u2208 \u2102 the set {y \u2208 \u2102 : \u2203 f \u2208 F, f(z\u2080) = y} has cardinality at most m. Then #F \u2264 m.",
+  "evidence": "I read the assigned source research/history_night/r1000/source.lean (statement at lines 41-64, prose record at lines 66-81) and the Erd\u0151s Problems page https://www.erdosproblems.com/1119 (accessed 2026-12-22). Both record that the case m\u207a = c is independent of ZFC: Kumar-Shelah [KuSh17] constructed a model with c = \u2135\u2082 in which the answer is yes for m = \u2135\u2081, while Schilhan-Weinert [ScWe24] constructed a different model with c = \u2135\u2082 containing a family of \u2135\u2082 entire functions with at most \u2135\u2081 values at each point, so the answer is no there. The easy range m\u207a < c is proved separately as erdos_1119.variants.easy_case.",
+  "gap": "No ZFC proof or refutation can exist, so neither proof_draft nor disproof_draft is appropriate. The precise obstacle is independence: for m\u207a < c the answer is provably yes, while for m\u207a = c there are models of ZFC in both directions (yes in Kumar-Shelah's model, no in Schilhan-Weinert's, both with c = \u2135\u2082 and m = \u2135\u2081). Deciding the remaining case would require deciding set-theoretic questions about 2^\u2135\u2080 and about families of entire functions that ZFC does not settle. I did not independently audit the two papers beyond their summaries in the source and on the Erd\u0151s Problems page.",
+  "job": "history-r1000-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7a3c5246069fda9add2959d4a0155abb25a7410e7846d08927d4ab2ade617707"
+}

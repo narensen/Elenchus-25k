@@ -1,0 +1,18 @@
+{
+  "id": "8e2ab3f0a2a38123a94b21f7",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/666.lean#L68",
+  "status": "proof_draft",
+  "statement": "Let Q_n be the n-dimensional hypercube graph on vertex set {0,1}^n, where two vertices are adjacent exactly when they differ in one coordinate, and let e(Q_n)=n 2^(n-1). Then for every real epsilon > 36037459/100663296, for all sufficiently large n, every spanning subgraph H of Q_n with at least epsilon e(Q_n) edges contains a 6-cycle.",
+  "evidence": "I read research/history_night/r0694/source.lean lines 63-75 (declaration erdos_666.variants.upper_bound). The Palomar link rendered only a JavaScript shell, so I could not inspect the formal entry. A web search returned Toru Tanaka's paper 'A Kernel-Verified Upper Bound of 0.358 on the Hypercube C6 Edge Turan Density' and displayed Theorem 1.1: for every n>=4 and every C6-free G subset Q_n, d(G) <= 36037459/100663296 + 236320301/(2^20(n-1)) + 1394529/(2^20(n-2)) + 393955/(2^20(n-3)). I did not obtain or verify the full SDP certificate.",
+  "locator": "FormalConjectures/ErdosProblems/666.lean, lines 63-75, declaration erdos_666.variants.upper_bound; Toru Tanaka, 'A Kernel-Verified Upper Bound of 0.358 on the Hypercube C6 Edge Turan Density', Theorem 1.1, https://hexagonmath.org/pdf/2612.00648.",
+  "argument": "Write T/N=36037459/100663296 and S^2=2^20=1048576. Fix epsilon>T/N and set delta=epsilon-T/N>0. By Theorem 1.1, every C6-free subgraph G of Q_n with n>=4 satisfies d(G):=|E(G)|/(n 2^(n-1)) <= T/N + 236320301/(S^2(n-1)) + 1394529/(S^2(n-2)) + 393955/(S^2(n-3)). The three error terms tend to 0, so choose n0 such that for all n>=n0 their sum is < delta. If H is a spanning subgraph of Q_n with |E(H)| >= epsilon n 2^(n-1) and n>=n0, then d(H)>=epsilon. If H contained no C6, Theorem 1.1 would give d(H) < T/N + delta = epsilon, a contradiction. Hence H contains a 6-cycle. This is exactly the claimed eventual statement.",
+  "method": "Reduce the extremal question to Tanaka's explicit finite-n density bound for C6-free subgraphs and absorb the O(1/n) correction terms into epsilon-T/N. Dependencies: the hypercube edge count, Theorem 1.1, and the Archimedean property.",
+  "hypotheses": "Theorem 1.1 requires n>=4 and a C6-free subgraph; eventual n>=n0 covers n>=4, and a subgraph with no C6 is C6-free. The strict inequality epsilon>T/N is used to get delta>0; at equality the correction terms need not be negative. The numerical certificate behind Theorem 1.1 is computational and was not independently checked here, so this draft depends on its published statement.",
+  "intuition": "C6-free subgraphs of the hypercube cannot have edge density above roughly 0.358. Therefore any subgraph whose density is strictly above that value must contain a C6. The exact rational is the certified finite-dimensional bound, and the 1/n terms vanish asymptotically.",
+  "exercise": "Derived exercise: explain why the finite-n bound with error terms implies the asymptotic threshold statement, and why epsilon must be strictly larger than T/N in this argument. Solution: choose n0 so the three error terms are below epsilon-T/N; then a C6-free H has density < epsilon, so density >= epsilon forces C6. If epsilon=T/N, the error sum is positive and the same inequality does not yield a contradiction.",
+  "job": "history-r0694-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "0b8a6263765dfe57313461bbff9dcedaaf4b60cef826cdf0c7b289fa58893481"
+}

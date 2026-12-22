@@ -1,0 +1,13 @@
+{
+  "id": "12c9d6881b89aa8cb537f60d",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L298",
+  "status": "unresolved",
+  "statement": "F : \u2115 \u2192 \u2115 is the noncomputable definition F n = sInf {p : \u2115 | \u2203 (G : SimpleGraph (Fin p)) (_ : DecidableRel G.Adj), G.CliqueFree 3 \u2227 G.chromaticNumber = n \u2227 degreeSequenceMultiplicity G = 3}. In words, F n is the smallest number of vertices of a triangle-free graph with chromatic number n and no degree occurring more than three times.",
+  "evidence": "Read the assigned source lines 296-301 (the definition of F) and the manifest row. Checked the Palomar registry entry PALOMAR-2026-12-13-000001 from data.palomar-registry.org/entries/PALOMAR-2026-12-13-000001-v1.json: it lists SimpleGraph.theorem1 and SimpleGraph.theorem2 but no declaration for F, and this row has no proof link. Read the search-indexed paper text (Discrete Math. 92 (1991) 85-88, p. 87, DOI 10.1016/0012-365X(91)90269-8), where F(n) is introduced as a definition and only the values F(3)=7 and F(4)\u226419 are asserted. I did not run Lean.",
+  "gap": "F is a definition, not a proposition, so there is no target to prove or disprove. A proof draft here would only unfold the definition (F n = sInf ...), which has no mathematical content. The meaningful claims about F are separate declarations, F_three : F 3 = 7, F_four_le : F 4 \u2264 19 and F_four_le_fifteen : F 4 \u2264 15, and each is covered by its own assigned row; duplicating them here would violate one-target-one-row accounting. No proof link or independently checked lemma specifically about the definition was supplied. If the definition itself must be certified well-posed, the missing evidence is a proof that the defining set is nonempty for every n (an explicit witness graph for each n); the paper exhibits witnesses only for n=3 and n=4, and the source proves no general nonemptiness statement.",
+  "job": "history-r0928-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "94ef4525c86e44c25827df561931814f4f58b098fbcad2e2b35fa368c0c1c787"
+}

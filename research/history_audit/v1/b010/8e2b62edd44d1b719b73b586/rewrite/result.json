@@ -1,0 +1,26 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "a47c07563ed4c63a8094099bd3106bdc64c1cac973e4bd1b81b301f13704518a",
+  "error": "KaTeX parse error: only one infix operator per group at position 61: …oose k]_2[n+k-1\\̲c̲h̲o̲o̲s̲e̲ ̲n-1]_2,\n",
+  "math_spans": 0,
+  "output_sha256": "cfa69fa044e9644600818ae13f13cb4c08c01ce89b61d01a60b4acc82c11a4c1",
+  "receipt": {
+    "answer_sha256": "cfa69fa044e9644600818ae13f13cb4c08c01ce89b61d01a60b4acc82c11a4c1",
+    "attempt": "elenchus-ds-b010-8e2b62edd44d1b719b73b586-rewrite-001",
+    "exit": {
+      "ended": 1797929064.4922159,
+      "rc": 0
+    },
+    "log_sha256": "521c32de8e031a40781050574947442ce670bdf9203c9768643d707ad1eb6395",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "5c8df013b5fec19fe8629b8c5e0896c43ba6c9907ac360449500a9f713e26058",
+    "revision": null,
+    "session": "ses_d6317334effel2nQI5MCS97Lky",
+    "task": "local:opencode:elenchus-ds-b010-8e2b62edd44d1b719b73b586-rewrite"
+  }
+}

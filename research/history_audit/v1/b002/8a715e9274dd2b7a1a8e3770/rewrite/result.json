@@ -1,0 +1,26 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "33a86efb61c5dd9e6c95316002228419b9ba1b33b1912ec03ad93e4f91419d3b",
+  "error": "KaTeX parse error: Expected 'EOF', got '#' at position 22: …f_{t\\to\\infty} #̲(A\\cap [1,t])/t…\n",
+  "math_spans": 0,
+  "output_sha256": "1075e574099379605e98fed8f095c457db77d8cef7145a22aaf17774da22a262",
+  "receipt": {
+    "answer_sha256": "1075e574099379605e98fed8f095c457db77d8cef7145a22aaf17774da22a262",
+    "attempt": "elenchus-ds-b002-8a715e9274dd2b7a1a8e3770-rewrite-001",
+    "exit": {
+      "ended": 1797919271.4833434,
+      "rc": 0
+    },
+    "log_sha256": "4b688bd822a13fd8b1ce8cdee610f68bd053f7cedf1645021c584290df2da5f6",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "eb966d2708e8e3511e3da873c58486819318a2c62d33dcecba8d477af76f26b7",
+    "revision": null,
+    "session": "ses_d63aaaa16ffe74C9Q1WnhwqMT2",
+    "task": "local:opencode:elenchus-ds-b002-8a715e9274dd2b7a1a8e3770-rewrite"
+  }
+}

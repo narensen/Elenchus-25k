@@ -1,0 +1,13 @@
+{
+  "id": "a1a9768a604d8e3c0543eec1",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/375.lean#L90",
+  "status": "unresolved",
+  "statement": "There exists c > 0 such that for all n, k : \u2115: if k < c\u00b7(log n / log log n)^3 (real logarithm, with Lean's conventions log 0 = 0 and division by zero = 0, so the hypothesis is false for n \u2264 2) and n+1, \u2026, n+k are all non-prime, then there are pairwise distinct primes p_0, \u2026, p_{k\u22121} with p_i | n+i+1 for every i < k. This is the special case of Grimm's property for blocks of length \u226a (log n/log log n)^3.",
+  "evidence": "Read research/history_night/r0918/source.lean lines 84-94 (declaration; the proof is sorry). Fetched https://www.erdosproblems.com/375, which says Ramachandra\u2013Shorey\u2013Tijdeman improved the admissible k to k \u226a (log n/log log n)^3, and arXiv:1306.0765v1 \u00a71 (Laishram\u2013Murty), which states g(n) \u2265 c\u00b7(log n/log log n)^3 for n > 3 and an absolute constant c > 0. The primary article (J. Reine Angew. Math. 273 (1975) 109-124) was not accessible and was not inspected.",
+  "gap": "No proof was inspected: RST75's argument uses Gelfond\u2013Baker theory and explicit bounds for products of consecutive integers, and it cannot be reconstructed from the secondary attestations, so neither the argument nor the size of c can be certified here. What is verifiable is only the reduction: for n \u2264 2 the implication is vacuous (log n \u2264 0 or log log n < 0 makes the right-hand side \u2264 0), and for 3 \u2264 n \u2264 N one shrinks c so that c\u00b7(log n/log log n)^3 \u2264 1 forces k = 0, which is trivial (Fin 0); hence RST75 for large n would give the statement with one uniform c. The mathematical content (existence of the distinct-prime assignment for k \u226a (log n/log log n)^3) remains uncertified here.",
+  "job": "history-r0918-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e970d42dbe891d16212159646c9973b35bffac079409fa777534e4c865d95b7b"
+}

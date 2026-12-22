@@ -1,0 +1,16 @@
+{
+  "id": "230e6033938eba2348777054",
+  "input_sha256": "3568a914b00c538dbbdbc884303e4591ec98f1cd2f05f03bb1775f8c1c2cf9ec",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate addresses exactly Green4.large_green_4 at FormalConjectures/GreensOpenProblems/4.lean lines 55-57, not the separate open question Green4.green_4 at lines 38-40. It preserves the eventual quantifier, the maximum-cardinality hypothesis, and the existential conclusion with the two alternatives F_I^x and its inverse.",
+    "evidence": "Direct inspection confirms ProdFree at source.lean lines 30-32, extremalFamily at lines 47-48, and large_green_4 at lines 55-57. The cited primary source arXiv:2205.15191v1 confirms Theorem 1.1, Theorem 1.2, Theorem 1.3 with the stated threshold and absolute constant, and the dependencies used in the proof sketch, including Proposition 5.1, Lemma 6.2, Lemmas 6.5-6.7, and the proof of Theorem 1.3. No Lean verification is claimed.",
+    "logic": "The argument is sound: F_I^x is product-free; finiteness gives a maximum-cardinality product-free set; the counting gives density asymptotic to t e^{-t^2}/sqrt(n), maximized at t=1/sqrt(2); Theorem 1.3 yields containment of S or S^{-1} in an F_I^x; maximality upgrades containment to equality because the containing family is itself product-free; inversion preserves product-freeness and cardinality. The paper's bootstrap estimates and parameter ranges are correctly summarized and the final estimates force containment.",
+    "dependencies": "The principal external mathematical dependency is the published result of Keevash, Lifshitz and Minzer, specifically Theorems 1.2 and 1.3 and the auxiliary lemmas used in the proof of Theorem 1.3. The candidate correctly distinguishes this external dependency from formal certification and does not rely on the placeholder answer or another agent's assertion.",
+    "views": "The statement expands the Lean definitions accurately, including the inverse-family condition. The argument, method, hypotheses and intuition are consistent with each other and with the source theorem. The derived exercise's count i(n-i-1)!(n-i)!/((n-2i)!) and parity pairing argument are correct for the stated range, and its optimization identifies the asymptotic maximum density 1/sqrt(2en). Minor asymptotic details do not change the conclusion.",
+    "formatting": "The candidate uses clear mathematical prose and correct quantifiers. The conclusion correctly handles the possible inversion alternative rather than asserting only the un-inverted family. The Derived exercise is properly labeled and solved.",
+    "family": "The assigned declaration belongs to FormalConjectures/GreensOpenProblems/4.lean and concerns a solved large-n classification theorem. The neighboring open question green_4 asks for the exact answer function and is not solved or conflated with this candidate.",
+    "rights": "The FormalConjectures source is Apache-2.0 licensed as shown in its header. The arXiv paper carries an arXiv perpetual non-exclusive license, which does not by itself establish a broad redistribution license for substantial excerpts. The candidate only states and attributes the mathematical theorem and proof outline, so this is a rights limitation rather than a mathematical defect; no legal clearance or formal certification is asserted."
+  },
+  "issues": []
+}

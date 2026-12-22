@@ -1,0 +1,14 @@
+{
+  "id": "bdc57ad9aa701e0a36081ddc",
+  "name": "eqSystem10_no_solution_d3_real",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L753",
+  "status": "unresolved",
+  "statement": "For N = 10 and D = 3: there is no real weight function W on the labelled edges of K_10 (an edge is a quadruple (u,v,i,j) with u,v \u2208 Fin 10, u < v, and colours i,j \u2208 Fin 3) such that for every vertex colouring \u03b9 : Fin 10 \u2192 Fin 3 the perfect-matching sum PM(\u03b9) = \u03a3 over all perfect matchings M of K_10 of \u03a0 over {u,v} \u2208 M of W(u,v,\u03b9 u,\u03b9 v) equals 1 when \u03b9 is constant and 0 otherwise. Formally: \u00ac \u2203 W : WeightsN 10 3 \u211d, EqSystemN 10 3 W.",
+  "evidence": "Read research/history_night/r1483/source.lean lines 197-209 (pmSumN, EqSystemN), lines 551-556 (eqSystem_no_solution_ge6_ge3 over \u2102: body sorry, attributed to the Palomar entry), lines 579-586 (eqSystem10_no_solution_d3, derived from it) and lines 749-757 (the assigned theorem; its Lean proof reduces to eqSystem10_no_solution_d3 via Complex.ofRealHom and Function.injective_id). Also read the pinned reference copy 10e3a21cdf22112f6d37c3687e73ebcd4631a975b2337da3888d8b777c5e5dec.txt lines 798-804 (same row at mo271/formal-conjectures commit 4854c72), where it is still @[category research open] with answer(sorry) \u2194 ... and body sorry.",
+  "gap": "Missing evidence: an independently checked proof of the complex no-solution theorem for N = 10, D = 3, i.e. \u00ac \u2203 W : WeightsN 10 3 \u2102, EqSystemN 10 3 W. The real statement follows formally from the complex one (\u211d \u21aa \u2102 is a ring hom and the matching sum is polynomial in the weights; source lines 214-236 prove the transport), so the whole mathematical content is the complex case, a Krenn\u2013Gu instance. The only support in the source is the general theorem eqSystem_no_solution_ge6_ge3 ([Ra26] Lean certificate, https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000065, https://github.com/rrajasek95/krenn-conjecture), which is unverified here and whose body is sorry in the local file. The structural Bogdanov bound (\u03bc(G) \u2264 2 for G not isomorphic to K_4) settles only the nonnegative-weight version, not all real weights, because signed weights allow cancellation. Hence unresolved, with the complex D = 3 case as the precise obstacle.",
+  "job": "history-r1483-8",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893"
+}

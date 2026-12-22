@@ -1,0 +1,18 @@
+{
+  "id": "cd7cc5b4bf4d42d56c28eb3b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/968.lean#L89",
+  "status": "proof_draft",
+  "statement": "Let p_k be the k-th prime and u_k = p_k/k. Then the set {k >= 1 : u_k > u_{k+1}} has positive lower density, i.e. liminf_{N->infinity} #{k <= N : u_k > u_{k+1}}/N > 0. The Lean sequence u n = p_{n+1}/(n+1) is the same sequence shifted by one.",
+  "evidence": "Read research/history_night/r1335/source.lean lines 85-92. Read https://www.erdosproblems.com/968, which attributes this to Erd\u0151s-Prachar [ErPr61]. Inspected a web-search OCR excerpt of the primary scan https://users.renyi.hu/~p_erdos/1961-21.pdf (fetch failed) and the secondary erdosproblems.ai summary of p. 256, which reports the paper's short argument for this set: the primes with p_{k+1}-p_k < (1-delta) log k have positive density as in Satz 1, and p_k > (1-delta) k log k, so k(p_{k+1}-p_k) < p_k. The full print was not read; the argument below is my reconstruction.",
+  "locator": "FormalConjectures/ErdosProblems/968.lean (pinned c22ff4f) lines 85-92, declaration erdos_968.variants.decreasing_steps_pos_lower_density. Primary source: P. Erd\u0151s and K. Prachar, S\u00e4tze und Probleme \u00fcber p_k/k, Abh. Math. Sem. Univ. Hamburg 25 (1961/62), 251-256, p. 256 (argument for the set with p_k/k > p_{k+1}/(k+1)), doi:10.1007/BF02992930. I checked only an OCR excerpt and a secondary summary, not the full scan.",
+  "argument": "Reconstruction of the p. 256 argument. Fix a small delta > 0. In each dyadic block p_k in (X/2, X] with L = log X, the length-plus-sieve comparison used for Satz 1 gives at least c X/L indices k in the block with g_k <= (1-delta)L (see the sibling draft on the total variation: the average gap is L, gaps in ((1-delta)L, (1+delta)L) are O(delta X/L) by the Brun-Schnirelman bound, and gaps above (1+delta)L number at most N/(1+delta)). For such k, PNT gives k = (1+o(1)) p_k/log p_k and log p_k = L + O(1), hence k g_k <= (1-delta) k L (1+o(1)) <= (1-delta/2) p_k for large X, i.e. k g_k < p_k. But k g_k < p_k iff p_k/k > p_{k+1}/(k+1). Since each dyadic block contributes a positive proportion of its indices and the blocks partition the indices up to pi(X), the set has positive lower density. This is the companion (decreasing) statement, not a negation of the main increase question.",
+  "method": "Reduce the decrease condition to the short-gap condition k g_k < p_k, then obtain positive density of short gaps from the total-length/sieve comparison (Brun-Schnirelman) together with PNT. Same counting as in the total-variation lower bound.",
+  "hypotheses": "PNT (p_k/k ~ log k, k ~ p_k/log p_k), the Brun-Schnirelman upper-bound sieve for primes with a prescribed gap, and delta small. The original text was not read in full; this is a reconstruction based on a secondary summary.",
+  "intuition": "A gap shorter than the average log p_k makes p_k/k decrease, because p_k/k is roughly log p_k while the gap is measured on the same log scale. Short gaps of positive density are forced: medium gaps are sparse by the sieve and huge gaps would use up the total interval length, so a positive proportion of gaps must be short.",
+  "exercise": "Derived exercise: show k g_k < p_k iff p_k/k > p_{k+1}/(k+1). Solution: p_{k+1} = p_k + g_k; multiply p_k/k > (p_k+g_k)/(k+1) by k(k+1) > 0 to get (k+1)p_k > k p_k + k g_k, i.e. p_k > k g_k.",
+  "job": "history-r1335-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b243a34a929242adfaab59559a84d7b8c55a9f6f93236e519efc758ca71f7912"
+}

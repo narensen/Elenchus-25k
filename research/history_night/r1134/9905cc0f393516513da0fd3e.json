@@ -1,0 +1,18 @@
+{
+  "id": "9905cc0f393516513da0fd3e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/133.lean#L82",
+  "status": "proof_draft",
+  "statement": "For f(n) = sInf { d : \u2115 | \u2203 G : SimpleGraph (Fin n), G.CliqueFree 3 \u2227 G.diam = 2 \u2227 \u2200 v, G.degree v \u2264 d }, for every real \u03b5 with 0 < \u03b5 there are only finitely many n with (1-\u03b5)\u221an > f(n): \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2200\u1da0 n : \u2115 in Filter.atTop, (1 - \u03b5) * Real.sqrt n \u2264 (f n : \u211d).",
+  "evidence": "Read research/history_night/r1134/source.lean lines 42-85 (definition of f and the lower-bound theorem) and the local reference copy of plby/lean-proofs Erdos133.lean (sha256 460aafc3b7581703739b1d3d8edd0fad2470ed476b3fe4b15e99220aa2a96c5e) lines 62-116 (moore_bound, proved for HasDiameterTwo) and 528-554 (erdos133Function_lower, erdos133_two_sided). Fetched https://www.erdosproblems.com/133, which states the same lower bound f(n) \u2265 (1-o(1))\u221an from the d\u00b2+1 vertex count. I did not run Lean; the argument below is reconstructed and checked by hand.",
+  "locator": "Pinned statement: FormalConjectures/ErdosProblems/133.lean#L82-L85. Proof resource: plby/lean-proofs@8822f7d, src/latest/ErdosProblems/Erdos133.lean#L62-L116 (moore_bound) and #L528-L554 (erdos133Function_lower, erdos133_two_sided); local copy research/history_night/r1134/references/history-r1134-1/460aafc3b7581703739b1d3d8edd0fad2470ed476b3fe4b15e99220aa2a96c5e.txt.",
+  "argument": "For n \u2265 3 the defining set is nonempty (a star K_{1,n-1} is triangle-free of diameter 2), so f(n) is attained by a triangle-free G on Fin n with diam G = 2 and every degree \u2264 f(n). Mathlib's diam is ediam.toNat, so G is connected and every distance is \u2264 2. Fix v. Every vertex is v, a neighbour of v, or a neighbour of a neighbour of v, so V \u2286 {v} \u222a N(v) \u222a \u22c3_{u\u2208N(v)} (N(u)\\{v}). Also |N(v)| \u2264 f(n) and, for u \u2208 N(v), |N(u)\\{v}| \u2264 f(n)-1 because v \u2208 N(u) and deg u \u2264 f(n). Hence n \u2264 1 + f(n) + f(n)(f(n)-1) = f(n)\u00b2 + 1, so (f n : \u211d) \u2265 Real.sqrt (n-1). Now Real.sqrt (n-1)/Real.sqrt n \u2192 1 as n \u2192 \u221e, since it equals \u221a(1 - 1/n) for n \u2265 1. Given \u03b5 > 0 choose N with 1 - 1/n \u2265 (1-\u03b5)\u00b2 for n \u2265 N (possible because (1-\u03b5)\u00b2 < 1), then \u221a(n-1) \u2265 (1-\u03b5)\u221an for n \u2265 max(N,3), which is the required eventual inequality.",
+  "method": "Moore's diameter-2 ball count applied to an extremal witness, then the limit comparison \u221a(n-1)/\u221an \u2192 1.",
+  "hypotheses": "The argument needs n \u2265 3 so that the defining set is nonempty and f(n) is attained; this is absorbed by atTop. The conclusion is one-sided and is the lower half of the \u0398 result; it does not use any upper bound construction.",
+  "intuition": "A graph of maximum degree d and diameter 2 has at most d\u00b2+1 vertices, because a root covers everything within two steps. Therefore an n-vertex example needs maximum degree at least about \u221an, which is exactly the (1-o(1))\u221an lower bound.",
+  "exercise": "Derived exercise: sharpen the conclusion to f(n) \u2265 \u2308\u221a(n-1)\u2309 for every n \u2265 3 and evaluate at n = 10. Solution: f(n)\u00b2 \u2265 n-1 and f(n) is a natural number, so f(n) \u2265 \u2308\u221a(n-1)\u2309; for n = 10 this gives \u2308\u221a9\u2309 = 3.",
+  "job": "history-r1134-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7c6565680d724f0d5326550d2a41904e1d975c70e35cbe19d6c3dd0d356c5c44"
+}

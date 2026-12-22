@@ -1,0 +1,26 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "327fb68a8d00f975dab2603084d37a98c13ddcd5215b0f75a22cfc9cada53bb9",
+  "error": "KaTeX parse error: Undefined control sequence: \\minDensity at position 26: …nf_{n\\to\\infty}\\̲m̲i̲n̲D̲e̲n̲s̲i̲t̲y̲(n,2)\n",
+  "math_spans": 0,
+  "output_sha256": "cea3a5814dfa621e3d98fc7e9c0e0ec7907780deb5995c8dcc117984dcb4c380",
+  "receipt": {
+    "answer_sha256": "cea3a5814dfa621e3d98fc7e9c0e0ec7907780deb5995c8dcc117984dcb4c380",
+    "attempt": "elenchus-ds-b008-e29810ea4e383d32078e87a8-recover-001",
+    "exit": {
+      "ended": 1797925546.3218133,
+      "rc": 0
+    },
+    "log_sha256": "534f17a7fc92d8ea39228e636f62da99b48dded9a1616eaa5b3dfa52a7884b11",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "cade9391e760989f50fca8c3bd9fd3a01728ffd7046ab0d2f2139ea7534893ba",
+    "revision": null,
+    "session": "ses_d634b001fffew9Hv1cOhzSWlh0",
+    "task": "local:opencode:elenchus-ds-b008-e29810ea4e383d32078e87a8-recover"
+  }
+}

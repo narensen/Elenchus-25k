@@ -1,0 +1,13 @@
+{
+  "id": "7ec4deec9d881645384e9e59",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/787.lean#L138",
+  "status": "unresolved",
+  "statement": "There is a constant c > 0 such that for all sufficiently large n \u2208 \u2115, (log n)^{1+c} \u2264 g(\u211d,n) (natural logarithm), where g(\u211d,n) = min{ M(A) : A \u2286 \u211d, |A| = n } and M(A) = max{ |B| : B \u2286 A and b1 + b2 \u2209 A for all distinct b1,b2 \u2208 B }. Equivalently: every finite A \u2286 \u211d with |A| = n has a sum-avoiding subset B \u2286 A (b1,b2 distinct in B implies b1 + b2 \u2209 A) of size at least (log n)^{1+c}. (Source: erdos_787.variants.sanders, source.lean:138-141; this is the improved lower-bound direction of the main estimate erdos_787.)",
+  "evidence": "Read research/history_night/r1247/source.lean:130-141 (statement, proof sorry; the docstring attributes the lower bound to Sanders [Sa21]). Read Sanders, arXiv:1804.03356v3 (Canad. J. Math. 73 (2021) 63-107): the abstract, Theorem 1.2 ('For every finite set of integers A we have M(A) = log^{1+\u03a9(1)} |A|'), and the \u00a72 overview of the Sudakov-Szemer\u00e9di-Vu strategy (summing sets, Proposition 2.1, additive energy lemmas, Balog-Szemer\u00e9di-Gowers-Freiman, k-configuration counting). The abstract uses logarithms to base 3; since log_3 n is a constant multiple of log n, the form with Real.log follows after adjusting c. The statement for A \u2286 \u211d follows from the integer case through g(\u2124,n) = g(\u211d,n), which is proved in the draft history-r1247-1-496617cb82420efcc9c57d9a.draft. The proof of Theorem 1.2 occupies \u00a7\u00a73-9 and was not checked step by step; the constant c is not explicit anywhere in the source or in the statement I read.",
+  "gap": "The published proof (Sanders, arXiv:1804.03356v3, Theorem 1.2, \u00a7\u00a73-9, about 40 pages of density-increment, Bohr-set and uniformity arguments) was not verified here, so no complete rigorous argument with all essential steps can be supplied. The local declaration has only sorry, the exact value of c is not extracted, and the Palomar-style formal link is absent from this manifest. Independent verification of the proof, or an explicit computed c, is the missing evidence.",
+  "job": "history-r1247-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b958f0207977a32ba3319f0a0517e790e665c9a202bc4e0f86a597cf0f016f2c"
+}

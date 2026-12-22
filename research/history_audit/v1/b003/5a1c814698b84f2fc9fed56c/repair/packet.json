@@ -1,0 +1,39 @@
+{
+  "budget_seconds": 600,
+  "feedback": {
+    "answer": null,
+    "result": "research/history_audit/v1/b003/5a1c814698b84f2fc9fed56c/recover/result.json",
+    "sha256": "11898f30db703d857e807dc324e0c61c67866c970d6c3802b4227ff7a2e8dbc4"
+  },
+  "id": "5a1c814698b84f2fc9fed56c",
+  "input": "research/history_night/r0038/5a1c814698b84f2fc9fed56c.json",
+  "input_sha256": "bc2a23f3a6dc802372df26a6f871428bd407ad76e42d32fa6b25e234c2640bc0",
+  "instructions": "scripts/HISTORY_WORKER.md",
+  "instructions_sha256": "9276bf932c448a123e3d5a4b7d82ebf5e8ac04b77c9a07b57eab606e5e375054",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "output": "research/history_audit/v1/b003/5a1c814698b84f2fc9fed56c/repair/answer.json",
+  "provider": "opencode",
+  "record": {
+    "baseline_text_match": false,
+    "family": "FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean",
+    "file": "research/history_night/r0038/5a1c814698b84f2fc9fed56c.json",
+    "id": "5a1c814698b84f2fc9fed56c",
+    "job": "history-r0038-3",
+    "line": 260,
+    "module": "r0038",
+    "name": "problem_10_6_variant_1",
+    "original_model": "opencode-go/subq-savant-1.4-free",
+    "recovery": null,
+    "route": "recover",
+    "same_statement": [],
+    "sha256": "bc2a23f3a6dc802372df26a6f871428bd407ad76e42d32fa6b25e234c2640bc0",
+    "source": "research/history_night/r0038/source.lean",
+    "source_sha256": "32518141a281ada1affba81052f59692174e737e054c5e17e3160e24fdebe291",
+    "statement_sha256": "27a76872d032b3b9da34f8f9d1291503f91867591ed2cb451961bde6a01bec57",
+    "status": "unresolved",
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L260"
+  },
+  "split": "research_only",
+  "stage": "repair",
+  "training_eligible": false
+}

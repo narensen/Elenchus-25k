@@ -1,0 +1,16 @@
+{
+  "id": "e980a601e6114ac851cc156e",
+  "input_sha256": "5aa456dc1df2448d815f984441a6c6ce2b395c578a5abcad35280343df923866",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate states the positive finite assertion NoKInLineFor 3 N, equivalently AllowedSetSize 3 N = 2N, for every natural N with 3 <= N <= 60. This matches Green72.no_three_in_line_le at source.lean lines 119-123, has no outer negation, and does not confuse it with the open eventual statements green_72 or green_72.variants.eventually.",
+    "evidence": "The cited source.lean declarations at lines 47-56, 61-81, and 84-85 define the objects and prove the upper bound. I fetched the Bielefeld no-three-in-line readme and the named primary configuration files; the first line of every one of the 58 files for N=3 through N=60 matches the corresponding word in the candidate. The readme confirms that the leading character is the symmetry class and that the remaining 2N symbols encode the selected column positions in row-major order. The candidate's exact integer determinant test is precisely the criterion for non-collinearity of three distinct real points.",
+    "logic": "For each N, allowedSetSize_le with k=3 gives AllowedSetSize 3 N <= 2N. Decoding each listed word produces 2N distinct grid points, and the nonzero determinant condition for every triple establishes the not_collinear clause of AllowedSet 3 N. Thus 2N belongs to the set whose supremum is AllowedSetSize 3 N, giving 2N <= AllowedSetSize 3 N. The two inequalities prove equality. The explicit N=3 exercise is also checked correctly.",
+    "dependencies": "The argument depends only on the pinned definitions, Green72.allowedSetSize_le, the documented primary configuration format, and the elementary determinant criterion for collinearity. It uses no open conjecture, additional hypothesis, SAT-solver assertion, or claimed Lean verification.",
+    "views": "The statement, method, hypotheses, intuition, and derived exercise are mathematically accurate. In particular, equality at 2N forces exactly two points per row/column subject to the two-per-line bound, the configuration alphabet and row-major pairing are described consistently, and the N=3 example's direction-vector check is correct.",
+    "formatting": "The candidate supplies the required nonempty string fields and well-formed mathematical notation, identifies the status as proof_draft, and does not claim formal Lean certification. The proposition is positive and the range endpoints 3 and 60 are stated correctly.",
+    "family": "The candidate correctly isolates the solved finite case N <= 60 from the open asymptotic assertion green_72 and from its distinct eventual-positive variant. It neither duplicates nor substitutes for those sibling statements.",
+    "rights": "The pinned FormalConjectures source is Apache License 2.0. The Bielefeld configuration page does not state an explicit license, so redistribution of the copied certificate strings may require independent permission or replacement by independently generated certificates. This is a licensing review limitation separate from the validity of the mathematical note and from formal certification."
+  },
+  "issues": []
+}

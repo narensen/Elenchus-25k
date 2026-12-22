@@ -1,0 +1,18 @@
+{
+  "id": "0c80f85d32ea61527f3cb529",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/291.lean#L73",
+  "status": "proof_draft",
+  "statement": "For n >= 1 let L_n = lcm(1,...,n) and a_n = sum_{k=1}^{n} L_n/k, so that H_n = 1 + 1/2 + ... + 1/n = a_n/L_n. The claim is that the set {n in N : gcd(a_n, L_n) > 1} is infinite.",
+  "evidence": "Read the pinned source research/history_night/r1402/source.lean lines 56-76: definitions of L and a, and declaration erdos_291.parts.ii at line 73 with proof sorry. Fetched https://www.erdosproblems.com/291 on 2026-12-22; it states the same problem and Steinerberger's observation that any n beginning with digit 2 in base 3 has 3 | (a_n, L_n). No proof_links were listed for this row. I checked the observation by the direct 3-adic computation recorded in argument; the solved tag was not used as evidence.",
+  "locator": "research/history_night/r1402/source.lean, declaration erdos_291.parts.ii (lines 67-76); https://www.erdosproblems.com/291 (statement and Steinerberger observation, fetched 2026-12-22).",
+  "argument": "Fix m >= 1 and put n = 2*3^m. Then 3^m <= n < 3^(m+1), so the 3-adic valuation of L_n is exactly m; write L_n = 3^m M with 3 not dividing M. For every j <= n we have v_3(j) <= m, hence L_n/j is divisible by 3 unless v_3(j) = m. The only j <= 2*3^m with v_3(j) = m are j = 3^m and j = 2*3^m, and for them L_n/j equals M and M/2 respectively (both are integers because L_n is a multiple of j). All other terms of a_n = sum_{j=1}^{n} L_n/j vanish modulo 3. Therefore a_n = M + M/2 = M(1 + 2^{-1}) = M(1 + 2) = 3M = 0 (mod 3), using 2^{-1} = 2 (mod 3). Also 3 | L_n. Hence 3 | gcd(a_n, L_n) for every n = 2*3^m with m >= 1, and these n are pairwise distinct, so the set is infinite.",
+  "method": "3-adic valuation bookkeeping for a_n = sum_j L_n/j: the terms whose index has non-maximal 3-adic valuation vanish mod 3, and the two surviving terms cancel mod 3 because 1 + 1/2 = 3/2 has numerator divisible by 3.",
+  "hypotheses": "Only the definitions L_n = lcm(1,...,n) and a_n = sum_{k=1}^{n} L_n/k are used. The choice n = 2*3^m with m >= 1 gives n >= 3 (so 3 | L_n), gives v_3(L_n) = m, and makes 2 the leading base-3 digit, which is exactly the condition singled out in the source comment. No unproved assumption enters.",
+  "intuition": "Modulo a prime p, a_n only sees the indices of maximal p-adic valuation: L_n contains p^m exactly, so L_n/j is a p-unit exactly when v_p(j) = m, and those j are p^m, 2p^m, ..., k p^m where k is the leading base-p digit of n. Hence a_n is congruent mod p to M times H_k. For p = 3 and k = 2, H_2 = 3/2 already has numerator divisible by 3.",
+  "exercise": "Derived exercise (not from the source): show that if n has leading base-p digit k and p divides the numerator of H_k = sum_{s=1}^{k} 1/s, then p | gcd(a_n, L_n). Solution: write L_n = p^m M with p not dividing M and m = v_p(L_n); then a_n = sum_j L_n/j is congruent mod p to M*sum_{s=1}^{k} 1/s, and p | L_n because p <= n; since p does not divide M and p does not divide the denominator of H_k (all s <= k < p are p-units), p | a_n if and only if p | num(H_k).",
+  "job": "history-r1402-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f0ec2a956c203762e073d42dd513a78dd368a960f6fed64c985f2332bd9295e1"
+}

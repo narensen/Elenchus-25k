@@ -1,0 +1,28 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "b21fa73dcc85a46c21b41b51816acdd66f35d98673dab847ada7941cf7ec221c",
+  "error": "KaTeX parse error: Expected 'EOF', got '#' at position 6: K(t)=#̲{(τ,σ) ∈ G(t)^2…\n",
+  "math_spans": 0,
+  "output_sha256": "4b9f165d0c99f7ed324c371fd6d939a6b1301226278dd33022eb3abd7e571a2b",
+  "receipt": {
+    "answer_sha256": "4b9f165d0c99f7ed324c371fd6d939a6b1301226278dd33022eb3abd7e571a2b",
+    "attempt": "elenchus-ds-b005-84ae5694a9e37d39c076331f-repair-001",
+    "exit": {
+      "ended": 1797923529.1993828,
+      "rc": 0
+    },
+    "log_sha256": "6423c6921eb4c2d02b1d29ac438e9fa888b3aa2e3c24f38fa7d98a8972817a58",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "acd90899b889cd2256f4f160b744ce8cfb844796c96faca14fb9910c40d0bb60",
+    "revision": null,
+    "session": "ses_d63697e98ffeemwqlJMmrXtpjC",
+    "task": "local:opencode:elenchus-ds-b005-84ae5694a9e37d39c076331f-repair"
+  }
+}

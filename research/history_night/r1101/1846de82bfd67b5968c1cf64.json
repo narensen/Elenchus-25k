@@ -1,0 +1,13 @@
+{
+  "id": "1846de82bfd67b5968c1cf64",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/111.lean#L87",
+  "status": "unresolved",
+  "statement": "For every vertex type V and every simple graph G on V with chromaticCardinal(G) = \u2135\u2081 (no proper coloring with countably many colors, but one with \u2135\u2081 colors), the function n \u21a6 h_G(n)/n tends to +\u221e as n \u2192 \u221e: for every real C there is N such that h_G(n) > C\u00b7n for all n \u2265 N. Here h_G(n) = sup { bipartiteDistance(G.induce S) : S \u2286 V, Set.ncard S = n } and bipartiteDistance(H) is the least number of edges whose deletion from H leaves a bipartite graph.",
+  "evidence": "Read research/history_night/r1101/source.lean lines 75-92: the pinned statement, tagged solved via Palomar entry PALOMAR-2026-10-19-000007, with proof `sorry`. Fetched https://www.erdosproblems.com/111 on 2026-12-22: it is still presented as an open question with 0 proof claims, listing only the linear lower bound from \u2135\u2081 vertex-disjoint odd cycles and the Erd\u0151s-Hajnal-Szemer\u00e9di n^{3/2} construction. The Palomar entry page returned only a JavaScript shell, so I read https://raw.githubusercontent.com/plasma-ai/erdos-111/main/README.md: it claims a Lean 4 proof that every graph with a linear bipartization budget is countably colorable, but this is the claimants' own account and I cannot compile or check Lean in this environment. The local reference directory research/history_night/r1101/references/history-r1101-1 is empty.",
+  "gap": "No independently checkable proof. The only cited proof is a Lean 4 artifact (Palomar PALOMAR-2026-10-19-000007, repository plasma-ai/erdos-111) that I cannot compile or audit here, and the community problem page still lists the problem as open. Precise missing mathematics: if every finite subgraph F of G satisfies \u03b2(F) \u2264 C\u00b7|V(F)| for a fixed C (\u03b2 = edges to delete to become bipartite), then G has a proper coloring with countably many colors; equivalently a bounded ratio h_G(n)/n forces \u03c7(G) \u2264 \u2135\u2080. I did not verify the claimant's transfinite induction with random-sign measures, Fatou, finite minimax and Hilbert-class argument, and I have no independent proof.",
+  "job": "history-r1101-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "c78422fc0e97931a28206afd4b60de10249f0a01dfad0d84d1d121b6a6f5d460"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "f000f77cd542b172201dc786",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CollatzConjecture.lean#L138",
+  "status": "unresolved",
+  "statement": "HasLogTimeDensity (1 / 2 ^ 2 ^ 2 ^ 163) holds, that is, with c = 1 / 2^(2^(2^163)) : for every N : \u2115, \u230ac * N\u230b\u208a \u2264 #{n \u2208 range N | \u2203 m \u2264 \u230a(10.46 : \u211d) * Real.log n\u230b\u208a, collatzStep^[m] n = 1}, where range N = {0, 1, ..., N-1}, \u230ax\u230b\u208a is the natural-number floor, Real.log is the natural logarithm (with Real.log 0 = 0), collatzStep n = n / 2 if n is even and 3 * n + 1 otherwise, and the exponentiation associates to the right: 2 ^ 2 ^ 2 ^ 163 = 2^(2^(2^163)).",
+  "evidence": "Read the pinned source lines 133-141: attributed to Lau (2026) [Lau26, Corollary 1.2], formal_proof link Palomar 2026-12-11-000043, body sorry. The Palomar page is JS-rendered and gave no static content. I fetched the Hexagon record hexagon:2610.00249v2 for Lau's paper: its abstract states that for every N, at least \u230aN/2^(2^(2^163))\u230b odd positive integers n < N reach 1 within 10.46 log n ordinary steps and 3.4881 log n accelerated steps. Since odd positive n < N are among the n < N counted by the pinned predicate, and the ordinary-step bound matches, the pinned all-n statement is a weaker consequence of the odd-n count stated there. The record also describes the paper as AI-assisted (AxiomProver); that is provenance only, and I verified neither the paper's proof nor any formalization.",
+  "gap": "Deep result with an enormous explicit constant (a tower of exponentials). The available evidence is the paper's abstract, not its proof: the argument is a 71-page quantitative refinement of Mazur's construction, which I cannot reconstruct or check here, and the pinned body is sorry. Missing evidence: a rigorous proof of the stated density bound for c = 1/2^(2^(2^163)).",
+  "job": "history-r0720-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "efb178f533a5e9a6c7d4c6d5e871ab384786f3dda964cf3ec84641a7a6940f51"
+}

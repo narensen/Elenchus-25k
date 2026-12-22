@@ -1,0 +1,13 @@
+{
+  "id": "1cd2cb84756ed583e5fa1aa1",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OpenQuantumProblems/38.lean#L294",
+  "status": "disproof_draft",
+  "statement": "Not (for all a b c : N, PPTCompositionConjecture a b c). Expanded: it is false that for every triple of finite dimensions a,b,c and every pair of PPT completely positive maps Phi : M_a(C) -> M_b(C), Psi : M_b(C) -> M_c(C), the composition Psi ∘ Phi is entanglement breaking. A single triple suffices; the pinned proof uses a = b = c = 10.",
+  "evidence": "Inspected source.lean lines 270-273 (PPTCompositionConjecture), 287-291 (dim_ten, proof sorry) and 293-296 (assigned declaration; its proof term fun h => ppt_squared_conjecture.variants.dim_ten (h 10 10 10) contains no sorry). Relied on OpenAI Theorem 1.2, read through the paper text returned by web search, for the dimension-ten counterexample, and on the OpenAI scope note lean/docs/272.md. I did not compile the Lean proof.",
+  "locator": "research/history_night/r1124/source.lean: theorem ppt_squared_conjecture.variants.maps at lines 293-296, with proof term fun h => ppt_squared_conjecture.variants.dim_ten (h 10 10 10); it depends on dim_ten at lines 287-291 and hence on OpenAI Theorem 1.2.",
+  "argument": "Assume h : for all a b c, PPTCompositionConjecture a b c. Then h 10 10 10 has type PPTCompositionConjecture 10 10 10, which says every composition of PPT maps M_10 -> M_10 -> M_10 is entanglement breaking. Theorem 1.2 exhibits PPT maps Phi1, Phi2 : M_10 -> M_10 with Phi2 ∘ Phi1 not entanglement breaking, that is, not PPTCompositionConjecture 10 10 10. Applying h 10 10 10 to Phi1 and Phi2 gives a contradiction. Therefore not (for all a b c, PPTCompositionConjecture a b c).",
+  "method": "Universal instantiation: the general conjecture is refuted by the dimension-ten witness. No quantum-information argument is added beyond dim_ten.",
+  "hypotheses": "The quantifier ranges over all triples of natural dimensions, so (10,10,10) is a legitimate witness. The row inherits all hypotheses of dim_ten (both maps PPT) and adds none.",
+  "intuition": "This variant packages the failure globally: the unrestricted two-map conjecture is not merely false at one dimension, it fails as a universal statement. It is a logical corollary of the dimension-ten row, not a new construction.",
+  "exercise": "Derived exercise: for any P : N -> Prop, show (not P 10) -> not (for all n, P n). Solution: intro h hAll; exact h (hAll 10)."
+}

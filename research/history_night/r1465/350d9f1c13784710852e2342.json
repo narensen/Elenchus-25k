@@ -1,0 +1,13 @@
+{
+  "id": "350d9f1c13784710852e2342",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1062.lean#L48",
+  "status": "unresolved",
+  "statement": "For n\u2208\u2115, let f(n) be the largest cardinality of a set A\u2286{1,...,n} such that for every a\u2208A the set {b\u2208A\u2216{a}: a divides b} has at most one element. Then there exists l\u2208\u211d such that f(n)/n tends to l as n tends to infinity through \u2115, and l is irrational.",
+  "evidence": "Read research/history_night/r1465/source.lean lines 46-52: the declaration `Erdos1062.erdos_1062.parts.ii` is tagged solved, but its proof is `sorry`, with a Palomar formal-proof link. Fetched https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000004-v1.json: the entry registers a Lean formalization of this exact theorem, gives an abstract claiming an exact formula for f and irrationality via {2,3}-grid decomposition, rotation returns, a two-cutoff 2-adic nonvanishing argument and a three-place Rational Subspace Theorem, cites hexagon:2611.00774v1 as mathematical source, and records a neutral review. Fetched https://hexagonmath.org/2611.00774v1: its abstract asserts the result and labels the text primarily AI-generated with no human-understood parts. I did not inspect the 17-page proof, the detailed Lean modules, or any kernel replay.",
+  "gap": "Only `sorry` is present in the assigned source; the registry metadata and abstract are assertions, not a rigorous proof. The manuscript is primarily AI-generated, has not been human-understood, and I could not audit its exact-formula induction, the rotation-return/two-cutoff 2-adic step, or the three-place Subspace Theorem application. An independent proof review and reproducible kernel check are missing before existence of the limit and its irrationality can be recorded as established.",
+  "job": "history-r1465-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a9f73312971fe58720167e0009bcbda0d6def28524b512f6b1271b20db44d45d"
+}

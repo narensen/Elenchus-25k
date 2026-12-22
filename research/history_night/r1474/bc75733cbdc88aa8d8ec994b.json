@@ -1,0 +1,13 @@
+{
+  "id": "bc75733cbdc88aa8d8ec994b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/256.lean#L219",
+  "status": "unresolved",
+  "statement": "With supNorm(a) = sup{ |\u220f_{i : Fin n} (1 - z^{a i})| : z \u2208 \u2102, |z| = 1 } and f(n) = inf{ supNorm(a) : a : Fin n \u2192 \u2115, (\u2200 i, 1 \u2264 a i), a monotone }, the claim is lim_{n\u2192\u221e} f(n)^{1/n} = 1, formally Tendsto (fun n : \u2115 \u21a6 f n ^ (1 / (n : \u211d))) atTop (nhds 1); note f(n) > 0 for every n.",
+  "evidence": "Read research/history_night/r1474/source.lean: lines 44\u201366 (definitions), 187\u2013200 (f(n) \u2264 2^n and \u221a(n+1) \u2264 f(n), both proved in the file), and 216\u2013222 (target, proof body `sorry`). Read the manifest row (category solved, proof_links []). Fetched https://www.erdosproblems.com/256 on 2026-12-22; it states 'Erd\u0151s and Szekeres [ErSz59] proved that lim f(n)^{1/n}=1 and f(n)>\u221a(2n)'. The job reference directory is empty; I did not inspect [ErSz59] itself.",
+  "gap": "Verified half: \u221a(n+1) \u2264 f(n) (source lines 195\u2013200) gives f(n)^{1/n} \u2265 (n+1)^{1/(2n)} \u2192 1, hence liminf f(n)^{1/n} \u2265 1. Missing half: limsup \u2264 1, i.e. an upper bound f(n) \u2264 exp(o(n)). The inspected material contains only f(n) \u2264 2^n (limsup \u2264 2) plus the deep upper bounds of Erd\u0151s, Atkinson, Odlyzko and Belov\u2013Konyagin, none of which I could verify. The precise obstacle is the Erd\u0151s\u2013Szekeres construction: for m \u2248 \u221an take n - m\u00b2 copies of 1 and the integers 2^k l (1 \u2264 k, l \u2264 m), then prove max_{|z|=1} |(1-z)^{n-m\u00b2} \u220f_{k,l} (1 - z^{2^k l})| \u2264 (1+\u03b5)^n using the diophantine-approximation lemma of [ErSz59]. I could not reconstruct that proof rigorously from the inspected sources.",
+  "job": "history-r1474-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f591764907365d3ad71ab83547e3db565faebab8ccd5bd81ac4cd0757fc38f53"
+}

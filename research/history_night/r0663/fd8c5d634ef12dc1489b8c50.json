@@ -1,0 +1,14 @@
+{
+  "id": "fd8c5d634ef12dc1489b8c50",
+  "name": "erdos_1182.variants.brandt",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1182.lean#L227",
+  "status": "unresolved",
+  "statement": "For all sufficiently large n, F(n) <= 84 n, where F(n) is the largest integer q with q <= binom(n,2) such that every connected simple graph G on n vertices with at most q edges is 3-good, i.e. satisfies R(K_3,G) = 2n - 1.",
+  "evidence": "Read research/history_night/r0663/source.lean lines 218-230 (declaration erdos_1182.variants.brandt with its docstring and `sorry`) and lines 68-79 (definition of F). The docstring itself says 'We have not seen the preprint [Br96]'. Fetched https://www.erdosproblems.com/1182, which records F(n) <= 84n from Brandt [Br96] and links https://ftp.math.fu-berlin.de/pub/math/publ/pre/1996/pr-a-96-24.ps; I tried that URL and it could not be fetched in this environment. I did not inspect any proof of the bound.",
+  "gap": "No proof of F(n) <= 84n is available to me. The Brandt 1996 preprint is inaccessible (the linked FTP/HTTP address fails), the pinned Lean proof is `sorry`, and the problem page only records the bound secondhand; the source docstring explicitly says its authors have not seen the preprint. The method is described as expander graphs: almost all regular graphs of large degree are not 3-good. I could not reconstruct or verify an argument giving the constant 84. The weaker bound F(n) < 12n attributed to Brandt in [BBH98, p. 6] is likewise stated there without proof, so it is not independent evidence either.",
+  "job": "history-r0663-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "882fe1366318a0b56f2b669529ffe90c6631da30ac46a184c69e040963af6acf"
+}

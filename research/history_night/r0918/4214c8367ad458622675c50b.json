@@ -1,0 +1,18 @@
+{
+  "id": "4214c8367ad458622675c50b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/375.lean#L66",
+  "status": "proof_draft",
+  "statement": "For every n \u2265 1 and every k \u2264 2: if n+1, \u2026, n+k are all non-prime, then there is a family (p_0, \u2026, p_{k\u22121}) of pairwise distinct primes with p_i | n+i+1 for every i < k (formally: p : Fin k \u2192 \u2115 injective, each p i prime and p i | n+i+1).",
+  "evidence": "Read research/history_night/r0918/source.lean lines 64-82: a complete Lean proof without sorry (interval_cases k; for k = 1 it uses (n+1).exists_prime_and_dvd; for k = 2 it derives injectivity by contradiction: a common prime divisor of n+1 and n+2 divides their difference 1). I also checked the argument by hand; no external source is required.",
+  "locator": "source.lean, theorem erdos_375.variants.le_two, lines 66-82 (proof lines 69-82, no sorry).",
+  "argument": "k = 0: Fin 0 is empty, so the empty assignment is injective and the divisibility condition is vacuous. k = 1: n+1 \u2265 2, so n+1 has a prime divisor q (every integer > 1 has one); set p_0 = q. k = 2: n+1, n+2 \u2265 2, choose primes q_1 | n+1 and q_2 | n+2. If q_1 = q_2 = q then q divides (n+2) \u2212 (n+1) = 1, impossible for a prime. Hence q_1 \u2260 q_2 and i \u21a6 q_{i+1} is injective. The compositeness hypothesis is never used for k \u2264 2.",
+  "method": "Existence of a prime divisor for every integer \u2265 2, plus coprimality of consecutive integers: gcd(n+1, n+2) = 1.",
+  "hypotheses": "n \u2265 1 makes n+1 \u2265 2 so the k = 1 case is non-vacuous; k \u2264 2 is exactly what forces distinctness automatically. For k \u2265 3 the coprimality trick no longer settles every pair (n+1 and n+3 may share the factor 2), and Grimm's conjecture is open.",
+  "intuition": "Two consecutive integers cannot share a prime factor, since a common divisor divides their difference 1. With at most two numbers there is therefore no possible conflict, and the primes can be chosen greedily.",
+  "exercise": "Derived exercise: (a) show the k \u2264 2 statement remains true if the hypothesis 'n+1, \u2026, n+k are non-prime' is dropped; (b) explain what the coprimality argument still gives for k = 3. Solution: (a) the argument above only used n+i+1 \u2265 2, never compositeness. (b) Among n+1, n+2, n+3 every pair is coprime except {n+1, n+3}, whose gcd divides 2; so a collision can only involve the prime 2, and the remaining case (two of the three numbers having no odd prime divisor, i.e. being powers of 2) would have to be handled separately.",
+  "job": "history-r0918-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e970d42dbe891d16212159646c9973b35bffac079409fa777534e4c865d95b7b"
+}

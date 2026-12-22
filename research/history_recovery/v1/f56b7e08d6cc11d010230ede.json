@@ -1,0 +1,19 @@
+{
+  "id": "f56b7e08d6cc11d010230ede",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/14.lean#L328",
+  "status": "proof_draft",
+  "statement": "Let W(3,30) be the least N for which every red-blue coloring of 1 through N contains a red three-term arithmetic progression or a blue 30-term arithmetic progression, with positive common difference. Prove that W(3,30) is not 903.",
+  "evidence": "The authors report a satisfying assignment to Green-30-903-SAT and the bound 904. This argument invokes their published result. The assignment itself was not locally replayed.",
+  "locator": "Chowdhury, Codel and Heule, A Linear Weight Transfer Rule for Local Search, §6.3, pp. 13–14, https://www.cs.cmu.edu/~mheule/publications/NFM23.pdf#page=13",
+  "argument": "The clause families exclude all-red triples and all-blue 30-term progressions respectively. Section 6.3 reports satisfiability on 903 positions. Thus a coloring avoids both patterns there. Restriction gives avoiding colorings on every shorter initial segment. The ordinary van der Waerden theorem guarantees existence of a threshold, so W(3,30) is at least 904. This contradicts the proposed equality.",
+  "method": "Encode each position by a Boolean variable true for red. For each three-term progression require at least one negative literal, and for each 30-term progression at least one positive literal.",
+  "hypotheses": "Positive step ensures distinct positions. With step zero every point could be repeated to give a forbidden pattern in its own color.",
+  "intuition": "The threshold requires success for every coloring. A single avoiding coloring pushes the first possible threshold beyond its entire interval.",
+  "exercise": "Derived exercise. Does this establish equality at 904? No. One would also have to exclude every avoiding coloring on that larger interval.",
+  "original_job": "history-r1144-11",
+  "source_sha256": "740793f2c6082dc032aa456fcac5a500eb0c5c139d32bc461d95ee74c542c95f",
+  "reviewed": false,
+  "training_eligible": false,
+  "split": "research_only",
+  "recovery": "Coordinator research note based on published bounds or replayed witness"
+}

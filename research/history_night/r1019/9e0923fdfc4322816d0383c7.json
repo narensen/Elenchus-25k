@@ -1,0 +1,13 @@
+{
+  "id": "9e0923fdfc4322816d0383c7",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SnakeInTheBox.lean#L162",
+  "status": "unresolved",
+  "statement": "For every integer n >= 1, the length S(n) of a longest induced path (snake) in the n-dimensional hypercube Q_n satisfies S(n) <= 2^(n-1).",
+  "evidence": "Read research/history_night/r1019/source.lean lines 158-165 (theorem snake_upper_bound (n : Nat) (hn : 1 <= n) : LongestSnakeInTheBox n <= 2 ^ (n - 1)); the proof body is `sorry`, the docstring attributes the bound to [DK67, Theorem B], and there is a Palomar formal_proof attribute. I checked the abstract of Huang, Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture (arXiv:1907.00847; Annals of Mathematics 190 (2019)): every (2^(n-1)+1)-vertex induced subgraph of the n-cube has maximum degree at least sqrt(n), and this is best possible. For n >= 5 this yields the claim, because an induced path has maximum degree at most 2 < sqrt(n), so it has at most 2^(n-1) vertices and length at most 2^(n-1)-1. For n=1,2,3 I proved by hand S(n)=1,2,4 (recorded in the snake_small_dimensions job), all at most 2^(n-1).",
+  "gap": "Missing: the case n=4. For n >= 5 the bound follows from Huang's theorem as described, and n <= 3 are hand-proved. For n=4 Huang only forces maximum degree at least 2 in a 9-vertex induced subgraph of Q_4, which is compatible with a path, so it does not exclude S(4)=8 (the literature value is 7); I could not complete a hand proof of S(4) <= 7. I also verified that the naive induction is invalid: splitting along a coordinate, the projections of the runs of a snake concatenate to a path that need not be induced (the 4-snake 000-001-011-111-110 of Q_3 projects along the first coordinate to the Hamiltonian path 00-01-11-10 of C_4, which has the chord 00-10), so one cannot simply apply the induction hypothesis to it. A proof of the n=4 case, or a different argument covering all n, is the missing evidence; the source's `sorry` and solved category are not evidence.",
+  "job": "history-r1019-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "18eb73095eefc489f11cd28c25219a913d9544c7542cb1b2fff935e6969b5ede"
+}

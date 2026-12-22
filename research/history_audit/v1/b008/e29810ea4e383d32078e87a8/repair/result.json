@@ -1,0 +1,28 @@
+{
+  "decision": "candidate",
+  "dispatch_sha256": "5f5dcf0ecda46488250d44331247f13b3b1ac6c721ed94640feff53aeff570c6",
+  "error": null,
+  "math_spans": 239,
+  "output_sha256": "ce70de7b7924ae83b738786517f6653f39c45ef19146c3266dde1cd792bbc456",
+  "receipt": {
+    "answer_sha256": "ce70de7b7924ae83b738786517f6653f39c45ef19146c3266dde1cd792bbc456",
+    "attempt": "elenchus-ds-b008-e29810ea4e383d32078e87a8-repair-001",
+    "exit": {
+      "ended": 1797925683.837535,
+      "rc": 0
+    },
+    "log_sha256": "dbc42f8971c9d93a366d651505033024cf4a88b6f6bb93cfc94d8e234beb2cd6",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "727bd51bfedb7323d4b43dcff0a4b9f5dea7cd1d0943bdc4d5ae130f4992810a",
+    "revision": null,
+    "session": "ses_d63483662fferbNrA2lqfXVLGO",
+    "task": "local:opencode:elenchus-ds-b008-e29810ea4e383d32078e87a8-repair"
+  }
+}

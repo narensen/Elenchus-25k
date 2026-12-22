@@ -1,0 +1,29 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "7aa33aaaa934b5019d57bfc7b2f1c8c4853763eef916c4f9a4dbfe544ca6d7ff",
+  "error": "KaTeX parse error: \\tag works only in display equations\n",
+  "math_spans": 0,
+  "output_sha256": "fa2dc85782dca3682d77317bc7d64ae7ae76f07e2b9f797db22c9979f61c91e0",
+  "receipt": {
+    "answer_sha256": "fa2dc85782dca3682d77317bc7d64ae7ae76f07e2b9f797db22c9979f61c91e0",
+    "attempt": "elenchus-ds-b003-3019021dee1887fd588688ff-repair-001",
+    "exit": {
+      "ended": 1797920517.5978599,
+      "rc": 0
+    },
+    "log_sha256": "458a08c0038d4eb79000f429a981d9fc4604d3ba442534af36fdc544fc4ac7fe",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "2360746f60bec76b171a89a58c6d791878c9b6165ba50d6f8603572250530a4e",
+    "revision": null,
+    "session": "ses_d6397873fffeKmAy6gRS713mNA",
+    "task": "local:opencode:elenchus-ds-b003-3019021dee1887fd588688ff-repair"
+  }
+}

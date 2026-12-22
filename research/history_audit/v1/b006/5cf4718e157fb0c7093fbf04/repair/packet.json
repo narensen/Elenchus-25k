@@ -1,0 +1,39 @@
+{
+  "budget_seconds": 600,
+  "feedback": {
+    "answer": "research/history_audit/v1/b006/5cf4718e157fb0c7093fbf04/review/answer.json",
+    "result": "research/history_audit/v1/b006/5cf4718e157fb0c7093fbf04/review/result.json",
+    "sha256": "a51f2266bc29bd6c4a8ac16a4b03ee0bd977d31162448b305fc05ed91b78ad2a"
+  },
+  "id": "5cf4718e157fb0c7093fbf04",
+  "input": "research/history_audit/v1/b006/5cf4718e157fb0c7093fbf04/rewrite/answer.json",
+  "input_sha256": "dc882f2baae38b8b734cdf0afb7399de09cd5d084bdbeca317ca99946784cb73",
+  "instructions": "scripts/HISTORY_WORKER.md",
+  "instructions_sha256": "9276bf932c448a123e3d5a4b7d82ebf5e8ac04b77c9a07b57eab606e5e375054",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "output": "research/history_audit/v1/b006/5cf4718e157fb0c7093fbf04/repair/answer.json",
+  "provider": "opencode",
+  "record": {
+    "baseline_text_match": false,
+    "family": "FormalConjectures/Paper/RiemannHypothesisEquivalents.lean",
+    "file": "research/history_night/r0104/5cf4718e157fb0c7093fbf04.json",
+    "id": "5cf4718e157fb0c7093fbf04",
+    "job": "history-r0104-2",
+    "line": 138,
+    "module": "r0104",
+    "name": "beurling_nyman_criterion",
+    "original_model": "opencode-go/subq-savant-1.4-free",
+    "recovery": null,
+    "route": "rewrite",
+    "same_statement": [],
+    "sha256": "730ebc85bea5eee56d60762dfa2fca81de773f3cb48e68de39247938c062a47f",
+    "source": "research/history_night/r0104/source.lean",
+    "source_sha256": "a06d9f83686060eaaf5f2d2014a2369c5e027bcbba72518ec753f6536053fcbf",
+    "statement_sha256": "61deff107d2d5ab11d080e8d677340a41c461c4d73e7b1546a2a179dec3f6f68",
+    "status": "proof_draft",
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L138"
+  },
+  "split": "research_only",
+  "stage": "repair",
+  "training_eligible": false
+}

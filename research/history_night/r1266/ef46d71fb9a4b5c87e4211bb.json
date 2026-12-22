@@ -1,0 +1,18 @@
+{
+  "id": "ef46d71fb9a4b5c87e4211bb",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/813.lean#L140",
+  "status": "proof_draft",
+  "statement": "Let h(n) = min { \u03c9(G) : G is a simple graph with vertex set of size n and every 7-element subset of V(G) contains a triangle }. Then there exists a real c1 > 0 such that (n \u21a6 n^(1/3 + c1)) = O(n \u21a6 h(n)) as n \u2192 \u221e, i.e. there are c1 > 0 and C \u2265 0 with n^(1/3 + c1) \u2264 C\u00b7h(n) for all sufficiently large n.",
+  "evidence": "Read research/history_night/r1266/source.lean lines 135-143 (Lean statement erdos_813.variants.lower, closed by sorry); its docstring says it follows from the Buci\u0107\u2013Sudakov bound h(n) \u226b n^(5/12-o(1)) since 5/12 > 1/3. Inspected arXiv:2007.03667v3 (https://arxiv.org/html/2007.03667v3; local copy research/history_night/r1266/references/history-r1266-1/tool_29bae43d10015B8QKHzfiGE3tN.txt): Theorem 1.3 (lines 181-183) reads: Any n-vertex graph G with \u03b17(G) \u2265 3 has \u03b1(G) \u2265 n^(5/12-o(1)), with proof in \u00a72.2 (lines 490-717).",
+  "locator": "arXiv:2007.03667v3, Theorem 1.3 (statement at local copy lines 181-183) combined with elementary exponent arithmetic; target statement research/history_night/r1266/source.lean lines 135-143.",
+  "argument": "Choose c1 = 1/24 and \u03b5 = 1/12 - c1 = 1/24 > 0. By Theorem 1.3 (applied to H = complement of G for each admissible G, using \u03b1(H) = \u03c9(G)), for all sufficiently large n, h(n) \u2265 n^(5/12 - \u03b5) = n^(5/12 - 1/24) = n^(9/24) = n^(3/8) = n^(1/3 + 1/24). Hence n \u21a6 n^(1/3+c1) is eventually pointwise bounded by 1\u00b7(n \u21a6 h(n)), which is exactly (n \u21a6 n^(1/3+c1)) = O(n \u21a6 h(n)) with constant C = 1; and c1 = 1/24 > 0.",
+  "method": "Instantiate the o(1)-exponent lower bound with any \u03b5 < 1/12: the surplus 5/12 - 1/3 = 1/12 is exactly the range available for c1, and O[atTop] only needs an eventual inequality.",
+  "hypotheses": "One needs 0 < c1 < 1/12 so that \u03b5 = 1/12 - c1 > 0; the Buci\u0107\u2013Sudakov bound is asymptotic (eventually), which is exactly what the atTop filter requires. h(n) is the minimum clique number over n-vertex graphs whose every 7 vertices span a triangle, and the complement translation \u03b1(complement of G) = \u03c9(G) identifies h with the local-independence quantity of Theorem 1.3.",
+  "intuition": "Erd\u0151s\u2013Hajnal give h(n) \u226b n^(1/3); Buci\u0107\u2013Sudakov move the exponent to 5/12, leaving a fixed surplus 1/12. Any part of that surplus can be spent as the explicit constant c1 in n^(1/3+c1), so the positive answer to the lower half of Erd\u0151s problem 813 is a re-parametrisation of Theorem 1.3 rather than a new argument.",
+  "exercise": "Derived exercise: check 5/12 - (1/3 + c1) = 1/12 - c1 > 0 and unfold O[atTop]: the goal is \u2203 C \u2265 0, \u2200\u1da0 n, n^(1/3+c1) \u2264 C\u00b7h(n). With C = 1 this is precisely the eventual inequality n^(5/12 - \u03b5) \u2264 h(n) supplied by Theorem 1.3 for \u03b5 = 1/24.",
+  "job": "history-r1266-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "bc3a652c82f19d148398f28317c6ab21283d48457f2a52683a9ef715524cc9bc"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "27141d9e2b435f41f47408ee",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L127",
+  "status": "unresolved",
+  "statement": "In dimension n = 2 De Giorgi's conjecture holds (Ghoussoub\u2013Gui): for every u : \u211d\u00b2 \u2192 \u211d that is C\u00b2, bounded, satisfies \u0394u + u \u2212 u\u00b3 = 0 at every point and has \u2202\u2081u(x) > 0 for every x, every level set u\u207b\u00b9{y} with y in the range of u is an affine subspace of \u211d\u00b2 of dimension 1 (a line). Formally: DeGiorgi_conclusion 2.",
+  "evidence": "Read the pinned source research/history_night/r0684/source.lean, lines 124\u2013129: `DeGiorgi_two : DeGiorgi_conclusion 2`, tagged [category research solved, AMS 35], proof `sorry`. The header (lines 34\u201349) cites Ghoussoub\u2013Gui, Mathematische Annalen 311 (1998) 481\u2013491, DOI 10.1007/s002080050196 (MR 1637919), with no theorem number. I could inspect only the paper's abstract (the Springer page is a subscription preview and the ResearchGate copy requires login): it states the conjecture is proved in dimensions 2 and 3 using a refined Berestycki\u2013Caffarelli\u2013Nirenberg spectral result for Schr\u00f6dinger operators. No full text or proof is available to me, and the job's references directory is empty.",
+  "gap": "The only evidence is the manifest category, a bibliographic citation and an abstract-level confirmation; the source itself contains no proof. I have not inspected the Ghoussoub\u2013Gui argument, so I cannot produce an original rigorous proof with all essential steps without unverified assertions. Missing evidence: the published proof (Math. Ann. 311, 1998) or an authoritative complete exposition that could be checked step by step.",
+  "job": "history-r0684-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6"
+}

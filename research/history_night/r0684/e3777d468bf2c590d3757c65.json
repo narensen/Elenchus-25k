@@ -1,0 +1,13 @@
+{
+  "id": "e3777d468bf2c590d3757c65",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/DeGiorgi.lean#L134",
+  "status": "unresolved",
+  "statement": "In dimension n = 3 De Giorgi's conjecture holds (Ambrosio\u2013Cabr\u00e9): for every u : \u211d\u00b3 \u2192 \u211d that is C\u00b2, bounded, satisfies \u0394u + u \u2212 u\u00b3 = 0 at every point and has \u2202\u2081u(x) > 0 for every x, every level set u\u207b\u00b9{y} with y in the range of u is an affine subspace of \u211d\u00b3 of dimension 2 (a plane). Formally: DeGiorgi_conclusion 3.",
+  "evidence": "Read the pinned source research/history_night/r0684/source.lean, lines 131\u2013136: `DeGiorgi_three : DeGiorgi_conclusion 3`, tagged [category research solved, AMS 35], proof `sorry`. The header cites Ambrosio\u2013Cabr\u00e9, Journal of the American Mathematical Society 13 (2000) 725\u2013739, DOI 10.1090/S0894-0347-00-00345-3, with no theorem number. I inspected the AMS abstract page: it states the n = 3 result and that the results for n = 2 and 3 apply to \u0394u = F'(u) for a large class of nonlinearities F, including the model case F'(u) = u\u00b3 \u2212 u. The full text PDF could not be retrieved with the available tools. Note that the 1998 Ghoussoub\u2013Gui abstract also mentions dimension 3 while later literature (Ambrosio\u2013Cabr\u00e9, Savin's survey) credits n = 2 to Ghoussoub\u2013Gui and n = 3 to Ambrosio\u2013Cabr\u00e9, so the attribution would itself need a source audit. No local reference copy exists.",
+  "gap": "The source contains no proof and I could not inspect one; an abstract-level confirmation is not a proof. Producing an original rigorous proof of the 3D rigidity theorem with all essential steps is not feasible without the full argument, and asserting one would risk unverified claims. Missing evidence: the published proof (JAMS 13, 2000) or an authoritative complete exposition, plus a check of which paper first establishes n = 3.",
+  "job": "history-r0684-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7f78b2cbe943084e9b43df982b1dae9d361ee32e1de4e0f86639e1a318f0f5a6"
+}

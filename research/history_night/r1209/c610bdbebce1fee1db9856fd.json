@@ -1,0 +1,18 @@
+{
+  "id": "c610bdbebce1fee1db9856fd",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/OEIS/100475.lean#L112",
+  "status": "proof_draft",
+  "statement": "There exists a natural number x with x != 1 such that the sequence n |-> aStartAt x n is ultimately periodic, where aStartAt x 0 = x and aStartAt x (n+1) = reverseDigits (p_{aStartAt x n}) if aStartAt x n != 0 (and 0 otherwise), p_k is the k-th prime in one-based indexing (p_1 = 2), reverseDigits k is the base-10 digit reversal Nat.ofDigits 10 (Nat.digits 10 k).reverse, and ultimately periodic means: exists N P, P > 0 and for all n >= N, f (n + P) = f n. The witness is x = 0.",
+  "evidence": "Read research/history_night/r1209/source.lean lines 85-117: aStartAt (86-91), IsUltimatelyPeriodic (93-96), aStartAt_zero (101-105) and conjecture_with_zero (112-117). The theorem is not sorry: lines 114-117 give a complete inline proof with witness x = 0, preperiod 0, period 1, closing with rw [aStartAt_zero, aStartAt_zero]. I checked the definitions and the induction by hand; no external source or computation is involved.",
+  "locator": "research/history_night/r1209/source.lean, declaration OeisA100475.conjecture_with_zero at lines 112-117 (proof at 114-117), using OeisA100475.aStartAt_zero (lines 101-105), OeisA100475.IsUltimatelyPeriodic (lines 93-96) and OeisA100475.aStartAt (lines 85-91).",
+  "argument": "Claim: aStartAt 0 n = 0 for every n. Base case n = 0: aStartAt 0 0 = 0 by the first clause of the definition. Step: if aStartAt 0 n = 0, then aStartAt 0 (n+1) = (if aStartAt 0 n = 0 then 0 else reverseDigits (Nat.nth Nat.Prime (aStartAt 0 n - 1))) = 0. Now take x = 0, N = 0 and P = 1. Then x != 1 and P > 0. For every n >= N we have aStartAt 0 (n + 1) = 0 = aStartAt 0 n, hence IsUltimatelyPeriodic (aStartAt 0). Therefore there exists x with x != 1 and IsUltimatelyPeriodic (aStartAt x).",
+  "method": "Direct witness construction. The totalized recurrence has 0 as an absorbing state because of its `if k = 0 then 0` branch, so the sequence started at 0 is the constant sequence 0, which is ultimately periodic with preperiod 0 and period 1. No prime indexing or digit reversal is ever evaluated.",
+  "hypotheses": "The only hypothesis is x != 1, satisfied by x = 0. Because aStartAt : Nat -> Nat -> Nat is total on Nat, 0 is an admissible start even though the OEIS recurrence A100475 uses one-based prime indices and 0 is not a term of the original sequence. The result is a degenerate boundary case of the totalization, not a statement about the A100475 orbit; the companion theorem OeisA100475.conjecture restricts to 0 < x and x != 1 precisely to exclude this artifact.",
+  "intuition": "Once the recurrence reaches the value 0, the conditional `if k = 0 then 0` freezes it forever, so any start that reaches 0 is trivially ultimately periodic, and the start 0 reaches it immediately. The theorem records that the unrestricted question 'does some start loop?' has a trivial yes if 0 is admitted, which is exactly why the nondegenerate question must exclude 0.",
+  "exercise": "Derived exercise (not from the source). Prove that for all x, n and m, if aStartAt x n = 0 and m >= n then aStartAt x m = 0. Solution: induction on m - n. For m = n it is the hypothesis. Otherwise aStartAt x (n+1) = (if aStartAt x n = 0 then 0 else ...) = 0, and the induction hypothesis at n+1 yields aStartAt x m = 0. Consequently any orbit that hits 0 is ultimately periodic with period 1.",
+  "job": "history-r1209-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "58b6331ad0b48be2ce52f6baafff7256711ea1b5b5359c73eefbd92129391749"
+}

@@ -1,0 +1,29 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "5c1adf280b4568292de0cb919ce54d2b4fd01de0ba40f44495f09e31a55cf13b",
+  "error": "Invalid control character at: line 8 column 713 (char 2294)",
+  "math_spans": 0,
+  "output_sha256": "b7304856ddac56b17c6266c7a806771039e44a4925d86cd10a5d023137cea871",
+  "receipt": {
+    "answer_sha256": "b7304856ddac56b17c6266c7a806771039e44a4925d86cd10a5d023137cea871",
+    "attempt": "elenchus-ds-b007-d10c0b326afd515b7d968e64-repair-001",
+    "exit": {
+      "ended": 1797925494.2178051,
+      "rc": 0
+    },
+    "log_sha256": "c22e34019bf150c21521abaab1b21f52790d42a3e47451eda7e98623c0a044f3",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "3ebd35203639660ebe9939ab48d6bd1485744a27e3fe706eb9e07fe1ee679157",
+    "revision": null,
+    "session": "ses_d634b9460ffeY6z3QUqdVFY35X",
+    "task": "local:opencode:elenchus-ds-b007-d10c0b326afd515b7d968e64-repair"
+  }
+}

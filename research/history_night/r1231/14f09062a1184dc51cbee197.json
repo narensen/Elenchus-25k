@@ -1,0 +1,18 @@
+{
+  "id": "14f09062a1184dc51cbee197",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/292.lean#L65",
+  "status": "proof_draft",
+  "statement": "Let A be the set of n in N for which there is a finite set S of positive integers with S contained in {1,...,n}, n in S, and sum_{m in S} 1/m = 1. For x in N define b(x)=|A^c intersect {1,...,x}|/x. Then b(x) is of order Theta(log log x / log x) as x tends to infinity: there are constants c>0, C>0 and X such that c log log x/log x <= b(x) <= C log log x/log x for every x>=X. Equivalently, the assigned function x -> |A^c intersect {1,...,x}|/x is Theta[atTop] of the function x -> Real.log (Real.log x)/Real.log x.",
+  "evidence": "Read research/history_night/r1231/source.lean lines 63-69, the declaration erdos_292.variants.martin. Fetched https://www.erdosproblems.com/292 and confirmed it attributes the order-of-growth result to Martin [Ma00]. Located Martin's paper Denser Egyptian fractions and read the ar5iv HTML rendering of arXiv:math/9811112v1; its Theorem 4, equation (6), states that for every positive rational r and every real x>=3, x log log x/log x is bounded above and below by constants times L_1(r;x), where L_1(r;x) counts integers at most x that cannot be the largest denominator in an Egyptian fraction representation of r.",
+  "locator": "Greg Martin, Denser Egyptian fractions, Acta Arith. 95 (2000), 231-260; arXiv:math/9811112v1, Theorem 4, equation (6), https://arxiv.org/abs/math/9811112 (checked in the ar5iv rendering https://ar5iv.labs.arxiv.org/html/math/9811112).",
+  "argument": "Take r=1 in Martin's notation. The set L_1(1) consists of the integers x>1 that cannot be the largest denominator of an Egyptian fraction representation of 1. By the definition of A, this is exactly A^c intersect {n in N : n>1}. Since 1 is in A and 0 is outside the interval {1,...,x}, we have A^c intersect {1,...,x} = L_1(1) intersect {1,...,x} for every x>=1. Theorem 4 with r=1 gives x log log x/log x << L_1(1;x) << x log log x/log x for x>=3, where L_1(1;x)=|L_1(1) intersect {1,...,x}|. Dividing by x gives the two-sided Theta bound for b(x). The finitely many values x=0,1,2 do not affect an atTop asymptotic.",
+  "method": "Identify the exceptional set A^c with Martin's L_1(1), apply the two-sided order-of-growth estimate in Theorem 4 equation (6), and divide by x.",
+  "hypotheses": "Martin's theorem is stated for a positive rational r, here r=1, and for real x>=3. It counts integers x>r^{-1}=1, which matches A^c on {1,...,x} because 1 is in A. Theta notation is eventual, so the values at x=0,1,2 and the formal convention at x=0 are irrelevant.",
+  "intuition": "An integer fails to be in A exactly when it cannot be the largest denominator in a decreasing Egyptian-fraction expansion of 1. Martin shows that these failures are essentially the tiny multiples of prime powers, and their count has order x log log x/log x. Thus the exceptional set is sparse, and the same estimate quantifies the density-one statement for A.",
+  "exercise": "Derived exercise: Using Theorem 4 with r=1, prove that A has natural density 1. Solution: |A^c intersect {1,...,x}|/x = O(log log x/log x) tends to 0, so |A intersect {1,...,x}|/x = 1-|A^c intersect {1,...,x}|/x tends to 1.",
+  "job": "history-r1231-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b620944a122c1a911ffd845bbfd207e698596f5624597e3da26afa5538584991"
+}

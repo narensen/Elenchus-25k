@@ -1,0 +1,29 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "99888b6702a11b9f9d44727a24e9cb13b78d7a00e4ab3aeda3b0d7fbf03c9189",
+  "error": "Invalid \\escape: line 8 column 2730 (char 4424)",
+  "math_spans": 0,
+  "output_sha256": "244dc50dc4367631d5ade47f68b0caf47c45f88ae670c3532d9a4100197c05fc",
+  "receipt": {
+    "answer_sha256": "244dc50dc4367631d5ade47f68b0caf47c45f88ae670c3532d9a4100197c05fc",
+    "attempt": "elenchus-ds-b007-1cdf17b3113e8d4ecedba755-repair-001",
+    "exit": {
+      "ended": 1797925262.5588653,
+      "rc": 0
+    },
+    "log_sha256": "affee9e773757ff2298f2498d49f8e3b51ad0530f0d6bad055d307b86a82daed",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "feedback-answer.json",
+      "feedback-result.json",
+      "input",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "bd6a8ebb5a360d257899688237483e60a1fea796e9bd4d66ac877184a80f873b",
+    "revision": null,
+    "session": "ses_d634f5d32ffeUJSjNmWFI00Xbv",
+    "task": "local:opencode:elenchus-ds-b007-1cdf17b3113e8d4ecedba755-repair"
+  }
+}

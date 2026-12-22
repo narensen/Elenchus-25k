@@ -1,0 +1,18 @@
+{
+  "id": "6e9f43c5fb9b583b92773d21",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1100.lean#L98",
+  "status": "disproof_draft",
+  "statement": "Let tau_perp(n) = card{i : gcd(d_i, d_{i+1}) = 1} for the consecutive divisors of n. It is false that for every real eps > 0 the inequality tau_perp(n) < exp((log n)^eps) holds for all sufficiently large n in N; equivalently, there is eps > 0 with tau_perp(n) >= exp((log n)^eps) for infinitely many n.",
+  "evidence": "Inspected research/history_night/r0672/source.lean lines 79-101. Fetched the text of Erdos-Tenenbaum, J. Number Theory 31 (1989) 285-311, from https://tenenb.perso.math.cnrs.fr/PPP/div-consec.pdf on 2026-12-22 and read Theoreme 4, p. 289, display (1.13). Read https://www.erdosproblems.com/1100 for the problem statement.",
+  "locator": "FormalConjectures/ErdosProblems/1100.lean:98-101; Erdos-Tenenbaum, Theoreme 4, p. 289, display (1.13), read at https://tenenb.perso.math.cnrs.fr/PPP/div-consec.pdf.",
+  "argument": "Refute the universal statement with the single witness eps = 1/2. Suppose for contradiction that tau_perp(n) < exp((log n)^(1/2)) for all n >= n_0. By Theoreme 4, for every delta > 0 and all sufficiently large x >= 3 there is n <= x with tau_perp(n) >= exp(((log 2)^2 - delta)*log x/(log log x)^2). Take delta = (log 2)^2/2 and c = (log 2)^2/2 > 0. Since c*log x/(log log x)^2 divided by (log x)^(1/2) equals c*(log x)^(1/2)/(log log x)^2 -> infinity, for large x one has c*log x/(log log x)^2 > (log x)^(1/2). Along these x the produced n is unbounded, because tau_perp(n) <= n and the lower bound tends to infinity, so n >= n_0 for large x. Then exp((log n)^(1/2)) <= exp((log x)^(1/2)) < exp(c*log x/(log log x)^2) <= tau_perp(n), contradicting tau_perp(n) < exp((log n)^(1/2)). Hence tau_perp(n) >= exp((log n)^(1/2)) for infinitely many n, so the statement for all eps > 0 fails.",
+  "method": "A single witness eps refutes a universal-in-eps statement; the witness is produced by the maximal-order lower bound of Erdos-Tenenbaum (Theoreme 4) and the monotonicity log n <= log x for n <= x.",
+  "hypotheses": "The refuted statement is: for every eps > 0, eventually strict inequality; failing at eps = 1/2 suffices. Theoreme 4 is an eventual lower bound for max_{n <= x}, so n may depend on x; unboundedness of n follows from tau_perp(n) <= n and the bound tending to infinity. Real logarithms require x and n large.",
+  "intuition": "exp((log n)^(1/2)) is a very weak ceiling: the maximal order is exp(c*log x/(log log x)^2), which beats every fixed power of log x. Hence no eps < 1 can give an eventual upper bound exp((log n)^eps).",
+  "exercise": "Derived exercise (with solution): prove that for every 0 < eps < 1 the statement eventually tau_perp(n) < exp((log n)^eps) is false. Solution: with c = (log 2)^2/2, c*log x/(log log x)^2 > (log x)^eps for large x because c*(log x)^(1-eps)/(log log x)^2 -> infinity; repeat the argument above with eps in place of 1/2.",
+  "job": "history-r0672-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "01b8993e493a5fa53eefa34bf8611da873768f3fb4d499cf88d76cdf8414037e"
+}

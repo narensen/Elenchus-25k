@@ -1,0 +1,13 @@
+{
+  "id": "e6669a0430a4bf7f09b449f6",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L730",
+  "status": "unresolved",
+  "statement": "For every natural number D \u2265 3 there is no weight function W : EdgeN 6 D \u2192 \u211d, where EdgeN 6 D = Fin 6 \u00d7 Fin 6 \u00d7 Fin D \u00d7 Fin D (labelled edges of K6 with endpoint colours), such that for every colouring \u03b9 : Fin 6 \u2192 Fin D the perfect-matching sum \u2211_M \u220f_{(u,v) \u2208 M} W(u,v,\u03b9(u),\u03b9(v)) over the 15 perfect matchings M of K6 equals 1 when \u03b9 is constant and 0 otherwise. Equivalently: \u2200 D : Nat, D \u2265 3 \u2192 \u00ac \u2203 W : WeightsN 6 D \u211d, EqSystemN 6 D W.",
+  "evidence": "Pinned source research/history_night/r1483/source.lean: the target eqSystem6_no_solution_ge3_real at lines 726-735, whose body is complete and reduces a real solution with D \u2265 3 to the D = 3 real case via EqSystemN.map Complex.ofRealHom; eqSystem6_no_solution_ge3 over \u2102 at lines 535-545, proved from eqSystem6_no_solution_d3 by restricting colours along Fin 3 \u2192 Fin D with Fin.castLE_injective; eqSystem6_no_solution_d3 at lines 487-498, which is `sorry` with an external certificate link. Assigned local reference 10e3a21c\u2026txt (mo271/formal-conjectures at commit 4854c723), lines 594-604, where the same complex statement is `answer(sorry) \u2194 \u2026`. I did not run Lean.",
+  "gap": "The D \u2265 3 quantifier adds nothing beyond monotone restriction of colours, which I did check: if W solves the system for D colours then composing with an injective Fin 3 \u2192 Fin D gives a solution for 3 colours (EqSystemN.map), and a real solution casts to a complex one. Hence everything reduces to the single case N = 6, D = 3 over \u2102, which is exactly the gap of the sibling job b325f95d4600c932e7a1529d: the only proof available is the external computer-assisted certificate algal/krenn-gu-6x3-certificate (source.lean lines 493-495), not among the assigned references, and I could neither verify nor reconstruct it. Elementary flattening bounds do not decide it (3|3 unfolding rank 3 versus 15 matching terms). Missing evidence: a checkable proof of the N = 6, D = 3 nonexistence over \u2102 (or a counterexample).",
+  "job": "history-r1483-7",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "fbbdb949feafb557bcad77860f2777e755f03382845bdffa6bcccf310f2e2893"
+}

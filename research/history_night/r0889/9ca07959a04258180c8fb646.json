@@ -1,0 +1,18 @@
+{
+  "id": "9ca07959a04258180c8fb646",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L49",
+  "status": "proof_draft",
+  "statement": "Let n_k be the k-th natural number that is a sum of two squares of natural numbers, indexed from 0 (so n_0=0, n_1=1, n_2=2, n_3=4). For every k in N, (n_{k+1} - n_k) <= 2 + (64 (n_k + 1))^(1/4).",
+  "evidence": "Read research/history_night/r0889/source.lean lines 40-52 and the assigned manifest row. The source declares IsSumTwoSq and sumTwoSq and states the theorem with sorry; no Lean proof was checked. The arithmetic construction was cross-checked against the Shiu paper excerpt (Integers 19 (2019), #A48) and the Bambah-Chowla theorem summary at erdosproblems.ai; the primary 1947 paper was not personally inspected.",
+  "locator": "research/history_night/r0889/source.lean lines 47-52 (theorem sumTwoSq_gap_le); Bambah-Chowla, Proc. Nat. Inst. Sci. India 13 (1947) 101-103, theorem p. 103 as summarized at https://erdosproblems.ai/wiki/library/integer_sequences/bambah_1947_numbers_which_can_be_expressed_as/theorem_p103",
+  "argument": "Fix n=n_k, put u=floor(sqrt n) and r=n-u^2. Since n<(u+1)^2=u^2+2u+1, we have 0<=r<=2u. Put s=floor(sqrt r) and v=s+1. Then v^2>r, so m=u^2+v^2 is a sum of two squares with m>n; by definition of n_{k+1} as the next such number, n_{k+1}<=m. Hence n_{k+1}-n_k <= v^2-r = (s+1)^2-r <= 2s+1 <= 2 sqrt r + 1 <= 2 sqrt(2u)+1 <= 2 sqrt2 n^(1/4)+1. Since 1<=2 and (64(n+1))^(1/4)=2 sqrt2 (n+1)^(1/4)>=2 sqrt2 n^(1/4), this is at most 2+(64(n+1))^(1/4). The case n=0 is included: u=r=s=0, v=1, and the gap is 1<=2+64^(1/4).",
+  "method": "Choose the lattice point (u,v) with u=floor(sqrt n) and v just above sqrt(n-u^2); the overshoot is controlled by the elementary bound n-u^2<2 sqrt n. Only the representation n=a^2+b^2 by natural numbers is used.",
+  "hypotheses": "k is an arbitrary natural and n_k is the k-th member of the infinite increasing sequence of sums of two squares, so n_{k+1} exists. Squares are nonnegative and 0 is allowed. No coprimality or primality assumption is used.",
+  "intuition": "Fix one coordinate as large as possible below sqrt n and round the other up. The remaining error is the distance from n to the next lattice point on a circle, which is O(sqrt(sqrt n)) because the radial gap between consecutive lattice heights is O(1) while the horizontal coordinate is O(sqrt n).",
+  "exercise": "Derived exercise: prove the cleaner bound n_{k+1}-n_k <= 2 sqrt(2 sqrt n_k)+1 and deduce n_{k+1}-n_k=O(n_k^(1/4)). Solution: repeat the argument with u=floor(sqrt n), r=n-u^2, v=floor(sqrt r)+1; then v^2-r<=2 sqrt r+1<=2 sqrt(2 sqrt n)+1.",
+  "job": "history-r0889-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b"
+}

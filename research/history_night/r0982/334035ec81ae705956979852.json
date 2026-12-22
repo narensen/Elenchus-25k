@@ -1,0 +1,13 @@
+{
+  "id": "334035ec81ae705956979852",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/629.lean#L100",
+  "status": "unresolved",
+  "statement": "There exists c > 0 such that for all sufficiently large k \u2208 \u2115: c\u00b72^k\u00b7\u221a(k / ln k) \u2264 n(k), where n(k) is the least number of vertices of a bipartite graph whose list chromatic number exceeds k. Formally: \u2203 c > 0, \u2200\u1da0 k : \u2115 in atTop, c * 2 ^ k * Real.sqrt (k / Real.log k) \u2264 (n k : \u211d).",
+  "evidence": "Read research/history_night/r0982/source.lean lines 96-104 (docstring quoting [RaSr00] and the declaration erdos_629.variants.radhakrishnan_srinivasan). Fetched https://www.erdosproblems.com/629: it restates 2^k\u00b7(k/log k)^{1/2} \u226a n(k) as a consequence of the Radhakrishnan\u2013Srinivasan lower bounds on m(k), without proof. Fetched the erdosproblems.ai library page on the Radhakrishnan\u2013Srinivasan 2000 paper: it summarises Theorem 2.1 (p. 7) as saying that every n-uniform hypergraph with at most (1/10)\u00b7\u221a(n/ln n)\u00b72^n edges, or 0.7\u00b7\u221a(n/ln n)\u00b72^n edges for large n, is 2-colorable. That is a secondary summary; the paper [RaSr00] itself is not available in this sandbox. In this note I proved m(k) \u2264 n(k) and n(k) > 2^{k\u22121} (see the drafts for erdos_629.variants.property_b and erdos_629.variants.ert_bounds), so the asserted asymptotic would follow once m(k) \u2265 c\u00b72^k\u00b7\u221a(k/ln k) holds eventually.",
+  "gap": "Missing: the Radhakrishnan\u2013Srinivasan lower bound on m(k) by the factor \u221a(k/log k). The elementary random-colouring argument (a random 2-colouring of a k-uniform family with e edges has e\u00b72^{1\u2212k} monochromatic edges on average) only gives m(k) \u2265 2^{k\u22121}, weaker by exactly that factor. The target needs the deep random-recolouring/local-lemma argument of [RaSr00], whose primary text is not available here and which I cannot reconstruct or verify from a secondary summary. The constant c > 0 is unspecified and the claim is asymptotic (eventually in k), so it cannot be checked from metadata; no local copy of [RaSr00] exists.",
+  "job": "history-r0982-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "42e0d06f568a5cd83c967ca5f5ed8c8f34237c4b5242c61f3dbba700d40e3650"
+}

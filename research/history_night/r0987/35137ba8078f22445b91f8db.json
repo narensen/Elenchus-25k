@@ -1,0 +1,13 @@
+{
+  "id": "35137ba8078f22445b91f8db",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/Bloch.lean#L187",
+  "status": "unresolved",
+  "statement": "Let B_u := sSup { B \u2208 \u211d : for every f : \u2102 \u2192 \u2102 injective on the unit disk \ud835\udd3b = ball 0 1 and differentiable on \ud835\udd3b with f'(0) = 1, there are an open S \u2286 \ud835\udd3b and x \u2208 \u2102 such that f is injective on S and f(S) = ball x B } (the univalent Bloch constant). Then 0.5708858 \u2264 B_u.",
+  "evidence": "Read research/history_night/r0987/source.lean lines 177-189 (theorem univalentBlochConstant_lower_bound, whose proof is 'sorry'). Web search: (a) Bhowmik & Sen, Canad. Math. Bull. 66 (2023) 1269-1273, Section 1 (PDF p. 1270): 'In 1995, Yanagihara (see [12]) proved that B_l > 1/2 + 10^-335. In 2009, Skinner (see [11]) proved that B_u > 0.5708858. These bounds are latest bounds and best known so far.' (b) teorth.github.io/optimizationproblems/constants/57c.html, 'Known lower bounds': 0.5708858 [Skin2009], 'Earlier lower bound (as summarized in [BS2023])', plus later stronger bounds (0.612242 from Wikstr\u00f6m 2026); this page cites [BS2023], so it is not an independent source. (c) The abstract of Skinner, The univalent Bloch constant problem, Complex Var. Elliptic Equ. 54 (2009) 951-955, DOI 10.1080/17476930903197199: 'Suppose f \u2208 S and |f(z)| \u2265 B(|z|) ... We present a theorem which provides an implicit function C(|z|) such that |f(z)| \u2265 C(|z|) \u2265 B(|z|). We use this theorem to obtain an explicit improvement in the lower bound for the univalent Bloch constant to 0.5708858.' The full article is paywalled, so I did not inspect the proof or the numerical work.",
+  "gap": "The proof is in a paywalled five-page article and no preprint or detailed exposition was found. The abstract states the method (an implicit-function improvement of a pointwise lower bound |f(z)| \u2265 B(|z|) for univalent f), but the explicit constants and the derivation of 0.5708858 are not visible to me. The attribution and the numerical value are confirmed by secondary summaries, but the mathematics could not be checked, so this note does not assert a proof. The bound is also superseded by Wikstr\u00f6m's 2026 computer-assisted B_u \u2265 0.612242.",
+  "job": "history-r0987-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1c0a82e548d8059fbd130e658f1823e874a1301bc4e1b4ddff9b42a8c23e31c5"
+}

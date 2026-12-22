@@ -1,0 +1,13 @@
+{
+  "id": "8a66e3377da77f2c8e6df344",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/556.lean#L101",
+  "status": "unresolved",
+  "statement": "For all sufficiently large odd n \u2208 \u2115, R(C_n; 3) = 4n \u2212 3, i.e. there is n0 such that for every odd n > n0, R(C_n; 3) = 4n \u2212 3, where R(C_n; 3) is the least N such that every 3-colouring of the edges of K_N contains a monochromatic copy of the n-cycle C_n.",
+  "evidence": "Read the pinned declaration at research/history_night/r1380/source.lean:101-104 (statement and docstring only; the Lean proof is `sorry`). Fetched erdosproblems.com/556 on 2026-12-22: it attributes the conjecture for odd n to Bondy\u2013Erd\u0151s and its proof for sufficiently large odd n to Kohayakawa\u2013Simonovits\u2013Skokan [KSS05]. A secondary erdosproblems.ai wiki page, built from the KSS CDAM report LSE-CDAM-2008-16, records KSS Theorem 1 (p. 2: R(C_{n1},C_{n2},C_{n3}) = 4 max{n_i} \u2212 3 for all odd n_i > n0) and Theorem 3 (p. 5, a stability theorem proved by the regularity method), with n0 not explicit; it also records Jenssen\u2013Skokan (Adv. Math. 2021, arXiv:1608.05705) Theorem 1.2: R_k(C_n) = 2^{k\u22121}(n\u22121)+1 for fixed k and all large odd n, whose k = 3 case is 4n\u22123. The KSS report, the GRACO2005 abstract and the arXiv PDF are not readable in this environment (PDF fetch fails), and the job references directory research/history_night/r1380/references/history-r1380-1 is empty.",
+  "gap": "Missing evidence: the upper bound R(C_n; 3) \u2264 4n \u2212 3 for sufficiently large odd n, which is the hard half; the lower bound R(C_n; 3) \u2265 4n \u2212 3 for every odd n is elementary and is not the issue. The published proofs (KSS, 38-page CDAM report; Jenssen\u2013Skokan, 46-page arXiv:1608.05705) are regularity-method arguments with no explicit threshold, and neither text is accessible here. Precise mathematical obstacle: I cannot faithfully reproduce or check 30+ pages of regularity and stability arguments, and metadata alone does not establish the equality.",
+  "job": "history-r1380-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1ae54aa934e0a681eebbbc509674235df46ea212ec4a16ada4da368191871755"
+}

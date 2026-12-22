@@ -1,0 +1,13 @@
+{
+  "id": "fe76e3aa82b56a21d691c782",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/813.lean#L119",
+  "status": "unresolved",
+  "statement": "Let h(n) be the least clique number of an n-vertex simple graph in which every set of 7 vertices contains a triangle (a K3); the minimum is attained, for instance by the complete graph. The claim is that (n \u21a6 n^(1/3)) = O(n \u21a6 h(n)) and (n \u21a6 h(n)) = O(n \u21a6 n^(1/2)) as n \u2192 \u221e, i.e. there are constants c, C > 0 with c\u00b7n^(1/3) \u2264 h(n) \u2264 C\u00b7n^(1/2) for all sufficiently large n (Erd\u0151s\u2013Hajnal).",
+  "evidence": "Read research/history_night/r1266/source.lean lines 115-123: the Lean statement erdos_813.variants.erdos_hajnal, closed by sorry. Fetched https://www.erdosproblems.com/813, which states 'A problem of Erd\u0151s and Hajnal, who could prove that n^(1/3) \u226a h(n) \u226a n^(1/2)'. Inspected arXiv:2007.03667v3 via https://arxiv.org/html/2007.03667v3 (local copy research/history_night/r1266/references/history-r1266-1/tool_29bae43d10015B8QKHzfiGE3tN.txt), line 178: Erd\u0151s and Hajnal 'observed that any graph G on n vertices with \u03b17(G) \u2265 3 must have \u03b1(G) \u2265 \u03a9(n^(1/3)) and that such a graph G exists with \u03b1(G) \u2264 O(n^(1/2))', conjecturing that neither bound is tight. The lower half is also implied by Theorem 1.2 of the same paper (local copy lines 169-171, proof in \u00a72.1 lines 310-486), whose (m,r,k) = (7,3,4) case gives \u03b1 \u2265 \u03a9(n^(2/5)). No proof or construction for the O(n^(1/2)) upper half was found in the inspected material.",
+  "gap": "The upper half h(n) = O(n^(1/2)) is unverified: no construction of an n-vertex graph with every 7 vertices containing a triangle and clique number O(n^(1/2)) was inspected. The original argument is Erd\u0151s [Er91], which is not available in this session, and both erdosproblems.com/813 and BuSu23 only report the bound without proof. (The elementary route through triangle-free graphs gives only n^(1/2+o(1)), since R(3,k) \u2265 c\u00b7k^2/log k; the exact O(n^(1/2)) claim, like the exact lower-bound statement, needs the original source or an independent reconstruction.)",
+  "job": "history-r1266-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "bc3a652c82f19d148398f28317c6ab21283d48457f2a52683a9ef715524cc9bc"
+}

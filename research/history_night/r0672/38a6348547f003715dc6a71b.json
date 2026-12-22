@@ -1,0 +1,18 @@
+{
+  "id": "38a6348547f003715dc6a71b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1100.lean#L176",
+  "status": "proof_draft",
+  "statement": "For every k in N there is a squarefree n in N with omega(n) = k and tau_perp(n) = k, where omega counts distinct prime factors and tau_perp counts consecutive divisor pairs that are coprime.",
+  "evidence": "Inspected research/history_night/r0672/source.lean lines 171-181. Fetched the text of Erdos-Hall, J. Austral. Math. Soc. Ser. A 25 (1978) 479-485, from https://users.renyi.hu/~p_erdos/1978-26.pdf on 2026-12-22 and read p. 480: f(n) >= nu(n), with equality when n = p_1...p_nu and p_i > p_1...p_{i-1}. The induction below was worked out directly from the definition of tau_perp.",
+  "locator": "FormalConjectures/ErdosProblems/1100.lean:176-181; Erdos-Hall, p. 480 (equality observation), read at https://users.renyi.hu/~p_erdos/1978-26.pdf.",
+  "argument": "Define n_0 = 1. Given n_{k-1} = p_1...p_{k-1}, choose a prime p_k > n_{k-1} (possible since primes are unbounded) and set n_k = n_{k-1}*p_k. Then n_k is squarefree and omega(n_k) = k. Claim: tau_perp(n_k) = k for all k. Base: n_0 = 1 has a single divisor, so there is no consecutive pair and tau_perp(1) = 0. Step: write m = n_{k-1}, p = p_k > m. Since m is squarefree and p does not divide m, the divisors of m*p are exactly e and p*e with e | m. For all e, e' >= 1 one has e <= m < p <= p*e', so the increasing divisor list of m*p is e_1 < ... < e_s < p*e_1 < ... < p*e_s, where e_1 < ... < e_s are the divisors of m (e_1 = 1, e_s = m). Its consecutive pairs are (e_i, e_{i+1}) for i < s, the junction (e_s, p*e_1) = (m, p), and (p*e_i, p*e_{i+1}) for i < s. The last group is never coprime since both entries are divisible by p. The junction is coprime since p is prime and p > m. Hence tau_perp(n_k) = tau_perp(n_{k-1}) + 1 = (k-1) + 1 = k by induction.",
+  "method": "Explicit recursive construction n_k = n_{k-1}*p_k with p_k prime and p_k > n_{k-1}, combined with induction on k using the block structure of the divisor list.",
+  "hypotheses": "p_k must be prime and larger than n_{k-1}: primality makes the junction pair (n_{k-1}, p_k) coprime and p_k > n_{k-1} keeps every divisor of n_{k-1} below p_k, so the two blocks do not interleave. Squarefreeness of n_{k-1} and p_k not dividing n_{k-1} make the divisors of n_k exactly e and p_k*e. The claim holds for every k, including k = 0 with n = 1.",
+  "intuition": "If each new prime exceeds the product of all earlier ones, its multiples form a final block of the divisor list; consecutive divisors inside that block share the new prime, so each step adds exactly one coprime pair, the junction (n_{k-1}, p_k).",
+  "exercise": "Derived exercise (with solution): for n = p_1...p_k with p_i > p_1...p_{i-1}, compute tau_perp(n). Solution: the same induction gives tau_perp(n_k) = tau_perp(n_{k-1}) + 1 and tau_perp(1) = 0, hence tau_perp(n) = k. Example: 42 = 2*3*7 has divisors 1,2,3,6,7,14,21,42 and coprime consecutive pairs (1,2), (2,3), (6,7), so tau_perp(42) = 3 = omega(42).",
+  "job": "history-r0672-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "01b8993e493a5fa53eefa34bf8611da873768f3fb4d499cf88d76cdf8414037e"
+}

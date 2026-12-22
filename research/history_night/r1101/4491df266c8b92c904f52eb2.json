@@ -1,0 +1,13 @@
+{
+  "id": "4491df266c8b92c904f52eb2",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/111.lean#L140",
+  "status": "unresolved",
+  "statement": "For every real \u03b5 > 0 there exist a vertex type V and a simple graph G on V with chromaticCardinal(G) = \u2135\u2081 and h_G(n) = O(n^{1+\u03b5}) as n \u2192 \u221e (there is C > 0 with h_G(n) \u2264 C\u00b7n^{1+\u03b5} for all sufficiently large n), where h_G(n) = sup { bipartiteDistance(G.induce S) : S \u2286 V, Set.ncard S = n } and bipartiteDistance(H) is the least number of edges whose deletion from H leaves a bipartite graph. The graph may depend on \u03b5.",
+  "evidence": "Read source.lean lines 130-146, including the comment that Erd\u0151s conjectured this in [Er81] and that it was proved by Tanner Clary with AI assistance, via h_{Sh_k(L)}(n) \u2264 (2k\u22121)n^{1+1/k} (weighted inductive 2-coloring) and a tree-of-colorings graph over Sh_k of chromatic cardinal \u2135\u2081 embedding injectively into Sh_k(L\u0303). Fetched the secondary report https://www.erdosproblemaday.com/report/111 (2026-07-26): it proves the EHS ordered 2-shift has sharp \u0398(n^{3/2}) defect, so the \u03b5 < 1/2 range needs a different finite-subgraph class. No local reference copy exists in research/history_night/r1101/references/history-r1101-1 and I found no accessible full proof.",
+  "gap": "No full proof available or verified. The only indication is the sketch in the source comment, which requires (i) proving h_{Sh_k(L)}(n) \u2264 (2k\u22121)n^{1+1/k} for every linear order L by the weighted inductive 2-coloring, (ii) constructing a tree-of-colorings graph over Sh_k with chromatic cardinal \u2135\u2081, and (iii) an injective embedding into Sh_k(L\u0303). I could verify none of the three steps, and the exact chromatic number of the shift-type witnesses is itself a set-theoretic issue I could not settle from the accessible sources.",
+  "job": "history-r1101-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "c78422fc0e97931a28206afd4b60de10249f0a01dfad0d84d1d121b6a6f5d460"
+}

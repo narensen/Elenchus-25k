@@ -1,0 +1,18 @@
+{
+  "id": "6c61721630b69cd86e90a239",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/669.lean#L190",
+  "status": "proof_draft",
+  "statement": "For every n \u2208 \u2115, maxLinesExactly 2 n = n.choose 2 and maxLinesAtLeast 2 n = n.choose 2; that is, over all n-point subsets S of \u211d\u00b2, the largest possible number of distinct lines containing exactly two points of S, and the largest possible number containing at least two points of S, are both C(n,2) = n(n\u22121)/2.",
+  "evidence": "Read source.lean lines 38-60, 116-125 and 187-193: the declaration erdos_669.variants.k_two at line 191 has proof body `sorry`, so the source contains no proof. I proved the statement myself from the definitions. I did not run Lean and did not infer anything from the `solved` category tag or from the `sorry`.",
+  "locator": "FormalConjectures/ErdosProblems/669.lean lines 187-193 (declaration at line 191, proof body `sorry`); local copy research/history_night/r1344/source.lean lines 187-193. The proof below is independent and was not taken from an external reference.",
+  "argument": "Upper bound: let S \u2286 \u211d\u00b2 be finite with |S| = n and let L be a line containing at least 2 points of S. Pick an unordered pair {p,q} \u2286 S \u2229 L. The assignment L \u21a6 {p,q} is injective, because if two lines receive the same pair then both contain p and q, hence both equal the unique affine line through p and q. Therefore the number of distinct lines through at least 2 points is at most C(n,2), and the number through exactly 2 points is at most that. Attainment: let S = {(t, t\u00b2) : t = 0,1,...,n\u22121} (S = \u2205 for n = 0), n distinct points on the parabola y = x\u00b2. Every line meets the parabola in at most 2 points: a vertical line x = c in at most one, and y = mx + b in the roots of t\u00b2 \u2212 mt \u2212 b = 0, at most two. Hence every line spanned by two points of S contains exactly 2 points of S, and distinct pairs span distinct lines, so both line counts equal C(n,2) for this S. Thus both maxima equal C(n,2); for n \u2264 1 both sides are 0 and no line is spanned.",
+  "method": "Injection of determined lines into unordered pairs of points for the upper bound, and an explicit conic in general position (a parabola) for the lower bound, using that a line meets a parabola in at most two points.",
+  "hypotheses": "k = 2 and n arbitrary. The definitions count only lines spanned by two distinct points of S, so n \u2264 1 is vacuous and C(n,2) = 0. No general-position hypothesis is needed for the upper bound; the parabola supplies it for the lower bound.",
+  "intuition": "Every line through two or more points uses at least one pair, and a pair lies on only one line, so the pairs cap the number of lines. A conic has no three collinear points, so no pair is wasted and the cap is attained.",
+  "exercise": "Derived exercise: for k \u2265 2 and n \u2208 \u2115 show (maxLinesExactly k n : \u211d) \u00b7 (k.choose 2 : \u211d) \u2264 (n.choose 2 : \u211d). Solution: for a fixed S let t_k(S) be the number of lines through exactly k points. The C(k,2) pairs inside each such line are disjoint across distinct lines (two distinct lines share at most one point), so t_k(S)\u00b7C(k,2) \u2264 C(n,2); take the supremum over all n-point S. For k = 2 this is the upper bound proved above.",
+  "job": "history-r1344-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "18af5af86d1308eed70ba8ac9ad6c30685c4325fb593384c44d9525fc8614587"
+}

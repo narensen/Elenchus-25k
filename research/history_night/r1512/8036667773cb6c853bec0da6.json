@@ -1,0 +1,13 @@
+{
+  "id": "8036667773cb6c853bec0da6",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Arxiv/0805.3777/TensorRank.lean#L298",
+  "status": "unresolved",
+  "statement": "For integers 2 \u2264 m \u2264 n, the maximal tensor rank of complex 2\u00d7m\u00d7n tensors is m + min(m, \u230an/2\u230b): every T \u2208 \u2102\u00b2\u2297\u2102^m\u2297\u2102^n has rank at most m + min(m, \u230an/2\u230b), and some T has rank exactly m + min(m, \u230an/2\u230b). Equivalently mrank(2,m,n) = m + min(m, \u230an/2\u230b) for 2 \u2264 m \u2264 n. Pinned declaration: lines 296-301, `theorem isMaxRank_two {m n : \u2115} (hm : 2 \u2264 m) (hmn : m \u2264 n) : IsMaxRank [2, m, n] (m + min m (n / 2))`.",
+  "evidence": "Read source.lean lines 21-49, 117-122 (definition of IsMaxRank as IsGreatest of the range of cprank) and 296-301. From Friedland arXiv:0805.3777v5 \u00a75, equation (5.13) (search snippet of the PDF text): `mrank(2, m, n) = m + min(m, \u230an/2\u230b) for 2 \u2264 m \u2264 n`, attributed there to [21] (Kruskal 1989, see also [18] JaJ\u00e1 1979). From arXiv:0805.3777v2 HTML \u00a76, Proposition 6.6: `mrank(2,m\u2082,m\u2082) \u2264 2m\u2082\u22121, mrank(2,m\u2082,m\u2083) \u2264 2m\u2082`, with equality if `2m\u2082 \u2264 m\u2083`; and Corollary 6.5: `grank(2,m\u2082,m\u2083) = min(m\u2083, 2m\u2082)`. I did not inspect any proof of the exact maximal-rank formula.",
+  "gap": "The exact formula is quoted (not proved) in the sources I could read, and the proofs of Kruskal/JaJ\u00e1 (via the Kronecker-Weierstrass normal form of matrix pencils) were not accessible. Independently verifiable parts: rank T \u2264 2m for every 2\u00d7m\u00d7n tensor (T = A\u2297e1 + B\u2297e2 with A,B m\u00d7n, so rank T \u2264 rank A + rank B \u2264 2m), and mrank(2,m,n) = 2m when n \u2265 2m (choose n slices spanning all of M_{2\u00d7m}; then the minimal rank-one spanned space containing the slice space is M_{2\u00d7m} itself, dimension 2m, by Theorem 2.4, and the bound above is attained). Both agree with the formula. Unverified: the upper bound m + \u230an/2\u230b in the range m \u2264 n < 2m and the existence of a tensor attaining it. Needed: the full texts of J. JaJ\u00e1, Optimal evaluation of pairs of bilinear forms (SIAM J. Comput. 8, 1979) and J. B. Kruskal, Rank, decomposition, and uniqueness for 3-way and N-way arrays (1989), or a KCF-based rank formula for 2\u00d7m\u00d7n tensors applied to the pencil classification.",
+  "job": "history-r1512-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b4776abb4a9dad67a8e0a27882b2dfa022407f26668cd6ce894f7771614aee4f"
+}

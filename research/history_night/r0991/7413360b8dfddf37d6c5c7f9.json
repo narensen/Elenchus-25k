@@ -1,0 +1,14 @@
+{
+  "id": "7413360b8dfddf37d6c5c7f9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RamseyNumbers.lean#L155",
+  "status": "unresolved",
+  "statement": "R(3,8) = 28, i.e. SimpleGraph.classicalRamsey 3 8 = 28: every simple graph on 28 vertices contains a triangle or an independent set of size 8, and there is a simple graph on 27 vertices containing neither a triangle nor an independent set of size 8 (equivalently every triangle-free graph on 28 vertices has an independent set of size 8, and some triangle-free graph on 27 vertices has none).",
+  "evidence": "I read the pinned local copy research/history_night/r0991/source.lean, lines 154-157: `theorem ramsey_number_three_eight : R(3, 8) = 28 := by sorry`, with no formal_proof link. The proof body is sorry, so nothing about the value is taken from the file. No local reference copy existed for this job and I fetched no external source. The only content I can vouch for is the hand analysis in partial_results, which does not reach 28.",
+  "gap": "Neither bound is established here. (i) Upper bound R(3,8) \u2264 28: the recursion gives n \u2264 R(3,7) + 7, i.e. n \u2264 32 from the only bound I proved (R(3,7) \u2264 25), or n \u2264 30 if one accepts the unproved values R(3,6) = 18 and R(3,7) = 23. Even then the parity trick fails: on 30 vertices every degree would be forced to be 7 and 30\u00b77 = 210 is even, so there is no handshake contradiction, and the cases 29 and 30 vertices (degrees in {6,7}) plus the 6-regular-like structure of the neighbourhoods would need a substantial case analysis that I did not carry out. (ii) Lower bound R(3,8) \u2265 28: it needs an explicit triangle-free graph on 27 vertices with independence number 7, which I could not construct and verify by hand. I therefore make no claim about the value 28 beyond partial_results.",
+  "partial_results": "Proved by hand: R(3,3) \u2264 6, R(3,4) \u2264 9, R(3,5) \u2264 14, R(3,6) \u2264 19, R(3,7) \u2264 25 (each by the recursion 'triangle-free G with \u03b1(G) \u2264 k\u22121 satisfies d(v) \u2264 k\u22121 and |V(G)| \u2264 R(3,k\u22121) + d(v) for every v', with the handshake lemma closing k = 4 and k = 6). Applying it with k = 8: if G is triangle-free on n vertices with \u03b1 \u2264 7, then every degree is at most 7 and n \u2264 R(3,7) + d(v) \u2264 25 + 7 = 32, so R(3,8) \u2264 32. Conditionally, if R(3,7) = 23 and R(3,6) = 18 held, the same step would give n \u2264 30 and, on 30 vertices, force a 7-regular graph (210 as degree sum, no parity obstruction).",
+  "job": "history-r0991-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7e312c73bcda47a0e576b8c39460bd6e0c6962cf567be48be67df4713b395666"
+}

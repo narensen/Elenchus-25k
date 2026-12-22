@@ -1,0 +1,13 @@
+{
+  "id": "11d2a9e819e13872902becb9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/739.lean#L86",
+  "status": "unresolved",
+  "statement": "For every type V, simple graph G on V and cardinal n: if \u2135\u2080 \u2264 n and n < \u03c7(G), then there is a set s of vertices such that the induced subgraph G.induce s has \u03c7(G.induce s) = n. The claim is that this induced-subgraph Darboux property (for all V, G and infinite n below \u03c7(G)) implies: for all cardinals \u03ba < \u03bc, 2^\u03ba < 2^\u03bc.",
+  "evidence": "Read research/history_night/r1393/source.lean lines 82-92: the docstring attributes the implication to Galvin [Ga73] and the declaration erdos_739.variants.induced ends in `sorry`; the job reference directory is empty. Fetched https://www.erdosproblems.com/739, which states: 'Galvin also proved that the stronger version of this statement, in which the subgraph is induced, implies 2^\ud835\udd28 < 2^\ud835\udd2b for all cardinals \ud835\udd28 < \ud835\udd2b.' Fetched Komj\u00e1th's survey 'The chromatic number of infinite graphs' (Discrete Math. 311 (2011), \u00a72), which records only the restricted instance: if 2^\u2135\u2080 = 2^\u2135\u2081 < 2^\u2135\u2082 then there is a graph X with Chr(X) \u2265 \u2135\u2082 and no induced subgraph of exact chromatic number \u2135\u2081. Fetched the Springer page for Galvin, Period. Math. Hungar. 4 (1973) 117-119 (DOI 10.1007/BF02276099): it is a subscription-only preview, so no proof text was inspected. No Lean compilation or verification was performed.",
+  "gap": "No proof of the general \u2200\u03ba<\u03bc implication is available in the inspected material: the Lean proof is `sorry`, Galvin's paper is behind a paywall, and the secondary sources I could read verify only the \u2135\u2080/\u2135\u2081 instance (a graph of chromatic number at least \u2135\u2082 with no induced subgraph of chromatic number \u2135\u2081, under 2^\u2135\u2080 = 2^\u2135\u2081 < 2^\u2135\u2082). Precisely missing: Galvin's construction, from 2^\u03ba = 2^\u03bc with \u03ba < \u03bc, of a graph G with \u03c7(G) > \u03ba having no induced subgraph of chromatic number \u03ba. Without the construction or a proof text the implication cannot be certified, and I did not establish that the general statement is exactly what Galvin proved rather than an extrapolation in the source docstring.",
+  "job": "history-r1393-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "8376201f23c2f206f667016567f49e93aebc3969d4c387cd81aca1ce996a9e4a"
+}

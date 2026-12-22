@@ -1,0 +1,14 @@
+{
+  "id": "f743b0ad406df08de0595f37",
+  "name": "erdos_1182.variants.befrs_lower",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1182.lean#L202",
+  "status": "unresolved",
+  "statement": "For every integer n >= 4, F(n) >= n + floor((2n+1)/15), where F(n) is the largest integer q with q <= binom(n,2) such that every connected simple graph G on n vertices with at most q edges is 3-good, i.e. satisfies R(K_3,G) = 2n - 1.",
+  "evidence": "Read research/history_night/r0663/source.lean lines 193-205 (declaration erdos_1182.variants.befrs_lower with its docstring and `sorry`) and lines 68-79 (definition of F). Fetched https://www.erdosproblems.com/1182, which records (17n+1)/15 <= F(n) for n >= 4. Fetched the ErdosProblems library card https://erdosproblems.ai/wiki/library/ramsey_theory/burr_1980_extremal_problem_generalized_ramsey_theory , which quotes BEFRS80 Theorem 1(a) on printed p. 198, lists the statements of Lemmas 1.1-1.4 and says the proofs were not checked. A websearch snippet of the Renyi scan https://users.renyi.hu/~p_erdos/1980-04.pdf returned part of the proof text of Theorem 1(a); the scan itself could not be fetched, so I could not read the printed page image or the full proofs of the lemmas.",
+  "gap": "The pinned Lean declaration is `sorry`, and the full proof of BEFRS80 Theorem 1(a) is not reproduced in any source I could inspect. The reduction recorded in the sources is: for a connected (n,n+k) graph G with 0 <= k <= (2n+1)/15 that is not 3-good, Lemma 1.3 produces a connected (l,l+k) graph H with no degree-one vertex and no suspended path of length three, still not 3-good; Lemma 1.4 then gives l <= 5k, Lemma 1.2 gives R(K_3,H) <= 3l+2k, a degree count gives at least l-2k vertices of degree two, and deleting them should contradict Lemma 1.1. I could not verify the proofs of Lemmas 1.1-1.4, and the final degree-two bookkeeping is not resolved: the paper suppresses degree-two vertices in a multigraph, and the truncated text does not show how the reinsertion step is applied to a simple graph, nor how the small cases are handled. The integer statement would follow formally from the printed real bound F(n) >= (17n+1)/15 because F(n) is an integer and n + floor((2n+1)/15) = floor((17n+1)/15) <= (17n+1)/15, but that only reduces it to the paper's theorem, whose proof I have not independently checked.",
+  "job": "history-r0663-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "882fe1366318a0b56f2b669529ffe90c6631da30ac46a184c69e040963af6acf"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "b39732154f04caf6b9162587",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/503.lean#L77",
+  "status": "unresolved",
+  "statement": "For every n \u2208 \u2115, every isosceles set A \u2286 \u211d\u207f has cardinality at most C(n+2,2) = (n+1)(n+2)/2. The source declares erdos_503.variants.upper_bound (n : \u2115) : \u2200 m \u2208 {(A.ncard) | (A : Set (\u211d^n)) (hA : A.IsIsosceles)}, m \u2264 (n + 2).choose 2. Since in Lean A.ncard = 0 for infinite A, the formal statement expresses Blokhuis's bound for finite isosceles sets and does not by itself assert that isosceles sets are finite; the mathematical content is that every finite isosceles set in \u211d\u207f has at most C(n+2,2) points.",
+  "evidence": "Read research/history_night/r1531/source.lean lines 69-82. Read erdosproblems.com/503, which states Blokhuis's bound |A| \u2264 C(d+2,2). Read the MathWorld Isosceles Set page (I(d) \u2264 C(d+2,2), Blokhuis 1984 p. 48) and Ionin's abstract (Electron. J. Combin. 16 (2009) #R141). Read the erdosproblems.ai library notes on Blokhuis, Few-distance sets (CWI Tract 7, 1984): Theorem 7.2.5 (p. 48) states card(X) \u2264 (d+1)(d+2)/2 for an isosceles set X \u2286 \u211d^d, with equality only for a two-distance set (or a spherical two-distance set together with its centre), proved by induction on d using Theorem 7.2.2 (an indecomposable isosceles set is a two-distance set), a Gallai-type edge-colouring lemma (7.2.4), and the two-distance bound. Consistency checks I did myself: for n=1 the bound is 3, which is exact (among four collinear points some triple has all three distances distinct); for n=2 it is 6, matching the known exact value.",
+  "gap": "I could not read Blokhuis's actual proof: the thesis is available only as a PDF (the TU/e copy at pure.tue.nl could not be fetched here), and the two essential ingredients, the decomposition theorem (Thm 7.2.2) and the edge-colouring lemma (7.2.4), were only available to me as secondary summaries, not as proofs I could check. I verified no step of the general argument; I only confirmed the statement's provenance and its consistency with the exact values in dimensions 1 and 2.",
+  "job": "history-r1531-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "2e7c1118b4da3800bc9da46accb0da5ac2b417c575b12f06c4ac56241591e65e"
+}

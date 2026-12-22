@@ -1,0 +1,13 @@
+{
+  "id": "f69f9d6675c96f11952e9221",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/437.lean#L70",
+  "status": "unresolved",
+  "statement": "With L(x) the maximum number of square partial products a_1, a_1a_2, ..., a_1...a_k over strictly increasing sequences 1 <= a_1 < ... < a_k <= x of positive integers, L(x)/x tends to 0 as x tends to infinity (equivalently, L = o(x) at infinity).",
+  "evidence": "Read research/history_night/r0790/source.lean lines 66-73: theorem erdos_437.variants.little_o is tagged `category research solved` but its proof is `sorry` and no proof link is given. Read the local reference copy of plby/lean-proofs Erdos437.lean (774 lines): it formalizes only the positive lower bound (theorem erdos_437), not this upper bound. Listed research/history_night/r0790 and its references/history-r0790-1 directory: no other local material exists for this ID. I did not fetch or check any primary source for the upper bound.",
+  "gap": "No proof of the upper bound L(x) = o(x) was found to inspect: the pinned declaration body is `sorry`, no proof link is attached, and the local formalization covers only the lower bound x^(1-epsilon). The docstring remark that this is 'trivial' via Siegel's theorem is an unverified assertion, not a proof. This is the upper-bound half of the problem, complementary to the main positive answer, so the positive answer does not imply it. Missing evidence: the original Erdos-Graham/Siegel argument or Tao's sharp upper bound, plus the primary sources needed to check either.",
+  "job": "history-r0790-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a989857495894df41b18562277e3dff6aa698e4959850d1ac213d70ee13561af"
+}

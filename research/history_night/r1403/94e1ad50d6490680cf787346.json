@@ -1,0 +1,13 @@
+{
+  "id": "94e1ad50d6490680cf787346",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/BorsukConjecture.lean#L166",
+  "status": "unresolved",
+  "statement": "Every bounded set s \u2286 \u211d^4 with at least two points admits a Borsuk cover by 8 sets: there are c_0, ..., c_7 \u2286 \u211d^4 with s \u2286 \u22c3_{i<8} c_i and ediam(c_i) < ediam(s) for every i, where ediam is the extended diameter. Equivalently, the Borsuk number satisfies b(4) \u2264 8.",
+  "evidence": "Read research/history_night/r1403/source.lean lines 160-169: the row is tagged solved but has no proof link, and its docstring says the claim is computer-assisted, floating-point verified, and not yet refereed. Fetched and read arXiv:2605.19068v1 (Tolmachev and Voronov, Reducing the upper bound for the Borsuk number in \u211d^4 to 8): abstract, Theorem 2, Propositions 1-6, Sections 2-5 including Table 1 and Algorithm 1, and Appendix A. The paper reduces the problem to partitioning four truncated Lassak covers into 8 parts; the partitions are numerical outputs of stochastic optimization, Table 1 reports all part diameters below 0.99987, and the partition data plus a numpy validation script live in https://github.com/Alexandr-Tolmachev/borsuk-problem-r4. I fetched the repository README, validation.py and covers/cover1: validation.py builds a grid-based circumscribed polyhedron and prints floating-point diameter estimates, and cover1 contains only direction vectors, a center, and eight halfspace data, with no exact certificate. I compiled nothing and ran no validation.",
+  "gap": "The essential finite step, explicit 8-part partitions of the four truncated Lassak covers with certified diameters < 1, is only supported by unrefereed floating-point computations produced by a non-formalized stochastic search. The repository's validation is numerical (numpy, grid size 17) and I could not execute it; no exact rational certificate or independently checked proof of the strict diameter bound was found. The reduction to a universal covering system is available and appears correct, but without an exact certificate for the 8-part partitions the statement is not established.",
+  "job": "history-r1403-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a3da760515cca8a4cdfc6c1e928323e38162b7c5da3d15e10f810a74f4787156"
+}

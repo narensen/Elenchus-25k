@@ -1,0 +1,13 @@
+{
+  "id": "2af8c8dfb19af85bf34f8382",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/990.lean#L89",
+  "status": "unresolved",
+  "statement": "There is a real constant C such that for every f in C[X] with f.coeff 0 != 0 and every real 0 <= alpha <= beta <= 2pi, |#{roots of f counted with multiplicity whose argument in [0,2pi) lies in [alpha,beta]} - ((beta-alpha)/(2pi)) * f.natDegree| <= C * sqrt(f.natDegree * log M(f)), where M(f) = (sum_k |f.coeff k|)/sqrt(|f.coeff 0| |f.leadingCoeff|). This is the classical Erdos-Turan angular discrepancy bound with the number of nonzero coefficients replaced by the degree; it is erdos_990.variants.erdos_turan.",
+  "evidence": "Read research/history_night/r1256/source.lean lines 42-94 (definitions rootArgCount and M, and the variant). Identified the statement as Theorem I of P. Erdos and P. Turan, On the distribution of roots of polynomials, Ann. of Math. 51 (1950) 105-119: the paper's Theorem I (p. 106) states |sum_{alpha <= phi_nu <= beta} 1 - (beta-alpha)n/2pi| < 16 sqrt(n log P) with P = (|a_0|+...+|a_n|)/sqrt(|a_0 a_n|), exactly the variant's inequality, and the proof occupies sections 10-14, pp. 112-118. I read the statement and the proof outline (Schur's remark giving |g(z)| <= P on the unit circle, the extremal problem for polynomials with all roots on the unit circle, Turan's root-spacing theorem, Szego's extremal-integral theorem) through the erdosproblems.ai library summary and search excerpts; I did not verify the proof line by line, and the original PDF is not in the job directory.",
+  "gap": "Missing evidence: a checked proof. The only available route is the long extremal argument of Erdos-Turan (1950), sections 10-14, which I did not reconstruct or verify step by step; the paper is not locally available and the cited modern treatments (Amoroso-Mignotte, Soundararajan) were not inspected in full. The statement itself is the classical theorem (not in doubt), but this note cannot claim a verified proof, so no proof_draft is asserted.",
+  "job": "history-r1256-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "37f9a37f3540fe1210fe5643b2aa499be03542b4fc83eb199bd687628136c881"
+}

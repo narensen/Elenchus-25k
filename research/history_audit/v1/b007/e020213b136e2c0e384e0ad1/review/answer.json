@@ -1,0 +1,16 @@
+{
+  "id": "e020213b136e2c0e384e0ad1",
+  "input_sha256": "9da90fb55357c6b9b83631cc713434d52d865dcd04a3fe36f0f2ee566ee63d42",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate isolates the exact outer-negated declaration WrittenOnTheWallII.GraphConjecture255.conjecture255 in the assigned module, beginning with the negation at line 92. It supplies a finite, simple, connected graph on 11 vertices, satisfying Nontrivial and all remaining hypotheses. It does not substitute a variant theorem or claim the least counterexample order.",
+    "evidence": "The witness and its properties agree with the module's counterexample description at lines 42-47, its statements at lines 86-97, and the Fin 11 edge list at lines 210-218. The candidate independently verifies the graph rather than relying on the registry link, external papers, or the module's sorry-backed theorem.",
+    "logic": "All 20 edges fall into the six specified types and every edge neighborhood has size 7, so M(G)=7. Every vertex has eccentricity 2 and none has degree 10, so all 11 vertices are centers. The set {a,b,c} is total dominating. The exhaustive size-two case analysis, using four available indices to choose j different from i, excludes every smaller total dominating set, giving gamma_t(G)=3. Thus 22/7 > 3 and the universal inequality is negated as required.",
+    "dependencies": "The argument uses only the stated finite simple graph structure and the definitions of open neighborhood, edge neighborhood, center, and total domination. Connectedness makes all eccentricities finite; the graph has edges, so the maximum edge-neighborhood denominator is positive. No unproved result about 11-vertex classification or sibling conjectures is assumed.",
+    "views": "The statement, evidence, locator, argument, method, hypotheses, intuition, and derived exercise are mutually consistent and accurate. In particular, the statement preserves the outer negation, the method discloses that no Lean run or computer search was performed, and the exercise and solution reproduce the total-domination verification completely.",
+    "formatting": "The candidate is valid UTF-8 JSON with all required fields nonempty. Its mathematical notation uses paired dollar signs and correctly escaped LaTeX commands. Arguments and case splits are readable, constants such as 11, 20, 7, 3, and 22/7 are consistent, and there is no claim of formal Lean verification.",
+    "family": "The module contains the main negated theorem, the at-most-ten-vertices variant, the fixed-total-domination variant and its sharpness statement, and test examples. The candidate addresses only the main theorem with an explicit witness and carefully avoids claiming that this witness alone proves minimality or any sibling result.",
+    "rights": "The pinned source carries an Apache License 2.0 header at lines 1-15. The candidate's mathematical verification is self-contained, and external URLs and papers are used only as attribution or metadata rather than quoted proof. Formal certification and redistribution permissions are separate matters and are not claimed; no unresolved licensing dependence affects this research note."
+  },
+  "issues": []
+}

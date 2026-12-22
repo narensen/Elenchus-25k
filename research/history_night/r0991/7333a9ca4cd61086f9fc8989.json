@@ -1,0 +1,13 @@
+{
+  "id": "7333a9ca4cd61086f9fc8989",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/RamseyNumbers.lean#L116",
+  "status": "unresolved",
+  "statement": "IsGraphRamsey 46 5 5: every simple graph on 46 vertices contains a clique of size 5 or an independent set of size 5 (a 5-clique in the complement). Equivalently, R(5,5) \u2264 46.",
+  "evidence": "Inspected research/history_night/r0991/source.lean lines 112-119 and the assigned manifest row for FormalConjectures/Wikipedia/RamseyNumbers.lean#L116. The declaration `ramsey_number_five_five_upper_bound` is closed by `sorry`, and the manifest row lists no proof links. The local references directory research/history_night/r0991/references/history-r0991-1 is empty. The header cites Angeltveit\u2013McKay, R(5,5) \u2264 46, arXiv:2409.15709 (2024), but no argument, certificate, code or case data from that paper is available locally, and a citation plus a solved tag is not a proof.",
+  "gap": "Missing evidence: a proof that every 46-vertex graph has a 5-clique or an independent 5-set. The cited result is a large computer-assisted verification, not a hand-checkable derivation; none of its code, certificates or case data is present in this job, and running or checking such a computation is outside the allowed operations. Elementary hand arguments give much weaker upper bounds, so the exact bound 46 cannot be reproduced from the pinned material alone.",
+  "job": "history-r0991-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "7e312c73bcda47a0e576b8c39460bd6e0c6962cf567be48be67df4713b395666"
+}

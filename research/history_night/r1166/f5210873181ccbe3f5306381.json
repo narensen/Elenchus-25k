@@ -1,0 +1,13 @@
+{
+  "id": "f5210873181ccbe3f5306381",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1014.lean#L64",
+  "status": "unresolved",
+  "statement": "There exists a real c > 0 such that for every k in Nat with 3 <= k there exists a real C (depending on k) with R(k,l+1) <= (1 + C * l^(-c/k^2)) * R(k,l) for all sufficiently large l in Nat, where R(k,l) is the classical off-diagonal Ramsey number (the least n such that every graph on n vertices contains a k-clique or an independent l-set) and l is viewed as a real in the exponent. This is the quantitative strengthening of the limit statement R(k,l+1)/R(k,l) -> 1 and it implies that limit.",
+  "evidence": "Read the pinned source research/history_night/r1166/source.lean lines 59-68 (theorem erdos_1014.variants.upper_bound, tagged category research solved, with no formal proof link in the manifest row). Fetched https://www.erdosproblems.com/1014, which records the same claimed bound R(k,l+1) <= (1 + O(l^(-c/k^2))) R(k,l) for some constant c > 0 attributed to a paper, with the explicit caveat that listing is not an endorsement of correctness. For the sibling job I fetched https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1014.lean, whose readable portion develops a ratio-limit argument, but I saw no verified proof of this quantitative form there. No independent verification was found, and I cannot compile Lean in this environment.",
+  "gap": "The statement requires an explicit positive c, uniform in k, and for each k >= 3 a constant C such that R(k,l+1) - R(k,l) <= (C * l^(-c/k^2)) * R(k,l) eventually. Even the qualitative limit Delta_l = o(R(k,l)) is not established here, and this form is strictly stronger: it needs a power-saving estimate Delta_l/n_l = O(l^(-c/k^2)) with explicit constants rather than mere convergence. The probabilistic or analytic argument producing that rate (the deep part of the claimed proof) could not be inspected or checked, and I cannot verify the value of c or the uniformity in k. Missing evidence: a checked derivation of the power-saving bound on the Ramsey gaps.",
+  "job": "history-r1166-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "2c9f8cd513ad077b004f978f163dfc852be0766bd240af1343b68dad7fc0921b"
+}

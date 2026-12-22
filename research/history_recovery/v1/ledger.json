@@ -1,0 +1,58 @@
+{
+  "8f8ec7ceda2d0df92f58e1ff": {
+    "module": "r1074",
+    "input": "research/history_night/r1074/history-r1074-2-8f8ec7ceda2d0df92f58e1ff.draft",
+    "input_sha256": "ef73ffed9b90ff4ab4a0c2aec8a47c97385cd5ca42b175b2622bd0dee0c2f0da",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/8f8ec7ceda2d0df92f58e1ff.json",
+    "sha256": "89ac50ebe08c2b5205ddccbc0982201caf1807c81a6ad283c63a8027030d2489",
+    "change": "Escape literal set difference in JSON"
+  },
+  "35a6f8bf5720e57e7238d6f9": {
+    "module": "r1144",
+    "input": "research/history_night/r1144/history-r1144-11.log",
+    "input_sha256": "b5d8706ce02f1b63787af893f99b69e02b9f9797b5418001361d1b93edef5d4c",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/35a6f8bf5720e57e7238d6f9.json",
+    "sha256": "21f76401d4c3e4558e9e8752d25f71f2105e10a3cdc09ae3cdec887801037801",
+    "change": "Coordinator research note based on published bounds or replayed witness"
+  },
+  "b518d011ec3a2add0ae204c6": {
+    "module": "r1144",
+    "input": "research/history_night/r1144/history-r1144-11.log",
+    "input_sha256": "b5d8706ce02f1b63787af893f99b69e02b9f9797b5418001361d1b93edef5d4c",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/b518d011ec3a2add0ae204c6.json",
+    "sha256": "b3eba450c80b9591f02339d2823f8568461fe3c68c1ac4462966f3bece372452",
+    "change": "Coordinator research note based on published bounds or replayed witness"
+  },
+  "c42cdef579f50e29cf6e7468": {
+    "module": "r1144",
+    "input": "research/history_night/r1144/history-r1144-11.log",
+    "input_sha256": "b5d8706ce02f1b63787af893f99b69e02b9f9797b5418001361d1b93edef5d4c",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/c42cdef579f50e29cf6e7468.json",
+    "sha256": "ca1aab568d1913f1977dee74b8cc0a5d09f81b5755bdddfc823565c22426a640",
+    "change": "Coordinator research note based on published bounds or replayed witness"
+  },
+  "f56b7e08d6cc11d010230ede": {
+    "module": "r1144",
+    "input": "research/history_night/r1144/history-r1144-11.log",
+    "input_sha256": "b5d8706ce02f1b63787af893f99b69e02b9f9797b5418001361d1b93edef5d4c",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/f56b7e08d6cc11d010230ede.json",
+    "sha256": "2c1e806d106d8d17f9780de2a2efccfcf2b36853969e49834433a7e5bbe0e718",
+    "change": "Coordinator research note based on published bounds or replayed witness"
+  },
+  "7280824bda044038a9f853ce": {
+    "module": "r1517",
+    "input": "research/history_night/r1517/history-r1517-2-7280824bda044038a9f853ce.draft",
+    "input_sha256": "aaa2d5b526bb3f52184784c648a8962b4cd86c4912d0db26afa8940bf9277cc4",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/7280824bda044038a9f853ce.json",
+    "sha256": "8e6db85f817097ced3a97394401f056465265ca34bc51abe9529ce9e79798c04",
+    "change": "Restore assigned URL and retain external proof link in locator"
+  },
+  "ea56c18b668326e4ed92bbdc": {
+    "module": "r1517",
+    "input": "research/history_night/r1517/history-r1517-2-ea56c18b668326e4ed92bbdc.draft",
+    "input_sha256": "53b2e51a0b96613bb488aea2f0799d1ac149787640d2b7583da13c7982dd1252",
+    "output": "/home/naren/.t3/projects/elenchus/research/history_recovery/v1/ea56c18b668326e4ed92bbdc.json",
+    "sha256": "6268855ca76e240a1e7b294ced22aa0ada030c3b11b911fd5dc596fb962b615a",
+    "change": "Restore assigned URL and retain external proof link in locator"
+  }
+}

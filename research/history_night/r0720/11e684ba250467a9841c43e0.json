@@ -1,0 +1,13 @@
+{
+  "id": "11e684ba250467a9841c43e0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/CollatzConjecture.lean#L200",
+  "status": "unresolved",
+  "statement": "For all K L : \u2115: if K \u2265 2438425051595107335801557824 and 0 < (K + L) * Real.log 2 - K * Real.log 3 and (K + L) * Real.log 2 - K * Real.log 3 < 100 * (2 : \u211d) ^ (1 - (K : \u211d) / 2 ^ 68), then False. Here Real.log is the real natural logarithm, 2 ^ (1 - K / 2^68) is the real power, and K, L are coerced to \u211d. Equivalently: for K \u2265 2438425051595107335801557824 and every L, the linear form \u039b = (K + L) log 2 - K log 3 never lies strictly between 0 and 100 * 2^(1 - K/2^68).",
+  "evidence": "Read the pinned source lines 194-207 (docstring 194-199, statement 202-206). The body is sorry and the declaration cites formal_proof link Palomar 2026-11-15-000008. The entry page is JS-rendered, so I read the machine-readable record at https://data.palomar-registry.org/api/v1/results?id=PALOMAR-2026-11-15-000008 (registry revision 3682): title 'Collatz m-cycles for m \u2264 91 (conditional on Ba\u0159ina's 2^71 check) and an explicit linear-form bound for log 2 and log 3', authors Hamed Sadeghi, Moritz Firsching and Goran \u017du\u017ei\u0107, registered 2026-11-16, trust level high, source repository hamsade-google/collatz-mcycles-lean at commit 7938ce2ba880e376d163e0a984bb865c38af2d3a, theorem name CollatzMCycles.Diophantine.terminal. Its abstract says the bound is proved from Mathlib with explicit symmetric multipoint Pad\u00e9 approximants (the x(70 - x) kernel of Salikhov and of Bouchelaghem-He-Li-Wu) together with an elementary bound on lcm(1, ..., n), replacing Rhin's (1987) effective irrationality measure, and that the theorems use only propext, Classical.choice and Quot.sound. That is registry provenance, not a proof I checked.",
+  "gap": "Missing evidence: the actual Pad\u00e9 / linear-forms computation with exact rational constants. The claim is an effective irrationality-measure estimate for log 3 / log 2 at denominators of size about 10^27 with a right-hand side of order 2^(-K/2^68), astronomically small; proving it needs explicit Pad\u00e9 approximants, exact sign and magnitude estimates for the remainder, and an lcm(1, ..., n) estimate. I cannot reproduce any of those steps, and I have no Lean toolchain, no shell and no local copy of the development to check the threshold 2438425051595107335801557824 or the factor 100 * 2^(1 - K/2^68).",
+  "job": "history-r0720-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "efb178f533a5e9a6c7d4c6d5e871ab384786f3dda964cf3ec84641a7a6940f51"
+}

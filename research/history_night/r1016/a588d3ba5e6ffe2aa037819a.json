@@ -1,0 +1,13 @@
+{
+  "id": "a588d3ba5e6ffe2aa037819a",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1033.lean#L80",
+  "status": "unresolved",
+  "statement": "For every n and every simple graph G on n vertices with more than n^2/4 edges there is a triangle T of G with 21n <= 16 sum_{v in T} d_G(v) (equivalently sum_{v in T} d_G(v) >= 21n/16); in terms of h(n), the largest triangle degree sum guaranteed for all n-vertex graphs with more than n^2/4 edges, h(n) >= 21n/16. Formally: forall n : Nat, forall G : SimpleGraph (Fin n) with DecidableRel G.Adj, n^2 < 4 * #G.edgeFinset -> there is t with G.IsNClique 3 t and 21 * n <= 16 * sum_{v in t} G.degree v.",
+  "evidence": "Read research/history_night/r1016/source.lean lines 76-84: the declaration erdos_1033.variants.fan is tagged research solved, AMS 5, carries no formal_proof link (this row's proof_links is empty), and its body is sorry. Fetched https://www.erdosproblems.com/1033, whose commentary attributes h(n) >= 21n/16 to Fan [Fa88], J. Graph Theory 12 (1988) 249-263. A web search returned a secondary library summary of Fan's article (Theorem 1 on p.252: tau(G) > 21e/4n for e > n^2/4; Corollary 1.1 p.253: f(n,e) > 21e/4n; Lemma 2 p.255: tau(G) >= 5e/n + delta/4; the reduction of Theorem 1 to Lemma 2 by induction on n). I could not access the primary article in this environment and did not personally check its pages; I have no proof artifact for this row beyond the statement.",
+  "gap": "Missing evidence: the primary proof (Fan 1988, in particular Lemma 2, from which Theorem 1 follows by induction on n) is inaccessible here, the assigned source contains only sorry, and no formal proof is linked for this row. The secondary summary states the result but is not a checked proof. Precise obstacle: a self-contained derivation of h(n) >= 21n/16 for every n needs Fan's CDEV-covering argument (or an equivalent flag-algebra certificate); the verified 7/5 lower bound only applies for n >= 2000, and nothing available covers the remaining n without the paper.",
+  "job": "history-r1016-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "397a83d5106d8fe01e06d6d424e083ca61c83984755b92233b997c51d6f998a5"
+}

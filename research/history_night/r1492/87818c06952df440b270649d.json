@@ -1,0 +1,18 @@
+{
+  "id": "87818c06952df440b270649d",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/GreensOpenProblems/84.lean#L94",
+  "status": "proof_draft",
+  "statement": "There exist real delta and Delta with 0<delta<Delta such that for every integer n>=2 there are eps_0,...,eps_n in {-1,1} satisfying delta sqrt(n) <= |sum_{k=0}^n eps_k z^k| <= Delta sqrt(n) for every complex z with |z|=1.",
+  "evidence": "Read research/history_night/r1492/source.lean lines 58-60 and 85-99 (signPoly and the declaration green_84.variants.bbmst at line 94) together with the assigned manifest row. Inspected arXiv:1907.09464, abstract and the full HTML text including Theorem 1.1, Theorem 2.1, Theorems 2.3-2.4, and the final proof of Theorem 2.1.",
+  "locator": "FormalConjectures/GreensOpenProblems/84.lean:94, declaration Green84.green_84.variants.bbmst; mathematical source arXiv:1907.09464, Theorem 1.1 (equivalent to Theorem 2.1), checked in the HTML full text.",
+  "argument": "This is BBMST Theorem 1.1. Their proof first reduces to n divisible by 4 and to a centred Laurent Littlewood polynomial of degree 2n, since changing finitely many coefficients changes the modulus by at most an additive constant. They write the polynomial on the unit circle as (1+2c(theta))+2i(s_e(theta)+s_o(theta)). The cosine factor c is built from Rudin-Shapiro polynomials and satisfies |c|<=sqrt(n) everywhere and |c|>=delta sqrt(n) outside a suitable well-separated family I of at most O(n) short intervals. The even sine factor satisfies |s_e|<=6 sqrt(n). Using a discrepancy-colouring lemma in the Lovett-Meka form of Spencer's theorem, they choose the odd sine factor with |s_o|>=10 sqrt(n) on the union of I and |s_o|<=2^10 sqrt(n) everywhere. Off I the real part is at least delta sqrt(n); on I the imaginary part is at least 2(10-6)sqrt(n)=8 sqrt(n). The triangle inequality gives the upper bound 2^12 sqrt(n). Theorem 2.1 is then shifted back to an ordinary Littlewood polynomial, and finitely many small n are handled directly.",
+  "method": "Rudin-Shapiro cosine construction; derivative and non-stationarity estimates to localize the small set to short separated intervals; Lovett-Meka/Spencer discrepancy to select a sine polynomial with prescribed size on those intervals; real-imaginary decomposition and triangle inequality.",
+  "hypotheses": "n>=2; all n+1 coefficients are exactly +/-1; z is restricted to the unit circle; delta and Delta are absolute constants independent of n. The conclusion is two-sided but not ultraflat, since the constants are not asserted to approach 1.",
+  "intuition": "Parseval fixes the average modulus at sqrt(n). Flatness is the statement that the modulus stays within constant multiples of this average everywhere. The real part controls most angles; on the few angles where it is small, the sine part is deliberately made large, so one of the two components always has size comparable to sqrt(n).",
+  "exercise": "Derived exercise: prove that the formal bbmst statement implies, for every N>=3, a function f on [N] with f in {-1,1} and |sum_{m=1}^N f(m)e(m theta)| >= (delta/2)sqrt(N) for all theta. Solution: take n=N-1 and f(m)=eps_{m-1}; then the sum equals e(theta) times the Littlewood polynomial, so its modulus is at least delta sqrt(N-1) >= (delta/2)sqrt(N).",
+  "job": "history-r1492-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a43afedb9b0e8668d0ac11051f8f0c912fc5a032e855efefe234728ede9884f0"
+}

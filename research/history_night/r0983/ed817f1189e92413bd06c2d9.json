@@ -1,0 +1,18 @@
+{
+  "id": "ed817f1189e92413bd06c2d9",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/494.lean#L117",
+  "status": "disproof_draft",
+  "statement": "For every k in N with k > 2, Erdos494Unique k k is false: there exist finite sets A, B of complex numbers with |A| = |B| = k, sumMultiset A k = sumMultiset B k, and A != B.",
+  "evidence": "Read the assigned source research/history_night/r0983/source.lean lines 113-122 (docstring and declaration erdos_494.variants.k_eq_card). Constructed the rotation counterexample below and checked it by hand: the k-sum multiset of a k-element set is the singleton of its total sum, the quarter-turn about the centroid preserves the total, and it moves points off the real line. I also read the supplied local copy of hjyuh/formal-conjectures 494.lean (references/history-r0983-2/4d0ebaca...doc3.txt): its counterexampleA/counterexampleB at lines 57-65 with the sum-matching lemmas at 113-183 and the complete proof at 588-607 give a different explicit witness, A = {0,...,k-1} and B = {0,...,k-3} union {k-2+i, k-1-i}. No Lean was run.",
+  "locator": "research/history_night/r0983/source.lean lines 113-122: theorem erdos_494.variants.k_eq_card, docstring 'Kruyt noted that the conjecture fails when |A| = k, by rotating A around an appropriate point'. The local fork copy at references/history-r0983-2/4d0ebaca...doc3.txt lines 588-607 contains a formalized proof of the same statement (counterexample at lines 57-65, sums matched at 113-183); I checked that proof textually but did not execute it.",
+  "argument": "Let k >= 3, A = {0,1,...,k-1} subset of C, and c = (k-1)/2, so that sum A = k c (c is the centroid). Let B = {i(a - c) + c : a in A}, the image of A under the quarter-turn about c. The map a -> i(a-c)+c is injective, so |B| = k; and sum B = i(sum A - k c) + k c = k c = sum A. For a k-element set X the only k-element subset is X itself, so sumMultiset X k = {sum X}. Hence sumMultiset A k = {k c} = sumMultiset B k. Finally A != B: since k >= 3, at most one element of A equals c, so some a in A has a != c, and then i(a-c)+c is non-real, whereas A is contained in the reals. Therefore Erdos494Unique k k fails for every k > 2.",
+  "method": "Degenerate-cardinality counterexample: when card = k there is only one k-subset, so A_k is the singleton of the total sum. A rotation of A about its centroid keeps the total and produces a distinct set with the same k-sum multiset.",
+  "hypotheses": "k > 2 guarantees at least three elements, so a quarter-turn about the centroid cannot fix A (at most one point is fixed). The same witness works for k = 2 and fails for k = 1, where sumMultiset A 1 = A determines A.",
+  "intuition": "With |A| = k the data A_k forgets everything except the total sum, so any operation preserving the total - such as rotating about the centroid - is invisible to it. The rotation moves complex points off the real axis, making the partner set visibly different.",
+  "exercise": "Derived exercise (not from the source): show Erdos494Unique 1 card holds for every card, and give a counterexample to Erdos494Unique 2 2. Solution: for k = 1, sumMultiset A 1 = A as a multiset, hence A = B; for k = 2 take A = {0,1} and B = {1/2 + i/2, 1/2 - i/2}: both have two elements and total sum 1, so their 2-sum multisets are both {1}, yet A != B. This shows the bound k > 2 in the source statement is not sharp.",
+  "job": "history-r0983-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e1ced6b089bf3c08f37fff33cf81553afd5bd5f4adca79ad093de47620926e22"
+}

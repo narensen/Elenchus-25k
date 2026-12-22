@@ -1,0 +1,13 @@
+{
+  "id": "99bc0a540088d20aaa414515",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/787.lean#L124",
+  "status": "unresolved",
+  "statement": "For every \u03b5 > 0 there is N(\u03b5) such that for every n \u2265 N(\u03b5), g(\u211d,n) \u2264 n^{2/5+\u03b5}; equivalently limsup_{n\u2192\u221e} log g(\u211d,n)/log n \u2264 2/5, where g(\u211d,n) = min{ M(A) : A \u2286 \u211d, |A| = n } and M(A) = max{ |B| : B \u2286 A and b1 + b2 \u2209 A for all distinct b1,b2 \u2208 B }. In words: for each \u03b5 > 0 and all large n there is an n-element set A \u2286 \u211d with no sum-avoiding subset B \u2286 A (b1,b2 distinct in B implies b1 + b2 \u2209 A) of size exceeding n^{2/5+\u03b5}. (Source: erdos_787.variants.choi, source.lean:124-128; this is the upper-bound direction, a variant of the main estimate erdos_787, not its negation.)",
+  "evidence": "Read research/history_night/r1247/source.lean:118-128 (statement, proof sorry). The bound is attributed to Choi, Proc. London Math. Soc. (3) 23 (1971) 629-642, item (2), by three independent secondary sources read here: Ruzsa, Ramanujan J. 9 (2005) 77-82, p. 77 (l(n) \u226a n^{2/5+o(1)}); Tao-Vu, Additive Combinatorics, \u00a76.2.1 (\u03c6(n) \u2264 O(n^{2/5+\u03b5}) for all \u03b5 > 0, 'using sieve methods'); Sanders, arXiv:1804.03356, \u00a71 (M(A) \u2264 |A|^{2/5+o(1)}); the same is stated in Beker, arXiv:2501.10203v2, \u00a71. The Palomar link PALOMAR-2026-12-13-000008 listed in the manifest returned only a JavaScript shell when fetched ('Reading registry entry\u2026'), so no statement or proof could be read there, and no Lean verification is claimed. Choi's paper itself could not be accessed, so no proof or explicit construction was inspected.",
+  "gap": "No rigorous proof or construction was verified. The primary source (Choi 1971) is not accessible, the local source has only sorry, and no explicit set A achieving the bound was reconstructed. What is missing is the sieve-theoretic construction of n-element sets A with no sum-avoiding subset larger than n^{2/5+o(1)}, together with the o(1)-to-\u03b5 bookkeeping. The statement is corroborated only as a published result by secondary sources, which is not enough to record it as verified.",
+  "job": "history-r1247-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b958f0207977a32ba3319f0a0517e790e665c9a202bc4e0f86a597cf0f016f2c"
+}

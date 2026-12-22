@@ -1,0 +1,50 @@
+[
+  {
+    "id": "43269e4ee9e3d0870b5c9adf",
+    "slot": 0,
+    "sha": "c1e793aa6f0b84e04b75ee99dda6708eff2eae0cd9b441e54ca8017a6328cb77",
+    "source": "2df887084ba99b02c9b9efa42f1b0b3e6d760ebc54fae507cc43d89f8a56c93f",
+    "name": "conjecture",
+    "family": "FormalConjectures/OEIS/105720.lean"
+  },
+  {
+    "id": "738bfeff3f60ab81abd42561",
+    "slot": 1,
+    "sha": "d087b80707c40353380045771458948bcd4cca93b236e4115e4b0ca2cb891525",
+    "source": "03444d23de8c115f687721289587494c16dbf40231b185ce32252487164b1aeb",
+    "name": "erdos_362.variants.fixed_card",
+    "family": "FormalConjectures/ErdosProblems/362.lean"
+  },
+  {
+    "id": "65f4e60dc98900b4da74e3f5",
+    "slot": 2,
+    "sha": "ecccfb6a6d653a6c91cba78d79117aeb0de10487e5d08331104093993584ae6a",
+    "source": "fee9fcfdffc1e7430230caf190d5d1d4a3ebb8805c70d40b3b13fb1b3f4a5c03",
+    "name": "HadwigerNelsonAtLeastFive",
+    "family": "FormalConjectures/ErdosProblems/508.lean"
+  },
+  {
+    "id": "4957edfe6b731926b72c98fb",
+    "slot": 3,
+    "sha": "0c36d2c493b65d3ab548a71844663fc2814359aaca607976beae417ab46a7db8",
+    "source": "81a40d9056f6f5f6ad8906cc0ed95f0f38f0419e8f0eedae5b250a55bbb23f36",
+    "name": "erdos_238.variants.small_c1",
+    "family": "FormalConjectures/ErdosProblems/238.lean"
+  },
+  {
+    "id": "af04730af1b084adc5dae0f7",
+    "slot": 4,
+    "sha": "d175b3f78a1fbac9f3331a0b70807a67532e797360ade86f615df8423535c665",
+    "source": "14f1e8fc513027c00cf73fd782763a77a1b3defbc4ca1151c93eac1b7d671192",
+    "name": "erdos_932.variants.one_le",
+    "family": "FormalConjectures/ErdosProblems/932.lean"
+  },
+  {
+    "id": "e65f5ee986a197d5fd4ba132",
+    "slot": 5,
+    "sha": "3d54f77b1b313690b8b98d154d35dccbc1969bd0eb569e0fedd727756ebeb06d",
+    "source": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+    "name": "erdos_367.variants.k_ge_three_lower",
+    "family": "FormalConjectures/ErdosProblems/367.lean"
+  }
+]

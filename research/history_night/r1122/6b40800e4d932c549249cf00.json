@@ -1,0 +1,13 @@
+{
+  "id": "6b40800e4d932c549249cf00",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1066.lean#L114",
+  "status": "unresolved",
+  "statement": "For every real epsilon > 0 there are infinitely many n in N with (g n : R) <= (5/16 + epsilon)*n, where g(n) := sup{ m in N : every finite X subset of R^2 with |X| = n and pairwise distances at least 1 has an independent set of size at least m in its unit-distance graph (edges iff distance = 1) }. Equivalently, liminf_{n -> infinity} g(n)/n <= 5/16 (the limit exists by subadditivity of g).",
+  "evidence": "Read research/history_night/r1122/source.lean lines 106-117. Fetched erdosproblems.com/1066 (2026-12-22), which attributes the 5/16 upper bound to Pach and Toth [PaTo96]. Secondary sources (Swanepoel's paper card, Semantic Scholar record, Hexagon papers 2612.00190 and 2612.02197) confirm the paper J. Pach and G. Toth, On the independence number of coin graphs, Geombinatorics 6 (1996) 30-33, and describe it as a 16-vertex strip construction giving g(n) <= ceil(5n/16) + O(1). I tried to fetch the paper itself from math.nyu.edu, users.renyi.hu, cs.bme.hu and infoscience.epfl.ch; all four requests failed in this environment, and references/history-r1122-1 is empty.",
+  "gap": "Missing evidence: the actual construction in [PaTo96] (the 16-site periodic strip, its coordinates and the argument that its independence number is 5 per period) and a way to verify it. Secondary sources only quote the constant, so I cannot check the minimum-distance condition or the independence number, and I will not infer a proof from '0.3125n' alone. Reconstructing an independent 5/16 construction would require a new verified configuration, which was not obtained within the time budget.",
+  "job": "history-r1122-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "83297acd10c54672c9b25353641ff610d4075a2babee43d439e0bd38b777291c"
+}

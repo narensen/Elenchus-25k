@@ -1,0 +1,9 @@
+{
+  "decision": "pass",
+  "argument": "The statement is the correct unfolding of the source: ∀ᶠ c₁ in 𝓝[>]0 becomes 'there is ε > 0 such that for all 0 < c₁ < ε', and ∀ᶠ x in atTop becomes 'there is X such that for all x > X'. The proof is valid: for each even h ≤ c₂ the Selberg upper-bound sieve gives #{n ≤ x : n, n+h prime} ≪_h x/(log x)^2, so the number B of bad gaps (gap ≤ c₂, plus the single gap 2→3) is ≤ C(c₂) x/(log x)^2. With N = π(x) ~ x/log x and x large, B ≤ N/4, so the N-1-B good gaps (each > c₂) form at most B+1 runs and some run has length L ≥ (N-1-B)/(B+1) ≥ log x/(8C). Then k = L+1 exceeds c₁ log x for every c₁ < 1/(16C). The quantifier order (c₂, then c₁, then x) is respected. Correct.",
+  "method": "Correct: a two-dimensional Selberg upper-bound sieve for primes with a close successor, the prime number theorem, and pigeonhole over runs of large gaps. K(c₂) ≥ 1 handles 0 < c₂ < 2 (no even shifts) and the unique odd gap. No unproved prime-gap conjecture is used.",
+  "hypotheses": "Correct: all constants depend only on c₂; c₁ is restricted to 0 < c₁ < ε(c₂); primes are zero-indexed from p_0 = 2; PNT and the fixed-tuple sieve are standard external theorems, disclosed as not Lean-verified. It proves only the small-c₁ variant and does not claim the unrestricted conjecture.",
+  "intuition": "Accurate: there are about x/log x prime gaps, a fixed close successor is a fixed finite pattern so only a 1/log x fraction of gaps are bad, and distributing the good gaps among O(x/(log x)^2) runs leaves one run of length of order log x.",
+  "exercise": "Correct. With only B ≤ x (log log x)^2/(log x)^2, the same estimate gives L ≳ c' log x/(log log x)^2, which is smaller than c₁ log x for every fixed c₁ once log log x is large. Hence no fixed c₁ is proved, and c₁ cannot be allowed to shrink with x because of the quantifier order. The computation is right.",
+  "issues": []
+}

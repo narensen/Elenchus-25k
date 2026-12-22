@@ -1,0 +1,7 @@
+{
+  "id": "d3bc2b174477adf3aabf538f",
+  "input_sha256": "8c954148d674cdbf25936cb8876ab4a24850bf1fe787e91d3f3c0020d22b6527",
+  "status": "unresolved",
+  "evidence": "The pinned module FormalConjectures/Paper/RiemannHypothesisEquivalents.lean defines `lambda (n : ℕ) : ℝ := ∑' ρ : nontrivialPosZeros, 2 * (1 - (1 - 1 / ρ.1) ^ n).re` at line 95, and states `li_criterion : RiemannHypothesis ↔ ∀ n > 0, 0 < lambda n` at lines 103–105. Lines 108–110 declare `theorem li_criterion_rhs {n : ℕ} (hn : 0 < n) : 0 < lambda n := by sorry`. Thus the assigned proposition is the unconditional universal positivity statement, not its negation. The `research solved` label supplies no proof term, and the declaration itself ends in `sorry`. I did not claim Lean verification or treat metadata or another agent's assertion as proof.",
+  "gap": "Checked result: the target is `∀ n : ℕ, 0 < n → 0 < lambda n`, and the pinned module's own `li_criterion` identifies this universal positivity condition with `RiemannHypothesis`. Literature assumption, not independently reproved here: Li's criterion gives that equivalence, so an unconditional proof of `li_criterion_rhs` would prove RH, while a disproof would require some n ≥ 1 with lambda n ≤ 0. Neither is known. Verification for finitely many n or conditional growth estimates under RH cannot establish the universal statement. Hence the documented gap remains open, and neither a proof_draft nor a disproof_draft can honestly be supplied."
+}

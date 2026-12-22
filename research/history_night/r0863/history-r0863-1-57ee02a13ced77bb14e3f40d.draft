@@ -1,0 +1,13 @@
+{
+  "id": "57ee02a13ced77bb14e3f40d",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/201.lean#L289",
+  "status": "proof_draft",
+  "statement": "R_3(5) = 4, where R_k(N) = max{|t| : t ⊆ {1,…,N} and t contains no k-term arithmetic progression}. Explicitly, the largest 3-AP-free subset of {1,2,3,4,5} has 4 elements.",
+  "evidence": "Read research/history_night/r0863/source.lean. Inspected lines 33-35 (definition of R), 149-162 (maxAPFreeCard_three = addRothNumber), and 288-293: the assigned declaration erdos_201.variants.R_three_five has a complete proof (no sorry). I checked {1,2,4,5} by hand: its four 3-element subsets {1,2,4}, {1,2,5}, {1,4,5}, {2,4,5} satisfy x+z ≠ 2y (5≠4, 6≠4, 6≠8, 7≠8). The Erdős Problems page erdosproblems.com/201 also states R_3(5) = 4 (as the example G_3(5) = 3 < R_3(5) = 4).",
+  "locator": "research/history_night/r0863/source.lean, declaration Erdos201.erdos_201.variants.R_three_five, lines 288-293 (proof lines 291-293); the auxiliary declaration erdos_201.variants.strict_inequality lines 295-299 uses it.",
+  "argument": "Lower bound: the subset {1,2,4,5} of {1,…,5} is 3-AP-free. Indeed a 3-element set {x<y<z} contains a 3-term AP iff x+z = 2y, and for the four triples: 1+4 = 5 ≠ 4 = 2·2; 1+5 = 6 ≠ 4 = 2·2; 1+5 = 6 ≠ 8 = 2·4; 2+5 = 7 ≠ 8 = 2·4. Hence R_3(5) ≥ 4. Upper bound: the only 5-element subset of {1,…,5} is {1,…,5} itself, and it contains the 3-term AP {1,2,3}; hence R_3(5) ≤ 4. Therefore R_3(5) = 4.",
+  "method": "Direct finite extremal computation: exhibit an AP-free subset of size 4, and observe that the whole 5-element interval is not AP-free. In Lean the value is computed as addRothNumber on the interval with decide +kernel.",
+  "hypotheses": "N = 5 is fixed and the maximum is taken over subsets of the interval {1,…,N}. The argument needs only the ordered-triple criterion for 3-term APs. No asymptotics are involved.",
+  "intuition": "The interval {1,…,5} is the densest 5-element integer set and it forces the 3-AP 1,2,3, but deleting 3 leaves the AP-free set {1,2,4,5}; so the optimum is exactly 4. This is the interval side of the strict inequality G_3(5) = 3 < R_3(5) = 4.",
+  "exercise": "Derived exercise: show R_3(N) ≥ 4 for every N ≥ 5. Solution: {1,2,4,5} ⊆ {1,…,N} for N ≥ 5 and is 3-AP-free as checked above, so the maximum over subsets of {1,…,N} is at least 4; in particular R_3 is nondecreasing and R_3(N) ≥ 4 for all N ≥ 5."
+}

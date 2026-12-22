@@ -1,0 +1,13 @@
+{
+  "id": "91f4d30953370c9d0b5aa54c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1127.lean#L71",
+  "status": "unresolved",
+  "statement": "Assume \ud835\udd20 = \u2135\u2081. Then for every n \u2208 \u2115 the space \u211d^n is a countable union of sets each having pairwise distinct distances (Decomposable n), i.e. (\ud835\udd20 = \u2135\u2081) \u2192 \u2200 n \u2208 \u2115, Decomposable n, where Decomposable n means that there is a sequence (A_i)_{i\u2208\u2115} of subsets of \u211d^n with \u22c3_i A_i = \u211d^n and, for each i, dist x y = dist z w with x, y, z, w \u2208 A_i implies {x,y} = {z,w}.",
+  "evidence": "Read research/history_night/r1464/source.lean lines 66\u201373 (declaration at 71\u201372, proof `sorry`). Fetched https://www.erdosproblems.com/1127, which attributes the all-n CH case to Kunen [Ku87]. Web search returned the Cambridge Core record for K. Kunen, Partitioning Euclidean space, Math. Proc. Cambridge Philos. Soc. 102 (1987) 379\u2013383, DOI 10.1017/S0305004100067426 (metadata and paywall only), and the extract of a 1996 MPCPS paper Countable partitions of Euclidean space confirming that Davies (n = 2) and Kunen (arbitrary n) proved the CH cases, while that 1996 paper proves only a weaker partition (no part contains an isosceles triangle) in ZFC, which does not give the six-distances property. No local reference copy exists (references/history-r1464-1 is empty).",
+  "gap": "Kunen's construction is unavailable: the paper is paywalled and no local copy exists. The obvious greedy attempt (enumerate \u211d^n in type \u03c9\u2081, place each point into one of countably many pairwise-distinct-distance sets; for one set the forbidden points form a countable union of spheres and bisector hyperplanes) was not completed: at each stage the union of the forbidden sets over the countably many parts is only meager, so a given point of the enumeration may be forbidden for every part, and no bookkeeping argument that places all \u2135\u2081 points was verified. Without the paper's argument the statement has no proof here.",
+  "job": "history-r1464-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f585bdc964f9f73c9309746f427f3b5edc216b81f3f20fe57598f3231beb14f6"
+}

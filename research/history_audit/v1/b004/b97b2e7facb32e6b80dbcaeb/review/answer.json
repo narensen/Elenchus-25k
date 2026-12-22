@@ -1,0 +1,16 @@
+{
+  "id": "b97b2e7facb32e6b80dbcaeb",
+  "input_sha256": "fe9662cb54e87f8354dbaf1fae3f3c00b07265ab1bd2a2ed1ffb6a3811601e2a",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate addresses exactly Green35.green_35.lower in FormalConjectures/GreensOpenProblems/35.lean, including both conjuncts of its conjunction. It does not attempt green_35.upper or rely on sibling results as proof.",
+    "evidence": "The candidate accurately reports the pinned declarations IsUnitIntervalDensity, c, green_35.lower.answer, and green_35.lower at lines 64-88. The supplied Lean proof is sorry, and this is correctly used only for the statement. White arXiv:2210.16437v1 was directly inspectible: its Section 1 defines the class of L^1 functions on (-1/2,1/2) with integral 1 and states in Theorem 1 that 0.574635728 ≤ μ_2^2 ≤ 0.574643711. The arithmetic comparisons were independently checked.",
+    "logic": "For extended p>1 with p≠2, answer(p)=0 and c(p)≥0 in the nonnegative extended reals, including p=∞. At p=2, translating f∈[0,1] by 1/2 places it in White's unrestricted signed class; convolution translation gives (g*g)(z)=(f*f)(z+1), preserving the L^2 norm. Thus μ_2≤c(2). White's lower bound and 0.758^2=0.574564<0.574635728 give 0.758≤c(2). The second conjunct follows from sqrt(4/7)<0.758, verified by 4/7<379^2/500^2 since 1,000,000<1,005,487. Quantifiers, the strict inequality, and the value at p=2 are preserved.",
+    "dependencies": "The argument uses only the pinned source statement, the primary White theorem, elementary properties of L^p norms and convolution translation, monotonicity of square roots and of the ENNReal.ofReal embedding, and exact arithmetic. No Lean verification or unproved sibling declaration is invoked.",
+    "views": "All five candidate views are accurate: argument gives the complete proof; method correctly summarizes the trivial-off-support points and translated White-bound argument; hypotheses correctly record the density class and inclusion direction; intuition accurately explains why a lower bound on the larger signed class transfers to the smaller nonnegative class; the derived exercise is valid and its solution correctly combines White's bound with both strict and non-strict inequalities.",
+    "formatting": "The candidate JSON contains the required nonempty fields, uses exact values 0.758, 0.64, sqrt(4/7), and escapes its mathematical strings properly. Its conclusion is the original positive conjunction, not a negation, so proof_draft is appropriate.",
+    "family": "This module is Green's Open Problem 35 with lower-bound variants. The candidate treats the assigned lower-bound theorem specifically. Its 0.758≤c(2) consequence strengthens the separate c_2_lower variant and does not duplicate or claim c_inf_lower or either upper-bound theorem.",
+    "rights": "The pinned Lean file carries a copyright 2026 Formal Conjectures Authors header and Apache License 2.0 text. White's arXiv v1 page carries the arXiv perpetual non-exclusive license; the candidate only states definitions and factual numerical bounds with attribution. No licensing issue blocks review of the mathematical note. Redistribution permissions and any separate formal certification remain distinct and unresolved, and no Lean verification is claimed."
+  },
+  "issues": []
+}

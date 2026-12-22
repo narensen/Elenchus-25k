@@ -1,0 +1,13 @@
+{
+  "id": "64e4c47f2495f5298e642db3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Mathoverflow/210811.lean#L166",
+  "status": "unresolved",
+  "statement": "Let G be a finite simple graph that is r-regular for some natural number r \u2264 4 and is minimally 1-tough (toughness exactly 1, and deleting any edge lowers the toughness below 1). Then G has a vertex of degree 2. In particular, no 3-regular graph and no 4-regular graph is minimally 1-tough.",
+  "evidence": "Read the pinned source, research/history_night/r1537/source.lean, lines 161-171. Checked the published literature on minimally tough regular graphs: Zheng and Sun (Discrete Math. 347 (2024) 113982) and Cheng, Li and Liu (arXiv:2412.12659, Theorem 1.6) construct 4-regular minimally t-tough graphs only for t > 1; Katona and Varga (arXiv:1802.00055v5), Katona, Soltesz and Varga (arXiv:1604.02746v2) and Ma, Hu and Yang (arXiv:2207.13025) give no regular-graph result at t = 1. The only source located for the r \u2264 4 statement is the same Palomar entry PALOMAR-2026-12-06-000009 v1 (Toru Tanaka), whose Lean formalization claims that no 3-regular and no 4-regular graph is minimally 1-tough. The registry page states that the check is mechanical plus AI-mediated and is not human peer review or a novelty certificate, and the accompanying formalization.yaml says that no independent human mathematical peer review has been performed yet. I could not inspect the Lean source or run Lean in this session.",
+  "gap": "No verifiable proof for r = 3 or r = 4 was found. The case r = 2 is elementary and can be checked directly: a 1-tough 2-regular graph must be a single cycle, so every vertex has degree 2. For r = 3 and r = 4 the assertion is exactly Kriesell's still-open conjecture restricted to regular graphs, and it appears only in the unrefereed 2026 Lean development of Toru Tanaka (Palomar PALOMAR-2026-12-06-000009). Missing: an independently checked mathematical proof of the claimed structural dichotomy that some vertex set X satisfies 2 < |boundary(X)| < r. Such a dichotomy would finish both cases immediately: for r = 3 no integer lies strictly between 2 and 3, and for r = 4 the boundary would have to be 3, contradicting the parity identity |boundary(X)| \u2261 r|X| = 4|X| (mod 2). No published argument establishes the dichotomy.",
+  "job": "history-r1537-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "b18799e53cfd61c4756dd5f70400d8ef1ee1d58f4744fb42b0dfebd4733f9b39"
+}

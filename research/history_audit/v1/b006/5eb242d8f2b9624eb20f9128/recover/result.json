@@ -1,0 +1,27 @@
+{
+  "decision": "invalid",
+  "dispatch_sha256": "0ad228d8ff5eef65f4459b238c4fbe74a9a16479ffc15e0b0f3b007e9ff21fc7",
+  "error": "KaTeX parse error: Expected 'EOF', got '#' at position 24: …) = 2^{−(n+1)}·#̲\\{ε : P(ε)\\}\n",
+  "math_spans": 0,
+  "output_sha256": "1e27870d21dcf7db58896338b79a3f16cb804297a574b6eaea7b3869c409dd45",
+  "receipt": {
+    "answer_sha256": "1e27870d21dcf7db58896338b79a3f16cb804297a574b6eaea7b3869c409dd45",
+    "attempt": "elenchus-ds-b006-5eb242d8f2b9624eb20f9128-recover-001",
+    "exit": {
+      "ended": 1797924100.9618719,
+      "rc": 0
+    },
+    "log_sha256": "2fdf103c886d42cd6b805ffd438df6578e9b476dab9ffab0b5852a2ddccd2147",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "reads": [
+      "input",
+      "input.json",
+      "original.json",
+      "source.lean"
+    ],
+    "request_sha256": "e49ff372da08d344151af09b6f7fe9ed65466be3f77f11ae43153341703dbe27",
+    "revision": null,
+    "session": "ses_d63613778ffeDJ2hSWOhSKZsWd",
+    "task": "local:opencode:elenchus-ds-b006-5eb242d8f2b9624eb20f9128-recover"
+  }
+}

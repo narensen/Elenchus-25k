@@ -1,0 +1,13 @@
+{
+  "id": "1e276bfbdffa40a561f56c18",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/920.lean#L77",
+  "status": "unresolved",
+  "statement": "Let f_3(n) be the maximum chromatic number of a triangle-free simple graph on n vertices. Then f_3(n) = \u0398((n/log n)^{1/2}) as n \u2192 \u221e: there are constants 0 < c \u2264 C with c\u00b7(n/log n)^{1/2} \u2264 f_3(n) \u2264 C\u00b7(n/log n)^{1/2} for all sufficiently large n (log natural). This is a variant of Erd\u0151s Problem 920.",
+  "evidence": "Read research/history_night/r0844/source.lean lines 74-80: declaration erdos_920.variants.k_eq_3 with no proof link. Fetched https://www.erdosproblems.com/1104: it states (1-o(1))(n/log n)^{1/2} \u2264 f(n) \u2264 (2+o(1))(n/log n)^{1/2} for the maximum chromatic number f(n) of triangle-free n-vertex graphs, with the upper bound due to Davies\u2013Illingworth [DaIl22] and the lower bound following from a construction of Hefty\u2013Horn\u2013King\u2013Pfender [HHKP25]. Fetched https://www.erdosproblems.com/920: it asserts f_3(n) \u224d (n/log n)^{1/2}. No local reference file exists for this job.",
+  "gap": "Both halves are deep results I could not reproduce. Upper bound: Davies\u2013Illingworth's entropy/Shearer-method estimate for triangle-free graphs; the Graver\u2013Yackel-type Ramsey translation I can reconstruct gives only f_3(n) \u226a (n log log n/log n)^{1/2}, a log log n factor weaker. Lower bound: a triangle-free graph with \u03c7 \u226b (n/log n)^{1/2} needs the Kim/HHKP random construction; the elementary Ramsey transfer with Erd\u0151s's r(3,t) \u226b t^2/(log t)^2 gives only f_3(n) \u226b n^{1/2}/log n. Missing evidence: verified proofs of the two cited bounds; neither paper was read, and their arguments are not in the local references.",
+  "job": "history-r0844-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "9903f89c1c8ddf2723ebc6827fbedd7f766b768378545d114899997347e2b03a"
+}

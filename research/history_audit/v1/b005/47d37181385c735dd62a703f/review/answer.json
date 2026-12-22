@@ -1,0 +1,16 @@
+{
+  "id": "47d37181385c735dd62a703f",
+  "input_sha256": "ce41f6d14c1dd09e48464bccccec3c9d2f2333b95b2a14c0c84ec5d98486ff02",
+  "decision": "pass",
+  "checks": {
+    "scope": "The candidate states the exact positive conjunction of the theorem erdos_698.variants.erdos_szekeres_sharp at source.lean lines 113-117, for every natural prime p with 2 < p. It preserves both real-valued equalities and does not reverse or negate them. The sharpness interpretation at i=1, j=p, n=2p is accurate.",
+    "evidence": "Direct inspection of source.lean confirms the declaration and its proof body at lines 114-155, with no sorry. The proof uses Lucas' congruence at lines 121-127, non-divisibility by p at lines 128-134, evenness at lines 135-137, the gcd calculation at lines 138-148, and real arithmetic at lines 149-155. The candidate correctly reports that no Lean execution or formal verification was performed.",
+    "logic": "The reconstructed argument is complete. Since p > 2, Lucas' theorem gives C(2p,p) congruent to 2 modulo p, so p does not divide C(2p,p). Also C(2p,p) = 2*C(2p-1,p-1), so it is even. Let g = gcd(2p, C(2p,p)); then 2 divides g, g divides 2p, and g is coprime to p because p does not divide C(2p,p). Hence g divides 2, giving g = 2. Since p > 0, in the reals C(2p,1)/C(p,1) = (2p)/p = 2 = 2^1, proving both conjuncts.",
+    "dependencies": "The argument correctly depends on p being prime and greater than 2: primality permits Lucas' theorem and makes any common divisor with p either 1 or p, while 2 < p makes the base-p digit 2 valid and nonzero modulo p. Positivity of p licenses division. The excluded boundary p=2 is handled only as a parenthetical check and is not claimed under the theorem.",
+    "views": "The statement, method, hypotheses, intuition, and derived exercise are all accurate. The method identifies Lucas' theorem, parity, and the gcd argument. The hypotheses explain why 2 < p is needed for the congruence while noting that the final numerical identity still happens to hold at p=2. The exercise values are correct: for p=3, gcd(6,20)=2 and 6/3=2; for p=5, gcd(10,252)=2 and 10/5=2. The exercise is labeled as derived and includes its solution.",
+    "formatting": "The candidate uses the allowed proof-draft keys, provides nonempty strings throughout, has status proof_draft, and labels the derivative exercise with its solution. The mathematical notation is coherent and the displayed Lean statement matches the pinned declaration.",
+    "family": "The declaration belongs to FormalConjectures/ErdosProblems/698.lean and is the sharpness variant of erdos_szekeres, specifically attaining the lower bound at i=1, j=p, n=2p. It is distinct from the sorry-backed erdos_698 and Bergman declarations and does not solve or assert any sibling theorem.",
+    "rights": "The pinned source carries the Apache License, Version 2.0 header at source.lean lines 1-15. The candidate paraphrases and checks the mathematics without reproducing a substantial source excerpt, so no redistribution concern blocks the research note. This pass concerns the mathematical note only; formal Lean certification and redistribution permissions remain separate and no formal verification is claimed."
+  },
+  "issues": []
+}

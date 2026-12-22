@@ -1,0 +1,13 @@
+{
+  "id": "ecdceb3c4f24065693606a2c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1122.lean#L75",
+  "status": "unresolved",
+  "statement": "For every f : \u2115 \u2192 \u211d that is additive on coprime positive arguments (f(a\u00b7b) = f(a) + f(b) whenever a,b \u2265 1 and gcd(a,b) = 1) and satisfies f(n+1) \u2212 f(n) \u2192 0 as n \u2192 \u221e, there is a real c such that f(n) = c\u00b7log n for every n \u2265 1.",
+  "evidence": "Read the pinned declaration in research/history_night/r0828/source.lean lines 72\u201380 (erdos_1122.variants.sub_tendsto_zero, theorem at line 76). Read https://www.erdosproblems.com/1122, which states that Erd\u0151s proved f(n)=c log n if f(n+1)\u2212f(n)=o(1). Read the erdosproblems.ai source card and the card for Theorem XIII (p. 18) with its proof pointer. Read the OCR text layer of the R\u00e9nyi archive scan https://users.renyi.hu/~p_erdos/1946-06.pdf at printed pages 18\u201319. Read the arXiv HTML of A. P. Mangerel, Additive functions in short intervals, gaps and a conjecture of Erd\u0151s, arXiv:2108.12351, whose Theorem 2.7 records the stronger K\u00e1tai\u2013Wirsing average-gap theorem without proof. I did not verify the theorem in Lean.",
+  "gap": "No complete, checkable proof was reconstructed. What I did verify: from f(n+1)\u2212f(n)\u21920, for a fixed prime p and exponent s, the relations at n=p^0\u00b7m and n=p^1\u00b7m with m coprime to p and v_p(m+1)=s subtract to f(p^{s+1})\u2212f(p^s)\u2212f(p)\u21920, hence f(p^s)=s\u00b7f(p); so f is completely additive. The missing step is to prove that complete additivity together with f(n+1)\u2212f(n)\u21920 forces f(p)=c\u00b7log p for every prime p. Erd\u0151s's published proof (Theorem XIII, pp. 18\u201319) is a terse case analysis on c=limsup f(P_i)/log P_i over prime powers P_i; it constructs integers at bounded distance whose f-values differ by a fixed \u03b4. The paper states on p. 3 that it deduces the result from Theorem V, while the written argument on pp. 18\u201319 is a direct case analysis; the auxiliary Theorem X (p. 17) is also stated without proof in the paper. The OCR text layer is formula-garbled, and the accessible secondary sources cite K\u00e1tai\u2013Wirsing without proof, so the case analysis could not be reconstructed in a verifiable form.",
+  "job": "history-r0828-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "90f19e116b2cbbd2f33314866a78d15780accb52220e756e353bf8fe6f365f52"
+}

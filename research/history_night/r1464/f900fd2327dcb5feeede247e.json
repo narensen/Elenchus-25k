@@ -1,0 +1,13 @@
+{
+  "id": "f900fd2327dcb5feeede247e",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1127.lean#L62",
+  "status": "unresolved",
+  "statement": "For n \u2208 \u2115 let Decomposable n mean: there is a sequence (A_i)_{i\u2208\u2115} of subsets of \u211d^n (EuclideanSpace \u211d (Fin n)) with \u22c3_{i\u2208\u2115} A_i = \u211d^n such that each A_i has pairwise distinct distances, i.e. for x, y, z, w \u2208 A_i, dist x y = dist z w implies {x,y} = {z,w} (the source uses PairwiseDistinctDistances from FormalConjecturesForMathlib.Geometry.Metric, which was not available locally; this is the reading used). The target is the biconditional (\ud835\udd20 = \u2135\u2081) \u2194 \u2200 n \u2208 \u2115, Decomposable n, where \ud835\udd20 is the cardinality of the continuum.",
+  "evidence": "Read the pinned copy research/history_night/r1464/source.lean: Decomposable at lines 47\u201349, the theorem at lines 62\u201364 (proof `sorry`), siblings at lines 71\u2013107, and the only proved instance (n = 0, category test) at lines 113\u2013116. Fetched https://www.erdosproblems.com/1127, which states that the answer is independent of ZFC: under CH decompositions exist for n = 1 (Erd\u0151s\u2013Kakutani), n = 2 (Davies) and all n (Kunen), and Erd\u0151s\u2013Hajnal showed failure when CH fails. A web search returned the publisher abstract of Davies, Proc. Cambridge Philos. Soc. 72 (1972) 179\u2013183 (Theorem 1: CH gives a countable partition of the plane in which any four points determine six different distances; Theorem 2: conversely such a countable partition of the plane, or even the line, implies CH) and the Cambridge Core record of Kunen, Math. Proc. Cambridge Philos. Soc. 102 (1987) 379\u2013383 (DOI 10.1017/S0305004100067426, paywalled). research/history_night/r1464/references/history-r1464-1 is empty, so no primary source text was available locally, and the Erd\u0151s\u2013Kakutani PDF scan could not be fetched.",
+  "gap": "No proof of either direction was reconstructed or checked against a primary source. The positive direction needs Kunen's transfinite construction in \u211d^n under CH (Davies for n = 2); the negative direction needs the Erd\u0151s\u2013Hajnal/Davies Theorem 2 argument that a countable partition of the real line into sets with pairwise distinct distances forces CH. Only the statements are attested, by secondary sources; writing a proof draft would be speculation, so nothing is claimed.",
+  "job": "history-r1464-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f585bdc964f9f73c9309746f427f3b5edc216b81f3f20fe57598f3231beb14f6"
+}

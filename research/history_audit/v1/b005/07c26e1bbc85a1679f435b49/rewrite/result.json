@@ -1,0 +1,15 @@
+{
+  "decision": "failed",
+  "dispatch_sha256": "7ed167b37188df04d046ae253a7153401d9e1f708e73b0e441bc33a6209dc18e",
+  "error": "600 second worker timeout",
+  "math_spans": 0,
+  "output_sha256": null,
+  "receipt": {
+    "attempt": "elenchus-ds-b005-07c26e1bbc85a1679f435b49-rewrite-001",
+    "exit": null,
+    "log_sha256": "0fe755769bdda6c9c7c3c4546543cbb720717d618b5b67ec70029baad70e3a1d",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "session": "ses_d636cb52fffes5eIYfkvEYOTiK",
+    "task": "local:opencode:elenchus-ds-b005-07c26e1bbc85a1679f435b49-rewrite"
+  }
+}

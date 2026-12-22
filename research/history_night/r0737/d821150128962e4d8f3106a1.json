@@ -1,0 +1,18 @@
+{
+  "id": "d821150128962e4d8f3106a1",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/858.lean#L68",
+  "status": "proof_draft",
+  "statement": "With M(N)=sSup{\u2211_{n\u2208A}1/n : A\u2286{1,...,N}, A admissible} and admissibility as in the first assigned row, there exists c\u2208\u211d such that c>0 and M(N)/log N\u2192c as N\u2192\u221e through \u2115.",
+  "locator": "research/history_night/r0737/references/history-r0737-1/451d79df1d9576b6e4873e6ab5e48b6785565cbd218ac2b281a8956b25d83309.txt, `constant` at lines 100-102, `profile_le_one_of_alpha_le` at lines 3365-3369, `frontierDensity_integral_eq_constant` at lines 3408-3456, and theorem `erdos_858` at lines 4771-4783.",
+  "evidence": "Read research/history_night/r0737/source.lean lines 66-71 and the assigned manifest row. Read the local reference copy at research/history_night/r0737/references/history-r0737-1/451d79df1d9576b6e4873e6ab5e48b6785565cbd218ac2b281a8956b25d83309.txt, lines 100-102, 3304-3330, 3365-3373, 3408-3456 and 4771-4783. No Lean compilation was run.",
+  "argument": "The first assigned row identifies the limit of M(N)/log N as constant. The reference defines constant=1/2+\u222b_{alphaTwo}^{1/2}(1-profile u)du. Since alphaTwo\u2208[1/4,1/3], we have alphaTwo\u22641/2. For every u\u2208[alphaTwo,1/2], also u\u2208[1/4,1/2], and the reference proves profile u\u22641. Therefore 1-profile u\u22650 on the whole interval of integration, so the integral is nonnegative. Hence constant\u22651/2>0. Taking c=constant proves both c>0 and the required convergence.",
+  "method": "Combine the convergence result of the first note with a sign estimate for the explicit integral that defines the limit.",
+  "hypotheses": "The finiteness and admissibility hypotheses are the same as in the first row. Positivity uses alphaTwo\u2208[1/4,1/3] and the monotonicity result profile u\u22641 for u\u2265alphaTwo; it does not require a numerical evaluation of the constant.",
+  "intuition": "The limit is the integral of a nonnegative frontier density plus the fixed 1/2 contribution from the far right, so it cannot collapse to zero.",
+  "exercise": "Derived exercise: prove the limit c satisfies c\u22651/2. Solution: c=1/2+\u222b_{alphaTwo}^{1/2}(1-profile u)du, and profile u\u22641 on the interval of integration, so the integral is at least zero.",
+  "job": "history-r0737-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1fa45f0a3f625c6fbdfd804bb8bef62113ad80fbdc247e916404d132121cc246"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "11b5f8573881723b2974f356",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/116.lean#L91",
+  "status": "unresolved",
+  "statement": "There is a constant C such that for every n \u2265 3 there exist z_1,...,z_n \u2208 \u2102 with |z_i| \u2264 1 for which p(w) = \u220f_i (w - z_i) has lemniscate area |{w \u2208 \u2102 : |p(w)| < 1}| \u2264 C/log log n. Formal form: \u2203 C : \u211d, \u2200 n : \u2115, 3 \u2264 n \u2192 \u2203 z : Fin n \u2192 \u2102, (\u2200 i, \u2016z i\u2016 \u2264 1) \u2227 volume {w : \u2102 | \u2016\u220f i, (w - z i)\u2016 < 1} \u2264 ENNReal.ofReal (C / Real.log (Real.log n)). This is the matching upper bound (existence of a polynomial with small lemniscate), complementary to the lower-bound rows and not a negation of them; n \u2265 3 ensures log log n > 0.",
+  "evidence": "Read source.lean lines 86-95 (statement, research solved tag, closed by sorry, no proof link). Fetched https://arxiv.org/abs/2503.18270 and its HTML text: the abstract asserts the upper bound C/log log n; the introduction credits Wagner (1988) with area \u226a (log log n)^(-1/2+\u03b5) for every \u03b5 > 0 and KLR25 with the improvement to \u226a (log log n)^(-1), and states that minimizing zeros equidistribute on the unit circle. I did not read the construction or the area estimates in the upper-bound sections, and no local reference exists.",
+  "gap": "The explicit construction of the polynomials and its area estimate are not available to me: only abstract and introduction claims were seen. I cannot reproduce the choice of zeros, the computation of the lemniscate area, or the constant C (the formal statement allows an arbitrary real C, so a proof must also produce a positive one). Wagner's earlier construction and KLR25's improvement both remain unverified here; unresolved pending the actual construction and an independent check of its area estimate.",
+  "job": "history-r1364-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "cec3f9ec82c6db09001337efe38340b39e015a2eba07d6619b0e609ef51add5c"
+}

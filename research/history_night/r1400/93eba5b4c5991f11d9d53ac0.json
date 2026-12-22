@@ -1,0 +1,13 @@
+{
+  "id": "93eba5b4c5991f11d9d53ac0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/5.lean#L142",
+  "status": "unresolved",
+  "statement": "There is a constant c > 0 such that every real y with 0 \u2264 y \u2264 c is a limit point of the normalised prime gaps d_n/log n; formally \u2203 c > (0 : \u211d), Icc 0 c \u2286 limitPointSet. Since S = limitPointSet is closed, this is equivalent to (0,c) \u2286 S.",
+  "evidence": "Read research/history_night/r1400/source.lean lines 139-144 (docstring and declaration of erdos_5.variants.pintz) and lines 228-249 (S nonnegative and closed). Retrieved by web search: erdosproblems.com/5 (attributes [0,c] \u2282 S to Pintz), the BFM introduction p. 2 as quoted in the erdosproblems.ai source card (Pintz proved L contains [0,c] for an ineffective c > 0), and the erdosproblems.ai wiki cards for J. Pintz, Polignac Numbers, Conjectures of Erd\u0151s on Gaps between Primes, Arithmetic Progressions in Primes, and the Bounded Gap Conjecture, arXiv:1305.6289, quoting Theorem 3 (p. 4) and summarising the proof on p. 10 via Theorem 4. I did not read the printed proof or the Main Theorem of that paper.",
+  "gap": "Missing evidence: no primary proof was inspected line by line and I cannot reconstruct one. The secondary summary (erdosproblems.ai card of arXiv:1305.6289) reports Theorem 3 (p. 4): there is an ineffective c > 0 with [0,c] \u2282 J, where J is the set of limit points of d_n/log n; it is the case f(n) = log n of Theorem 4 (p. 4), which gives [0,c_f] \u2282 J_f for slowly oscillating f \u2264 log n with f \u2192 \u221e. Per the same card the proof (p. 10) is by contradiction: if an initial interval is missing, choose intervals J_\u03bd = [c_\u03bd, c_\u03bd+\u03b4_\u03bd] free of limit points with c_\u03bd > 4\u03b4_\u03bd > 20c_{\u03bd+1}, build an admissible k-tuple (3.5\u00b710^6 \u2264 k) with h_\u03bd in shrunk copies of [(c_\u03bd+\u03b4_\u03bd/2)f(N), (c_\u03bd+\u03b4_\u03bd)f(N)], and apply the paper's Main Theorem (a Zhang-type sieve over admissible tuples) to force some difference h_\u03bc \u2212 h_\u03bd to be a real prime gap, a contradiction. The precise mathematical obstacle is that Main Theorem: it is a deep sieve input I can neither verify nor replace, and an interval of limit points cannot be obtained from elementary measure or density facts (the statement already strengthens 0 \u2208 S, which required GPY). Unresolved pending a full source and proof audit.",
+  "job": "history-r1400-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "3cb1d3bbc43704ffe4664bd0b35c479868ca875ff77da1eab18f848924cf6462"
+}

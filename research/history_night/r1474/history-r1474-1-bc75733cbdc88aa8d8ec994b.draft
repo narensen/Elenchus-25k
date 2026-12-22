@@ -1,0 +1,8 @@
+{
+  "id": "bc75733cbdc88aa8d8ec994b",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/256.lean#L219",
+  "status": "unresolved",
+  "statement": "With supNorm(a) = sup{ |∏_{i : Fin n} (1 - z^{a i})| : z ∈ ℂ, |z| = 1 } and f(n) = inf{ supNorm(a) : a : Fin n → ℕ, (∀ i, 1 ≤ a i), a monotone }, the claim is lim_{n→∞} f(n)^{1/n} = 1, formally Tendsto (fun n : ℕ ↦ f n ^ (1 / (n : ℝ))) atTop (nhds 1); note f(n) > 0 for every n.",
+  "evidence": "Read research/history_night/r1474/source.lean: lines 44–66 (definitions), 187–200 (f(n) ≤ 2^n and √(n+1) ≤ f(n), both proved in the file), and 216–222 (target, proof body `sorry`). Read the manifest row (category solved, proof_links []). Fetched https://www.erdosproblems.com/256 on 2026-12-22; it states 'Erdős and Szekeres [ErSz59] proved that lim f(n)^{1/n}=1 and f(n)>√(2n)'. The job reference directory is empty; I did not inspect [ErSz59] itself.",
+  "gap": "Verified half: √(n+1) ≤ f(n) (source lines 195–200) gives f(n)^{1/n} ≥ (n+1)^{1/(2n)} → 1, hence liminf f(n)^{1/n} ≥ 1. Missing half: limsup ≤ 1, i.e. an upper bound f(n) ≤ exp(o(n)). The inspected material contains only f(n) ≤ 2^n (limsup ≤ 2) plus the deep upper bounds of Erdős, Atkinson, Odlyzko and Belov–Konyagin, none of which I could verify. The precise obstacle is the Erdős–Szekeres construction: for m ≈ √n take n - m² copies of 1 and the integers 2^k l (1 ≤ k, l ≤ m), then prove max_{|z|=1} |(1-z)^{n-m²} ∏_{k,l} (1 - z^{2^k l})| ≤ (1+ε)^n using the diophantine-approximation lemma of [ErSz59]. I could not reconstruct that proof rigorously from the inspected sources."
+}

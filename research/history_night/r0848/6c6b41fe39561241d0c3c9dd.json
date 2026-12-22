@@ -1,0 +1,13 @@
+{
+  "id": "6c6b41fe39561241d0c3c9dd",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1147.lean#L74",
+  "status": "unresolved",
+  "statement": "Let \u2016x\u2016 denote the distance from a real x to the nearest integer, let A(\u03b1,\u03b5) = { n \u2208 \u2115 : n \u2265 1 and \u2016\u03b1 n\u00b2\u2016 < \u03b5(n) } for \u03b1 \u2208 \u211d and \u03b5 : \u2115 \u2192 \u211d, and assume \u03b5(n) \u2192 0. Then for Lebesgue-almost every \u03b1 \u2208 \u211d, if \u03b1 > 0 then A(\u03b1,\u03b5) is not an asymptotic additive basis of order 2; that is, for a.e. positive \u03b1, infinitely many N are not a sum of two elements of A(\u03b1,\u03b5), repetitions allowed.",
+  "evidence": "Inspected the pinned source research/history_night/r0848/source.lean, lines 69-77. The manifest row has proof_links [] and points at FormalConjectures/ErdosProblems/1147.lean line 74. Searched the local reference copy research/history_night/r0848/references/history-r0848-1/ceb36e88fac37cfa63124355c7f7b8e6e92a5cfdfabde9549c8078555b2fa7c6.txt for almost, \u2200\u1d50, Measure and volume with no matches, so this Lean reference file, which treats the fixed parameter \u03b1 = \u221a2, contains no measure-theoretic argument for the almost-every statement. No primary source was inspected.",
+  "gap": "No proof is available in the assigned material: the row has no proof link and the local reference contains no almost-everywhere result. The category tag solved is metadata and is not evidence. What is missing is a rigorous metric number theory argument over \u03b1 (for example a Borel\u2013Cantelli or discrepancy argument for the quadratic sequence \u03b1 n\u00b2) that holds uniformly enough in n to overcome the slowly decaying threshold \u03b5(n) \u2192 0 and to exhibit infinitely many N outside A(\u03b1,\u03b5) + A(\u03b1,\u03b5) for a.e. \u03b1. The elementary convergent-denominator heuristic only shows that \u2016\u03b1 q_k\u00b2\u2016 is small along continued-fraction denominators q_k, which tends to put the q_k into A rather than to exclude sums, so it does not settle the claim. I could not carry out or verify such a proof, and the primary source Konieczny, Sets of recurrence as bases for the positive integers, Acta Arith. 174 (2016) 309-338, was not inspected.",
+  "job": "history-r0848-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "5c98d3fba80e0e60f50ea67da421178e0e26dcd5767bbb9e130eb40b2a8ebb61"
+}

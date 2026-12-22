@@ -1,0 +1,18 @@
+{
+  "id": "e94cfe15191b28dc333cd664",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/222.lean#L55",
+  "status": "proof_draft",
+  "statement": "Let n_k be the k-th natural number that is a sum of two squares, indexed from 0. The function k |-> (n_{k+1}-n_k) is O(n_k^(1/4)) as k tends to infinity; equivalently, there are constants C>0 and K such that for every k>=K, n_{k+1}-n_k <= C n_k^(1/4).",
+  "evidence": "Read research/history_night/r0889/source.lean lines 40-59 and the assigned manifest row. The source states the BigO theorem with sorry; no Lean proof was checked. The estimate is derived directly from the explicit Bambah-Chowla bound recorded in the preceding declaration, whose arithmetic form was cross-checked against the Shiu excerpt and the erdosproblems.ai summary.",
+  "locator": "research/history_night/r0889/source.lean lines 54-59 (theorem sumTwoSq_gap_isBigO), using lines 47-52 (theorem sumTwoSq_gap_le); Bambah-Chowla, Proc. Nat. Inst. Sci. India 13 (1947) 101-103",
+  "argument": "For k>=1 we have n_k>=1. The explicit bound gives n_{k+1}-n_k <= 2+(64(n_k+1))^(1/4). Since n_k>=1 implies n_k+1<=2 n_k, we get (64(n_k+1))^(1/4) <= (128 n_k)^(1/4)=128^(1/4) n_k^(1/4). Also 2<=2 n_k^(1/4). Hence n_{k+1}-n_k <= (2+128^(1/4)) n_k^(1/4) for every k>=1. The single initial index k=0 is a finite set and can be absorbed by increasing the constant, so the atTop BigO statement holds.",
+  "method": "Direct comparison from the explicit Bambah-Chowla estimate; use n+1<=2n for n>=1 and absorb finitely many initial indices in the atTop filter.",
+  "hypotheses": "n_k is increasing and nonnegative and n_k>=1 for k>=1. The estimate is needed only eventually; the index k=0 does not affect the atTop statement.",
+  "intuition": "The additive constants and the +1 inside the fourth root are lower order compared with n^(1/4) once n is large.",
+  "exercise": "Derived exercise: give an explicit constant C valid for all k>=1 and explain why k=0 is irrelevant. Solution: C=2+128^(1/4); at k=0 the gap is 1, and any finite set of indices is eventually excluded in the atTop filter.",
+  "job": "history-r0889-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "906b0a396ff0372c784a8f7e7a10ef780405411750db0453375ed51881fd788b"
+}

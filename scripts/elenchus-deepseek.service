@@ -1,0 +1,17 @@
+[Unit]
+Description=Elenchus historical research audit (standard DeepSeek Flash)
+StartLimitIntervalSec=900
+StartLimitBurst=4
+
+[Service]
+WorkingDirectory=%h/.t3/projects/elenchus
+Environment=PATH=%h/.opencode/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -u -B scripts/deepseek_audit.py run
+Restart=on-failure
+RestartSec=60
+KillMode=control-group
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

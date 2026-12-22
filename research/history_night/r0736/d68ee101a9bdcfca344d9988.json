@@ -1,0 +1,18 @@
+{
+  "id": "d68ee101a9bdcfca344d9988",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1186.lean#L110",
+  "status": "proof_draft",
+  "statement": "With monoCount, minMonoCount and \u03b4 k as in the source (\u03b4 k = liminf_{n\u2192\u221e} minMonoCount k n / n\u00b2, where minMonoCount k n is the least number of monochromatic k-term arithmetic progressions in a 2-colouring of {1,...,n}, each progression counted once): for every k \u2265 2, \u03b4 k \u2264 1/((k-1)\u00b72^k).",
+  "evidence": "Read the pinned local source copy research/history_night/r0736/source.lean lines 106-115 (declaration erdos_1186.variants.probabilistic at line 113) and the definitions at lines 38-69. Fetched the Palomar registry record PALOMAR-2026-12-04-000055 via https://data.palomar-registry.org/api/v1/results?id=PALOMAR-2026-12-04-000055: it lists Erdos1186.erdos_1186.variants.probabilistic among the formalized theorem names (registry metadata only; the Lean proof itself was not inspected). The argument below is the standard probabilistic method, derived independently.",
+  "locator": "FormalConjectures/ErdosProblems/1186.lean lines 106-115 (declaration and statement); registry record PALOMAR-2026-12-04-000055 (theorem name Erdos1186.erdos_1186.variants.probabilistic); argument: probabilistic method over uniformly random 2-colourings.",
+  "argument": "Let c be a uniformly random colouring, i.e. the values c(x) are independent fair bits. Each fixed k-AP is monochromatic with probability 2\u00b7(1/2)^k = 2^{1-k}. Let P(n) = #{(a,d) : a \u2265 1, d \u2265 1, a+(k-1)d \u2264 n} = sum_{d=1}^{floor((n-1)/(k-1))} (n-(k-1)d) = n\u00b2/(2(k-1))\u00b7(1+o(1)). By linearity of expectation, E[monoCount k n c] = P(n)\u00b72^{1-k}. Since minMonoCount k n \u2264 monoCount k n c for every c, minMonoCount k n \u2264 P(n)\u00b72^{1-k}. Divide by n\u00b2 and take the liminf: \u03b4 k \u2264 2^{1-k}/(2(k-1)) = 1/((k-1)\u00b72^k).",
+  "method": "Probabilistic method: average the count over uniformly random 2-colourings using linearity of expectation, then use minimality of minMonoCount; the asymptotic number of k-APs in {1,...,n} is n\u00b2/(2(k-1)).",
+  "hypotheses": "k \u2265 2 (for k = 1 the right-hand side 1/((k-1)2^k) is undefined). This is a variant of the open Erd\u0151s 1186 question (bounds on \u03b4 k as k \u2192 \u221e), not the main open statement. The argument bounds the liminf, not the limit: \u03b4 is defined as a liminf, so it suffices that minMonoCount k n \u2264 P(n)2^{1-k} for every n. Only linearity of expectation is used, no independence beyond the product law of the random colouring.",
+  "intuition": "A random colouring is a valid competitor, so the minimum is at most its expected count. The expected count is the number of k-APs times the probability 2^{1-k} that a given AP is monochromatic. For k = 3 this gives \u03b4 3 \u2264 1/16 = 0.0625, weaker than the PRS upper bound 117/2192 \u2248 0.0533 but elementary and valid for every k.",
+  "exercise": "Derived exercise: show that for k = 2 the bound is tight, i.e. \u03b4 2 = 1/4 = 1/((2-1)\u00b72\u00b2). Solution: for k = 2, monoCount 2 n c = #{(a,b) : 1 \u2264 a < b \u2264 n, c(a) = c(b)} = C(|S_0|,2) + C(|S_1|,2), where S_0, S_1 are the colour classes and |S_0|+|S_1| = n. Since C(m,2)+C(n-m,2) = n\u00b2/4 - n/2 + (m-n/2)\u00b2 is minimised at m = n/2, minMonoCount 2 n = C(floor n/2,2)+C(ceil n/2,2) = n\u00b2/4 - O(n), hence \u03b4 2 = 1/4.",
+  "job": "history-r0736-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "a5f7da0ac2e2dde4f03f6fc1fa67ead7ea37f5e33c29312689dabf692670d5d1"
+}

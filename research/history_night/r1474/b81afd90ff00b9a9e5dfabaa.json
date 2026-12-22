@@ -1,0 +1,13 @@
+{
+  "id": "b81afd90ff00b9a9e5dfabaa",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/256.lean#L235",
+  "status": "unresolved",
+  "statement": "With supNorm(a) = sup{ |\u220f_{i : Fin n} (1 - z^{a i})| : z \u2208 \u2102, |z| = 1 } and f(n) = inf{ supNorm(a) : a : Fin n \u2192 \u2115, (\u2200 i, 1 \u2264 a i), a monotone }, the claim is log f(n) = O((log n)^4) as n \u2192 \u221e, formally (fun n \u21a6 log (f n)) \u226a (fun n \u21a6 (log n) ^ 4): there are C > 0 and N with log f(n) \u2264 C (log n)^4 for all n \u2265 N.",
+  "evidence": "Read research/history_night/r1474/source.lean lines 44\u201366 (definitions) and 232\u2013238 (target, proof body `sorry`). Read the manifest row (category solved, proof_links []). Fetched https://www.erdosproblems.com/256 on 2026-12-22, which attributes the bound log f(n) \u226a (log n)^4 to Belov\u2013Konyagin [BeKo96]. A web search located the MathSciNet record (MR1445205: Mat. Zametki 59 (1996) 627\u2013629; Math. Notes 59 (1996) 451\u2013453) and the text of the Mat. Zametki note, whose Corollary 2 (p. 629) states ln f(n) \u226a ln\u2074 n for n \u2265 2, derived from Odlyzko's inequality ln f(n) < K_Z(n)(1 + ln n) and the bound K_Z(n) \u226a ln\u00b3 n. The job reference directory is empty; I did not read the 60-page Izvestiya version containing the detailed proofs.",
+  "gap": "Missing evidence: a verifiable proof of the bound K_Z(n) \u226a (log n)^3 for the least free term of a nonnegative cosine polynomial with integer coefficients (Theorems 2 and 4 and Corollary 1 of Belov\u2013Konyagin, Mat. Zametki 59 (1996) 627\u2013629), together with Odlyzko's inequality log f(n) < K_Z(n)(1 + log n). The short note states Corollary 2 without proofs; it says the proof of Theorem 4 develops ideas of Belov's 1981 paper, and the full proof is in Izv. Math. 60 (1996) 1123\u20131182, which I did not read. What is verified: \u221a(n+1) \u2264 f(n) and f(n) \u2264 2^n, so (1/2) log(n+1) \u2264 log f(n) \u2264 n log 2, while the claimed bound is much stronger. The precise obstacle is the admissible-sequence machinery (sequences \u039b with \u2211 1/\u03bb_n < \u221e and \u2211 sin(x/\u03bb_n) \u2265 0) needed to compare \u03a6(x) with K_Z(n) and to prove \u03a6(x) \u226a log\u00b3 x; I could not independently check those steps.",
+  "job": "history-r1474-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f591764907365d3ad71ab83547e3db565faebab8ccd5bd81ac4cd0757fc38f53"
+}

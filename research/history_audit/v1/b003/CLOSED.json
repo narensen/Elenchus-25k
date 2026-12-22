@@ -1,0 +1,814 @@
+{
+  "assigned": 49,
+  "counts": {
+    "quarantine": 5,
+    "reviewed_note": 44
+  },
+  "dispositions": {
+    "023bed1b851875037958d93b": {
+      "chain": {
+        "recover": "6cba17b23e2ba34437a7a196ce33a5d0997fd11f9f3a1181a015a76aa5fe8560",
+        "review": "7e9a0ac232f25119cb18f609410bdf5ccdecb2107ce481458857cec25a476618"
+      },
+      "path": "research/history_audit/v1/b003/023bed1b851875037958d93b/recover/answer.json",
+      "sha256": "a84bb4c0c5fb1d1557a7161180667d81f5f5fc86dba65bd9c970191ffb9a000a",
+      "stage": "review",
+      "statement_sha256": "1e52cd70c41813f1e1b3c086213779fffe12f11dbdd8fcf2d1e6d9a3a21139d4",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-023bed1b851875037958d93b-recover",
+        "local:opencode:elenchus-ds-b003-023bed1b851875037958d93b-review"
+      ]
+    },
+    "0596c2980768e759f512c00c": {
+      "chain": {
+        "recover": "b6a489a801f1b019b0ecb9e53fda887ebc7134d6f25385c8be398c5f418bed02",
+        "review": "2c66fa13bc077bcbb3d1135c2ca4aaea8e83bd6aeb49704e4a63e192cb3de6b7"
+      },
+      "path": "research/history_audit/v1/b003/0596c2980768e759f512c00c/recover/answer.json",
+      "sha256": "0a11f7878a7735e427a7a9c53d6869c489ed68c0d489a16e845b5edd6e793adf",
+      "stage": "review",
+      "statement_sha256": "7aed8b57307b8bd6da89c8037bbb12b81e31ecb4e1a0c7d89ac4d05f62e651d6",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-0596c2980768e759f512c00c-recover",
+        "local:opencode:elenchus-ds-b003-0596c2980768e759f512c00c-review"
+      ]
+    },
+    "05d9e05332d14d71ff8ec372": {
+      "chain": {
+        "repair": "4313745d9e2bbba7786045a48c33e0822f16977e957667eeb6e96f6f266be825",
+        "review": "8dcdc739b7c7392e55126692f9820ce315f13c0b6f9bc3cafcf9705117112a77",
+        "rewrite": "cdfa65bca6ba21fb0dac3355de2ca0fc28b8cccce4fe3b8b1d45e9df630ccde8"
+      },
+      "diagnostics": {
+        "answer": "research/history_audit/v1/b003/05d9e05332d14d71ff8ec372/repair/answer.json",
+        "result": "research/history_audit/v1/b003/05d9e05332d14d71ff8ec372/repair/result.json",
+        "sha256": "4313745d9e2bbba7786045a48c33e0822f16977e957667eeb6e96f6f266be825"
+      },
+      "reason": "invalid",
+      "stage": "repair",
+      "status": "quarantine",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-05d9e05332d14d71ff8ec372-rewrite",
+        "local:opencode:elenchus-ds-b003-05d9e05332d14d71ff8ec372-review",
+        "local:opencode:elenchus-ds-b003-05d9e05332d14d71ff8ec372-repair"
+      ]
+    },
+    "08d27eceac91a6c14176a488": {
+      "chain": {
+        "review": "818f5b1a30d202b7a113c4a4cacb06fb0d52744bac6057825c079209430cb6ae",
+        "rewrite": "2d1f0c74e41fb85e475370e066635ea68c28584fe98ce42061b69e67a1d8ace7"
+      },
+      "path": "research/history_audit/v1/b003/08d27eceac91a6c14176a488/rewrite/answer.json",
+      "sha256": "41933af4070aea0919c2de878651025bdd0bb70c5073d2148da050c22af92592",
+      "stage": "review",
+      "statement_sha256": "e473e4f380e21272d63630130e401ad5f100843e16d2b9c6485b8b95f532dd60",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-08d27eceac91a6c14176a488-rewrite",
+        "local:opencode:elenchus-ds-b003-08d27eceac91a6c14176a488-review"
+      ]
+    },
+    "0d21d8e16f7081d41e41daf5": {
+      "chain": {
+        "review": "ded79d758388d2795e79e4b250138a842462d277039dc40d2c28966eee21eda9",
+        "rewrite": "789ee555d3fbcd812984ef8c75b4ff9c32e472cfa97cd37ea7ced789e03e837c"
+      },
+      "path": "research/history_audit/v1/b003/0d21d8e16f7081d41e41daf5/rewrite/answer.json",
+      "sha256": "0ada1d01cbd68b8b40def58cd603fa190cb420f0af847f3eca419be48a77f18a",
+      "stage": "review",
+      "statement_sha256": "b26e46df1454697ceb6fee9bdc98b39db0657f8ded48c17f951a7529994185fe",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-0d21d8e16f7081d41e41daf5-rewrite",
+        "local:opencode:elenchus-ds-b003-0d21d8e16f7081d41e41daf5-review"
+      ]
+    },
+    "1244efb478ae491e9756166c": {
+      "chain": {
+        "repair": "164dedab19f307234868f78bfb4b3ec150bf8f621b0ad3f71cf9a48bd23bd6b9",
+        "review2": "66fada1d335b93280ae7a27c22f145e1560bd1574a628243817a1b2deeff3965",
+        "rewrite": "229d27f8e1348551c01794e6cfc9ba423b20f5b7c183723683e047cb6624e6dc"
+      },
+      "diagnostics": {
+        "answer": "research/history_audit/v1/b003/1244efb478ae491e9756166c/review2/answer.json",
+        "result": "research/history_audit/v1/b003/1244efb478ae491e9756166c/review2/result.json",
+        "sha256": "66fada1d335b93280ae7a27c22f145e1560bd1574a628243817a1b2deeff3965"
+      },
+      "reason": "repair",
+      "stage": "review2",
+      "status": "quarantine",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-1244efb478ae491e9756166c-rewrite",
+        "local:opencode:elenchus-ds-b003-1244efb478ae491e9756166c-repair",
+        "local:opencode:elenchus-ds-b003-1244efb478ae491e9756166c-review2"
+      ]
+    },
+    "14274daaa4633644b3ba47ae": {
+      "chain": {
+        "repair": "26014beac2b8bba8fb46aa4ae595e2f33a2d02b9451f493a3f27034571a12681",
+        "review2": "9057fc04e670a8db410171f20e6d6ba3d3a5d4b06a8a5c61d8a91f97775375e8",
+        "rewrite": "fb5bb4d0164316b7b583668520bc6b8767011e5279588c6bbcbd6d6ce4517d28"
+      },
+      "path": "research/history_audit/v1/b003/14274daaa4633644b3ba47ae/repair/answer.json",
+      "sha256": "5bd3d5d20988790897f775bec76bf73847f8e52141e5ebad9a1d098c1854317b",
+      "stage": "review2",
+      "statement_sha256": "6a9224bef57fc9996a99f04f50943a27a0d448b41b7a0138e3e02d9432cea78d",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-14274daaa4633644b3ba47ae-rewrite",
+        "local:opencode:elenchus-ds-b003-14274daaa4633644b3ba47ae-repair",
+        "local:opencode:elenchus-ds-b003-14274daaa4633644b3ba47ae-review2"
+      ]
+    },
+    "15a1406c1c727b89ec4765c7": {
+      "chain": {
+        "review": "4552d2d682ff90c34bd18e0c029951f960e326731c69b8333fb60c9eca97b0dc",
+        "rewrite": "b77ed4de623d45a71dc5b615192a2a34e149104f1171f5f7c2fed06090b49572"
+      },
+      "path": "research/history_audit/v1/b003/15a1406c1c727b89ec4765c7/rewrite/answer.json",
+      "sha256": "78a9ae26e54cf631c4d290cbc7a48727e45988bb8f2cd4f6a3f19059779a121b",
+      "stage": "review",
+      "statement_sha256": "515e752efa6ce424f60d650fc93422e9ec2ff241ded631a18ca3819ad7aa482f",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-15a1406c1c727b89ec4765c7-rewrite",
+        "local:opencode:elenchus-ds-b003-15a1406c1c727b89ec4765c7-review"
+      ]
+    },
+    "19afb9e597bcef92f20063d0": {
+      "chain": {
+        "repair": "fab5fb18a19676e130e54e5a587fc00dca4e48697b2b9e25bf2d94128f656e50",
+        "review": "5efb60a4555c66e73bbf17d30a3bc18f0131012ff5c7e3b498162eb8e1529227",
+        "review2": "46f16518c4f32f98568ebc09ed9c8fce621421227a2bdda99ff75e52468f62ef",
+        "rewrite": "c5c492eb938c0c3faebf568d80af1392f404bf29c8c0d836f2720d84cb70426a"
+      },
+      "path": "research/history_audit/v1/b003/19afb9e597bcef92f20063d0/repair/answer.json",
+      "sha256": "7934de8491c34c0b4fe6bd0af428543c08275a0417b28956ceade65ae120b36d",
+      "stage": "review2",
+      "statement_sha256": "2d1be085416fbe5a68f0d5438c53caaf7710d40df2ed1d42b160793583ac785d",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-19afb9e597bcef92f20063d0-rewrite",
+        "local:opencode:elenchus-ds-b003-19afb9e597bcef92f20063d0-review",
+        "local:opencode:elenchus-ds-b003-19afb9e597bcef92f20063d0-repair",
+        "local:opencode:elenchus-ds-b003-19afb9e597bcef92f20063d0-review2"
+      ]
+    },
+    "1efd555d9dc4b38092603b88": {
+      "chain": {
+        "review": "99230374b0b95fe2d03ddee9beafaa495b5e2990c0b6ef139f745ad6e5a89fc5",
+        "rewrite": "1df063f30489a75df8843c66b19a01dae3544bd1464c0496449f2976b10f4020"
+      },
+      "path": "research/history_audit/v1/b003/1efd555d9dc4b38092603b88/rewrite/answer.json",
+      "sha256": "87b546a23db5a0d07d0893a2ae511cac13da694a7f6a2c27dcc19ba0bb7ae8f7",
+      "stage": "review",
+      "statement_sha256": "1308463be0f9f27e9af2d5635b6c1bd589efbdaca702712019f0d94ac0328554",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-1efd555d9dc4b38092603b88-rewrite",
+        "local:opencode:elenchus-ds-b003-1efd555d9dc4b38092603b88-review"
+      ]
+    },
+    "29460268a289db6e73d641ed": {
+      "chain": {
+        "review": "0c5a42db0d608619f283397170f0a4d093ef2a84fc1b3114b02c246f5c8e6fa6",
+        "rewrite": "0f8487319117a04ae3ab984059b2107289350eaa665a3f4350dcae2bac86b6fc"
+      },
+      "path": "research/history_audit/v1/b003/29460268a289db6e73d641ed/rewrite/answer.json",
+      "sha256": "9d82a18b5cef836fb4540a9ba7f4857f698a210a4524c3e1c8289cb9e9868135",
+      "stage": "review",
+      "statement_sha256": "211a7e21be67d63d0dc60076477cff99e6febc97e7f1a4983dd0df9d82c443b1",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-29460268a289db6e73d641ed-rewrite",
+        "local:opencode:elenchus-ds-b003-29460268a289db6e73d641ed-review"
+      ]
+    },
+    "2f72125dca30f574db74567a": {
+      "chain": {
+        "review": "7c40f9c7696c900c80a4cf0c436a3162b7a1a3af40b661f2a49e209270e79bc4",
+        "rewrite": "a3d91c4dde25e92a6d92d39c49619eafb80b0e4a34d19260d74c096af6968fc0"
+      },
+      "path": "research/history_audit/v1/b003/2f72125dca30f574db74567a/rewrite/answer.json",
+      "sha256": "f81d22730a80841c567a016d6a2b1471ba4590319d32799d6f4bec076da56392",
+      "stage": "review",
+      "statement_sha256": "e0bc76ba470c5d17c3d28338290db8dd264fa5d2590721d5c5e0117895c628f2",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-2f72125dca30f574db74567a-rewrite",
+        "local:opencode:elenchus-ds-b003-2f72125dca30f574db74567a-review"
+      ]
+    },
+    "3019021dee1887fd588688ff": {
+      "chain": {
+        "recover": "10b2d7118fb3d26f2ff7f5e0fec2871e16193d150924f70cd7b49643af628e70",
+        "repair": "3e0d2a71eb34377252a3400bd403d0865ec8b70fbf1049cf6d860ffbf70561b1",
+        "review": "6a807358cc59b83e648a13f7ccadfa923d18e44e86803109502fc5e297d673f5"
+      },
+      "diagnostics": {
+        "answer": "research/history_audit/v1/b003/3019021dee1887fd588688ff/repair/answer.json",
+        "result": "research/history_audit/v1/b003/3019021dee1887fd588688ff/repair/result.json",
+        "sha256": "3e0d2a71eb34377252a3400bd403d0865ec8b70fbf1049cf6d860ffbf70561b1"
+      },
+      "reason": "invalid",
+      "stage": "repair",
+      "status": "quarantine",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-3019021dee1887fd588688ff-recover",
+        "local:opencode:elenchus-ds-b003-3019021dee1887fd588688ff-review",
+        "local:opencode:elenchus-ds-b003-3019021dee1887fd588688ff-repair"
+      ]
+    },
+    "35a98f14e6dee82a28ef5f59": {
+      "chain": {
+        "review": "7e4a3df90185bd7ccf637ecb3915d6b8288aea7f43b857135fa2a790b3ec9890",
+        "rewrite": "7442afe08f0c8c6290978184b662aab71f4fb06ee977d414c2737088e8a0a8ed"
+      },
+      "path": "research/history_audit/v1/b003/35a98f14e6dee82a28ef5f59/rewrite/answer.json",
+      "sha256": "2efd80fef982081d05657f1dad79cd6c7ad98168b78a52bffc692882195f4e2d",
+      "stage": "review",
+      "statement_sha256": "9f5607113261af7a4cc1880c0a2b28d93d593d3d79be20c3be40ad68df71ab24",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-35a98f14e6dee82a28ef5f59-rewrite",
+        "local:opencode:elenchus-ds-b003-35a98f14e6dee82a28ef5f59-review"
+      ]
+    },
+    "38c11276b08171aa0e059378": {
+      "chain": {
+        "repair": "465f3227ae1cc2298797d21ca12e14076a49f2356ad2f19dca96ea1a45f6921f",
+        "review": "aa6d0f4f0cf1845e220eccf831677e386d926218d05ccfefcc6661314a57f321",
+        "review2": "f39d01fa58500578b0df40b347ba7bd6775920785c2fd12781d19427b5c61901",
+        "rewrite": "0ce169c006ad287e635e4b64cc3a32e67036e5908c710b1d94f4c38d1f7e16fa"
+      },
+      "path": "research/history_audit/v1/b003/38c11276b08171aa0e059378/repair/answer.json",
+      "sha256": "6fc9d4c798e83e0a89a0db1e4baa6e4f054245e2393daadf172a0d2829e980ca",
+      "stage": "review2",
+      "statement_sha256": "e31d23f10d9a0626ed3e67eb2850d00b9137e838014c1adc8c3520d1295cba0f",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-38c11276b08171aa0e059378-rewrite",
+        "local:opencode:elenchus-ds-b003-38c11276b08171aa0e059378-review",
+        "local:opencode:elenchus-ds-b003-38c11276b08171aa0e059378-repair",
+        "local:opencode:elenchus-ds-b003-38c11276b08171aa0e059378-review2"
+      ]
+    },
+    "3bdc923e5b036ee8bf71f775": {
+      "chain": {
+        "repair": "1e1c2f4d931c0e54b371ff56c2080d2521b143cb1a9aaf71689ba5aa3f5420dd",
+        "review": "66bcd0d609881d361a2d99976f6ecd37f7dab578419825411c3ebed487139a49",
+        "review2": "f951b261efe05f94a91c322e325621a0a3d5122649eac05af64b4fd2b8084b2d",
+        "rewrite": "5f0ad60588fd4df7e5c51065c7897c9a6c48a96f8e722d58d3bcf4ba930b89fb"
+      },
+      "path": "research/history_audit/v1/b003/3bdc923e5b036ee8bf71f775/repair/answer.json",
+      "sha256": "b6ab1d9e0832760d403b9a67479bacebc9043f75c27ce8fb28cfcfe9008ae6f7",
+      "stage": "review2",
+      "statement_sha256": "292e1a4970229513a249b8869b23f3206ab7370f48ae403a19c6d854f61893ce",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-3bdc923e5b036ee8bf71f775-rewrite",
+        "local:opencode:elenchus-ds-b003-3bdc923e5b036ee8bf71f775-review",
+        "local:opencode:elenchus-ds-b003-3bdc923e5b036ee8bf71f775-repair",
+        "local:opencode:elenchus-ds-b003-3bdc923e5b036ee8bf71f775-review2"
+      ]
+    },
+    "3e20d1e76f33a2d87f2dddce": {
+      "chain": {
+        "review": "984a3c27f3175f7dc8228db568d9930715b6bc11596bbc1a7a7f239a61b71bcb",
+        "rewrite": "82ca3f44d51380b04d91277b7389efa66d1e592da0d4a63b35e7644416459169"
+      },
+      "path": "research/history_audit/v1/b003/3e20d1e76f33a2d87f2dddce/rewrite/answer.json",
+      "sha256": "dabce8a1e20a2d25bc05cb4765a9afc758b982c6de317e8f74f6edc41388d854",
+      "stage": "review",
+      "statement_sha256": "577c080ae2486f9473ab1e4e666da9df57105736fc74eb8bc162197743241707",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-3e20d1e76f33a2d87f2dddce-rewrite",
+        "local:opencode:elenchus-ds-b003-3e20d1e76f33a2d87f2dddce-review"
+      ]
+    },
+    "410a6cc9dcd91274ba35f0f2": {
+      "chain": {
+        "review": "20f1e46bd0a019cfc4e0ef1ba520194441383ad0fd5b51a70002bfd2bb85e8d0",
+        "rewrite": "08d881c2d0650e038bad412f0202bde6d1f46398b8591353e3ce101c25a94832"
+      },
+      "path": "research/history_audit/v1/b003/410a6cc9dcd91274ba35f0f2/rewrite/answer.json",
+      "sha256": "b97fb6d89314935ded0ece72da4fe4366892793b218e8ea517d1866897b9f0ed",
+      "stage": "review",
+      "statement_sha256": "f0d8e8428517e0b7c9551f5438c24c76635398203a45fc0cea243ecc29f6366e",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-410a6cc9dcd91274ba35f0f2-rewrite",
+        "local:opencode:elenchus-ds-b003-410a6cc9dcd91274ba35f0f2-review"
+      ]
+    },
+    "4577ec14ac3a827a2ddda923": {
+      "chain": {
+        "repair": "58f8b9c627578c66efc58cff8ee6709dadb58ee8982a408e402e4651ec405b0b",
+        "review": "6307876b18df09018f75cfc2c313b427dfa320ce3bfbb4de8ef2e4ec4d22f50f",
+        "review2": "87ae24840fba5445c0df9dda5dbdb235d12600091e6dcac261382ab11cbdbf7c",
+        "rewrite": "3d4f6df63d41ed18895c358bce17fad0f4c88d954e9a3487bdaefdebe71ef743"
+      },
+      "path": "research/history_audit/v1/b003/4577ec14ac3a827a2ddda923/repair/answer.json",
+      "sha256": "47b51f64d526b982921c7aa950416c4fa33be998496047068651efad5896ee69",
+      "stage": "review2",
+      "statement_sha256": "26ca6e69dea453317ba5ca1ede848951c93a4721b8db038c0d156dd16c7c2915",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-4577ec14ac3a827a2ddda923-rewrite",
+        "local:opencode:elenchus-ds-b003-4577ec14ac3a827a2ddda923-review",
+        "local:opencode:elenchus-ds-b003-4577ec14ac3a827a2ddda923-repair",
+        "local:opencode:elenchus-ds-b003-4577ec14ac3a827a2ddda923-review2"
+      ]
+    },
+    "4d02cdd1c0cf5783c65e2519": {
+      "chain": {
+        "repair": "c0f1125fa70746686e0032a4a744045e47499b63839a19221754c60d9f33c14f",
+        "review": "a771c072351738efdf29849ce3b6cb38d67fa50c05e5779f5c84a3937df331b1",
+        "rewrite": "6e729402a28e20147064f65e8a8f7864cfac074e97fedf48d56d315d451c463f"
+      },
+      "diagnostics": {
+        "answer": "research/history_audit/v1/b003/4d02cdd1c0cf5783c65e2519/repair/answer.json",
+        "result": "research/history_audit/v1/b003/4d02cdd1c0cf5783c65e2519/repair/result.json",
+        "sha256": "c0f1125fa70746686e0032a4a744045e47499b63839a19221754c60d9f33c14f"
+      },
+      "reason": "invalid",
+      "stage": "repair",
+      "status": "quarantine",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-4d02cdd1c0cf5783c65e2519-rewrite",
+        "local:opencode:elenchus-ds-b003-4d02cdd1c0cf5783c65e2519-review",
+        "local:opencode:elenchus-ds-b003-4d02cdd1c0cf5783c65e2519-repair"
+      ]
+    },
+    "5a1c814698b84f2fc9fed56c": {
+      "chain": {
+        "recover": "11898f30db703d857e807dc324e0c61c67866c970d6c3802b4227ff7a2e8dbc4",
+        "repair": "3fe6da6f2ab0288ede5abdd5e28efd3105f775856c5ee89356d0e6c129419d1c",
+        "review2": "9706683ca1aca57899cde4d174a073ac9d96ca66dc1f365a1661d3c1ba2f8dec"
+      },
+      "path": "research/history_audit/v1/b003/5a1c814698b84f2fc9fed56c/repair/answer.json",
+      "sha256": "8763643996a97d3190e3ed10caf47feee5723f3751ef54e603edd5bea5f2ca51",
+      "stage": "review2",
+      "statement_sha256": "333b1223bdda43c3b383cd99076086b733a12ceaa0dcff6bd1653e4ca8d3e90b",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-5a1c814698b84f2fc9fed56c-recover",
+        "local:opencode:elenchus-ds-b003-5a1c814698b84f2fc9fed56c-repair",
+        "local:opencode:elenchus-ds-b003-5a1c814698b84f2fc9fed56c-review2"
+      ]
+    },
+    "60361d96d28921217a96e7f8": {
+      "chain": {
+        "review": "7df91f933eac5f2c638cb9ff05b820cb29ddaeb5b0d14fbd0523c21ab7306691",
+        "rewrite": "7bea05852da5fd7767323141a99e2bcf96bdc7634a6a00ed87bbf53a2f11579e"
+      },
+      "path": "research/history_audit/v1/b003/60361d96d28921217a96e7f8/rewrite/answer.json",
+      "sha256": "7a489eeec564e99620888c85f5d45ce1204423b58fa60937c0bf513ad193aaee",
+      "stage": "review",
+      "statement_sha256": "62c47c5290dde6ca9106c0bac3173bd7afa3802d0c561c1ebaae633167635e5d",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-60361d96d28921217a96e7f8-rewrite",
+        "local:opencode:elenchus-ds-b003-60361d96d28921217a96e7f8-review"
+      ]
+    },
+    "67821a97f4f429b722b5ac80": {
+      "chain": {
+        "review": "92539e6b4a4f098c306dcd3b4141b9cb528ce77645517c232102ab59165544be",
+        "rewrite": "c5faabc2f241dcf456e7563f1c67695e43ab2b0a185bf296ab18b69e8cc32c32"
+      },
+      "path": "research/history_audit/v1/b003/67821a97f4f429b722b5ac80/rewrite/answer.json",
+      "sha256": "19caf87afb94997322a09262dc39afc41ad4d9cbe22f65175725adfb0d7d3183",
+      "stage": "review",
+      "statement_sha256": "a2115c1f03522cb1d38ec0580064be3665919d661c21db86c2a6ec5696c57b7f",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-67821a97f4f429b722b5ac80-rewrite",
+        "local:opencode:elenchus-ds-b003-67821a97f4f429b722b5ac80-review"
+      ]
+    },
+    "7d48e3f48a4ec3487a3c7bce": {
+      "chain": {
+        "review": "60e1226a6b54ecea733ae45ede9448ed7ed10d34a447432074c708db6eba8a0d",
+        "rewrite": "6210f07998de796c0571c6210b138a1308ff23b5f93fbcf5f9bd64585dfc2ad3"
+      },
+      "path": "research/history_audit/v1/b003/7d48e3f48a4ec3487a3c7bce/rewrite/answer.json",
+      "sha256": "34076b7233bff1d4e49ac1af2e7bfb9d62c4d1c206a012ec75105a4874727684",
+      "stage": "review",
+      "statement_sha256": "79c0ecbdf6ad7d904aa4b6a2267d4d3a64c90c7f218cfc73ff83053465c9f3e1",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-7d48e3f48a4ec3487a3c7bce-rewrite",
+        "local:opencode:elenchus-ds-b003-7d48e3f48a4ec3487a3c7bce-review"
+      ]
+    },
+    "7ed94fba5c505a2864c169de": {
+      "chain": {
+        "review": "3c2a5d1c3be2e437c40df3396349a808a74dce2e337fa75d24d94074d2f51a36",
+        "rewrite": "9ac7f01d3e9084bd737bafaf36f81793efe1b1afc214ac7a71620b160fa3a549"
+      },
+      "path": "research/history_audit/v1/b003/7ed94fba5c505a2864c169de/rewrite/answer.json",
+      "sha256": "4a3dcf0d2bd695698ef1971fde850ccc6721e78ce54358fc1047a33b41ce738e",
+      "stage": "review",
+      "statement_sha256": "ab46fc1dbf381aa8bb1b5e988862136431aa3dd4377172f48d85d5ddd4c94fe4",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-7ed94fba5c505a2864c169de-rewrite",
+        "local:opencode:elenchus-ds-b003-7ed94fba5c505a2864c169de-review"
+      ]
+    },
+    "861511e57d6b11cfc25f0968": {
+      "chain": {
+        "recover": "347d4f3ad1984ebfe217337b6887ef01faddd5bb5993b5e3ecd2a300c87c1b6b",
+        "repair": "6007fe5b62a5e3bc3adaee81eb8b164d523e59585f46ac3466d9ba4293e320ec",
+        "review": "30fa449853ace698c5b2ed5f28617548129a0d64bb5da589751090d11351d6ab"
+      },
+      "diagnostics": {
+        "answer": "research/history_audit/v1/b003/861511e57d6b11cfc25f0968/repair/answer.json",
+        "result": "research/history_audit/v1/b003/861511e57d6b11cfc25f0968/repair/result.json",
+        "sha256": "6007fe5b62a5e3bc3adaee81eb8b164d523e59585f46ac3466d9ba4293e320ec"
+      },
+      "reason": "invalid",
+      "stage": "repair",
+      "status": "quarantine",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-861511e57d6b11cfc25f0968-recover",
+        "local:opencode:elenchus-ds-b003-861511e57d6b11cfc25f0968-review",
+        "local:opencode:elenchus-ds-b003-861511e57d6b11cfc25f0968-repair"
+      ]
+    },
+    "8f33ac66be1bf1d89f982616": {
+      "chain": {
+        "repair": "108116bc0498074e3c5200fc55e96ff3715d3ca8e877e1db151dbd84c2ebaba5",
+        "review": "73e478e4004dc1d3c3b7cd643c4ff51593ad1e6fe658afcb8e246565f3d547e1",
+        "review2": "1826d5fb3ba805dc8b753bf72c33ef7bc6e55f9c1868fc28e8e956976d2e456b",
+        "rewrite": "d5e9404481403fe03b341f638954eab443db278b1d673044fb0332d4beec7148"
+      },
+      "path": "research/history_audit/v1/b003/8f33ac66be1bf1d89f982616/repair/answer.json",
+      "sha256": "6a899a6ea79c9b1a61f04871e3d8322a45d90eef40edbe416fc52072e76fef7e",
+      "stage": "review2",
+      "statement_sha256": "8da2659b760448acef0d88703d234429b716c4a5483a4f14613dcdf7412aa6d3",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-8f33ac66be1bf1d89f982616-rewrite",
+        "local:opencode:elenchus-ds-b003-8f33ac66be1bf1d89f982616-review",
+        "local:opencode:elenchus-ds-b003-8f33ac66be1bf1d89f982616-repair",
+        "local:opencode:elenchus-ds-b003-8f33ac66be1bf1d89f982616-review2"
+      ]
+    },
+    "8f5f043eb983dbf406690f9e": {
+      "chain": {
+        "review": "99cf65d8529afaba8f496cefa4116fdfdff368209660302f27c95969ab461ba6",
+        "rewrite": "dc7a65aac2cde0938e40350707d700389180cae3e1fcd6e22cc389223f225394"
+      },
+      "path": "research/history_audit/v1/b003/8f5f043eb983dbf406690f9e/rewrite/answer.json",
+      "sha256": "67977083adad19140cbdbd69e5c16779803f4a4db3204c5342bbaca9b6ef2dfd",
+      "stage": "review",
+      "statement_sha256": "4381f2fcdd87043cbcae5332cd961224a99d52d08dcbb336b66ee0d7e056d3ee",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-8f5f043eb983dbf406690f9e-rewrite",
+        "local:opencode:elenchus-ds-b003-8f5f043eb983dbf406690f9e-review"
+      ]
+    },
+    "a18c9f6c107022e8444aa8d7": {
+      "chain": {
+        "review": "48a8cb2dacaab8361ac75fb2c7cb0ae81ca9ab67b862593f327b8c4526c02320",
+        "rewrite": "5596983102f4c1cea5fbecbc51d01262bdfe7a5b62d109d3760d4a5eaced1d03"
+      },
+      "path": "research/history_audit/v1/b003/a18c9f6c107022e8444aa8d7/rewrite/answer.json",
+      "sha256": "cacaaaf49f1224dd0cd14cf7b9bc7d7ed61d3ce9019a28170f927bfaffd95109",
+      "stage": "review",
+      "statement_sha256": "ce2b8782dc71e2f15a463554d1afde4193d9d0c5bd6918353d0a5c0c921096a7",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-a18c9f6c107022e8444aa8d7-rewrite",
+        "local:opencode:elenchus-ds-b003-a18c9f6c107022e8444aa8d7-review"
+      ]
+    },
+    "a6543c825443cddf7765eb8f": {
+      "chain": {
+        "review": "e202585e5ba42bd6ebb2ba4b1c4cc08dad10a877a3e2bc49155720d1a357dff4",
+        "rewrite": "22a11b1f9407dcbe08846bc7f51cc72d6f92ceed86c55a963fe336f419e8a69f"
+      },
+      "path": "research/history_audit/v1/b003/a6543c825443cddf7765eb8f/rewrite/answer.json",
+      "sha256": "f8f86f19da282a2b41be9ee45a7f31a4e5b3307938331ea7e7385c5543a00e92",
+      "stage": "review",
+      "statement_sha256": "9ee2cf62eea285fd12363f0456282c5f8c0ef7aa2c4efe7759089d99dad8868d",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-a6543c825443cddf7765eb8f-rewrite",
+        "local:opencode:elenchus-ds-b003-a6543c825443cddf7765eb8f-review"
+      ]
+    },
+    "a7af0a5ee615174c2c030555": {
+      "chain": {
+        "review": "08d070e758b8f863c23c1c0d830aaab1f043bb17c255352320db73ad6c6e6f4e",
+        "rewrite": "f83afbf9a86923e13e702358d46c2b97a0ab24c09df058addcf8ea206f59e837"
+      },
+      "path": "research/history_audit/v1/b003/a7af0a5ee615174c2c030555/rewrite/answer.json",
+      "sha256": "cd63e917de9da21ff8eecb179cb9bcdbf7526adfc2779b141b18f986c6773f04",
+      "stage": "review",
+      "statement_sha256": "6b28f013492fa51f8d8fc259ca0085efd0416972dd0d48a52ab22c8f3cbdbc40",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-a7af0a5ee615174c2c030555-rewrite",
+        "local:opencode:elenchus-ds-b003-a7af0a5ee615174c2c030555-review"
+      ]
+    },
+    "a8c3fde71aa8893b38282c2a": {
+      "chain": {
+        "repair": "6f91fe4b109c3dba5ad889fae06537301302469080fad2102e9dabd6439fadf7",
+        "review2": "eef43a48f2db6e8a09c5aace3ba175c535657e0e3824e11c1cc597b161364a5b",
+        "rewrite": "2fb3745108e3d9ec16150dad437c7238dddd8d5da8006480e4a1331fba9433ed"
+      },
+      "path": "research/history_audit/v1/b003/a8c3fde71aa8893b38282c2a/repair/answer.json",
+      "sha256": "8dd2bfd3f32d3a63e4c268ee5dc4c2166981e640c44edda5d098af06259b7a66",
+      "stage": "review2",
+      "statement_sha256": "22b6432711144c54a8113ba477cb9f6503f0da704beff6d247fdeaf8dd6db681",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-a8c3fde71aa8893b38282c2a-rewrite",
+        "local:opencode:elenchus-ds-b003-a8c3fde71aa8893b38282c2a-repair",
+        "local:opencode:elenchus-ds-b003-a8c3fde71aa8893b38282c2a-review2"
+      ]
+    },
+    "aa3ed9f59c18ee6f57166edd": {
+      "chain": {
+        "review": "8f9064afb41085f3854449aafdc85206baef8577bb1c905c67c0e47de2a58a90",
+        "rewrite": "785c2e3f65ea90324e7d47aa26446c0ae2791907971ae8297df341a72b80694a"
+      },
+      "path": "research/history_audit/v1/b003/aa3ed9f59c18ee6f57166edd/rewrite/answer.json",
+      "sha256": "75fbc5b2d3891609ed42b940dc3e9fbdd90b8abc8e0aaa6a207ba607a52c369e",
+      "stage": "review",
+      "statement_sha256": "3efb48b9faf99c284fc91fd862eef037dd872b3f04ef5c38e716d657c48b4b40",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-aa3ed9f59c18ee6f57166edd-rewrite",
+        "local:opencode:elenchus-ds-b003-aa3ed9f59c18ee6f57166edd-review"
+      ]
+    },
+    "b42dc4e75c18823b96a1fbfc": {
+      "chain": {
+        "review": "8500bb13feb90c0ac2a2a4fe8bb17825dc99d52db46cfc51d0aa968d24f40a35",
+        "rewrite": "305d6b19d1328d5166b6a4b75fecc1711e63513732067dce3d686ca692b251ee"
+      },
+      "path": "research/history_audit/v1/b003/b42dc4e75c18823b96a1fbfc/rewrite/answer.json",
+      "sha256": "efcc2f32c72f82625628db67e1a79a1797ed834461549c2828aaee6cc1f320dd",
+      "stage": "review",
+      "statement_sha256": "5c097c14d03495b38faa751f6548b4968d1b9c86b3e8d705e38f319439e9d998",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-b42dc4e75c18823b96a1fbfc-rewrite",
+        "local:opencode:elenchus-ds-b003-b42dc4e75c18823b96a1fbfc-review"
+      ]
+    },
+    "b455bb70bd78631713b7b660": {
+      "chain": {
+        "review": "c78632fdd8876335037764d03b1bd929e8bee410a732bd8e8b0fe3e7ca4c46d1",
+        "rewrite": "a6da4f21a5e8d4b831a5c112fbed1ae819117b8db1658ee8b3eeef071c3f221e"
+      },
+      "path": "research/history_audit/v1/b003/b455bb70bd78631713b7b660/rewrite/answer.json",
+      "sha256": "4e1fec885551eab0feb7cf2604361f3522161929e8e54d376405fa85441a9454",
+      "stage": "review",
+      "statement_sha256": "252a58484cdff98f204d1adf27ab90ccb35fa57f67f37cde95472ac45df314cc",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-b455bb70bd78631713b7b660-rewrite",
+        "local:opencode:elenchus-ds-b003-b455bb70bd78631713b7b660-review"
+      ]
+    },
+    "b7cd46b28e89c71d992c0120": {
+      "chain": {
+        "review": "d34be3e867cd496c7f8b92be24e7c6d4fbdff8a9bc5486f49284557877887b1b",
+        "rewrite": "77be352ab37bbef2ce45ab28309735ad1222dfc6c1788582f85ad03bb18dc664"
+      },
+      "path": "research/history_audit/v1/b003/b7cd46b28e89c71d992c0120/rewrite/answer.json",
+      "sha256": "b92e390d335c38066abad5532e167e7bb30927aeddf98a5b6b8955a1b14c53de",
+      "stage": "review",
+      "statement_sha256": "94fabb749104d307e74d827e039b0f33458506b19ee77b7bf847de3a4bc49674",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-b7cd46b28e89c71d992c0120-rewrite",
+        "local:opencode:elenchus-ds-b003-b7cd46b28e89c71d992c0120-review"
+      ]
+    },
+    "c533f561a7b1463871f6c36e": {
+      "chain": {
+        "repair": "a29a7a32ef4570e907006a3e3cc351704993e20d4a9e62546d739d46b714224e",
+        "review2": "7c546817cb2ca7bb3e96492b87159ed2fa8c644422879a6b73eea657bf5d21f4",
+        "rewrite": "78787d3c03c8ce75a7e4929fa5e4f86347396553770f8cb08feabcdbcd582a7d"
+      },
+      "path": "research/history_audit/v1/b003/c533f561a7b1463871f6c36e/repair/answer.json",
+      "sha256": "206cd3cfadf7872e1e2ad4deb7488e51c416b58ba779517b45999d7027f0d5ca",
+      "stage": "review2",
+      "statement_sha256": "eb0785e6c876846fb02fbeb9139d3a89bce84284fb57605842a6a3d21dbc9140",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-c533f561a7b1463871f6c36e-rewrite",
+        "local:opencode:elenchus-ds-b003-c533f561a7b1463871f6c36e-repair",
+        "local:opencode:elenchus-ds-b003-c533f561a7b1463871f6c36e-review2"
+      ]
+    },
+    "cac7c1fdc8657c2873cceb86": {
+      "chain": {
+        "review": "27bdb2314193f27d259b4e6714f3e8500123d6596af98793ada24e74f00ff661",
+        "rewrite": "db96135727ebad54b35fd19db455dc975b795298b238f4dd85a75064321e7d4b"
+      },
+      "path": "research/history_audit/v1/b003/cac7c1fdc8657c2873cceb86/rewrite/answer.json",
+      "sha256": "fc2cc571c7023b92f0238c5b8adf838fc87ae1872108d137f8534430ddd4f094",
+      "stage": "review",
+      "statement_sha256": "cb229c891876021837ce4f3bde2e00f67f46b44f01e6704a9581e27cd5ac9893",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-cac7c1fdc8657c2873cceb86-rewrite",
+        "local:opencode:elenchus-ds-b003-cac7c1fdc8657c2873cceb86-review"
+      ]
+    },
+    "cb4f63b7ef97df09e67792a4": {
+      "chain": {
+        "review": "ce6e6df6c7db40bef7a7479cef29a8837830e9c11a0e73e5b226a0d9f62da0bb",
+        "rewrite": "48368013e8f9c1aa83e4e186e1be59c3d27275ad4521eaa3d25e6ce4254c9e3a"
+      },
+      "path": "research/history_audit/v1/b003/cb4f63b7ef97df09e67792a4/rewrite/answer.json",
+      "sha256": "7232bdc42e5d534dca2da43a94d84bc7d753ac867a9cdb4308db9bede9bc5cc3",
+      "stage": "review",
+      "statement_sha256": "df97fa11fae3d383aa700811548e068e6610f848c277fdd75fdcd2fb3ac58065",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-cb4f63b7ef97df09e67792a4-rewrite",
+        "local:opencode:elenchus-ds-b003-cb4f63b7ef97df09e67792a4-review"
+      ]
+    },
+    "d54a27e72dc12f0dc2cce606": {
+      "chain": {
+        "review": "7ca8c60ea3177a3cb358827f84d7139369ba79f9893878a7f8d28e144e3e15d7",
+        "rewrite": "ff94f54c89ef3975aa826f8243a6c224d711e54b3f3cce02ed5d28845dfc913b"
+      },
+      "path": "research/history_audit/v1/b003/d54a27e72dc12f0dc2cce606/rewrite/answer.json",
+      "sha256": "e186e18df4c06ce4eb91bf32d4ce4e777cd47051945a800aab15d55553b5dfcd",
+      "stage": "review",
+      "statement_sha256": "758ebb212ca6fd5a22b29361f721e654b2d6880e895ca5c3b6c105e7aa24674e",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-d54a27e72dc12f0dc2cce606-rewrite",
+        "local:opencode:elenchus-ds-b003-d54a27e72dc12f0dc2cce606-review"
+      ]
+    },
+    "de256c6baf56a162459bd1f4": {
+      "chain": {
+        "review": "5e0276641516d932b4f9b68673226cf9a3019ff191bffe3f93d4db26781faa55",
+        "rewrite": "9a3d18d80d6f339922555f83e578268ab46b52e3d7da8544059f514e5fca1db8"
+      },
+      "path": "research/history_audit/v1/b003/de256c6baf56a162459bd1f4/rewrite/answer.json",
+      "sha256": "10f69ff8d10b4e481e7c5fa0a33b0cd299cc9f23ca869e36ed0e5e487c5f0b17",
+      "stage": "review",
+      "statement_sha256": "26eb0707ae2f3b4f4d2d45123fa2be53b1383dc4d30f9d53fc4f5cef99aefbb9",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-de256c6baf56a162459bd1f4-rewrite",
+        "local:opencode:elenchus-ds-b003-de256c6baf56a162459bd1f4-review"
+      ]
+    },
+    "de6170d9641bca480516c735": {
+      "chain": {
+        "recover": "4f71a0a0bd73344ee9cea0bdb35a82c552c07907666e4aa5a863ba487f9e3663",
+        "review": "02505dd7adbebdf6a586761b382c4584be833b5873fb9e0f43c10bff3724d4ff"
+      },
+      "path": "research/history_audit/v1/b003/de6170d9641bca480516c735/recover/answer.json",
+      "sha256": "28082f8ec7c433dd1e634050af9060c0ef1d7c8c7163c2c7227a12c111743458",
+      "stage": "review",
+      "statement_sha256": "ab4fa7f1ca0b0daac2356efccf83a5aa3f60377d4a6330b9fea2d0394f5e739a",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-de6170d9641bca480516c735-recover",
+        "local:opencode:elenchus-ds-b003-de6170d9641bca480516c735-review"
+      ]
+    },
+    "dfd7cea65d27af2be30fd9fc": {
+      "chain": {
+        "review": "a3577182c5a6b8d48ed78fd50e247508c67d25429b5c382ef1d6212fd77971b4",
+        "rewrite": "4411f76f71c46e8e8001600c1499f3359fc2d11347881e95e93b130e3e9dd6a1"
+      },
+      "path": "research/history_audit/v1/b003/dfd7cea65d27af2be30fd9fc/rewrite/answer.json",
+      "sha256": "930cd9efebf6051dd6d6ea1fc8a9806dd59b37b854d05a0156d7f9f6c5598b2f",
+      "stage": "review",
+      "statement_sha256": "028caeec671c9c35044654c86c81d8b0d89c0a61ae9e86c3198f5432c5c32bb8",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-dfd7cea65d27af2be30fd9fc-rewrite",
+        "local:opencode:elenchus-ds-b003-dfd7cea65d27af2be30fd9fc-review"
+      ]
+    },
+    "e5761b406e83ce4971940da5": {
+      "chain": {
+        "review": "127285ab8f89398a58264a848f01e3199204b66f239755035c558a34263ef045",
+        "rewrite": "d84e43ac47abfee2621d757b1caa0d380a41672e5c5b6347a48641e137140316"
+      },
+      "path": "research/history_audit/v1/b003/e5761b406e83ce4971940da5/rewrite/answer.json",
+      "sha256": "2e13e1a4661c45bc89f25bac8b9a6a37fe442fd2cbd762f9cd3bf7746567d55d",
+      "stage": "review",
+      "statement_sha256": "eb172e2668da9719fc6b778aece2f6d9e7b28265d93bae4f34c67e664cee799e",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-e5761b406e83ce4971940da5-rewrite",
+        "local:opencode:elenchus-ds-b003-e5761b406e83ce4971940da5-review"
+      ]
+    },
+    "e5f554beabdc285a3b01bc5f": {
+      "chain": {
+        "review": "5356409c3646d628ca90ea08defa7bafe25158bef5664f51591a869c577f0380",
+        "rewrite": "06f82ed3bb173aed4c00df0f81798bd27e69f4880d079d1df5f7e5f70d7a9216"
+      },
+      "path": "research/history_audit/v1/b003/e5f554beabdc285a3b01bc5f/rewrite/answer.json",
+      "sha256": "ee6b03270119adfd6717c249217a2697000e136cca6faaa540ebe888993b0f8f",
+      "stage": "review",
+      "statement_sha256": "77a5ad91a6f4701d464c978481a4d7bfbe2ec0e4bce16961cb9cc092b234fc5d",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-e5f554beabdc285a3b01bc5f-rewrite",
+        "local:opencode:elenchus-ds-b003-e5f554beabdc285a3b01bc5f-review"
+      ]
+    },
+    "e980a601e6114ac851cc156e": {
+      "chain": {
+        "recover": "e2aebaeaf88b69b0221b45c2886197214e8dc8a11153f9fd3b2bd1b4e893de7e",
+        "review": "e1e2a40cda2c41c42a1f2522187fb60f93a562e70bee38508968e37760f3daa0"
+      },
+      "path": "research/history_audit/v1/b003/e980a601e6114ac851cc156e/recover/answer.json",
+      "sha256": "5aa456dc1df2448d815f984441a6c6ce2b395c578a5abcad35280343df923866",
+      "stage": "review",
+      "statement_sha256": "4d960d7c2c3feaf493c9196c8c5ffb7601d9dc9c25b757006561b0eb7678f214",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-e980a601e6114ac851cc156e-recover",
+        "local:opencode:elenchus-ds-b003-e980a601e6114ac851cc156e-review"
+      ]
+    },
+    "ee1f89263985b4ecb92ea004": {
+      "chain": {
+        "recover": "2d5c5b1943078b1885314143cf22d4282c4a3324c49cacf78bc568b78f241537",
+        "repair": "417896f8ca6423a834bb7d5be0705dc1214440f3f02e5e72b4d994fcf79f6244",
+        "review": "f632dda9db475a16bab6d15b93d7e93c37c1cc0076b58d1f5536f53fc828f288",
+        "review2": "b8c5731eb6a2c40b84c6e28a845b546b006e08e8c4105de0d9cc7f052039b6e6"
+      },
+      "path": "research/history_audit/v1/b003/ee1f89263985b4ecb92ea004/repair/answer.json",
+      "sha256": "355eded578c35c03ac2c957b71db99939a1acabe55d803427f08def8f4b65014",
+      "stage": "review2",
+      "statement_sha256": "3c476d7abf4e1657506f529226a84c6ed39c390726e2f5f5d72a3b1522fe20bb",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-ee1f89263985b4ecb92ea004-recover",
+        "local:opencode:elenchus-ds-b003-ee1f89263985b4ecb92ea004-review",
+        "local:opencode:elenchus-ds-b003-ee1f89263985b4ecb92ea004-repair",
+        "local:opencode:elenchus-ds-b003-ee1f89263985b4ecb92ea004-review2"
+      ]
+    },
+    "f3042c5c711aa1df35516f6d": {
+      "chain": {
+        "review": "af0179fb84d8f9187c6466bb6e958eb1813c8ca95877101021a0de869c147b91",
+        "rewrite": "ecc8cdc3b9072ff876e6bdf2bd545bc209af3b3db1943729517633830d0c64a7"
+      },
+      "path": "research/history_audit/v1/b003/f3042c5c711aa1df35516f6d/rewrite/answer.json",
+      "sha256": "00b30ded362d3650b9a200ef2e9e11c51af38d9d5391556cc1235cca93ab0204",
+      "stage": "review",
+      "statement_sha256": "a344516c0548da156bc1c54f229a873caf35b4466a8b9a9de9575bef62387264",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-f3042c5c711aa1df35516f6d-rewrite",
+        "local:opencode:elenchus-ds-b003-f3042c5c711aa1df35516f6d-review"
+      ]
+    },
+    "f49f8d25df263edeafc871e4": {
+      "chain": {
+        "review": "72f42100e3f012a731ab1771de6e4ff0d4b84b58f70551884af7e4b9b4a7628d",
+        "rewrite": "00b72c02544a5fcbc8265108492759edf731475d3de3244b82bbe8760c9a2fd2"
+      },
+      "path": "research/history_audit/v1/b003/f49f8d25df263edeafc871e4/rewrite/answer.json",
+      "sha256": "8f182ca996ef02c817e575c8b3f2948c2fe127431c9c82c3f11fa183ed2c23e9",
+      "stage": "review",
+      "statement_sha256": "dd4e75580b2ddeff57c2c4d0eb7d46c9240ee11cb47068922bd5f407aaa233b5",
+      "status": "reviewed_note",
+      "tasks": [
+        "local:opencode:elenchus-ds-b003-f49f8d25df263edeafc871e4-rewrite",
+        "local:opencode:elenchus-ds-b003-f49f8d25df263edeafc871e4-review"
+      ]
+    }
+  },
+  "manifest_sha256": "8e928e49a12d8d718349f0fa98064a6062ba0282d706c61e13ff505cb6c5fbde",
+  "outcomes": {
+    "recover/proof_draft": 6,
+    "recover/quarantine": 2,
+    "rewrite/disproof_draft": 1,
+    "rewrite/proof_draft": 37,
+    "rewrite/quarantine": 3
+  },
+  "plan_sha256": "4ba6a0065c588bc8047bb70a45a22cc99ab1257ef4f7f6dbf3e466f570195cfa",
+  "repaired": 15,
+  "split": "research_only",
+  "training_eligible": false,
+  "verified_training_additions": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "fa6398ec14c9e51e46fef19d",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/132.lean#L105",
+  "status": "proof_draft",
+  "statement": "Let P be a finite subset of R^2, let mult_P(d) be the number of unordered pairs of distinct points of P at distance d, and let lowMultiplicityDistances(P)={d>0 : 1 <= mult_P(d) <= |P|}. Then there exists P with |P|=4 and |lowMultiplicityDistances(P)| < 2.",
+  "evidence": "Read research/history_night/r1136/source.lean lines 100-108: the declaration erdos_132.variants.four_points states the existential claim and its comment describes the two-equilateral-triangles rhombus, but the proof is `sorry`. Fetched Clemen-Dumitrescu-Liu, arXiv:2505.04283v5, Section 1.1, which also describes the same four-point rhombus counterexample. I verified the six pairwise distances of the explicit coordinates below directly; no Lean verification is claimed.",
+  "locator": "research/history_night/r1136/source.lean:100-108 (declaration and witness description; no proof); Clemen-Dumitrescu-Liu, On multiplicities of interpoint distances, arXiv:2505.04283v5, Section 1.1 (the n=4 rhombus); explicit coordinate check in the argument below.",
+  "argument": "Take P={(0,0),(1,0),(1/2,sqrt(3)/2),(1/2,-sqrt(3)/2)}. These are four distinct points. The two triangles sharing the side from (0,0) to (1,0) are equilateral of side 1. The six pairwise distances are: 1 for the five pairs consisting of the shared side and the four sides from the top or bottom point to an endpoint of the shared side; and sqrt(3) for the pair consisting of the top and bottom points. Hence mult_P(1)=5 and mult_P(sqrt(3))=1, while every other positive distance has multiplicity 0. Since |P|=4, lowMultiplicityDistances(P)={sqrt(3)}. Its cardinality is 1<2, which proves the existential statement.",
+  "method": "An explicit extremal construction: glue two unit equilateral triangles along one side. Count the six unordered pairs by their distances. The shared side and the four remaining unit sides give five pairs at distance 1, exceeding the threshold 4, so the long diagonal of length sqrt(3) is the only distance of multiplicity between 1 and 4.",
+  "hypotheses": "Only that P has exactly four points and that multiplicity counts unordered pairs of distinct points. No general-position or convexity assumption is needed for the existential statement, although this witness happens to be in convex position. The strict inequality |lowMultiplicityDistances(P)|<2 is what fails for n=4.",
+  "intuition": "With four points there are only six pairs. Concentrating five of them at one distance leaves just one pair for every other distance, so the set of 'rare' distances collapses to a single value. This is exactly why the problem needs n>=5.",
+  "exercise": "Derived exercise: compare the 60-degree rhombus above with a square of side 1, and explain why the square is not a counterexample. Solution: a square has four side pairs at distance 1 and two diagonal pairs at distance sqrt(2). Both multiplicities are at most 4, so both distances lie in lowMultiplicityDistances and its cardinality is 2, not less than 2. The rhombus needs the five-fold concentration at distance 1 that comes from its two equilateral triangles.",
+  "job": "history-r1136-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "30088f9758e4c3985b70c889a8715b0de301889b7963e0220cec7c688b6e75f9"
+}

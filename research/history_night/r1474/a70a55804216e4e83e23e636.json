@@ -1,0 +1,13 @@
+{
+  "id": "a70a55804216e4e83e23e636",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/256.lean#L211",
+  "status": "unresolved",
+  "statement": "For n \u2208 \u2115 and a : Fin n \u2192 \u2115 put supNorm(a) = sup{ |\u220f_{i : Fin n} (1 - z^{a i})| : z \u2208 \u2102, |z| = 1 } and f(n) = inf{ supNorm(a) : (\u2200 i, 1 \u2264 a i) and a is monotone (a_0 \u2264 a_1 \u2264 \u2026 \u2264 a_{n-1}) }; in particular f(0) = 1. The claim is that no real c > 0 satisfies log f(n) = \u03a9(n^c) as n \u2192 \u221e, formally \u00ac (\u2203 c > (0 : \u211d), (fun n \u21a6 log (f n)) \u226b (fun n \u21a6 (n : \u211d) ^ c)), where in Mathlib's opened Asymptotics notation u \u226b v means v = O(u) at atTop.",
+  "evidence": "Read research/history_night/r1474/source.lean: lines 44\u201366 define supNorm and f; lines 140\u2013200 prove the elementary bounds \u221a(n+1) \u2264 f(n) and f(n) \u2264 2^n; lines 202\u2013214 are the target declaration, whose proof body is `sorry`. Read the assigned row in research/history_night/r1474/manifest.json (category solved, proof_links []). Fetched https://www.erdosproblems.com/256 on 2026-12-22; it states 'The answer to the specific question asked is no - Belov and Konyagin [BeKo96] proved that log f(n) \u226a (log n)^4'. The job reference directory research/history_night/r1474/references/history-r1474-1 is empty, so no local copy of [BeKo96] existed. I did not inspect a complete proof of the Belov\u2013Konyagin bound.",
+  "gap": "Missing evidence: a verified proof of log f(n) = O((log n)^4) (Belov\u2013Konyagin, Mat. Zametki 59 (1996) 627\u2013629, Corollary 2, p. 629; full proofs in Izv. Math. 60 (1996) 1123\u20131182). The reduction is rigorous: for every c > 0, n^c/(log n)^4 \u2192 \u221e, so n^c = O(log f(n)) together with log f(n) = O((log n)^4) would give n^c = O((log n)^4), a contradiction. What is verified without it: (1/2) log(n+1) \u2264 log f(n) \u2264 n log 2, which leaves polynomial growth undecided. The precise mathematical obstacle is the hard direction of Belov\u2013Konyagin: constructing nondecreasing a_1, \u2026, a_n with sup_{|z|=1} |\u220f (1 - z^{a_i})| \u2264 exp(C (log n)^4) through the free-term estimate for nonnegative integer trigonometric polynomials. I could not reconstruct that argument, and no complete proof was available in the inspected material.",
+  "job": "history-r1474-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "f591764907365d3ad71ab83547e3db565faebab8ccd5bd81ac4cd0757fc38f53"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "2f97a484b8b0c0f8bfbafca3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/878.lean#L198",
+  "status": "unresolved",
+  "statement": "There exists a sequence X:\u2115\u2192\u2115 with X k\u2192\u221e such that max_{n\u2264X k} f(n) / ((X k)\u00b7log(X k)/log log(X k)) \u2192 1 as k\u2192\u221e, where f(n)=\u03a3_{p|n} p^{\u230alog_p n\u230b} and maxUpTo f x = max_{n\u2264x} f(n). (Domain: k\u2208\u2115, X k\u2208\u2115.)",
+  "evidence": "Read the FC source research/history_night/r0775/source.lean lines 196-205: declaration erdos_878.variants.second_question_subsequence, category solved, with no formal_proof link. Read https://www.erdosproblems.com/878 , which states that Erd\u0151s [Er84e] proved max_{n\u2264x}f(n)\u223cx log x/log log x for a sequence of x\u2192\u221e; I did not access Erd\u0151s's 1984 paper. I also read the local pinned copy research/history_night/r0775/references/history-r0775-1/25c99e701a5628d1a93c6812ddc50d6e6a49dc8ec9bd052524007275fc29b9f3.txt (= KitaKen1/erdos-878-lean @ d4a8eecf0606b3eee7342c2040a31c8c30eb5d76, lean/Erdos878/TrackBEndpointParameters.lean), lines 560-634, containing theorem second_question_of_concreteEndpoints (line 613) and theorem erdos_878_parts_ii_proved : erdos_878.parts.ii (line 630). No compilation was possible in this session.",
+  "gap": "No proof of this exact declaration was found or inspected. Missing evidence: Erd\u0151s's paper [Er84e] is unavailable here, and the FC row supplies no formal proof. A strictly stronger statement, erdos_878.parts.ii (the same limit with no subsequence), is declared proved in KitaKen1/erdos-878-lean @ d4a8eec at lean/Erdos878/TrackBEndpointParameters.lean:613-631; if that proof is sound, this row follows with X k=k because Tendsto id atTop atTop and Tendsto.comp. However I inspected only the outer assembly, not the analytic core (TrackBEndpointBridge, FixedLoss and related modules), so I cannot certify it, and a solved tag or a theorem declaration alone is not a proof.",
+  "job": "history-r0775-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "e95500d0cc585989265506d4bbf1b12828a06d3062305d29176f800b5d4bfbef"
+}

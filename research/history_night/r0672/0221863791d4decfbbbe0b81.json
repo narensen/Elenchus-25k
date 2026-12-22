@@ -1,0 +1,13 @@
+{
+  "id": "0221863791d4decfbbbe0b81",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1100.lean#L233",
+  "status": "unresolved",
+  "statement": "For n in N let 1 = d_1 < ... < d_{tau(n)} = n be the divisors of n, tau_perp(n) = card{i : 1 <= i < tau(n), gcd(d_i, d_{i+1}) = 1}, and for k in N let g(k) be the maximum of tau_perp(n) over squarefree n with exactly k distinct prime factors. Then (i) for every real r with 0 <= r < sqrt 2, r^k < g(k) for all sufficiently large k, and (ii) there is a real c > 0 with g(k) < (2-c)^k for all sufficiently large k.",
+  "evidence": "Inspected research/history_night/r0672/source.lean lines 223-237. Read on 2026-12-22: Erdos, Some problems and results on additive and multiplicative number theory, in Analytic Number Theory (Philadelphia 1980), Lecture Notes in Math. 899, pp. 171-182, at https://www.renyi.hu/~p_erdos/1981-33.pdf, p. 173, where (1.6) (2^(1/2)+o(1))^k < max_{v(n)=k} tau_perp(n) < (2-c)^k is announced as proved by Simonovits and Erdos, with only the subset-sum lemma and no proof; Erdos-Tenenbaum, J. Number Theory 31 (1989) 285-311, at https://tenenb.perso.math.cnrs.fr/PPP/div-consec.pdf, section 2 p. 291, where the Erdos-Simonovits argument for squarefree n is called unpublished and is used for the upper bound; and https://www.erdosproblems.com/1100, which repeats the announcement.",
+  "gap": "No proof of the lower bound (2^(1/2)+o(1))^k < g(k) was located: it is only announced in Erdos 1981, p. 173, and Erdos-Tenenbaum 1989, p. 291, explicitly calls the Erdos-Simonovits argument unpublished. Reconstructing the subset-sum construction from these sources was not possible in the allotted time, and no published proof was found. The upper bound half alone follows from Erdos-Tenenbaum 1989, Theoreme 1, which gives g(k) <= 3*(3*2^(-2/3))^k and hence g(k) < (2-c)^k for large k and any c < 2 - 3*2^(-2/3) = 0.110..., but a proof of only one half does not establish the conjunction.",
+  "job": "history-r0672-2",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "01b8993e493a5fa53eefa34bf8611da873768f3fb4d499cf88d76cdf8414037e"
+}

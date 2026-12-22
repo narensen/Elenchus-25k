@@ -1,0 +1,13 @@
+{
+  "id": "ed3630f242db808cf8a972b1",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/SkewesNumber.lean#L75",
+  "status": "unresolved",
+  "statement": "For \u03c0(x) = #{p prime : p \u2264 x} and li(x) = pv \u222b_0^x dt/log t (Real.logIntegral): (i) for every n \u2208 \u2115 with 2 \u2264 n \u2264 10^19, \u03c0(n) < li(n); (ii) there exists n \u2208 \u2115 with 2 \u2264 n, n < exp(72795134/100000) = e^{727.95134}, and li(n) < \u03c0(n). Together this says the least n \u2265 2 with li(n) < \u03c0(n) lies in (10^19, e^{727.95134}); it is a known-bounds statement, not the open value of Skewes's number.",
+  "evidence": "Inspected: source.lean lines 69\u201380 and 84\u2013104; Wikipedia 'Skewes's number' (oldid 1388597432), which gives crossing intervals, credits B\u00fcthe (2015) with extending the no-crossover verification to 10^19, and lists Saouter\u2013Demichel (2010) with the interval [exp(727.95132478), exp(727.95134682)] without RH; B\u00fcthe's arXiv abstract (arXiv:1511.02032), which states ||\u03c8(t) \u2212 t|| \u2264 0.94\u221at for 11 < t \u2264 10^19 and hence li(t) \u2212 \u03c0(t) > 0 for t \u2208 [2, 10^19]; the ANU Open Research record of Saouter\u2013Trudgian\u2013Demichel, Math. Comp. 84 (2015) 2433\u20132446, whose abstract only says that they establish 'a new smaller upper bound for the first x for which the difference is positive' (full text restricted until 2037). The AMS PDF links for the 2010 and 2015 papers could not be retrieved.",
+  "gap": "The exact threshold e^{727.95134} of conjunct (ii) is unverified: the accessible sources give bracketing intervals for the crossing and the 2015 abstract promises only a smaller upper bound, while the papers are paywalled or access-restricted. Conjunct (i) rests on B\u00fcthe's announced computation, not on his proof or certificates, which I did not inspect. I also did not check the zero computations or interval arithmetic behind either numerical bound, and no primary theorem number or page for them could be verified.",
+  "job": "history-r0852-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "ae055903a5eda5f4f30ac90b2f06ed23e5c56016c8da5e042a036c41a68e1931"
+}

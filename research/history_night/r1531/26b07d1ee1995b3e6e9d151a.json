@@ -1,0 +1,13 @@
+{
+  "id": "26b07d1ee1995b3e6e9d151a",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/503.lean#L62",
+  "status": "unresolved",
+  "statement": "In \u211d\u00b3, the largest cardinality of an isosceles set is exactly 8, and 8 is attained. An isosceles set is a nonempty set A of points such that every three distinct points of A determine an isosceles triangle. The source declares erdos_503.variants.R3 : IsGreatest {(A.ncard) | (A : Set \u211d\u00b3) (hA : A.IsIsosceles)} 8, i.e. there is an isosceles set in \u211d\u00b3 with 8 points and there is no isosceles set in \u211d\u00b3 with 9 or more points.",
+  "evidence": "Read research/history_night/r1531/source.lean lines 57-67. Read erdosproblems.com/503 (d=3 answer 8, due to Croft [Cr62]). Read the MathWorld Isosceles Set page and Ionin's abstract (Electron. J. Combin. 16 (2009) #R141), which give I(3)=8, and the abstract of Kido, On Isosceles Sets in the 4-Dimensional Euclidean Space (Int. J. Combinatorics 2010), which records that no 9-point isosceles set exists in \u211d\u00b3 (Croft) and that the 8-point set is unique up to isomorphism. Verified by hand the 8-point construction: take a regular pentagon of circumradius R in a plane with center O and add the two poles P\u00b1 on the perpendicular line through O with |OP\u00b1| = R. Triples inside the planar 6-point set (pentagon plus O) are isosceles. For a pole P and planar points x, y: |Px| = \u221a2\u00b7R for vertices and |PO| = R. Thus for two vertices x, y the triple P, x, y has |Px| = |Py|; for a vertex x and y = O the triple has |PO| = |Ox| = R; for the two poles and a vertex v, |P+v| = |P-v|; for P+, P-, O, |P+O| = |P-O| = R. So every triple is isosceles.",
+  "gap": "The upper bound (no 9-point isosceles set in \u211d\u00b3) is Croft's case analysis (Proc. London Math. Soc. (3) (1962) 400-424). Only summaries of it were available to me (MathWorld, Ionin, Kido); the original paper is a scanned PDF that I could not read in this environment. I verified the 8-point construction but I cannot independently exclude 9 points.",
+  "job": "history-r1531-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "2e7c1118b4da3800bc9da46accb0da5ac2b417c575b12f06c4ac56241591e65e"
+}

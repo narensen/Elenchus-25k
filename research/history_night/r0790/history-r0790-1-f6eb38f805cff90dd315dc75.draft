@@ -1,0 +1,8 @@
+{
+  "id": "f6eb38f805cff90dd315dc75",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/437.lean#L79",
+  "status": "unresolved",
+  "statement": "There exist o_1, o_2 : N -> R with o_1(x) -> 0 and o_2(x) -> 0 as x tends to infinity such that, for all sufficiently large x in N, x * exp(-(sqrt(2) + o_1(x)) * sqrt(log x * log log x)) <= L(x) <= x * exp(-((1/sqrt 2) + o_2(x)) * sqrt(log x * log log x)), where L(x) is the maximum number of square partial products over strictly increasing sequences 1 <= a_1 < ... < a_k <= x.",
+  "evidence": "Read research/history_night/r0790/source.lean lines 75-85: theorem erdos_437.variants.tao is tagged `category research solved` but its proof is `sorry` and no proof link is given; the two-sided bound with constants sqrt(2) and 1/sqrt(2) appears only in the docstring. Read the local reference copy of plby/lean-proofs Erdos437.lean (774 lines): it contains only the qualitative lower bound, no sharp bound. No other local material exists for this ID. I did not inspect Tao's blog post or the Bui-Pratt-Zaharescu paper.",
+  "gap": "Both sharp bounds are asserted only in a docstring; the pinned declaration is `sorry`, with no proof link, and the local formalization proves only x^(1-o(1)) eventually. This is a quantitative refinement of the main positive answer (a variant, not a consequence of it), so the qualitative result does not establish either inequality. Missing evidence: Tao's argument (or the Bui-Pratt-Zaharescu paper), which would be needed to check the exact constants sqrt(2) and 1/sqrt(2); without a primary source the precise exponents cannot be confirmed."
+}

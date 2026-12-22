@@ -1,0 +1,18 @@
+{
+  "id": "0b94e56985007a019118b9e3",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Wikipedia/InverseGalois.lean#L60",
+  "status": "proof_draft",
+  "statement": "For every finite cyclic group G, there exists a finite Galois extension L of Q such that Gal(L/Q) is isomorphic to G.",
+  "evidence": "I read research/history_night/r1123/source.lean lines 57-65. The declaration inverse_galois_problem.variants.cyclic is tagged solved but its proof body is sorry, so I did not treat the tag as evidence. No local proof was supplied. I reconstructed the standard cyclotomic argument using Gal(Q(zeta_p)/Q) = (Z/pZ)^x for prime p and Dirichlet's theorem on primes in arithmetic progressions.",
+  "locator": "research/history_night/r1123/source.lean lines 60-65 (pinned declaration; proof body is sorry). Mathematical input: cyclotomic Galois group computation and Kronecker-Weber theorem, as in L. C. Washington, Introduction to Cyclotomic Fields, Theorem 14.2, together with Dirichlet's theorem.",
+  "argument": "Let n be the order of G. By Dirichlet's theorem choose a prime p with p congruent to 1 modulo n. The extension Q(zeta_p)/Q is Galois with group (Z/pZ)^x, a cyclic group of order p-1. Since n divides p-1, let H be the unique subgroup of Gal(Q(zeta_p)/Q) of index n and let L be the fixed field of H. The Galois correspondence gives Gal(L/Q) isomorphic to Gal(Q(zeta_p)/Q)/H, which is cyclic of order n and hence isomorphic to G. Thus L/Q is a finite Galois extension realizing G.",
+  "method": "Cyclotomic construction: realize G as a quotient of the Galois group of a cyclotomic field. The key dependencies are the computation of Gal(Q(zeta_p)/Q) and Dirichlet's theorem on primes in arithmetic progressions.",
+  "hypotheses": "G is assumed finite and cyclic; n = |G| is used to choose the prime p and the subgroup of index n. No further hypothesis on G is needed. The argument uses Dirichlet's theorem, a nontrivial arithmetic input, and the standard cyclotomic Galois group computation.",
+  "intuition": "Cyclotomic fields supply many abelian Galois groups: for prime p, Gal(Q(zeta_p)/Q) is cyclic of order p-1. A cyclic group of order n appears as a quotient as soon as n divides p-1, and taking a fixed field realizes that quotient exactly.",
+  "exercise": "Derived exercise: if n divides p-1 for a prime p, show that Q(zeta_p) has a subfield L with Gal(L/Q) isomorphic to C_n. Solution: Gal(Q(zeta_p)/Q) is C_(p-1); let H be its unique subgroup of order (p-1)/n and set L = Q(zeta_p)^H. Then Gal(L/Q) is C_(p-1)/H, which is C_n.",
+  "job": "history-r1123-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "df4a24b9ead347bc763b03765db90aa56b4cc325d1f10930b7a6661ffc3024fe"
+}

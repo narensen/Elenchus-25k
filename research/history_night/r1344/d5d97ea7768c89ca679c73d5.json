@@ -1,0 +1,18 @@
+{
+  "id": "d5d97ea7768c89ca679c73d5",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/669.lean#L174",
+  "status": "proof_draft",
+  "statement": "For all k, n \u2208 \u2115, maxLinesExactly k n \u2264 maxLinesAtLeast k n, where maxLinesExactly k n is the supremum over all n-point sets S \u2286 \u211d\u00b2 of the number of distinct lines spanned by two points of S and containing exactly k points of S, and maxLinesAtLeast k n is the same supremum with 'at least k' replacing 'exactly k'.",
+  "evidence": "Read research/history_night/r1344/source.lean lines 38-125 (definitions) and 171-185 (declaration erdos_669.variants.exactly_le_atLeast at line 175 with its full Lean proof at lines 176-185), and the manifest row for this ID. The source proof is not a `sorry`; I read it and checked its mathematical content. I did not run Lean.",
+  "locator": "FormalConjectures/ErdosProblems/669.lean, declaration erdos_669.variants.exactly_le_atLeast at line 175, proof lines 176-185; local copy research/history_night/r1344/source.lean lines 171-185.",
+  "argument": "Fix k, n. For any finite S \u2286 \u211d\u00b2, every line through exactly k points of S is a line through at least k points of S, so the exactly-k line set is a subset of the at-least-k line set and its cardinal is no larger. Both sets are finite: each counted line is affineSpan \u211d {p,q} for some p,q \u2208 S, and S \u00d7 S is finite. Hence for every S, #exactly(S) \u2264 #atLeast(S) \u2264 maxLinesAtLeast k n. The set lineCountsExactly k n is nonempty (an n-point set exists) and bounded above by n\u00b2, so maxLinesExactly k n = sSup(lineCountsExactly k n) is the supremum of the numbers #exactly(S), and therefore maxLinesExactly k n \u2264 maxLinesAtLeast k n.",
+  "method": "Pointwise inclusion linesWithPointsFor k S \u2286 linesWithAtLeastPointsFor k S, monotonicity of the supremum, finiteness of the line sets from pair spanning, and the n\u00b2 upper bound for both suprema.",
+  "hypotheses": "Only k, n \u2208 \u2115 are assumed; the inclusion argument works for every k, although the definition is documented as intended for k \u2265 2. The inequality is not claimed to be an equality for each S.",
+  "intuition": "Lines through exactly k points are a subcollection of lines through at least k points, and maximizing over more lines can only increase the maximum.",
+  "exercise": "Derived exercise: show the pointwise inequality can be strict. Solution: take 3 collinear points S in \u211d\u00b2. The only line spanned by pairs contains all 3 points, so #exactly-2(S) = 0 while #atLeast-2(S) = 1; hence the per-configuration counts differ. The maxima still agree for k = 2, since 3 points in general position give C(3,2) = 3 two-point lines.",
+  "job": "history-r1344-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "18af5af86d1308eed70ba8ac9ad6c30685c4325fb593384c44d9525fc8614587"
+}

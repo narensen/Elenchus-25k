@@ -1,0 +1,13 @@
+{
+  "id": "0c128888a30ea9c0c0b36a8c",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/633.lean#L109",
+  "status": "unresolved",
+  "statement": "Let T be a triangle in R^2 and n a natural number. Call T n-simili-cuttable if there are n triangles whose closed triangular regions cover T, whose interiors are pairwise disjoint, and any two of which are similar. Claim: for every triangle T and every n not in {0,2,3,5}, T is n-simili-cuttable. (n = 0 is impossible for every T, since the empty union cannot cover the non-empty triangle T, so the claim concerns n = 1, 4, 6, 7, 8, ...)",
+  "evidence": "Read research/history_night/r0719/source.lean lines 107-111: the declaration IsSimiliCuttable.of_ne_zero_two_three_five, with proof sorry and the comment 'This is proved in [So09]'. Read the Problem 633 summary at https://www.erdosproblems.com/633, which reports that Soifer proved that, relaxing congruence to similarity, every triangle can be cut into n similar triangles when n is not 2, 3 or 5. Checked the Springer record https://link.springer.com/book/10.1007/978-0-387-74652-4 for [So09]: the book is paywalled and only chapter titles are visible. Checked archive.org metadata for the 1990 edition (item howdoesonecuttri0000soif): access-restricted, no readable text. No proof text was inspected.",
+  "gap": "The only cited source is Soifer's book [So09], which is not accessible: the Springer edition is paywalled and the archive.org scan is lending-restricted. The accessible secondary summary (erdosproblems.com/633) asserts the result without proof. I did not obtain or verify explicit dissections into 6, 7 and 8 similar triangles (which, together with the observation that subdividing one piece into 4 similar pieces replaces n by n+3, would cover all n >= 6), nor any other rigorous construction. Until Soifer's proof or an independent construction is inspected, the claim remains unverified.",
+  "job": "history-r0719-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "abb1d760ce278e7dfe5b6dcdb58ec791a8321bac6a2c926dd4d15c2f15df2b83"
+}

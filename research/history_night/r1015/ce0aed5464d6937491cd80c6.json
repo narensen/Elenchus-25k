@@ -1,0 +1,13 @@
+{
+  "id": "ce0aed5464d6937491cd80c6",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/757.lean#L62",
+  "status": "unresolved",
+  "statement": "Let A \u2286 \u211d be finite, write h(A) for the largest size of a Sidon subset of A (a subset in which all pairwise sums x+y with x \u2264 y are distinct), and call c \u2208 \u211d admissible if every finite A \u2286 \u211d with |B \u2212 B| \u2265 11 for all 4-element B \u2286 A (equivalently, every four elements determine at least five distinct pairwise differences) contains a Sidon subset S \u2286 A with c\u00b7|A| \u2264 |S|. Then sup{c \u2208 \u211d : c is admissible} < 3/5.",
+  "evidence": "Read research/history_night/r1015/source.lean lines 60-65 (erdos_757.variants.upperBound). Fetched arXiv:2602.23282v2 (Ma and Tang): Theorem 1.5 (c* = inf_n f(n)/n), Theorem 1.6 (9/17 \u2264 c* \u2264 4/7), Lemma 5.1 with A_base = {0,136,200,243,246,249,272,286,298,323,400,528,596,1056} and h(A_base) = 8 certified there by exhaustive enumeration of all 1001 four-subsets and all 2^14 subsets, and the \u00a75.1 proof of the upper bound. Fetched erdosproblems.com/757, which records Gy\u00e1rf\u00e1s-Lehel c \u2264 3/5 from the first n Fibonacci numbers and Ma-Tang c \u2264 4/7. I could not run or reproduce either exhaustive check, and I found no hand-checkable certificate for h(A_base) \u2264 8.",
+  "gap": "To prove the strict inequality one needs a finite (4,5)-set A with h(A)/|A| < 3/5, since sup{c admissible} = inf_n f(n)/n \u2264 h(A)/|A|. The inspected sources give only (i) A_base (14 points, claimed h = 8, giving 4/7), whose upper bound h \u2264 8 requires an exhaustive search over 16384 subsets that this job cannot perform, and (ii) the Gy\u00e1rf\u00e1s-Lehel Fibonacci construction, whose exact sequence is not given in the accessible material and whose recorded conclusion c \u2264 3/5 is non-strict, so it does not by itself settle the strict Lean target. Missing evidence: a non-computational certificate that h(A_base) \u2264 8, or the explicit Fibonacci set together with a verified count of its largest Sidon subset.",
+  "job": "history-r1015-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "149d7037022b6c3e416849de9bc47d5bc5cc03949b1fcf6ee915d40a5fa6a26b"
+}

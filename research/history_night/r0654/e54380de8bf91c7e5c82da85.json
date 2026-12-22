@@ -1,0 +1,13 @@
+{
+  "id": "e54380de8bf91c7e5c82da85",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/961.lean#L85",
+  "status": "unresolved",
+  "statement": "Erdos's 1955 upper bound for f. With f(k) := least n such that every n consecutive integers greater than k contain an integer having a prime divisor > k: for all sufficiently large k, f(k) < 3k/log k, where log is the natural logarithm and the inequality is real-valued. Lean: `theorem erdos_961.variants.erdos_upper_bound : forall^f k in atTop, f k < 3 * k / log k` (the file has `open Filter Real`, so `log` is Real.log and `f k : Nat` is coerced to Real; the `forall^f ... in atTop` quantifier discards the finitely many k where the right-hand side is 0 or negative). This is a strengthening of the Sylvester-Schur bound f(k) <= k; it is a variant (upper bound), not a negation, and it does not settle the open conjecture that f(k) << (log k)^O(1).",
+  "evidence": "Inspected research/history_night/r0654/source.lean lines 82-88: docstring 'Erdos [Er55d] proved f(k) < 3 k / log k for sufficiently large k', declaration at lines 85-87 with body `sorry`; also lines 64-73 (definition of f via sInf) and lines 75-80 (the open conjecture). Also inspected erdosproblems.com/961, which states 'Erdos [Er55d] proved f(k) < 3 k/log k'. The manifest entry has no proof_links (proof_links []), and the local reference directory research/history_night/r0654/references/history-r0654-1 is empty; I did not obtain Erdos [Er55d] or any exposition of its proof.",
+  "gap": "No proof is drafted. Missing evidence: a readable copy of Erdos's argument [Er55d] (or a rigorous secondary exposition), and the analytic machinery it requires: an upper bound for the number of (k+1)-smooth integers in a short interval (or a Sylvester-Schur-type binomial coefficient/prime product argument pushed with explicit estimates strong enough to gain the factor log k), together with the explicit constants that produce the coefficient 3 and the eventual threshold. What can be verified easily from the pinned source is only f(k) <= k (Sylvester-Schur), which is far weaker. The Lean body is `sorry`, and I did not reconstruct the proof independently, so I do not claim the statement is proved here.",
+  "job": "history-r0654-1",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "training_eligible": false,
+  "reviewed": false,
+  "source_sha256": "1e76639666bf32104ccab703fe11cecebb436ae99aa36e84449b693e3cdc539c"
+}

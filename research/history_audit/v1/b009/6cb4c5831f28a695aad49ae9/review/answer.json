@@ -1,0 +1,19 @@
+{
+  "id": "6cb4c5831f28a695aad49ae9",
+  "input_sha256": "e2fb5bf04ec3d378792416f5690ec8f59e2fbe4354b853a7b49694dfed42ca3d",
+  "decision": "repair",
+  "checks": {
+    "scope": "The candidate targets FormalConjectures/ErdosProblems/576.lean, declaration erdos_576.variants.janzer_sudakov at lines 113-118, exactly. It states the fixed-k, k >= 3 Big-O[atTop] upper bound with exponent 2 - 1/(k-1) + 1/((k-1)2^(k-1)), identifies it as an upper-bound variant rather than an order determination, and notes that for k=3 the resulting n^(13/8) bound is weaker than n^(8/5). No open sibling is solved.",
+    "evidence": "I read source.lean and input.json and independently retrieved arXiv:2211.02015v3 and erdosproblems.com/576. Theorem 1.4 gives the stated bound; Theorem 1.5 gives the corresponding supersaturation; Lemmas 2.5 and 2.6 state Hatami's inequality and the Jiang-Yepremyan regularization lemma; the reflection apparatus appears in Sections 2.2-2.3. The Lean declaration is closed by sorry, and the candidate expressly does not treat it or claim Lean verification.",
+    "logic": "The argument is mathematically sound: iterating the reflection inequality gives hom(H,G;X_i) >= hom(H,G;R)^(2^m)/hom(H,G)^(2^m-1); reflectivity of Q_k applies to pairs in one bipartition class; combining Hatami's lower bound with hom(H,G;X_i) <= n Delta(G)^t gives the threshold alpha; the union bound leaves at least half of the homomorphisms injective; division by |Aut(Q_k)| gives copies; Jiang-Yepremyan removes almost-regularity under e(Q_k) >= v(Q_k); and a maximum cut handles arbitrary hosts. The exponent and edge-count calculation are correct.",
+    "dependencies": "Checked dependencies include Hatami's lemma, the Jiang-Yepremyan regularization lemma, and reflectivity of Q_k as proved in the cited paper. The hypotheses k >= 3 imply e(Q_k)=k2^(k-1) >= v(Q_k)=2^k and 0 < alpha=(2^(k-1)-1)/((k-1)2^(k-1)) < 1. Constants depend only on k, apart from the harmless intermediate K. Finitely small n can be absorbed into C(k).",
+    "views": "The statement, evidence, locator, argument, method, hypotheses, and derived exercise are accurate and consistent. The exercise correctly gives 13/8 versus 8/5 and proves that alpha > 1/k, equivalently 2^(k-1) > k, for all k >= 3. However, the intuition contains a corrupted mathematical expression.",
+    "formatting": "Most formulas and delimiters are properly formed, but `intuition` contains the malformed expression `$n\\Delta(Q? no, G)^{2^{k-1}}$`; it should be `$n\\Delta(G)^{2^{k-1}}$`. Also, in step 4 of `argument`, the intermediate consequence of halving edge density is imprecisely stated as at least 2C' rather than the immediate 4C'.",
+    "family": "The candidate correctly places the declaration among its siblings: it does not claim the open exact-order statement, explicitly compares with Sudakov-Tomon, and notes the stronger Erdős-Simonovits n^(8/5) bound for Q_3. There is no negation, duplicate-theorem, or sibling-confusion problem.",
+    "rights": "source.lean lines 1-15 state Apache License 2.0, and the retrieved arXiv page marks the paper under arXiv's perpetual non-exclusive license. The candidate only cites and paraphrases results without reproducing substantial protected text. No redistribution blocker is required for this mathematical review, but licensing checks for redistribution and formal certification remain separate; no Lean verification is claimed."
+  },
+  "issues": [
+    "In `intuition`, replace the corrupted formula `$n\\Delta(Q? no, G)^{2^{k-1}}$` with `$n\\Delta(G)^{2^{k-1}}$` or an unambiguous equivalent.",
+    "In step 4 of `argument`, retaining at least half the edges changes density p to density at least p/2, so p >= 8C'n^{-alpha} gives bipartite density at least 4C'n^{-alpha}. The stated at-least-2C' conclusion is weaker than what follows and does not invalidate the proof, but the intermediate arithmetic should be corrected to 4C' for accuracy."
+  ]
+}

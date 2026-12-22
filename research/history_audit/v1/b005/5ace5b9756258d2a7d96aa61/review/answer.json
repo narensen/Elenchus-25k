@@ -1,0 +1,18 @@
+{
+  "id": "5ace5b9756258d2a7d96aa61",
+  "input_sha256": "6112e61c3e7ae0ff414b6ba69d34695e9bb6b2f53f0a2ff67c4d60b117a016b3",
+  "decision": "repair",
+  "checks": {
+    "scope": "The candidate statement matches the formal signature of chromaticNumber_johnson_2k_k_lower_bound_odd in Assigned module FormalConjectures/ErdosProblems/835.lean: for every natural k with 3 ≤ k, k ≤ 300, and Odd k, k + 1 < χ(J(2k,k)). The upper bound 300 follows the formal hypothesis, not the docstring's 203. The proof establishes the stronger statement for all odd k ≥ 3, which entails the assigned scope.",
+    "evidence": "Direct inspection of source.lean confirms the declaration at lines 170–174 with hypotheses (hk : 3 ≤ k), (hk' : k ≤ 300), and (hk_odd : Odd k). The docstring at line 168 says k ≤ 203, so the candidate accurately reports the inconsistency. The cited comparison lemma div_johnsonBound_le_chromaticNum_johnson is at lines 152–159, though the candidate proof does not depend on it.",
+    "logic": "The core mathematical argument is valid. Every (k+1)-subset yields a clique of size k+1, so χ ≥ k+1. If χ ≤ k+1, then every such clique uses all k+1 colors exactly once. Complementing each color class gives blocks of size k such that every (k−1)-subset lies in exactly one block. Counting pairs (T,B) with R ⊆ T ⊆ B, |R|=k−2, |T|=k−1, and B in a fixed color class gives k+2 = 2m, impossible for odd k. Quantifiers, boundary k=3, and the strict inequality are handled correctly.",
+    "dependencies": "The argument is elementary and self-contained; it uses the standard adjacency characterization of the Johnson graph and finite double counting. It does not rely on the Johnson-bound estimate, on the registry links, on any unproved sibling theorem, or on formal Lean verification. The source lemma div_johnsonBound_le_chromaticNum_johnson exists but is not needed by the supplied proof.",
+    "views": "The statement, evidence, locator, argument, method, hypotheses, and intuition are accurate. The derived exercise's central conclusion is also correct, but its solution contains a concrete arithmetic error noted in the issues list.",
+    "formatting": "All required candidate fields are nonempty strings, the declaration and source locators are precise, and the mathematical notation is readable. The defect is mathematical rather than structural.",
+    "family": "The assigned odd-case theorem is a bounded version of the source declaration johnson_chromaticNumber_odd at lines 182–184, which covers all odd k > 2. It overlaps the k ≤ 8 theorem at lines 164–166 for odd k in {3,5,7}. It is also related to johnson_chromaticNumber_composite at lines 193–195 because odd k > 2 makes k+1 an even composite number. These relationships are consistent and the candidate does not improperly rely on a sibling.",
+    "rights": "The pinned source header declares copyright 2025 The Formal Conjectures Authors and licenses the file under Apache License 2.0. The candidate supplies an independent elementary proof and does not reproduce external pages linked from the source. No licensing check was performed on the linked registry or Johnson-graphs pages, and redistribution authorization and formal certification remain separate questions."
+  },
+  "issues": [
+    "In the derived exercise solution, the sentence 'Counting blocks through a fixed point would give 1 + (6-1)/(3-1) = 5/2' is arithmetically wrong because 1 + 5/2 = 7/2. The correct calculation is (6-1)/(3-1) = 5/2, equivalently 2r = 5. Remove the unnecessary leading 1. The subsequent double-count equation k+2 = 5 = 2m is correct."
+  ]
+}
