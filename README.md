@@ -9,6 +9,8 @@
 
 ---
 
+> **Archived learning project.** The pilots did not establish improved general mathematical reasoning. See the [retrospective](paper/RETROSPECTIVE.md) for results, limitations and corrections. Plans and queues are historical.
+
 ## Overview
 
 A model that rejects every weakened theorem can look strong on disproof tasks even if it cannot identify *which* assumptions actually matter. **Elenchus** (*ἔλεγχος*, Socratic refutation) studies hypothesis sensitivity in Lean 4 by pairing true theorems with independently presented premise mutations:
@@ -104,7 +106,7 @@ Model weights (`*.pt`, `*.safetensors`, `*.pkl`, `*.joblib`), raw worker/run log
 
 ## Exploratory Model Pilots
 
-Local fine-tuning and inference pilots (including Kimina-Prover-Preview-Distill-1.5B experiments on the 84-claim development set and miniF2F validation) are documented under [`reports/kimina/`](reports/kimina/) and summarized in [`reports/kimina/matched/RESULTS.md`](reports/kimina/matched/RESULTS.md). These runs are exploratory diagnostics only and do not constitute official benchmark claims; upcoming blind evaluations are tracked in [`paper/EVALUATION_QUEUE.md`](paper/EVALUATION_QUEUE.md).
+Local fine-tuning and inference pilots (including Kimina-Prover-Preview-Distill-1.5B experiments on the 84-claim development set and miniF2F validation) are documented under [`reports/kimina/`](reports/kimina/) and summarized in [`reports/kimina/matched/RESULTS.md`](reports/kimina/matched/RESULTS.md). These runs are exploratory diagnostics only and do not constitute official benchmark claims; the unexecuted evaluation backlog is recorded in [`paper/EVALUATION_QUEUE.md`](paper/EVALUATION_QUEUE.md).
 
 ---
 

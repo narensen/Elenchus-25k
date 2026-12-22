@@ -1484,3 +1484,7 @@ Dec 23 Helium extraction task acc6d70f-09e0-4e43-a435-1eae9d663816 under researc
 Advanced local inventory screened with ~/.cache/elenchus/qwen-cuda/bin/python -B screen.py in research/generalization/v1/advanced. See inventory.json and screening.sha256. 709 extracted, 328 pending (91 algebra, 66 statistics, 171 calculus), 90663 response tokens including 56816 restricted calculus. No approvals, integration or training. Original Precalculus regeneration in scratch matched original bytes. Flash review still blocked.
 
 Helium completion reconciled (gemini-helium-high). Extractor and both pool hashes matched, screening.sha256 passed. Of 23 repeated statistics question pairs, 20 retained once for review and 3 excluded entirely. 328 distinct exact question texts pending, no approvals.
+
+Dec 23 user closed project. Stopped qwen-math-pilot.service, no restart. Retrospective audit in progress.
+
+Project closed by user. qwen-math-pilot inactive, partial Kimina 256/500 excluded. Retrospective paper/RETROSPECTIVE.md, recorded-count check python3 reports/qwen_math/audit_results.py. No automatic restart, further collection, training or publication.
