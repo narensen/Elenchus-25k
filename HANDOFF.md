@@ -1461,3 +1461,26 @@ Saved requested manual benchmark backlog in paper/EVALUATION_QUEUE.md. Only exis
 User stopped all operations. kimina-long42 inactive, no project services or queued jobs active. Partial 8192-token outputs preserved, last complete replay 2048. Manual queue on hold. No restart without explicit user request.
 Qwen Math 1.5B Instruct local SFT and shared math evaluation authorized. No paid API calls.
 Qwen2.5-Math-1.5B-Instruct verified weights. qwen-math-pilot.service 16162e4288cb48988e8e72ee09ce679b. reports/qwen_math/README.md and run.log. Kimina initial 16 MATH-500 responses saved. Qwen multi-view SFT then Qwen original, SFT, Kimina and Kimina GRPO eval. No frontier calls. All prior stopped services remain stopped.
+
+Generalization planning started. Read-only coverage and paired Qwen result analysis, no new training, generation or benchmark dispatch. Qwen scores 367 and 360 of 500. Existing qwen-math-pilot.service active on Kimina.
+Generalization planning complete in paper/GENERALIZATION.md. Antigravity read-only coverage count task 47088c97-794a-4187-a613-2429b9c3a006 executed gemini-helium-high, no worker writes. Checked release hash matches. reports/qwen_math/qwen.scored.json c590399cc5f3efa14619258998f82d3e3f27e379edc1f45d89b0b72f468dd64f and qwen_sft.scored.json 3d368ee95c884a1e22779f0e92991d790ff85257c462c4958db9aac6d0fe2767 paired by 500 IDs, 26 gains and 33 losses. Next proposed step is supplementary source inventory and rights screening. No new jobs or training launched. Check existing qwen-math-pilot status before any recovery.
+
+Dec 23 generalization pilot started. research/generalization/v1 separate candidate staging, no training or benchmark changes. Qwen service active evaluating Kimina.
+Pilot extraction task ff7b1680-981b-4668-9823-3eaeeabe1255, Antigravity gemini-helium, work/gsm_pool.jsonl and extract_gsm.py. No integration.
+
+Dec 23 user paused for budget plan. research/generalization/v1/work/candidates.jsonl 9aac7d196694f3d5c10b0f4c8ccb5b8a0974aa3937424e8644cece144a8271ac is a local provisional screen only. 100 OpenStax and 100 GSM8K, 39933 candidate assistant tokens, zero approved. Helium extraction ff7b1680-981b-4668-9823-3eaeeabe1255 complete (gemini-helium-high). No further collection or training. See paper/GENERALIZATION.md Dec 23 for proposed one-run screen. Existing qwen-math-pilot evaluation active, Kimina 208 when checked.
+
+Dec 23 V2 approved. Resuming CPU-only data preparation and capacity checks before the single mixed run.
+
+Dec 23 V2 preparation. research/generalization/v1/prepare_v2.py under ~/.cache/elenchus/qwen-cuda/bin/python -B. work/v2_context/core.jsonl e991e3545adf2ea5f8992134746377f663443667609cdc2ebb641530e1eb1c5c 7006 rows, 2320 targets, 605171 response tokens. supply.jsonl is a capacity index only (578395 possible tokens, zero approved). pilot_review.jsonl binds original pilot and flags screening disagreements. No new GPU job. Next reconcile and independently review before expanding, source missing topics and freeze separate 200 evaluation items. Do not train on inventory.
+
+V2 pilot reconciliation and independent review availability check started. Existing Kimina evaluation continues.
+
+Dec 23 V2 independent review BLOCKED. OpenCode standard DeepSeek Flash task 91c46cf8-8a94-4756-9f85-9b91c6b788c3 failed before review with weekly Go usage limit. No paid fallback or model change. Local reconciliation complete via ~/.cache/elenchus/qwen-cuda/bin/python -B research/generalization/v1/reconcile_v2.py. work/v2_context/reconciliation.jsonl SHA256 165729dd36e018e6151403c60c7b1b01b8699ad2ddd00854186eb80c36d10454. 173 pending, 22 same pattern/topic, 3 near text, 2 shared formula templates excluded conservatively. coverage.json is a heuristic inventory. No approvals or new training. Resume with a fresh independent Flash task on the first five pending pilot IDs when allowance returns. Require full independent review before scaling. Broader source coverage and a disjoint evaluation panel remain outstanding.
+Dec 23 user authorized additional Helium extraction in isolated research pool. No review or training.
+
+Dec 23 Helium extraction task acc6d70f-09e0-4e43-a435-1eae9d663816 under research/generalization/v1/advanced. Separate research inventory only.
+
+Advanced local inventory screened with ~/.cache/elenchus/qwen-cuda/bin/python -B screen.py in research/generalization/v1/advanced. See inventory.json and screening.sha256. 709 extracted, 328 pending (91 algebra, 66 statistics, 171 calculus), 90663 response tokens including 56816 restricted calculus. No approvals, integration or training. Original Precalculus regeneration in scratch matched original bytes. Flash review still blocked.
+
+Helium completion reconciled (gemini-helium-high). Extractor and both pool hashes matched, screening.sha256 passed. Of 23 repeated statistics question pairs, 20 retained once for review and 3 excluded entirely. 328 distinct exact question texts pending, no approvals.
