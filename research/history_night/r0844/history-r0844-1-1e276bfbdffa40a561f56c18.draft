@@ -1,8 +1,0 @@
-{
-  "id": "1e276bfbdffa40a561f56c18",
-  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/920.lean#L77",
-  "status": "unresolved",
-  "statement": "Let f_3(n) be the maximum chromatic number of a triangle-free simple graph on n vertices. Then f_3(n) = Θ((n/log n)^{1/2}) as n → ∞: there are constants 0 < c ≤ C with c·(n/log n)^{1/2} ≤ f_3(n) ≤ C·(n/log n)^{1/2} for all sufficiently large n (log natural). This is a variant of Erdős Problem 920.",
-  "evidence": "Read research/history_night/r0844/source.lean lines 74-80: declaration erdos_920.variants.k_eq_3 with no proof link. Fetched https://www.erdosproblems.com/1104: it states (1-o(1))(n/log n)^{1/2} ≤ f(n) ≤ (2+o(1))(n/log n)^{1/2} for the maximum chromatic number f(n) of triangle-free n-vertex graphs, with the upper bound due to Davies–Illingworth [DaIl22] and the lower bound following from a construction of Hefty–Horn–King–Pfender [HHKP25]. Fetched https://www.erdosproblems.com/920: it asserts f_3(n) ≍ (n/log n)^{1/2}. No local reference file exists for this job.",
-  "gap": "Both halves are deep results I could not reproduce. Upper bound: Davies–Illingworth's entropy/Shearer-method estimate for triangle-free graphs; the Graver–Yackel-type Ramsey translation I can reconstruct gives only f_3(n) ≪ (n log log n/log n)^{1/2}, a log log n factor weaker. Lower bound: a triangle-free graph with χ ≫ (n/log n)^{1/2} needs the Kim/HHKP random construction; the elementary Ramsey transfer with Erdős's r(3,t) ≫ t^2/(log t)^2 gives only f_3(n) ≫ n^{1/2}/log n. Missing evidence: verified proofs of the two cited bounds; neither paper was read, and their arguments are not in the local references."
-}

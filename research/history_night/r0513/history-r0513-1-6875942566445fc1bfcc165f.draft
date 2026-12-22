@@ -1,8 +1,0 @@
-{
-  "id": "6875942566445fc1bfcc165f",
-  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L106",
-  "status": "unresolved",
-  "statement": "There exists n₀ ∈ ℕ such that for every finite set V with |V| ≥ n₀ and all simple graphs G₁, G₂ on V with Δ(G₁) ≤ 3 and (Δ(G₁)+1)(Δ(G₂)+1) ≤ |V|+1, G₁ and G₂ pack (there is a permutation σ of V such that G₁.Adj u v implies ¬G₂.Adj (σ u) (σ v) for all u, v ∈ V).",
-  "evidence": "Read research/history_night/r0513/source.lean lines 98–111 and the manifest row (source sha256 84b1a28a0bc40260ee71650158dae0ab90f194315f6736ef454b97498f02ef8e). Fetched arXiv:2612.10346 (Kim–Liu) and arXiv:2612.05794 (Lin–Yang). Kim–Liu §1 states that Csaba–Shokoufandeh–Szemerédi [Combinatorica 23 (2003) 35–72] proved the Δ ≤ 3 case for large n, and their Theorem 1.3 re-proves the exact bound for min{Δ(H), Δ(F)} ≤ K and large n; Lin–Yang prove the bounded-Δ₁ case for large n. Neither fetched text reproduces the CSS03 proof.",
-  "gap": "Missing evidence: an inspected proof of the Δ ≤ 3 case. The CSS03 paper is not in the local references and was not fetched or verified; the fetched texts only cite it. Kim–Liu Theorem 1.3 proves the statement for all large n, but by a 58-page regularity-lemma/blow-up argument I did not reconstruct. The elementary link count gives only n > 2Δ₁Δ₂ = 6Δ₂, while the statement needs n ≥ 4Δ₂+3; the interval 4Δ₂+3 ≤ n ≤ 6Δ₂ is not covered by any argument I checked."
-}

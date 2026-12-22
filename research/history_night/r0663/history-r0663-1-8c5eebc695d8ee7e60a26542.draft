@@ -1,9 +1,0 @@
-{
-  "id": "8c5eebc695d8ee7e60a26542",
-  "name": "erdos_1182.parts.i",
-  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/1182.lean#L115",
-  "status": "unresolved",
-  "statement": "Let f(n) be the maximum number of edges of a connected graph G on n vertices with R(K_3,G)=2n-1, and f(0)=0. Then f(n) = Theta(n^{3/2}(log n)^{1/2}) as n tends to infinity, i.e. there are constants c,C>0 and N such that c*n^{3/2}(log n)^{1/2} <= f(n) <= C*n^{3/2}(log n)^{1/2} for all n>=N.",
-  "evidence": "Read research/history_night/r0663/source.lean lines 92-119: the definition of erdos_1182.parts.i.answer and the theorem statement, with the surrounding comments at lines 104-114. Fetched https://www.erdosproblems.com/1182: it records the lower bound n^{3/2}(log n)^{1/2} << f(n) from Burr-Erdos-Faudree-Rousseau-Schelp and says a 2026 Palomar project 'claims' the matching upper bound, while explicitly stating that inclusion is not an endorsement of correctness. Fetched the registry metadata at https://data.palomar-registry.org/entries/PALOMAR-2026-11-28-000021-v1.json: its abstract says the upper bound is proved by an AI system following the triangle-free process and has not been reviewed by a human, and that the best published upper bound was O(n^{3/2} log n) (Sudakov). I did not inspect or verify the Lean solution file.",
-  "gap": "No refereed proof of the matching upper bound f(n) <= C*n^{3/2}(log n)^{1/2} is available. The published bounds are n^{3/2}(log n)^{1/2} << f(n) (BEFRS80) and f(n) << n^{5/3}(log n)^{2/3} (BEFRS80) or f(n) << n^{3/2} log n (Sudakov), leaving a factor sqrt(log n). The only claimed proof is an unreviewed AI-generated Lean formalization (Palomar entry PALOMAR-2026-11-28-000021), which I could not independently verify; the registry abstract alone is not sufficient evidence for the Theta assertion."
-}

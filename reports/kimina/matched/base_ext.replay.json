@@ -1,0 +1,67 @@
+[
+  {
+    "id": "aime_1984_p15",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "aime_1991_p1",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_2rootsintpoly_am10tap11eqasqpam110",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_2rootspoly_apatapbeq2asqp2ab",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_sqineq_2at2pclta2c2p41pc",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_sqineq_2unitcircatblt1",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_sqineq_4bap1lt4bsqpap1sq",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12_2000_p5",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12a_2008_p2",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12a_2009_p2",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

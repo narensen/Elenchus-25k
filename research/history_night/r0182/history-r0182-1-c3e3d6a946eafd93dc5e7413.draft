@@ -1,8 +1,0 @@
-{
-  "id": "c3e3d6a946eafd93dc5e7413",
-  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/944.lean#L82",
-  "status": "unresolved",
-  "statement": "For every integer k >= 4 such that k - 1 is not prime, there exists a finite simple graph G with chromatic number k such that every vertex is critical and no critical edge exists (every critical edge set has at least 2 edges). Formally: for (k : Nat), 4 <= k, and Not (k - 1).Prime, there are V : Type u and G : SimpleGraph V with G.IsErdos944 k 1.",
-  "evidence": "Read manifest.json (category solved, no proof links) and source.lean lines 76-85 (proof is sorry). Fetched erdosproblems.com/944 on 2026-12-22: it states Lattanzio proved there exist such graphs for all k such that k - 1 is not prime; Jensen's 2002 paper excerpt says Lattanzio produced an infinite family covering all chromatic numbers k >= 5 except those where k - 1 is prime. The smallest instance k = 5 (k - 1 = 4 is not prime) was independently verified computationally here with C17(1,3,4,5), a 5-chromatic vertex-critical circulant with no critical edge and independence number 4.",
-  "gap": "The general construction for arbitrary k with k - 1 composite is not reconstructed or checked here; only the k = 5 instance was verified independently, and a single instance does not prove the universally quantified statement. Lattanzio's paper (A note on a conjecture of Dirac, Discrete Math. 2002, 323-330) was not personally inspected, so the theorem for general k rests on secondary sources (the problem website and Jensen's paper), which is insufficient for a proof draft."
-}

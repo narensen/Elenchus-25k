@@ -1,0 +1,377 @@
+[
+  {
+    "id": "algebra_2rootsintpoly_am10tap11eqasqpam110",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_2rootspoly_apatapbeq2asqp2ab",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_sqineq_2at2pclta2c2p41pc",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12_2000_p5",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12_2001_p9",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12a_2009_p2",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12a_2016_p3",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12a_2017_p2",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "amc12b_2003_p9",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "induction_sum_odd",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_10",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_101",
+    "ok": true,
+    "log": "<stdin>:8:5: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n<stdin>:14:5: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_104",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_109",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_110",
+    "ok": true,
+    "log": "<stdin>:6:25: warning: This simp argument is unused:\n  Complex.I_mul_I\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Complex.ext_iff]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_116",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_119",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_123",
+    "ok": true,
+    "log": "<stdin>:4:30: warning: Variable name `h\u2080` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\u2080\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_126",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_13",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_140",
+    "ok": true,
+    "log": "<stdin>:4:32: warning: Variable name `h\u2080` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\u2080\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_15",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_159",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_181",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_182",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_190",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_214",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_245",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_251",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_327",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_35",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_410",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_455",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_462",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_48",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_51",
+    "ok": true,
+    "log": "<stdin>:4:30: warning: Variable name `h\u2080` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\u2080\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_510",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_536",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_55",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_568",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_616",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_67",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_89",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_algebra_96",
+    "ok": true,
+    "log": "<stdin>:4:34: warning: Variable name `h\u2080` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\u2080\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n<stdin>:7:2: warning: Unused tactic linter: `norm_num at h\u2084` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_101",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_102",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_132",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_136",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_149",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_188",
+    "ok": true,
+    "log": "'checkProof' does not depend on any axioms\n"
+  },
+  {
+    "id": "mathd_numbertheory_200",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_202",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_24",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_252",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_269",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_284",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_30",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_33",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_335",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_37",
+    "ok": true,
+    "log": "'checkProof' does not depend on any axioms\n"
+  },
+  {
+    "id": "mathd_numbertheory_403",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_45",
+    "ok": true,
+    "log": "'checkProof' does not depend on any axioms\n"
+  },
+  {
+    "id": "mathd_numbertheory_458",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_466",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_48",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_629",
+    "ok": true,
+    "log": "<stdin>:12:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_640",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_739",
+    "ok": true,
+    "log": "'checkProof' does not depend on any axioms\n"
+  },
+  {
+    "id": "mathd_numbertheory_81",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "mathd_numbertheory_84",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_92",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "mathd_numbertheory_961",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext]\n"
+  },
+  {
+    "id": "numbertheory_sqmod4in01d",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

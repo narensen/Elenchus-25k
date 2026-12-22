@@ -1,8 +1,0 @@
-{
-  "id": "a5a19c8efe262281db6536fe",
-  "url": "https://github.com/google-deepmind/formal-conjectures/blob/c22ff4f30473e4e396a5c7acafea00fee4ae8fac/FormalConjectures/ErdosProblems/692.lean#L93",
-  "status": "unresolved",
-  "statement": "In namespace Erdos692, where exactlyOneDivisorIn n m := {x : ℕ | {d ∈ Set.Ioo n m | d ∣ x}.ncard = 1} and IsDelta₁ n m δ := (exactlyOneDivisorIn n m).HasDensity δ: ∀ δ : ℕ → ℕ → ℝ, (∀ a b : ℕ, IsDelta₁ a b (δ a b)) → ∃ c > 0, ∃ C > 0, ∀ᶠ n : ℕ in atTop, ∀ m : ℕ, δ n m ≤ C / (Real.log n)^c. That is, for every admissible choice of the densities there are constants c > 0 and C > 0 such that δ₁(n,m) ≤ C/(log n)^c uniformly in m for all sufficiently large n.",
-  "evidence": "Read research/history_night/r0081/manifest.json and source.lean, lines 88-97. Fetched erdosproblems.com/692, which attributes the bound to Erdős [Er79e] and mentions sharper range-dependent bounds by Ford [Fo08], and fetched arXiv:2501.10333 (Cambie), which quotes Ford's Theorem 4 as δ₁(n,m) = O(log log(m/n)/log(m/n)) but does not prove the uniform all-m bound. I did not obtain or inspect a complete proof of the uniform theorem.",
-  "gap": "Missing evidence: a complete proof of Erdős's uniform bound. The mathematical obstacle is the range m = Θ(n) (and m = Θ(2n)), where the elementary periodicity or union bound gives only Σ_{d ∈ (n,m)} 1/d ≈ log(m/n), not a power of 1/log n, while the sharp estimates in that range come from Ford's distribution of divisors in an interval (Ann. of Math. 168 (2008), 367-433), whose argument I could not verify within this task. I found no derivation of the constants c and C that I can personally check, so the statement is left unresolved rather than asserted from its solved tag."
-}

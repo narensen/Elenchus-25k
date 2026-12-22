@@ -1,0 +1,27 @@
+[
+  {
+    "id": "algebra_2rootsintpoly_am10tap11eqasqpam110",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_2rootspoly_apatapbeq2asqp2ab",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  {
+    "id": "algebra_sqineq_2at2pclta2c2p41pc",
+    "ok": true,
+    "log": "'checkProof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

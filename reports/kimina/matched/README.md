@@ -1,0 +1,7 @@
+# Kimina matched pilot
+
+Run from this directory. The transient user unit kimina-matched runs run.sh. Check status with systemctl --user is-active kimina-matched and inspect run.log. Only resume an inactive interrupted run with bash start.sh. Checkpoints are per arm and seed, every 50 optimizer steps. Run python3 summary.py for the available paired results.
+
+Seeds 42, 73 and 109 each start from the pinned Kimina weights. Each arm receives 2,855,743 supervised tokens over 2,789 updates. Multi uses all released views once. Proof repeats angle 1, including verdict and reasoning, to the same response budget. Context lengths and training compute can differ. This compares the release mix with repeated angle 1. It does not isolate a single view. No GRPO in this comparison.
+
+Development uses 84 claims, supplied polarity and intro. External uses the 244 validation statements from https://github.com/yangky11/miniF2F-lean4 at the commit in revision. Only the original theorem headers are retained in external.data. All elaborated on the local Mathlib installation. The placeholders for that syntax check never count as proofs. External evaluation supplies the theorem binders and by, without intro. Greedy decoding, one attempt, 128 new tokens. Lean uses 60,000 heartbeats and an axiom allowlist. Scores use batched compilation and are provisional until isolated replay. Validation is exploratory. A whitespace-normalized literal search found no complete external header in the local training messages. Pretraining exposure and semantic overlap remain possible.
