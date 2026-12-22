@@ -1,0 +1,7 @@
+train 256
+samples0 3 64
+mixed 1
+samples1 8 64
+mixed 4
+grpo [' intro α l n k h; exact List.drop_eq_drop_left (List.drop_left n k) h', ' intro α l m h; exact List.cons h']
+grpo 0 48

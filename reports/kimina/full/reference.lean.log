@@ -1,0 +1,96 @@
+'proofTest0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest3' does not depend on any axioms
+'proofTest4' does not depend on any axioms
+'proofTest5' does not depend on any axioms
+'proofTest6' does not depend on any axioms
+'proofTest7' does not depend on any axioms
+'proofTest8' does not depend on any axioms
+'proofTest9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest11' does not depend on any axioms
+'proofTest12' does not depend on any axioms
+'proofTest13' does not depend on any axioms
+'proofTest14' does not depend on any axioms
+'proofTest15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest17' does not depend on any axioms
+'proofTest18' does not depend on any axioms
+'proofTest19' does not depend on any axioms
+'proofTest20' does not depend on any axioms
+'proofTest21' does not depend on any axioms
+'proofTest22' does not depend on any axioms
+'proofTest23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest24' depends on axioms: [propext]
+'proofTest25' depends on axioms: [propext]
+'proofTest26' does not depend on any axioms
+'proofTest27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest29' does not depend on any axioms
+'proofTest30' depends on axioms: [propext, Classical.choice]
+'proofTest31' depends on axioms: [propext, Classical.choice]
+'proofTest32' depends on axioms: [propext]
+'proofTest33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest35' does not depend on any axioms
+'proofTest36' does not depend on any axioms
+'proofTest37' does not depend on any axioms
+'proofTest38' does not depend on any axioms
+'proofTest39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest40' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:212:30: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'proofTest41' depends on axioms: [propext]
+'proofTest42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest44' depends on axioms: [propext]
+'proofTest45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest47' depends on axioms: [propext]
+'proofTest48' does not depend on any axioms
+'proofTest49' does not depend on any axioms
+'proofTest50' does not depend on any axioms
+'proofTest51' depends on axioms: [propext, Classical.choice]
+'proofTest52' depends on axioms: [propext, Classical.choice]
+'proofTest53' depends on axioms: [propext]
+'proofTest54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest56' depends on axioms: [propext]
+'proofTest57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest59' depends on axioms: [propext]
+'proofTest60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest62' depends on axioms: [propext]
+'proofTest63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest65' depends on axioms: [propext]
+'proofTest66' depends on axioms: [propext]
+'proofTest67' depends on axioms: [propext]
+'proofTest68' does not depend on any axioms
+'proofTest69' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest71' depends on axioms: [propext]
+'proofTest72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest74' depends on axioms: [propext]
+'proofTest75' does not depend on any axioms
+'proofTest76' does not depend on any axioms
+'proofTest77' does not depend on any axioms
+'proofTest78' does not depend on any axioms
+'proofTest79' does not depend on any axioms
+'proofTest80' does not depend on any axioms
+'proofTest81' does not depend on any axioms
+'proofTest82' does not depend on any axioms
+<stdin>:537:28: warning: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'proofTest83' does not depend on any axioms

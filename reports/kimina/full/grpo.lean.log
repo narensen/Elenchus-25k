@@ -1,0 +1,613 @@
+'proofTest0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:16:2: error: Type mismatch
+  h0
+has type
+  True
+but is expected to have type
+  f 0 = 0
+'proofTest1' depends on axioms: [sorryAx]
+<stdin>:21:32: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  1
+
+h : ∀ (f : ℕ → ℕ), f 1 = 1 → f 0 = 0
+h1 : 1 = 0
+⊢ 0 = 1
+<stdin>:22:8: error: Function expected at
+  h2
+but this term has type
+  0 = 0
+
+Note: Expected a function because this term is being applied to the argument
+  h1
+'proofTest2' depends on axioms: [sorryAx]
+<stdin>:32:6: error: Type mismatch
+  h
+has type
+  f (f x) = f x
+but is expected to have type
+  f x = x
+<stdin>:37:8: error: Type mismatch
+  h
+has type
+  f (f x) = x
+but is expected to have type
+  f (f x) = f x
+<stdin>:38:6: error: Type mismatch
+  h7
+has type
+  f (f x) ≠ x
+but is expected to have type
+  f (f x) = x
+'proofTest3' depends on axioms: [sorryAx]
+<stdin>:48:29: error: Type mismatch
+  h
+has type
+  ¬f (f x) = x
+but is expected to have type
+  f (f x) = f x
+<stdin>:50:11: error: Application type mismatch: The argument
+  h3
+has type
+  f (f x) = f x
+but is expected to have type
+  f x = x
+in the application
+  h1 h3
+'proofTest4' depends on axioms: [sorryAx]
+<stdin>:56:32: error: unsolved goals
+h : ∀ (f : Bool → Bool), f true = false → ∀ (x : Bool), f (f x) = x
+h1 h2 : ∀ (x : Bool), false = x
+⊢ False
+<stdin>:57:32: error: unsolved goals
+h : ∀ (f : Bool → Bool), f true = false → ∀ (x : Bool), f (f x) = x
+h1 h2 : ∀ (x : Bool), false = x
+h3 : ∀ (x : Bool), true = x
+⊢ False
+'proofTest5' depends on axioms: [propext, sorryAx, Quot.sound]
+<stdin>:63:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  b + b
+in the target expression
+  a * c = b * c
+
+a b c : ℕ
+hsum : b + b = c
+hab : a = b
+⊢ a * c = b * c
+'proofTest6' depends on axioms: [sorryAx]
+'proofTest7' does not depend on any axioms
+<stdin>:69:75: error: unsolved goals
+h : ∀ (a b c : ℕ), a + b = c → a * c = b * c
+h1 : 1 * 3 = 2 * 3
+h2 : 2 * 3 = 1 * 3
+h3 : 1 * 4 = 3 * 4
+h4 : 3 * 4 = 1 * 4
+h5 : 2 * 5 = 3 * 5
+h6 : 3 * 5 = 2 * 5
+h7 : 1 * 5 = 4 * 5
+h8 : ∀ (a b c : ℕ), a + b = c → a * c = b * c
+⊢ False
+'proofTest8' depends on axioms: [propext, sorryAx]
+<stdin>:84:21: error: Function expected at
+  Nat.le_of_add_le_add_right ?m.37
+but this term has type
+  ?m.34 ≤ ?m.36
+
+Note: Expected a function because this term is being applied to the argument
+  h1
+<stdin>:84:48: error: Application type mismatch: The argument
+  h2
+has type
+  b ≤ c
+but is expected to have type
+  ?m.34 + ?m.35 ≤ ?m.36 + ?m.35
+in the application
+  Nat.le_of_add_le_add_right h2
+'proofTest9' depends on axioms: [sorryAx]
+<stdin>:90:48: error: Application type mismatch: The argument
+  h1
+has type
+  a + b = c
+but is expected to have type
+  a + ?m.27 ≤ c + ?m.27
+in the application
+  Nat.le_of_add_le_add_right h1
+'proofTest10' depends on axioms: [sorryAx]
+<stdin>:96:22: error: unsolved goals
+h : ∀ (a b c : ℕ), b ≤ c → a ≤ c
+h1 : 0 ≤ 2
+⊢ False
+<stdin>:93:64: error: unsolved goals
+h : ∀ (a b c : ℕ), b ≤ c → a ≤ c
+h1 h2 : True
+⊢ False
+'proofTest11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'proofTest12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest13' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:130:24: error: unexpected token '#print'; expected ')', ',' or ':'
+<stdin>:130:22: error: unsolved goals
+h : ∀ (a b c : ℕ), b ≤ c → a * a ≤ c * c
+h1 h2 : 1 * 1 ≤ 1 * 1
+h3 h4 : 1 * 1 ≤ 2 * 2
+h5 h6 : 1 * 1 ≤ 3 * 3
+h7 : 1 * 1 ≤ 4 * 4
+⊢ 4 ≤ 4
+<stdin>:121:72: error: unsolved goals
+h : ∀ (a b c : ℕ), b ≤ c → a * a ≤ c * c
+h1 h2 : 1 * 1 ≤ 1 * 1
+h3 h4 : 1 * 1 ≤ 2 * 2
+h5 h6 : 1 * 1 ≤ 3 * 3
+h7 h8 : 1 * 1 ≤ 4 * 4
+⊢ False
+'proofTest14' depends on axioms: [sorryAx]
+<stdin>:135:2: error: No goals to be solved
+'proofTest15' does not depend on any axioms
+<stdin>:140:2: error: No goals to be solved
+'proofTest16' does not depend on any axioms
+<stdin>:146:2: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'proofTest17' depends on axioms: [sorryAx]
+<stdin>:151:20: error: Type mismatch
+  hle
+has type
+  y ≤ y
+but is expected to have type
+  x ≤ x
+<stdin>:154:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑y
+ b := ↑x * ↑x
+ c := ↑y * ↑y
+'proofTest18' depends on axioms: [sorryAx]
+'proofTest19' depends on axioms: [propext]
+'proofTest20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest21' does not depend on any axioms
+'proofTest22' does not depend on any axioms
+<stdin>:177:62: error: unsolved goals
+h : ∀ (a b : ℕ), 1 ≤ b → b ∣ a
+h1 : True
+⊢ False
+'proofTest23' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'proofTest24' depends on axioms: [propext]
+'proofTest25' depends on axioms: [propext]
+<stdin>:195:20: error: unsolved goals
+h : ∀ (w h : ℕ), w ≤ h → w * h = 0
+h1 : 0 * 0 = 0
+⊢ False
+'proofTest26' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'proofTest27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest29' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:218:8: error(lean.unknownIdentifier): Unknown constant `List.Perm.sum_eq_sum`
+'proofTest30' depends on axioms: [propext, sorryAx]
+<stdin>:222:6: error(lean.unknownIdentifier): Unknown constant `List.Perm.sum_eq_sum`
+<stdin>:220:74: error: unsolved goals
+l m : List ℕ
+h : l.Perm m
+⊢ l.sum = m.sum
+'proofTest31' depends on axioms: [propext, sorryAx]
+<stdin>:226:16: error(lean.unknownIdentifier): Unknown constant `List.nat_const`
+<stdin>:226:34: error(lean.unknownIdentifier): Unknown constant `List.nat_const`
+<stdin>:224:89: error: unsolved goals
+h : ∀ (l m : List ℕ), l.length = m.length → l.sum = m.sum
+h1 : ∀ (m : List ℕ), 2 = m.length → sorry () + sorry () = m.sum
+⊢ False
+'proofTest32' depends on axioms: [propext, sorryAx]
+<stdin>:231:6: error(lean.unknownIdentifier): Unknown constant `List.eraseDups_eq_cons_of_not_nodup`
+<stdin>:229:108: error: unsolved goals
+l : List ℕ
+h_even : l.length % 2 = 0
+h_nodup : l.Nodup
+⊢ l.eraseDups.length = l.length
+'proofTest33' depends on axioms: [sorryAx]
+<stdin>:236:6: error(lean.unknownIdentifier): Unknown constant `List.eraseDups_eq_cons_of_mem`
+<stdin>:234:87: error: unsolved goals
+l : List ℕ
+hl : l.Nodup
+⊢ l.eraseDups.length = l.length
+'proofTest34' depends on axioms: [sorryAx]
+<stdin>:239:100: error: unsolved goals
+h : ∀ (l : List ℕ), l.length % 2 = 0 → l.eraseDups.length = l.length
+h1 : True
+⊢ False
+'proofTest35' depends on axioms: [sorryAx]
+<stdin>:246:8: error(lean.unknownIdentifier): Unknown constant `List.sublist_length_le`
+'proofTest36' depends on axioms: [sorryAx]
+<stdin>:250:8: error(lean.unknownIdentifier): Unknown constant `List.sublist_length_le`
+'proofTest37' depends on axioms: [sorryAx]
+<stdin>:254:16: error(lean.unknownIdentifier): Unknown constant `List.not_empty`
+<stdin>:254:32: error: Application type mismatch: The argument
+  List.length_nil
+has type
+  [].length = 0
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type` in the application
+  List.cons ⋯
+<stdin>:252:82: error: unsolved goals
+h : ∀ (l m : List ℕ), l ≠ [] → l.length ≤ m.length
+h1 : ∀ (m : List ℕ), 2 ≤ m.length
+⊢ False
+'proofTest38' depends on axioms: [sorryAx]
+<stdin>:261:60: error(lean.unknownIdentifier): Unknown constant `List.sum_append_right`
+<stdin>:263:34: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑(m.sum + m.reverse.sum) / 2
+ b := ↑m.sum / 2
+<stdin>:265:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+where
+ a := ↑m.sum / 2
+ b := ↑m.reverse.sum / 2
+ c := ↑l.length / 2
+'proofTest39' depends on axioms: [propext, sorryAx]
+<stdin>:277:57: error: unexpected token '#print'; expected ')', ',' or ':'
+'proofTest40' depends on axioms: [sorryAx]
+<stdin>:281:135: error: unexpected token '#print'; expected ']'
+<stdin>:279:86: error: unsolved goals
+h : ∀ (l m : List ℕ), l.sum % 2 = 0 → l.length % 2 = 0
+h1 :
+  ∀ (m : List ℕ),
+    (let x :=
+              let x :=
+                let x := [1, 0, 1, 0, 1];
+                0 :: 1 :: 0 :: 1 :: 0 :: x;
+              let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+              0 :: 1 :: 0 :: 1 :: 0 :: x;
+            let x :=
+              let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+              0 :: 1 :: 0 :: 1 :: 0 :: x;
+            let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+            0 :: 1 :: 0 :: 1 :: 0 :: x).sum %
+          2 =
+        0 →
+      (let x :=
+              let x :=
+                let x := [1, 0, 1, 0, 1];
+                0 :: 1 :: 0 :: 1 :: 0 :: x;
+              let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+              0 :: 1 :: 0 :: 1 :: 0 :: x;
+            let x :=
+              let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+              0 :: 1 :: 0 :: 1 :: 0 :: x;
+            let x := 1 :: 0 :: 1 :: 0 :: 1 :: x;
+            0 :: 1 :: 0 :: 1 :: 0 :: x).length %
+          2 =
+        0
+⊢ False
+'proofTest41' depends on axioms: [propext, sorryAx]
+<stdin>:294:11: error: unexpected token '#print'; expected term
+<stdin>:286:10: error(lean.unknownIdentifier): Unknown constant `Nat.count_eq_length_of_nodup`
+<stdin>:283:92: error: unsolved goals
+case h9
+l : List ℕ
+h0 : List.count 0 l = l.length
+h1 : l.Nodup
+h2 h3 h4 h5 h6 h7 h8 : l.length = 0
+⊢ sorry
+
+l : List ℕ
+h0 : List.count 0 l = l.length
+h1 : l.Nodup
+h2 h3 h4 h5 h6 h7 h8 : l.length = 0
+h9 : sorry
+⊢ l.sum = 0
+'proofTest42' depends on axioms: [propext, sorryAx]
+<stdin>:296:80: error: unsolved goals
+l : List ℕ
+h h1 h2 h3 h4 h5 h6 h7 h8 : List.count 0 l = l.length
+⊢ l.sum = 0
+'proofTest43' depends on axioms: [propext, sorryAx]
+<stdin>:313:16: error: unexpected token '#print'; expected ':', ']' or term
+<stdin>:309:16: error: Application type mismatch: The argument
+  List.nodup_nil
+has type
+  [].Nodup
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type` in the application
+  List.cons ⋯
+<stdin>:310:16: error: Function expected at
+  List.nodup_cons
+but this term has type
+  (?m.20 :: ?m.21).Nodup ↔ ?m.20 ∉ ?m.21 ∧ List.Nodup ?m.21
+
+Note: Expected a function because this term is being applied to the argument
+  (0 : Nat)
+<stdin>:311:16: error: Function expected at
+  List.nodup_cons
+but this term has type
+  (?m.29 :: ?m.30).Nodup ↔ ?m.29 ∉ ?m.30 ∧ List.Nodup ?m.30
+
+Note: Expected a function because this term is being applied to the argument
+  (0 : Nat)
+<stdin>:312:16: error: Function expected at
+  List.nodup_cons
+but this term has type
+  (?m.38 :: ?m.39).Nodup ↔ ?m.38 ∉ ?m.39 ∧ List.Nodup ?m.39
+
+Note: Expected a function because this term is being applied to the argument
+  (0 : Nat)
+<stdin>:307:71: error: unsolved goals
+h : ∀ (l : List ℕ), l.Nodup → l.sum = 0
+h1 : [sorry].Nodup → [sorry].sum = 0
+h2 : [sorry].Nodup → [sorry].sum = 0
+h3 : [sorry].Nodup → [sorry].sum = 0
+h4 : [sorry].Nodup → [sorry].sum = 0
+h5 : sorry.Nodup → sorry.sum = 0
+⊢ False
+'proofTest44' depends on axioms: [propext, sorryAx]
+<stdin>:317:10: error(lean.unknownIdentifier): Unknown constant `List.sum_map`
+<stdin>:315:127: error: unsolved goals
+l m : List ℕ
+h1 : l.length = m.length
+h2 : l = List.map (fun x => x + 1) m
+⊢ (List.map (fun x => x + 1) m).sum = m.sum + m.length
+'proofTest45' depends on axioms: [propext, sorryAx]
+<stdin>:323:8: error(lean.unknownIdentifier): Unknown constant `List.sum_map`
+'proofTest46' depends on axioms: [propext, Quot.sound]
+<stdin>:327:16: error(lean.unknownIdentifier): Unknown constant `List.nat_const`
+<stdin>:327:34: error(lean.unknownIdentifier): Unknown constant `List.nat_const`
+<stdin>:325:100: error: unsolved goals
+h : ∀ (l m : List ℕ), l.length = m.length → l.sum = m.sum + m.length
+h1 : ∀ (m : List ℕ), 2 = m.length → sorry () + sorry () = m.sum + m.length
+⊢ False
+'proofTest47' depends on axioms: [propext, sorryAx]
+'proofTest48' does not depend on any axioms
+<stdin>:341:2: error: No goals to be solved
+'proofTest49' does not depend on any axioms
+<stdin>:345:16: error(lean.unknownIdentifier): Unknown constant `List.nat_const`
+<stdin>:343:96: error: unsolved goals
+h : ∀ (l : List ℕ), l.length % 2 = 1 → l.head? = l.reverse.head?
+h1 : True
+⊢ False
+'proofTest50' depends on axioms: [sorryAx]
+<stdin>:360:15: error: unexpected token '#print'; expected term
+<stdin>:353:8: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `hk` is a proof of
+  a ∣ c
+<stdin>:356:8: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `hk` is a proof of
+  a ∣ c
+<stdin>:348:110: error: unsolved goals
+case h4
+a b c d : ℕ
+k : a ∣ b
+hk : a ∣ c
+l : ℕ
+hl : d * b + d * c = a * l
+h1 : a ∣ d * b
+h2 : a ∣ d * c
+h3 : a ∣ d * b + d * c
+⊢ a ∣ sorry
+
+a b c d : ℕ
+k : a ∣ b
+hk : a ∣ c
+l : ℕ
+hl : d * b + d * c = a * l
+h1 : a ∣ d * b
+h2 : a ∣ d * c
+h3 : a ∣ d * b + d * c
+h4 : a ∣ sorry
+⊢ a ∣ d * b + (d + 1) * c
+'proofTest51' depends on axioms: [propext, sorryAx]
+<stdin>:365:25: error: Function expected at
+  Nat.dvd_mul_left a d
+but this term has type
+  a ∣ d * a
+
+Note: Expected a function because this term is being applied to the argument
+  b
+<stdin>:366:31: error: Function expected at
+  Nat.dvd_mul_left a (d + 1)
+but this term has type
+  a ∣ (d + 1) * a
+
+Note: Expected a function because this term is being applied to the argument
+  c
+'proofTest52' depends on axioms: [propext, sorryAx]
+'proofTest53' depends on axioms: [propext]
+<stdin>:378:6: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `hk` is a proof of
+  0 < n
+'proofTest54' depends on axioms: [propext, sorryAx]
+<stdin>:384:24: error: Application type mismatch: The argument
+  h1
+has type
+  a ∣ b
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type` in the application
+  Nat.pow_dvd_pow h1
+'proofTest55' depends on axioms: [propext, sorryAx]
+<stdin>:386:72: error: unsolved goals
+h : ∀ (a b n : ℕ), a ∣ b * b → a ∣ b ^ n
+h1 : True
+⊢ False
+'proofTest56' depends on axioms: [propext, sorryAx]
+<stdin>:398:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+where
+ a := ↑n / 15
+<stdin>:399:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  n % 3
+in the target expression
+  n % 15 = 2
+
+n : ℕ
+hn1 : n % 3 = 2
+hn2 : n % 5 = 2
+h1 : n % 3 = 2
+h2 : n % 5 = 2
+h15 : n % 15 = n % 3 * 5 % 15 + (n % 5 - n % 3 * 5 % 15)
+⊢ n % 15 = 2
+<stdin>:395:26: error: unsolved goals
+n : ℕ
+hn1 : n % 3 = 2
+hn2 : n % 5 = 2
+h1 : n % 3 = 2
+h2 : n % 5 = 2
+h15 : n % 15 = 2
+⊢ n % 15 = 2
+<stdin>:391:82: error: unsolved goals
+n : ℕ
+hn1 : n % 3 = 2
+hn2 : n % 5 = 2
+h1 : n % 3 = 2
+h2 : n % 5 = 2
+h3 : n % 15 = 2
+⊢ 5 ∣ 3 * n + 4
+'proofTest57' depends on axioms: [sorryAx]
+<stdin>:409:29: error: unexpected token '#print'; expected ')', '↑', '↥', '⇑' or term
+<stdin>:409:28: error: (↥) must have a function type, not
+  ℕ
+<stdin>:401:68: error: unsolved goals
+case h4
+n : ℕ
+hn h : n % 5 = 2
+h1 : 3 * n % 5 = 1
+h2 : 3 * 2 % 5 = 1
+h3 : 3 * n % 5 = 1
+⊢ 3 * n + 4 % 5 = sorry
+
+n : ℕ
+hn h : n % 5 = 2
+h1 : 3 * n % 5 = 1
+h2 : 3 * 2 % 5 = 1
+h3 : 3 * n % 5 = 1
+h4 : 3 * n + 4 % 5 = sorry
+⊢ 5 ∣ 3 * n + 4
+'proofTest58' depends on axioms: [propext, sorryAx]
+'proofTest59' depends on axioms: [propext]
+<stdin>:427:19: error: unexpected token '#print'; expected term
+<stdin>:420:10: error(lean.unknownIdentifier): Unknown constant `Nat.mod_two_of_dvd`
+<stdin>:425:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≤ -1
+where
+ a := Lean.Omega.bmod_div_term 3 [0, 0, 0, 5, -2]
+  (Lean.Omega.Coeffs.ofList
+    [↑n, ↑n / 2, ↑n / 5, Lean.Omega.bmod_div_term 3 [0, 2, -5] (Lean.Omega.Coeffs.ofList [↑n, ↑n / 2, ↑n / 5]), ↑n / 4])
+<stdin>:416:91: error: unsolved goals
+case h4
+n : ℕ
+h2✝ : 2 ∣ n
+h5 h1 : n % 5 = 2
+h2 : n % 2 = 0
+h3 : n % 4 = 2
+⊢ n % 4 = sorry
+
+n : ℕ
+h2✝ : 2 ∣ n
+h5 h1 : n % 5 = 2
+h2 : n % 2 = 0
+h3 : n % 4 = 2
+h4 : n % 4 = sorry
+⊢ 24 ∣ n * (n + 2) * (n + 4)
+'proofTest60' depends on axioms: [sorryAx]
+<stdin>:431:25: error: Type mismatch
+  hn
+has type
+  2 ∣ n
+but is expected to have type
+  n % 2 = 0
+<stdin>:435:31: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 2
+  3 ≤ a - 12*b ≤ 13
+where
+ a := ↑(n + 4) / 2
+ b := ↑n / 24
+<stdin>:436:37: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+where
+ a := ↑(n + 2) / 24
+<stdin>:434:46: error: unsolved goals
+n : ℕ
+hn : 2 ∣ n
+h1 : n % 2 = 0
+h2 : (n + 2) % 2 = 0
+h3 : (n + 4) % 2 = 0
+h5 : n % 24 = 0
+h6 : (n + 2) % 24 = 0
+⊢ n * (n + 2) * (n + 4) % 24 = 0
+<stdin>:429:77: error: unsolved goals
+n : ℕ
+hn : 2 ∣ n
+h1 : n % 2 = 0
+h2 : (n + 2) % 2 = 0
+h3 : (n + 4) % 2 = 0
+h4 : n * (n + 2) * (n + 4) % 24 = 0
+⊢ 24 ∣ n * (n + 2) * (n + 4)
+'proofTest61' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:438:85: error: unsolved goals
+h : ∀ (n : ℕ), n % 5 = 2 → 24 ∣ n * (n + 2) * (n + 4)
+h1 : True
+⊢ False
+'proofTest62' depends on axioms: [sorryAx]
+<stdin>:446:31: error(lean.unknownIdentifier): Unknown constant `Nat.gcd_eq_left_of_dvd`
+<stdin>:448:2: error: Type mismatch
+  h1
+has type
+  b ∣ a * a
+but is expected to have type
+  a = b
+'proofTest63' depends on axioms: [sorryAx]
+'proofTest64' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:454:76: error: unsolved goals
+h : ∀ (a b : ℕ), b ∣ a * a → a.gcd b = b
+h1 : Nat.gcd 2 2 = 2
+h2 : Nat.gcd 2 4 = 4
+h3 : Nat.gcd 4 4 = 4
+h4 : Nat.gcd 4 8 = 8
+h5 : Nat.gcd 8 8 = 8
+h6 : Nat.gcd 8 16 = 16
+h7 : Nat.gcd 16 16 = 16
+h8 : Nat.gcd 16 32 = 32
+h9 : ∀ (b : ℕ), b ∣ 32 * 32 → Nat.gcd 32 b = b
+⊢ False
+'proofTest65' depends on axioms: [propext, sorryAx]
+<stdin>:475:19: error: unexpected token '#print'; expected term
+<stdin>:466:82: error: unsolved goals
+case h8
+n : ℕ
+hn1 : n % 7 = 3
+hn2 : n % 5 = 3
+h1 : n % 7 = 3
+h2 : n % 5 = 3
+h3 : n % 7 = 3
+h4 : n % 5 = 3
+h5 : n % 7 = 3
+h6 : n % 5 = 3
+h7 : n % 7 = 3
+⊢ n % 5 = sorry
+
+n : ℕ
+hn1 : n % 7 = 3
+hn2 : n % 5 = 3
+h1 : n % 7 = 3
+h2 : n % 5 = 3
+h3 : n % 7 = 3
+h4 : n % 5 = 3
+h5 : n % 7 = 3
+h6 : n % 5 = 3
+h7 : n % 7 = 3
+h8 : n % 5 = sorry
+⊢ n * n % 7 = 2
+'proofTest66' depends on axioms: [sorryAx]
+<stdin>:483:63: error: unexpected token '#print'; expected term
+<stdin>:482:61: error: maximum number of errors (100; from option `maxErrors`) reached, exiting

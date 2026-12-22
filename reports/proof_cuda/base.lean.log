@@ -1,0 +1,228 @@
+<stdin>:4:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n k : ℕ), List.drop n l = [] → List.drop (n + k) l = []
+<stdin>:6:17: error: unexpected token '('; expected command
+'proofTest0' depends on axioms: [sorryAx]
+<stdin>:14:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), m = [] → l ++ m = l
+'proofTest1' depends on axioms: [sorryAx]
+<stdin>:30:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α), ∀ n < l.length, (List.take n l).length < l.length
+<stdin>:33:12: error: unexpected token '<'; expected command
+'proofTest2' depends on axioms: [sorryAx]
+<stdin>:41:103: error: unsolved goals
+α : Type
+l m n : List α
+apply : l ++ m = l ++ n
+⊢ m = n
+<stdin>:43:10: error: unexpected token '('; expected command
+'proofTest3' depends on axioms: [sorryAx]
+<stdin>:50:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (x : α) (l : List α), l = [] → x ∉ l
+'proofTest4' depends on axioms: [sorryAx]
+<stdin>:62:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), (a - -b).natAbs = (-a - b).natAbs
+'proofTest5' depends on axioms: [sorryAx]
+<stdin>:73:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), l ++ m = [] → l = [] ∧ m = []
+<stdin>:74:12: error: unexpected token '++'; expected command
+'proofTest6' depends on axioms: [sorryAx]
+<stdin>:85:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), (l ++ m).length = 0 → l.length = 0 ∧ m.length = 0
+'proofTest7' depends on axioms: [sorryAx]
+<stdin>:101:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n : ℕ), l ≠ [] → List.drop n l = l → n = 0
+'proofTest8' depends on axioms: [sorryAx]
+<stdin>:113:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α), ∀ n < l.length, 0 < (List.drop n l).length
+<stdin>:116:12: error: unexpected token '<'; expected command
+'proofTest9' depends on axioms: [sorryAx]
+<stdin>:123:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (x : α) (l m : List α), x ∈ l → x ∈ l ++ m
+'proofTest10' depends on axioms: [sorryAx]
+<stdin>:139:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), (-a - -b).natAbs = (a - b).natAbs
+'proofTest11' depends on axioms: [sorryAx]
+<stdin>:150:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a : ℤ), (a + 1).natAbs ≤ a.natAbs + 1
+'proofTest12' depends on axioms: [sorryAx]
+<stdin>:161:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α), l.reverse = [] → l = [] ∧ l.length = 0
+<stdin>:164:12: error: unexpected token '='; expected command
+'proofTest13' depends on axioms: [sorryAx]
+<stdin>:174:64: error: unsolved goals
+a b c : ℤ
+apply : a - b ≤ c
+⊢ a ≤ b + c
+<stdin>:176:10: error: unexpected token '('; expected command
+'proofTest14' depends on axioms: [sorryAx]
+<stdin>:184:129: error: unsolved goals
+a b : ℤ
+apply : a ≤ 0
+⊢ 0 ≤ b → ↑(a - b).natAbs = ↑a.natAbs + ↑b.natAbs
+<stdin>:186:10: error: unexpected token '('; expected command
+'proofTest15' depends on axioms: [sorryAx]
+<stdin>:193:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), l ++ m = l → m = []
+<stdin>:194:12: error: unexpected token '++'; expected command
+'proofTest16' depends on axioms: [sorryAx]
+<stdin>:205:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), ∀ n ≤ l.length, List.take n (l ++ m) = List.take n l
+<stdin>:209:12: error: unexpected token '≤'; expected command
+'proofTest17' depends on axioms: [sorryAx]
+<stdin>:216:70: error: unsolved goals
+a b : ℤ
+apply : a ≤ b
+⊢ 5 * a - 2 ≤ 5 * b - 2
+<stdin>:218:10: error: unexpected token '('; expected command
+'proofTest18' depends on axioms: [sorryAx]
+<stdin>:226:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (x : α) (l m : List α), l.reverse = m ++ [x] → x ∈ l
+<stdin>:228:12: error: unexpected token '++'; expected command
+'proofTest19' depends on axioms: [sorryAx]
+<stdin>:238:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n : ℕ), l.length ≤ n → List.take n l = l
+'proofTest20' depends on axioms: [sorryAx]
+<stdin>:253:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), m = [] → (l ++ m).length = l.length
+'proofTest21' depends on axioms: [sorryAx]
+<stdin>:269:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b c : ℤ), a ≤ b → b ≤ c → max a c = c
+'proofTest22' depends on axioms: [sorryAx]
+<stdin>:285:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), max a b = b → a ≤ b
+'proofTest23' depends on axioms: [sorryAx]
+<stdin>:301:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), (a - b).natAbs ≤ a.natAbs + b.natAbs
+'proofTest24' depends on axioms: [sorryAx]
+<stdin>:312:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), min a b = a → a ≤ b
+'proofTest25' depends on axioms: [sorryAx]
+<stdin>:328:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), l.reverse = m.reverse → l = m
+'proofTest26' depends on axioms: [sorryAx]
+<stdin>:341:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), (2 * a - 2 * b).natAbs = 2 * (a - b).natAbs
+'proofTest27' depends on axioms: [sorryAx]
+<stdin>:352:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b c : ℤ), min (min a b) c = min a (min b c)
+'proofTest28' depends on axioms: [sorryAx]
+<stdin>:368:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n : ℕ), l.length ≤ n → List.drop n l = []
+<stdin>:370:19: error: unexpected token '≤'; expected command
+'proofTest29' depends on axioms: [sorryAx]
+<stdin>:379:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α), ∀ n ≤ l.length, (List.take n l).length = n
+<stdin>:380:16: error: unexpected token 'with'; expected command
+'proofTest30' depends on axioms: [sorryAx]
+<stdin>:386:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (k n : ℕ), k ≤ n → List.drop (n - k) (List.drop k l) = List.drop n l
+<stdin>:388:17: error: unexpected token '('; expected command
+'proofTest31' depends on axioms: [sorryAx]
+<stdin>:397:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b c : ℤ), max (max a b) c = max a (max b c)
+'proofTest32' depends on axioms: [sorryAx]
+<stdin>:413:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α) (n : ℕ), n = l.length → List.drop n (l ++ m) = m
+'proofTest33' depends on axioms: [sorryAx]
+<stdin>:426:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b c : ℤ), (a - c).natAbs ≤ (a - b).natAbs + (b - c).natAbs
+'proofTest34' depends on axioms: [sorryAx]
+<stdin>:437:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n : ℕ), l.reverse = l → (List.drop n l).reverse = List.take (l.length - n) l
+<stdin>:440:17: error: unexpected token '('; expected command
+'proofTest35' depends on axioms: [sorryAx]
+<stdin>:448:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α), ∀ n < l.length, 0 < (List.take (n + 1) l).length
+<stdin>:451:12: error: unexpected token '<'; expected command
+'proofTest36' depends on axioms: [sorryAx]
+<stdin>:458:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l m : List α), l.length = m.length → l.reverse.length = m.reverse.length
+<stdin>:459:27: error: unexpected token '='; expected command
+'proofTest37' depends on axioms: [sorryAx]
+<stdin>:467:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n m : ℕ), n ≤ l.length → m ≤ l.length → List.drop n l = List.drop m l → n = m
+'proofTest38' depends on axioms: [sorryAx]
+<stdin>:479:72: error: unsolved goals
+a b c : ℤ
+apply : a ≤ b
+⊢ b ≤ c → a + c ≤ 2 * c
+<stdin>:481:10: error: unexpected token '('; expected command
+'proofTest39' depends on axioms: [sorryAx]
+<stdin>:488:62: error: unsolved goals
+a b : ℤ
+apply : a ≤ b
+⊢ a + 1 ≤ b + 1
+<stdin>:490:10: error: unexpected token '('; expected command
+'proofTest40' depends on axioms: [sorryAx]
+<stdin>:498:143: error: unsolved goals
+a b c : ℤ
+apply : a ≤ b
+⊢ b ≤ c → ↑(a - c).natAbs = ↑(a - b).natAbs + ↑(b - c).natAbs
+<stdin>:500:10: error: unexpected token '('; expected command
+'proofTest41' depends on axioms: [sorryAx]
+<stdin>:504:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (x : α) (l : List α) (n : ℕ), x ∈ l → x ∉ List.take n l → x ∈ List.drop n l
+'proofTest42' depends on axioms: [sorryAx]
+<stdin>:515:147: error: unsolved goals
+α : Type
+le : α → α → Prop
+P : α → Prop
+g : α
+apply : P g ∧ ∀ (y : α), P y → le y g
+⊢ P g ∧ ∀ (y : α), P y → le g y → le y g
+<stdin>:517:10: error: unexpected token '('; expected command
+'proofTest43' depends on axioms: [sorryAx]
+<stdin>:522:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a : ℤ), 0 ≤ ↑a.natAbs
+'proofTest44' depends on axioms: [sorryAx]
+<stdin>:533:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (a b : ℤ), (a * b).natAbs = a.natAbs * b.natAbs
+'proofTest45' depends on axioms: [sorryAx]
+<stdin>:543:72: error: unsolved goals
+a b c : ℤ
+apply : a ≤ b
+⊢ b ≤ c → a + b ≤ 2 * c
+<stdin>:545:10: error: unexpected token '('; expected command
+'proofTest46' depends on axioms: [sorryAx]
+<stdin>:554:2: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ ∀ (α : Type) (l : List α) (n : ℕ), l ≠ [] → List.take n l = [] → n = 0
+'proofTest47' depends on axioms: [sorryAx]

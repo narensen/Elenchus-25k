@@ -1,0 +1,8 @@
+train 256
+base [' intros α l n k\n  apply l.drop n\n  apply l.drop (n + k)\n  apply l.drop n\n  apply l.drop (n + k)\n  apply l.drop n\n  apply l.drop (n + k)\n  apply l.drop n', ' intros α l m\n  apply l\n  apply m\n  apply l\n  apply m\n  apply l\n  apply m\n  apply l\n  apply m\n  apply l\n  apply m\n  apply l\n  apply m\n  apply l']
+proof 0 1.1402465105056763
+proof 1 0.7271099090576172
+proof [' intro α l n k h; exact h.drop_list_of_nat', ' intro α l m h; exact List.cons.mpr h']
+multi 0 1.637671709060669
+multi 1 2.101745128631592
+multi [' intro α l n k h; exact List.drop_eq_drop_left (List.drop_left n k) h', ' intro α l m h; exact List.cons h']

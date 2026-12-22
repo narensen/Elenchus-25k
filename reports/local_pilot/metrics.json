@@ -1,0 +1,37 @@
+{
+  "n": 1788,
+  "accuracy": 0.5531319910514542,
+  "majority": 0.5089485458612976,
+  "balanced": 0.5511965255701019,
+  "matrix": [
+    [
+      389,
+      489
+    ],
+    [
+      310,
+      600
+    ]
+  ],
+  "domains": {
+    "algebra": 0.5,
+    "counting": 0.72,
+    "divisibility": 0.57,
+    "functions": 0.52,
+    "geometry": 0.51,
+    "graphs": 0.5,
+    "integers": 0.545,
+    "lattices": 0.5,
+    "lists": 0.61,
+    "logic": 0.63,
+    "matrices": 0.5,
+    "metrics": 0.62,
+    "orders": 0.51,
+    "polynomials": 0.53,
+    "probability": 0.735,
+    "relations": 0.51,
+    "sequences": 0.57,
+    "topology": 0.374
+  },
+  "params": 428641
+}

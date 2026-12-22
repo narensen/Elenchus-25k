@@ -1,0 +1,174 @@
+<stdin>:4:27: error(lean.invalidField): Invalid field `drop_list_of_nat`: The environment does not contain `Eq.drop_list_of_nat`, so it is not possible to project the field `drop_list_of_nat` from an expression
+  h
+of type `List.drop n l = []`
+'proofTest0' depends on axioms: [sorryAx]
+<stdin>:7:23: error(lean.unknownIdentifier): Unknown constant `List.cons.mpr`
+'proofTest1' depends on axioms: [sorryAx]
+<stdin>:11:4: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+α : Type
+l : List α
+n : ℕ
+hn : n < l.length
+⊢ (List.take n l).length < l.length
+'proofTest2' depends on axioms: [sorryAx]
+<stdin>:14:27: error(lean.invalidField): Invalid field `mul_right`: The environment does not contain `Eq.mul_right`, so it is not possible to project the field `mul_right` from an expression
+  h
+of type `l ++ m = l ++ n`
+'proofTest3' depends on axioms: [sorryAx]
+<stdin>:17:32: error(lean.unknownIdentifier): Unknown constant `List.not_member_of_empty`
+'proofTest4' depends on axioms: [sorryAx]
+<stdin>:20:19: error(lean.unknownIdentifier): Unknown constant `Nat.abs_of_neq`
+'proofTest5' depends on axioms: [sorryAx]
+<stdin>:23:25: error(lean.invalidField): Invalid field `id`: The environment does not contain `Eq.id`, so it is not possible to project the field `id` from an expression
+  h
+of type `l ++ m = []`
+'proofTest6' depends on axioms: [sorryAx]
+<stdin>:26:23: error(lean.unknownIdentifier): Unknown constant `List.length_eq_zero.mp`
+'proofTest7' depends on axioms: [sorryAx]
+<stdin>:29:23: error(lean.unknownIdentifier): Unknown constant `List.drop_eq_empty_iff.mp`
+'proofTest8' depends on axioms: [sorryAx]
+<stdin>:32:33: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  l.length = n.succ
+at case `Nat.le.refl`
+'proofTest9' depends on axioms: [sorryAx]
+<stdin>:35:26: error(lean.unknownIdentifier): Unknown constant `List.inl`
+'proofTest10' depends on axioms: [sorryAx]
+<stdin>:38:19: error(lean.unknownIdentifier): Unknown constant `Nat.abs_of_ne_zero`
+'proofTest11' depends on axioms: [sorryAx]
+<stdin>:41:17: error(lean.unknownIdentifier): Unknown constant `Nat.abs_positive_of_le`
+'proofTest12' depends on axioms: [sorryAx]
+<stdin>:44:22: error(lean.unknownIdentifier): Unknown constant `List.rev_to_list`
+'proofTest13' depends on axioms: [sorryAx]
+<stdin>:48:4: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c : ℤ
+h : a - b ≤ c
+⊢ a ≤ b + c
+<stdin>:48:12: error: unexpected token '<='; expected command
+'proofTest14' depends on axioms: [sorryAx]
+<stdin>:51:19: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a proof of
+  a ≤ 0
+'proofTest15' depends on axioms: [sorryAx]
+<stdin>:54:25: error(lean.invalidField): Invalid field `id`: The environment does not contain `Eq.id`, so it is not possible to project the field `id` from an expression
+  h
+of type `l ++ m = l`
+'proofTest16' depends on axioms: [sorryAx]
+<stdin>:57:25: error(lean.unknownIdentifier): Unknown constant `List.take.mpr`
+'proofTest17' depends on axioms: [sorryAx]
+<stdin>:60:24: error: invalid occurrence of `·` notation, it must be surrounded by parentheses (e.g. `(· + 1)`)
+<stdin>:60:25: error: unexpected token '>'; expected command
+'proofTest18' depends on axioms: [sorryAx]
+<stdin>:63:25: error(lean.unknownIdentifier): Unknown constant `List.rev_to_list.mpr`
+'proofTest19' depends on axioms: [sorryAx]
+<stdin>:67:4: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+α : Type
+l : List α
+n : ℕ
+hn : l.length ≤ n
+⊢ List.take n l = l
+'proofTest20' depends on axioms: [sorryAx]
+<stdin>:70:23: error(lean.unknownIdentifier): Unknown constant `List.length_eq_length.mpr`
+'proofTest21' depends on axioms: [sorryAx]
+<stdin>:73:28: error(lean.unknownIdentifier): Unknown constant `Int.max_left_right`
+'proofTest22' depends on axioms: [sorryAx]
+<stdin>:76:22: error(lean.unknownIdentifier): Unknown constant `Int.le_of_gtr`
+'proofTest23' depends on axioms: [sorryAx]
+<stdin>:79:19: error(lean.unknownIdentifier): Unknown constant `Nat.abs_sub_eq_add_abs_iff`
+'proofTest24' depends on axioms: [sorryAx]
+<stdin>:82:26: error: Application type mismatch: The argument
+  b
+has type
+  ℤ
+of sort `Type` but is expected to have type
+  ?m.13
+of sort `Prop` in the application
+  Eq.mp ?m.15 b
+'proofTest25' depends on axioms: [sorryAx]
+<stdin>:85:23: error(lean.unknownIdentifier): Unknown constant `List.rev_eq.mpr`
+'proofTest26' depends on axioms: [sorryAx]
+<stdin>:88:19: error(lean.unknownIdentifier): Unknown constant `Nat.abs_of_ne_zero`
+'proofTest27' depends on axioms: [sorryAx]
+<stdin>:91:21: error(lean.unknownIdentifier): Unknown constant `Int.min_left`
+'proofTest28' depends on axioms: [sorryAx]
+<stdin>:95:4: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+α : Type
+l : List α
+n : ℕ
+hn : l.length ≤ n
+⊢ List.drop n l = []
+'proofTest29' depends on axioms: [sorryAx]
+<stdin>:98:23: error(lean.unknownIdentifier): Unknown constant `List.length_eq_length_of_take_le`
+'proofTest30' depends on axioms: [sorryAx]
+<stdin>:101:54: error: unknown tactic
+<stdin>:101:26: error(lean.unknownIdentifier): Unknown constant `List.drop_drop_of_drop`
+'proofTest31' depends on axioms: [sorryAx]
+<stdin>:104:21: error(lean.unknownIdentifier): Unknown constant `Int.max_right`
+'proofTest32' depends on axioms: [sorryAx]
+<stdin>:107:25: error(lean.unknownIdentifier): Unknown constant `List.drop_eq_cons.mpr`
+'proofTest33' depends on axioms: [sorryAx]
+<stdin>:110:21: error(lean.unknownIdentifier): Unknown constant `Nat.abs_sub_eq_add_abs_iff`
+'proofTest34' depends on axioms: [sorryAx]
+<stdin>:113:31: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  l = l.reverse
+'proofTest35' depends on axioms: [sorryAx]
+<stdin>:116:33: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  l.length = n.succ
+at case `Nat.le.refl`
+'proofTest36' depends on axioms: [sorryAx]
+<stdin>:119:31: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  m.length = l.length
+at case `Eq.refl`
+'proofTest37' depends on axioms: [sorryAx]
+<stdin>:122:32: error(lean.unknownIdentifier): Unknown constant `List.drop_eq_drop.mpr`
+'proofTest38' depends on axioms: [sorryAx]
+<stdin>:125:27: error(lean.unknownIdentifier): Unknown constant `Int.le_add_left`
+'proofTest39' depends on axioms: [sorryAx]
+<stdin>:128:21: error: Type mismatch
+  ?m.30 + 1
+has type
+  ℕ
+of sort `Type` but is expected to have type
+  a + 1 ≤ b + 1
+of sort `Prop`
+'proofTest40' depends on axioms: [sorryAx]
+<stdin>:131:26: error(lean.unknownIdentifier): Unknown constant `Nat.abs_sub`
+<stdin>:130:143: error: unsolved goals
+a b c : ℤ
+hab : a ≤ b
+hc : b ≤ c
+⊢ ↑(a - c).natAbs = ↑(a - b).natAbs + ↑(b - c).natAbs
+'proofTest41' depends on axioms: [sorryAx]
+<stdin>:135:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+α : Type
+x : α
+l : List α
+n : ℕ
+h : x ∈ l
+exact : x ∉ List.take n l
+⊢ x ∈ List.drop n l
+'proofTest42' depends on axioms: [sorryAx]
+<stdin>:139:4: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+α : Type
+le : α → α → Prop
+P : α → Prop
+g : α
+h : P g ∧ ∀ (y : α), P y → le y g
+⊢ P g ∧ ∀ (y : α), P y → le g y → le y g
+'proofTest43' depends on axioms: [sorryAx]
+<stdin>:143:17: error(lean.unknownIdentifier): Unknown constant `Nat.natAbs_nonneg_of_nat_of_le`
+'proofTest44' depends on axioms: [sorryAx]
+<stdin>:146:19: error(lean.unknownIdentifier): Unknown constant `Nat.mul_int_abs`
+'proofTest45' depends on axioms: [sorryAx]
+<stdin>:149:27: error(lean.unknownIdentifier): Unknown constant `Int.le_add_left`
+'proofTest46' depends on axioms: [sorryAx]
+<stdin>:152:23: error(lean.unknownIdentifier): Unknown constant `List.take_eq_empty`
+'proofTest47' depends on axioms: [sorryAx]

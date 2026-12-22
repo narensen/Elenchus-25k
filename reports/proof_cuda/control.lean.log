@@ -1,0 +1,64 @@
+<stdin>:4:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest0' depends on axioms: [sorryAx]
+'proofTest1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest2' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:13:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest3' depends on axioms: [sorryAx]
+'proofTest4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest5' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:22:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest6' depends on axioms: [sorryAx]
+'proofTest7' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:28:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest8' depends on axioms: [sorryAx]
+'proofTest9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest12' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:43:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest13' depends on axioms: [sorryAx]
+'proofTest14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest15' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:52:2: error: `grind` has failed after reaching the thresholds `(instances := 1000)` and `(ematch := 5)`, use `+verbose` to obtain diagnostic information
+'proofTest16' depends on axioms: [sorryAx]
+'proofTest17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest18' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:61:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest19' depends on axioms: [sorryAx]
+<stdin>:64:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest20' depends on axioms: [sorryAx]
+'proofTest21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest25' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:82:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest26' depends on axioms: [sorryAx]
+'proofTest27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest28' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:91:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest29' depends on axioms: [sorryAx]
+'proofTest30' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:97:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest31' depends on axioms: [sorryAx]
+'proofTest32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest34' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:109:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest35' depends on axioms: [sorryAx]
+'proofTest36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest37' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:118:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest38' depends on axioms: [sorryAx]
+'proofTest39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest41' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:130:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest42' depends on axioms: [sorryAx]
+'proofTest43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'proofTest44' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:139:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest45' depends on axioms: [sorryAx]
+'proofTest46' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:145:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'proofTest47' depends on axioms: [sorryAx]

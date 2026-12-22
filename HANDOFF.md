@@ -1432,3 +1432,17 @@ Dec 22 15:11 IST preparing capped 50 Savant Free refill for unstarted and quota-
 Dec 22 15:11 IST elenchus-savant-refill50.service launched. research/savant_refill50/manifest.json SHA256 5248522bd4d4294544d5ddb86d468d075fa2d52b0ee4a3c7b082dea563bced90. 76 distinct refill50-ID tasks (65 unstarted, 11 quota deferred). opencode/subq-savant-1.4-free only. Probe after 15:14:32, six-hour dispatch window, provider backoff, 600s per worker. Check report.json and reconcile result hashes on drain. No training.
 
 Tue Dec 22 03:17:38 PM IST 2026 User ordered all operations stopped. All Elenchus services stopped, persistent units disabled, no automatic retries. Preserve partial logs and reconcile interrupted IDs only on explicit user restart. Runtime reports may be stale.
+Read-only released corpus quality and domain coverage audit started. No services restarted.
+
+Read-only release audit through b009 completed. 2320 targets, 19892 rows. All 18 phase3 export checksums and checked legacy train digest match. Default KaTeX flagged 13 assistant spans on 7 rows in reports/quality/b009-katex.jsonl (tuple [export,row,id,angle], excerpt, error). Recheck formatting before any future training, preserve frozen bytes. No fresh Lean replay or independent review. Workers remain stopped.
+Local training pilot started on checked legacy release only. No service changes.
+Local verdict pilot paused. See reports/local_pilot/train.py. No proof generation or service restarts.
+User requested LLM SFT + GRPO. Starting local Qwen2.5-Coder-0.5B pilot, no workers.
+CPU Qwen pilot complete in reports/qwen_pilot/metrics.json. Base 14/48, SFT and GRPO each 29/48 via constant grind. CUDA rerun pending explicit user confirmation.
+Approved CUDA pilot completed on RTX 4060 via ~/.cache/elenchus/qwen-cuda/bin/python reports/qwen_pilot/cuda_run.py. Metrics + adapters under reports/qwen_pilot/cuda. 14/48 base, 29/48 SFT and GRPO, constant grind. No generalization claim. Services stopped.
+CUDA full-proof pilot started. Legacy training subset only.
+Full proof CUDA pilot finished in reports/proof_cuda. Legacy release train-only exploratory split 256/48. Base, proof, multi, multi plus two on-policy GRPO steps all 0/48. 11/128 training rollouts passed with 5 mixed groups. Fresh grind control 32/48 differs from previous grid at indices 27,28,30. No exports. Services remain stopped.
+Kimina CUDA pilot started. Legacy exploratory folds only.
+Kimina-Prover-Preview-Distill-1.5B 737ff8442bdd883bf18c9b76f46f8e63d03949d1 full CUDA run active via transient user kimina-full.service. No data generation services. User requested full checked training release. reports/kimina/full/run.log and multi.pt checkpoint every 200 minibatches. 19892 rows 2320 claims 311 shortened initial prompts 1024-token windows. Phase2 development only, 84/84 references, supplied intro baseline 4/84, intro; grind 26/84. Discard initial empty prompts in invalid-empty. Resumed after 200. Next inspect logs + stage scores, verify positives and report. If interrupted bash reports/kimina/full/start.sh after checking unit inactive. Multi then two GRPO groups of 12 prompts then proof only. No benchmark claims.
+Kimina multi complete 16/84, GRPO 17/84 provisional development scores. Proof comparison active at 350/4857. Check reports/kimina/full/run.log on next status.
+Kimina CUDA pilot completed. Proof-only 12/84 vs multi 16/84 and GRPO 17/84. Unequal token budgets, development only. Service inactive. Independent replay pending.
