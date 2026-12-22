@@ -1,0 +1,10 @@
+{
+  "delay": 0,
+  "log_sha256": "0459d88ddc0f441c355e91ab57ae4dcacd80699fa7df20888d06da4345e58cda",
+  "rc": 0,
+  "reason": "Expecting value: line 1 column 1 (char 0)",
+  "session": "ses_d62ed663bffeD6Glh6SdieWy0Z",
+  "sha256": "4f0c25b5497912976cc573c031f980079342443b3d9461424beb730029c68d3e",
+  "status": "held",
+  "training_eligible": false
+}

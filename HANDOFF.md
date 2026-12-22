@@ -1420,3 +1420,15 @@ Dec 22 Savant pilot complete. Six reviews scored with scripts/score_savant_trial
 2026-12-22 14:18 IST DeepSeek research service. Closed research/history_audit/v1/b009 SHA256 c9b3adb4d569b705a71c742d4d73a5a4ff56826ad4e6b0f6b0022c040b63ca10. {'rewrite/quarantine': 1, 'rewrite/proof_draft': 37, 'recover/quarantine': 1, 'recover/proof_draft': 9, 'rewrite/disproof_draft': 1}. No training additions.
 
 2026-12-22 14:23 IST DeepSeek research service. Opened research/history_audit/v1/b011 with 50 IDs for individual refill. See runtime/report.json.
+Dec 22 14:55 IST. Starting bounded 50-session Savant Free historical research trial, no production approval.
+
+Tue Dec 22 14:56:27 2026 Bounded elenchus-savant-trial50.service opencode/subq-savant-1.4-free. Manifest research/savant_trial50/manifest.json d1b0764ea006a3e6a578e60b60c1ec526bcc28ee6ea7c5885a65b7a95ad96190, trial50-ID tasks. Peak 27, available 4.59 GiB, stop refill below 4.5 GiB, 180s launch window, 600s worker limit. Inspect report.json, per-ID result.json and events.log after drain. No training additions.
+Dec 22 15:05 IST Savant trial peak 30. 23 candidates, 3 unresolved, 1 invalid JSON, 20 unlaunched after 180s window. Checked manifest, packet and available answer hashes. Live trial50- IDs 4e43e3ace3e2d83bf6991fc4, 905e2ad04bfc77a6406fe781, 40dd54a25d599edd8e111ab0. Check research/savant_trial50/report.json after drain. No approvals.
+Dec 22 15:06 IST First trial drained 24 candidates 3 unresolved 3 held 20 unlaunched. Starting separate user-requested shared capacity test.
+Dec 22 15:06 IST shared Savant trial reached 50 confirmed busy subq-savant-1.4-free sessions, shared50-ID in research/savant_shared50/manifest.json b82433ed26f5711e6e2918858b16904a05137b60702b0d413d787b9c17040a4e. Monitor report.json and check per-ID result.json when drained. No production changes.
+Dec 22 15:09 IST starting shared 75 aggregate session test alongside draining shared50.
+Dec 22 15:09 IST shared75 manifest dd8bd4f03dba85759cb8d868fc32b500665c4972c5545cca9638587bf00fde6a. shared75-ID trial on b020/b021 copies, shared50 still draining. Combined peak 75 processes, 11 HTTP 429 FreeLimitGoActiveError, 64 busy sessions. No refills on provider hold. Preserve both reports and check per-ID outcomes after drain. No training credit.
+Dec 22 15:11 IST preparing capped 50 Savant Free refill for unstarted and quota-deferred research tasks only.
+Dec 22 15:11 IST elenchus-savant-refill50.service launched. research/savant_refill50/manifest.json SHA256 5248522bd4d4294544d5ddb86d468d075fa2d52b0ee4a3c7b082dea563bced90. 76 distinct refill50-ID tasks (65 unstarted, 11 quota deferred). opencode/subq-savant-1.4-free only. Probe after 15:14:32, six-hour dispatch window, provider backoff, 600s per worker. Check report.json and reconcile result hashes on drain. No training.
+
+Tue Dec 22 03:17:38 PM IST 2026 User ordered all operations stopped. All Elenchus services stopped, persistent units disabled, no automatic retries. Preserve partial logs and reconcile interrupted IDs only on explicit user restart. Runtime reports may be stale.

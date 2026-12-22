@@ -1,0 +1,527 @@
+{
+  "08df6cf6d69e44a9e3a5f342": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "706574c908ea730042a559c1f5ddcb0f2b2d9dd20a05fe5256c55884c58a78a3",
+    "prompt": "b1624010e4e9113b84292a9f30b8eb80805de5cef575675d840cec7a49902007",
+    "task": "shared75-08df6cf6d69e44a9e3a5f342",
+    "training_eligible": false
+  },
+  "0b78b7fec072d09c3ca6b193": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "8374871cf37c398235c0d5726abf25aa756ef32184ee9e8f8d82e6ddb4abd5f7",
+    "prompt": "0b7b6d42a112223eeba2b8abbd28aed7ad2f62b470119e75b5a436282a9ce584",
+    "task": "shared75-0b78b7fec072d09c3ca6b193",
+    "training_eligible": false
+  },
+  "112350dd94667ed84db01d8c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "8d5f60470f7027f9e631a88468011975e1d0ad71d4514937e6fb4cfb5ac041fa",
+    "prompt": "998eee598d254014aa11877dee328ee6d1c4c0e1e7d92b2c9197a697412b6b83",
+    "task": "shared75-112350dd94667ed84db01d8c",
+    "training_eligible": false
+  },
+  "184a1e8d353e2f36dd61e8cc": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "63ed893f249cb323a15c8b953f8fa19ccf8c3a5f779b836b81c0dde0841aabcc",
+    "prompt": "176be2f863973b4dd0a7ed1ca6303734bce5faee735dadc5bdbdb02d47172ffa",
+    "task": "shared75-184a1e8d353e2f36dd61e8cc",
+    "training_eligible": false
+  },
+  "191ec057067ea2484595da3e": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "e3c793ee6b84db71fcf1262171eb3a22cd722e23abae8e1f7b15f59aaf9a0d26",
+    "prompt": "12c4593a1e33317835e4b92606a964cf26b3e25138ca360d65fd0331a4545760",
+    "task": "shared75-191ec057067ea2484595da3e",
+    "training_eligible": false
+  },
+  "1af5ec36086d50b80eaa634e": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "28f1627675810ef6dc2682feaa293a6ff27267b6ae8be9f7112e742bf8cd63ea",
+    "prompt": "b71d5d31b349abfc75a3155eb7ce1535156f105f49575cc93dff0fdd0c95db45",
+    "task": "shared75-1af5ec36086d50b80eaa634e",
+    "training_eligible": false
+  },
+  "1bd6e20704cd346ebf2800a5": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "be2ca237908cb0a929b5d958b2ae653292428c024aed644d0a75f91d3bb20421",
+    "prompt": "4044ad44f5449ef2bc5a3d525f0c5c0781dc1892b34705d9b920edda4453350b",
+    "task": "shared75-1bd6e20704cd346ebf2800a5",
+    "training_eligible": false
+  },
+  "228a0be78cc06c55856bb575": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "bbed8dd4f9318602e183c961398a238a0ba9d3d9f6fd001d9f95fbf2a427c83f",
+    "prompt": "f8fccba294d6a66299565c5223e26b0b2650e2a865aeb6388eb728fa022d6a0f",
+    "task": "shared75-228a0be78cc06c55856bb575",
+    "training_eligible": false
+  },
+  "238f39d968a9487efa300d5a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "14ec086535fe95cd7dbe21a80a9c170ec29e7481007a601f27f272d40293c581",
+    "prompt": "b15df76cd75c300c83e6c01d9d6d701308fa98e2bcd26fec3f3dcd244896a8b6",
+    "task": "shared75-238f39d968a9487efa300d5a",
+    "training_eligible": false
+  },
+  "29f9f33fce355f37fd990605": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "9fee9c9a749a97c0541217ffd372482864a3457c0f39505b82e8057c33aa09bd",
+    "prompt": "0a6c29976e0ef1abad95b16252c3b462b6f3613b77f89099c717fc4156a5c562",
+    "task": "shared75-29f9f33fce355f37fd990605",
+    "training_eligible": false
+  },
+  "29feb7024fb885c4d1780a8a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "454861ff734d4f14b51bdbe301104dc371383ee974da30950ba2ac7ba2fa4a19",
+    "prompt": "af0f48fe2cbfbaf0e1c78cc22f4de4a1688ffd7095815e68a4ea12642e1145a9",
+    "task": "shared75-29feb7024fb885c4d1780a8a",
+    "training_eligible": false
+  },
+  "2dffacb7c9bdc9d447c26757": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "111ac4d816014893cea1515439be2c34c7fef44a39f9866b26306d39bd1a8981",
+    "prompt": "ac957e6205db828ab0546f4548eec0f32bc7922b3061748877aef01235af7b86",
+    "task": "shared75-2dffacb7c9bdc9d447c26757",
+    "training_eligible": false
+  },
+  "320fb5878b366adcb5b89f28": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "ab6ad5c6ff7c4d866f2f9e48bf63523fc16043703fc2ef01d2e181b490e89365",
+    "prompt": "3fdc7854d606e1d96c926f359484cf38190171408c3dddccdac7b0e1ee98e268",
+    "task": "shared75-320fb5878b366adcb5b89f28",
+    "training_eligible": false
+  },
+  "37aac24c41b8b941bde2c45a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "ed6945e93621d8a78f9779dfc31f09beeac531bd91b1f00b1047688fa78364cb",
+    "prompt": "3365f55cbbb7147806b7fddb3b6990fdc250113d856b96410ff28e1054589ebc",
+    "task": "shared75-37aac24c41b8b941bde2c45a",
+    "training_eligible": false
+  },
+  "39a22c537da9ece2e7b56284": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "74386d9aa233d91c16c586315277e954d2d0404496c4997be408b1e24326f144",
+    "prompt": "85b218539ec10e0a076c439523122e991740325716ff54d9aea91e0828ac4925",
+    "task": "shared75-39a22c537da9ece2e7b56284",
+    "training_eligible": false
+  },
+  "3af93abd17a23669db32df5c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "2558382fc91d901fdda4d4fa1aaf30c34c044236f097bd399989d76933194cc6",
+    "prompt": "e4eca280c722d7e152e9e5abc9fb4201c30da9ce2f08fb0e5e26c8f0718f524f",
+    "task": "shared75-3af93abd17a23669db32df5c",
+    "training_eligible": false
+  },
+  "3b5ec99b59fc0277ee151247": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "fe9e0ce61ccb1f100c0bda09e740f22e61be5946d235b0fc74cda981951a2792",
+    "prompt": "fd00704d49f316154189ed73996007015427001d20cf0aa03ade67b659e660a7",
+    "task": "shared75-3b5ec99b59fc0277ee151247",
+    "training_eligible": false
+  },
+  "3e844c5e1ee73865f51e1f3d": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "d68d3caa019ae1767fd48cddac929c703a924daf24e41d0013c7f83eab118d65",
+    "prompt": "a94783f729e220ea721a7273a76711eeaec413f42be989557058d9487115136e",
+    "task": "shared75-3e844c5e1ee73865f51e1f3d",
+    "training_eligible": false
+  },
+  "4b58b208aa1e6d8594118e55": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c68a582b96a92b6d865d0bff8732dec6602ecbc5e2135b459d6fd18f77db9fc0",
+    "prompt": "945a2a4ef2b67ebf8951c592381bd311473d3f8c3d8e331b99a88b88fa209bdc",
+    "task": "shared75-4b58b208aa1e6d8594118e55",
+    "training_eligible": false
+  },
+  "4d73215e0c9403882d244565": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "014779615598679c012d98ea1af5624a5b5a0bd90e6bf398c825e436cbbde73a",
+    "prompt": "e46ad73e7c7a7e0878f24169fc291c1127e3a0d8a3b48a2075852841d96db217",
+    "task": "shared75-4d73215e0c9403882d244565",
+    "training_eligible": false
+  },
+  "50797d177eaecf255168c0fb": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "b41886c3c9245e93c324d82f0b54bdb73627f2ed8547678dbae47bf6cd32c8e8",
+    "prompt": "b42fd4a9aabb5b4753f045aa7c45834c832077fe4f91c0201586758313148026",
+    "task": "shared75-50797d177eaecf255168c0fb",
+    "training_eligible": false
+  },
+  "53e8a1b2defd050c0cff13e8": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "3dca27d125de0a582e313ff2a21dba2aa83cbec777b7bf9097b65aa2a89aac32",
+    "prompt": "a1c70036e9c42047c580848b4ae6fc3b1363220ac2522e8931db7898ad6290b7",
+    "task": "shared75-53e8a1b2defd050c0cff13e8",
+    "training_eligible": false
+  },
+  "546b03a94c8ff52df727cd9d": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c58fca45aa8dad56806d0786be99b0794459dfbefbc85b096ba5d3292332022b",
+    "prompt": "2238acc2e8bc609aec06d377b6ac0b3f8a30ea0d712bf7aed22f85722544d15a",
+    "task": "shared75-546b03a94c8ff52df727cd9d",
+    "training_eligible": false
+  },
+  "5537268fb683d85f30cbf73a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "8ade0a1c2f411c852c2c5f69d5cfe1b20c94742002afdf55bf806226fcf9928d",
+    "prompt": "5c961be6804c7b48519eda95cd8bae58de7db6dcf0f8f8a178c038a24adf194e",
+    "task": "shared75-5537268fb683d85f30cbf73a",
+    "training_eligible": false
+  },
+  "56d60f4869bccc0461404000": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "a5547ac219a3a5147636b205acd4bf98fdce529415eb40caadf27092258c6013",
+    "prompt": "c808cd12468252a8fcffc424070d4e6295e5392e1376e2900312feee1aa7d6a9",
+    "task": "shared75-56d60f4869bccc0461404000",
+    "training_eligible": false
+  },
+  "575258697a152445210be879": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "39f13c38d301d026dc3a219ee1534d7b33a8dc24e46c6daa8ec3206b074e21f4",
+    "prompt": "e1d76691caa92041b19f710a631777af5c1576d55663943a1ac1bd8ac809983e",
+    "task": "shared75-575258697a152445210be879",
+    "training_eligible": false
+  },
+  "5f52715ebafd6bc891f3f1c5": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "35327d0d98398aab1c76bced530a09a001d9e7d357627abcbab8b7e3579a282b",
+    "prompt": "96ee083a52e4ac3363eeb1ed80f8494040ceb7d8667007127fea7b3271613bda",
+    "task": "shared75-5f52715ebafd6bc891f3f1c5",
+    "training_eligible": false
+  },
+  "621471356305acde9f033841": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "92e2d6c0b655b782a79dece0b9b707f141f8775ea9bf0de31e508bd66c0a6c03",
+    "prompt": "59c17f64c21b6330edefb370258be4c90563a0db61c743e5f8620036ff15491e",
+    "task": "shared75-621471356305acde9f033841",
+    "training_eligible": false
+  },
+  "66a2f183129c74919dbf6d4a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "32b1ca2ac52ca8d8c108daaed7e0dd0f592366b38414e096cf2e55ef667dbf4f",
+    "prompt": "f0461564ebcd1c1eff07015c79763aaba25e4fd7d20780dab3fa382099b1a0bc",
+    "task": "shared75-66a2f183129c74919dbf6d4a",
+    "training_eligible": false
+  },
+  "6734939cf458803a8a6b632e": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "10006aaa5503c0ed23e3748365c047c841ca3f859e367277fcef00be85302261",
+    "prompt": "91fdb8031b34b8ed632c4b52673e602c4c10ac234ad4aeb650b27567cb543181",
+    "task": "shared75-6734939cf458803a8a6b632e",
+    "training_eligible": false
+  },
+  "67d9a5852ba40d4f5a0fb62a": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "39a0798740022761b26ac3b31e44900d05508cc36692e45082aab6bd7bf31e6b",
+    "prompt": "4ae98f98a42be04ed0e349dd7b778df377abdb71da8090978ad2a9b610bb6d3f",
+    "task": "shared75-67d9a5852ba40d4f5a0fb62a",
+    "training_eligible": false
+  },
+  "71ec0d4a7c5c05bde36b467c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "6d2e90ee7ca501d52c99c94ae7ea4e72c4abce6732b3b6787cd10fbd04fa2ca2",
+    "prompt": "42ea0974875d7456ddc35cc1d9a5afda4d26e05caa71c71fb1e33da5dbc306f2",
+    "task": "shared75-71ec0d4a7c5c05bde36b467c",
+    "training_eligible": false
+  },
+  "76c969184a14ee23943d4b90": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "a2f3d186c1f3b6c83506c14e086b8379dccd76aa6568b192a34adfa7be248a39",
+    "prompt": "f564450849e36576d1ea3022fd8c6b56e3b4943da70bb360aa38f11e5416000f",
+    "task": "shared75-76c969184a14ee23943d4b90",
+    "training_eligible": false
+  },
+  "818a36f415d07cf238601825": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "634454d4db452a30a29e76604ab3448f6f1315a8386994bb7435cec098d1a086",
+    "prompt": "4fa90a9d13ab9a74d85e659fc630a0102167c343e8c0074c0386b1e93915f844",
+    "task": "shared75-818a36f415d07cf238601825",
+    "training_eligible": false
+  },
+  "86d882da20232ffdf692b473": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "ac6861ae18df107a96e8189dc418a5f891ed35c3898eda77bab6e4c80f550b94",
+    "prompt": "059ce5e74e8115325eb93cb1e80db3c8405503acc213be1accc1308a27b576b6",
+    "task": "shared75-86d882da20232ffdf692b473",
+    "training_eligible": false
+  },
+  "8819ee0bfe24bf96e2e04268": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "fe1e214f1328212a079250b8c866200e51b7326a797a845ba145cda57e12d071",
+    "prompt": "9d9f3f370d54372fe397b965ba4cc0358e5d6a1518fedebf04c99020d0732a8a",
+    "task": "shared75-8819ee0bfe24bf96e2e04268",
+    "training_eligible": false
+  },
+  "88b533bb254febafb51f15d8": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c305ac2b6b522ea9f5ac3f94c27a34951515653fa2883b423b9f54e0fea09fdf",
+    "prompt": "14510ea8eb15b90317cacbc39d55c352964039739c2d3f5bfcffc45f7401f399",
+    "task": "shared75-88b533bb254febafb51f15d8",
+    "training_eligible": false
+  },
+  "8d2ee5d13aaaf993bfa31151": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "e94d20bb0fede409e52f08df8c13524f3913c734ff6ddc8c22c59e59b842bf26",
+    "prompt": "6699884571e4553055a14900e52778f3a23170f470b940299f4cfb8e66df9c6b",
+    "task": "shared75-8d2ee5d13aaaf993bfa31151",
+    "training_eligible": false
+  },
+  "8e97450d63d7d7ed71248686": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "49876e82215abc51f5d1d0765ad1b2b0cd8a30cf0716be9ad0c87b4d6fb83ebc",
+    "prompt": "d4b7e6330980e0c7359eeb78d35f0ff3639fc1f786a3035c3004306ad6872487",
+    "task": "shared75-8e97450d63d7d7ed71248686",
+    "training_eligible": false
+  },
+  "9503b9d07bc368a6738dd1d0": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c027fa7434ec6e8a48f725fe0dd88b4a3e7af7679c5bddf1ba5a8d527283804d",
+    "prompt": "0ce4754f6ea1f8701e234f0e182d3d9a9fa8d9441e0e15b976cf22f4b54f3d93",
+    "task": "shared75-9503b9d07bc368a6738dd1d0",
+    "training_eligible": false
+  },
+  "98603a3e16d54e03f5bb3706": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "bb38ab81c6c8c2ed58b34e4ec8e3b3189cdbf833063e47a5d29442123de5829e",
+    "prompt": "bf13add585d514475fa0f1a7c8e0121b7f606e2fbe1ee66134ace31a848b0e32",
+    "task": "shared75-98603a3e16d54e03f5bb3706",
+    "training_eligible": false
+  },
+  "988f98012b7405203ea0ffc3": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "b722e7667cfa0fd62149f9bd13d8a28aecd7d7eaad3e8329c1e95623b23f0e7c",
+    "prompt": "cecfca97a289a59e68240d94b07c4ce1b13adf697663424f909e80f988645d41",
+    "task": "shared75-988f98012b7405203ea0ffc3",
+    "training_eligible": false
+  },
+  "abe4f9c945bc76cc80c14f79": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "cfbca651f7f049b9400ef78597c001b99f1bf89ea12b9ced26e3391d91d9abff",
+    "prompt": "131e02193f625e77da780c30f9b4c6f1dc64507d5db44673a2ad806c54e27a90",
+    "task": "shared75-abe4f9c945bc76cc80c14f79",
+    "training_eligible": false
+  },
+  "ad5d97cfc4c7b73ddef46d7e": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "2a71299eae765beb25160ab6b214e2a96a5b09099e5cd0be38d6f9d21e7eb4a7",
+    "prompt": "f2ce1bb6db21891a309f879e06a8cd38d829a8cf865665ded3b59899b8b5da5f",
+    "task": "shared75-ad5d97cfc4c7b73ddef46d7e",
+    "training_eligible": false
+  },
+  "aded73a5caa9725478b841fa": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "201949087b5545598f33146aa873bab81f21fc8bdb39d663f698be4dc797a0e2",
+    "prompt": "9e7fa3d94b5d8c8684fc84a2ee5a4d9ad73771a4047ec46c34cbd862185501c4",
+    "task": "shared75-aded73a5caa9725478b841fa",
+    "training_eligible": false
+  },
+  "ae400d94621a7f08f305fdce": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "b47b819b2cad948dd24cba02fa56c7fa314c0599fb55dfb1b5f0a4553aea5ff5",
+    "prompt": "f2c4258a1dd45713671cb524329a8e012e07b0d7ca23df6f8d39be608e4a1002",
+    "task": "shared75-ae400d94621a7f08f305fdce",
+    "training_eligible": false
+  },
+  "b1cfda9e082d0a9ba8864162": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "db33ee9ed5a8cde6843b27586c624c015645051e1e782df3d1b420ffbb022105",
+    "prompt": "3ec6bee7655f9ceefd90f1ce56af280a68da22424e8f61a832c070a9aedf8eee",
+    "task": "shared75-b1cfda9e082d0a9ba8864162",
+    "training_eligible": false
+  },
+  "b2eeffcdafe146f945d21075": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "de5940b8990e8cb883b9f3bb5e131927b332dc7fd2f42763939dedfbea6d1ac2",
+    "prompt": "6caa9ad9f62453bd114e5898da1ed4fbcbb233ea3b1bf9ccd5a0e6cd65911055",
+    "task": "shared75-b2eeffcdafe146f945d21075",
+    "training_eligible": false
+  },
+  "b506dfec3289b45cc1423384": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "5c4302f81c4865f3a10cb0e048e78b924b1244e2f1040a62a3b456302d007ebe",
+    "prompt": "b2c8a0ee876025084a7b1aa427a1ffbbf1c4e246508c4b5f2dbc5f95a59ba36b",
+    "task": "shared75-b506dfec3289b45cc1423384",
+    "training_eligible": false
+  },
+  "b64fc9e573366e7da6345843": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "448e63f01a7077cfeefdd369e0c4a2e4debeff047c7b8b9be2c3cbab1cbb4929",
+    "prompt": "83da0c086c02dc863e72aa00f53cb72522d6793e12b76dbb3790339a2b7eb9f8",
+    "task": "shared75-b64fc9e573366e7da6345843",
+    "training_eligible": false
+  },
+  "b6e7a1dbe91b5710297833de": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "7bce8495e86de6c99efc59e56cbf4b4266d7382a5ef923b8b2a544ead38ab7ed",
+    "prompt": "931a33562788b265ea3fa895f9eb734259e925c5656120cab8cb54795e14b449",
+    "task": "shared75-b6e7a1dbe91b5710297833de",
+    "training_eligible": false
+  },
+  "b8b7840446b95dcdcc8e07a4": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c7ca2db9a907b0ce13bca8635cc88f982bbaead82749eee19c5b9a4167deedd5",
+    "prompt": "b7551c7fab0339dbac4a3f6c6df44caab350f3ac1be2233a437187c0c5bb8ccb",
+    "task": "shared75-b8b7840446b95dcdcc8e07a4",
+    "training_eligible": false
+  },
+  "c28b12dba4108dd64a930c30": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "51d37e498a00dd5ba8f4c482b0be5b5b744fed6952c76057f4b8af86f4a70eb0",
+    "prompt": "c869f5d31e8d3b03a63f26547d6dc42ae80993040a568224fb452dec9b4c02bc",
+    "task": "shared75-c28b12dba4108dd64a930c30",
+    "training_eligible": false
+  },
+  "c39e30c82b218fc18a992685": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "27c96f870320d9a625c522ee9a33dcf362e5dc036dade106e7ab814012fe0ad8",
+    "prompt": "8c33438e164175f8410eb9829d7c1275f3a2b078a142c6bb024f1410eb9ddce9",
+    "task": "shared75-c39e30c82b218fc18a992685",
+    "training_eligible": false
+  },
+  "c458091890c978683f6679ca": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "7a22a91a952f7fd5f01aaf16d3216286bf163b3373dff8042896e718a532e641",
+    "prompt": "008755d85138d9db0a7f385b0cb9ada25fdabc94ee6b5cb1286a1c793c839842",
+    "task": "shared75-c458091890c978683f6679ca",
+    "training_eligible": false
+  },
+  "d8cd12832d21a9d41a1de23d": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "b751ff330cef514ddc801985a94fda56038f97f0219fe656d0afe28f1665ecf0",
+    "prompt": "eef68675148193f3aa8d80bff66e34abc6d82ca7bf1002e0652209694a05ba40",
+    "task": "shared75-d8cd12832d21a9d41a1de23d",
+    "training_eligible": false
+  },
+  "da1a6b55365fb6427d49c0f3": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "c08e51ac42d59aa3acde024ff0ad17f2d220547f27374ebfebfabc40fd52ee69",
+    "prompt": "53ef32b2c30dbd359f82bbe8b9c3218a69984c76e61537d398528a98f76ad133",
+    "task": "shared75-da1a6b55365fb6427d49c0f3",
+    "training_eligible": false
+  },
+  "df444c79ee575e3425d5f25c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "8bffd95b637152b8fdf865d45e1760f29b4be6f49e2c2c4e0cad66499d18ef38",
+    "prompt": "1043834c987b4f66d5a90a02f36682f129a64de26a518d9fb324297b3b42426a",
+    "task": "shared75-df444c79ee575e3425d5f25c",
+    "training_eligible": false
+  },
+  "e224f7e986cf29c6bc469341": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "ca67462f54b431d0fd4f32291ebfc9685c76eac925c3e0b40b36c7503b488438",
+    "prompt": "449678a22d9ce4004ee661200e5c9434e8f1482c455051503a7c622ef5358601",
+    "task": "shared75-e224f7e986cf29c6bc469341",
+    "training_eligible": false
+  },
+  "e34586cf21e4715bf7dfb028": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "73859c03bb38cc96553e43d5ec61b8bc2306edf101b5e4236b4b8ff1ea5bb95d",
+    "prompt": "987b981d0fd00f249691fc06f05fe8b519e7ad9cc3fbdbbfc3c88b59c3cb7747",
+    "task": "shared75-e34586cf21e4715bf7dfb028",
+    "training_eligible": false
+  },
+  "e3bfc7c7f5b92caf12c23862": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "37025c32e4502acad5faf9cba85e9254de4130ba5db9839beecdabad81eedfa9",
+    "prompt": "c0619b57a389769278974e51145d897636365d76976f7b5f623709e010d0a06a",
+    "task": "shared75-e3bfc7c7f5b92caf12c23862",
+    "training_eligible": false
+  },
+  "e4bc66b41b74201fcab50b34": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "a67b3eceab7c3bbb9578fa5dfdd361beb559e2ce26c2ab80befffcbd14eb3e78",
+    "prompt": "f99d21a95bcfdbdbb5f143537e41d5d6b2e1f2da7365ca78547c0f7c6a2335fc",
+    "task": "shared75-e4bc66b41b74201fcab50b34",
+    "training_eligible": false
+  },
+  "e8faf60341fabd0e372a7b08": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "4f035d5d872851e344555f92098351990d83add5b29dc739aba8776143d4fd9d",
+    "prompt": "58a306002fed4ad4527154ee1dbd8c0fb18f3fcfd680c729cd71eac75d48168d",
+    "task": "shared75-e8faf60341fabd0e372a7b08",
+    "training_eligible": false
+  },
+  "ea775fd67bd07b546d701f13": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "ae85b9871101ad42366bde8a9f134289f9a1e3deda6479d8b204c255a5a60dac",
+    "prompt": "e44c13a39c126b9226ea461ce0780c401f2e3d320367429815ca83c4796bf82a",
+    "task": "shared75-ea775fd67bd07b546d701f13",
+    "training_eligible": false
+  },
+  "ec57b078a68d127ceb683de8": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "a9ef531514d7ffa159632708765ae6a2c312e23fa80a7ab89e94a33b1db60ad2",
+    "prompt": "a27757ee2eafaf328cd35229618eda08bbb582ac752cfe54819a10e906672ccf",
+    "task": "shared75-ec57b078a68d127ceb683de8",
+    "training_eligible": false
+  },
+  "ec7688122ec82b240406dd31": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "0d3005e3841068eba8cd8c67625a9619202f0c553fee367819c44a139e8578ce",
+    "prompt": "e639af9e19777f3eca3759e39a326841425f9ce5f426c035e5b4e2bfacf76774",
+    "task": "shared75-ec7688122ec82b240406dd31",
+    "training_eligible": false
+  },
+  "f0404ff7bcf4828db3964a44": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "6065c993914c7b416bc1553312600cc10c41d8644cc75819320535f06f492fa0",
+    "prompt": "3a1ddac7eccf2182b6af69bb00f158553ed8cafd592edf645e67d6390565b062",
+    "task": "shared75-f0404ff7bcf4828db3964a44",
+    "training_eligible": false
+  },
+  "f16e23e61ef65ad73791f98e": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "bb2fdca2458f3d069120b3df72675709e4d379eec772c82e3777bc5b256a0d67",
+    "prompt": "769c2d489d8b0c5e28249adf061578c1c7a24e1699f8f3a5e321ad1ca96aa2b9",
+    "task": "shared75-f16e23e61ef65ad73791f98e",
+    "training_eligible": false
+  },
+  "f3a2bec53543ddd09b1c22bc": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "e60f707fd2bf8a5cebcece358e800cf288e3ff3416566aa6b17dbea73e08170d",
+    "prompt": "d92641c64cbf635380b48b0e96c1d6730dbeb6ed304852f2134f437c1e793e97",
+    "task": "shared75-f3a2bec53543ddd09b1c22bc",
+    "training_eligible": false
+  },
+  "f437d2534d1d31047801190c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "6da52998bc32384eea6705980683f5f74d7e6a0832bd73bd8a24f74d8b8fd4f4",
+    "prompt": "1a864945673f8d66361bb56b197a3e3b26a8b2b181cf07c32f7d524a322dc876",
+    "task": "shared75-f437d2534d1d31047801190c",
+    "training_eligible": false
+  },
+  "f4bc4583a0a48de05c55b309": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "3303c98272d442b208b6d306aaca1d7c4651d66ddc46dbe03af92a70e7ae027c",
+    "prompt": "731e500419435845a6ce560aae8f04191bf156fe37b57020d021190d7012ba6d",
+    "task": "shared75-f4bc4583a0a48de05c55b309",
+    "training_eligible": false
+  },
+  "f534441b8c175f0682903123": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "44ea99494c177088188cac2a35e84c75011fb208040e68a0d32d22a6861a837d",
+    "prompt": "4116b07af34be2af80aeebc7d2cef3f12f3721683363f37e3a03d3dff61226ee",
+    "task": "shared75-f534441b8c175f0682903123",
+    "training_eligible": false
+  },
+  "f849990a725a90dbf11cf3cd": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "09a424944575f33345855bed9104c87d955ee93acec966ebc10b1bea6c351b2c",
+    "prompt": "577cddedf27271c21516f941b4415bc30894725d30fa48ced51ba632d2e9944d",
+    "task": "shared75-f849990a725a90dbf11cf3cd",
+    "training_eligible": false
+  },
+  "ff9cdf0a5de0d25beb13ccb9": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "04f11018d8b235f7543d12362a4813796b0386f8d43c8c25cd13de00aa1195c4",
+    "prompt": "7f7253c1d1296a18a30166e32403e7459b91542d4ffbe2e656364570fc91988a",
+    "task": "shared75-ff9cdf0a5de0d25beb13ccb9",
+    "training_eligible": false
+  },
+  "ffc0ed130b5f3e645f87494c": {
+    "model": "opencode/subq-savant-1.4-free",
+    "packet": "04de1ab02499775542c48d225fd51c29c7c048e9757a11f26e8b3e1a51b962be",
+    "prompt": "ec81ac047d2699da19b32724d5896fac27d2f9da16bcb0c44811f3a928257b63",
+    "task": "shared75-ffc0ed130b5f3e645f87494c",
+    "training_eligible": false
+  }
+}

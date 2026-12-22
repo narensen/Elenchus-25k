@@ -1,0 +1,10 @@
+{
+  "delay": 0,
+  "log_sha256": "e08d10241d3d42af0569d27fcb75eb6f21acf8342ee83224bd2e6ff73702aa7d",
+  "rc": 0,
+  "reason": "KaTeX parse error: Expected 'EOF', got '#' at position 8: τ(n) = #̲ {d : d | n}\n",
+  "session": "ses_d62e156a4ffeNN98Y94x6KaL5w",
+  "sha256": "67e4b04976567826fcdb01210cb300b597ac21a8306e40fc4b6e09c39a895a09",
+  "status": "held",
+  "training_eligible": false
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "Tue Dec 22 14:50:39 2026",
+  "updated": "Tue Dec 22 15:16:45 2026",
   "bulk02_sealed": {
     "PROVEN": 92,
     "BROKEN": 327,
@@ -9,7 +9,7 @@
   "local_running": [],
   "remaining_unassigned": 0,
   "capacity": {
-    "epoch_ms": 1797931239777,
+    "epoch_ms": 1797932805467,
     "window_s": 300,
     "sessions_seen": 0,
     "messages_started": 0,
@@ -17,7 +17,7 @@
     "p95_completed_seconds": null,
     "completed_in_window": 0,
     "history_p95_equivalent_seconds": null,
-    "available_GiB": 10.68,
+    "available_GiB": 9.57,
     "memory_pressure_avg10": 0.0,
     "memory_hold": false
   },
